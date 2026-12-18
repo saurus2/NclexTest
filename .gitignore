@@ -1,0 +1,17 @@
+/node_modules/
+/dist/
+/coverage/
+/playwright-report/
+/test-results/
+*.tsbuildinfo
+.DS_Store
+*.local
+
+# Local reference archives use Unicode-normalized filenames on different systems.
+/*.html
+!/index.html
+/*.pdf
+
+# Local reference snapshot, available only from the loopback dev server.
+/.nclex-local-archive.json
+/.nclex-local-pdf-study.json

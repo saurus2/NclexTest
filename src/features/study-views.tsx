@@ -1,0 +1,562 @@
+import { useEffect, useId, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
+import { maxSessionQuestions } from '../domain/study';
+import '../styles/study.css';
+
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author';
+export type QuestionKind = 'single_select' | 'multiple_select';
+export type ReviewTab = 'incorrect' | 'bookmarked';
+
+export interface BankQuestionSummary {
+  id: string;
+  topic: string;
+  category: string;
+  kind: QuestionKind;
+  prompt: string;
+  language?: string;
+}
+
+export interface QuizQuestion extends BankQuestionSummary {
+  options: readonly { id: string; text: string }[];
+}
+
+export interface QuizFeedback {
+  correct: boolean;
+  correctOptionIds: readonly string[];
+  rationale: string;
+}
+
+const questionKindLabels: Record<QuestionKind, string> = {
+  single_select: '단일 선택',
+  multiple_select: '복수 선택',
+};
+
+export function StudyShell({
+  view,
+  onBank,
+  onArchive,
+  onPdf,
+  onSources,
+  onAuthor,
+  onReview,
+  onToday,
+  children,
+}: {
+  view: StudyView;
+  onBank: () => void;
+  onArchive?: () => void;
+  onPdf?: () => void;
+  onSources?: () => void;
+  onAuthor?: () => void;
+  onReview?: () => void;
+  onToday?: () => void;
+  children: ReactNode;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const moreMenuId = useId();
+  const moreButton = useRef<HTMLButtonElement>(null);
+  const moreItems = [
+    { label: 'PDF 학습', view: 'pdf', action: onPdf },
+    { label: '자료 현황', view: 'sources', action: onSources },
+    { label: '새 문항 제작', view: 'author', action: onAuthor },
+    { label: '오늘 복습', view: 'today', action: onToday },
+    { label: '오답·북마크', view: 'review', action: onReview },
+  ].filter(({ action }) => action);
+  const hasNav = !!onArchive || moreItems.length > 0;
+
+  function go(action: () => void) {
+    setExpanded(false);
+    action();
+  }
+
+  return (
+    <div className="study-app">
+      <header className="study-header">
+        <div className={`study-header-inner${hasNav ? ' study-header-with-nav' : ''}`}>
+          <button className="study-brand" type="button" onClick={() => go(onBank)}>
+            <span className="study-brand-mark" aria-hidden="true">✦</span>
+            간호 문제은행
+          </button>
+          <div className="study-header-links">
+            {hasNav && (
+              <nav
+                className="study-menu"
+                aria-label="학습 메뉴"
+                onKeyDown={(event) => {
+                  if (event.key === 'Escape' && expanded && moreButton.current?.getClientRects().length) {
+                    setExpanded(false);
+                    moreButton.current.focus();
+                  }
+                }}
+              >
+                <button className="study-header-link" type="button" onClick={() => go(onBank)} aria-current={view === 'bank' || view === 'quiz' || view === 'results' ? 'page' : undefined}>
+                  문제 풀기
+                </button>
+                {onArchive && (
+                  <button className="study-header-link" type="button" onClick={() => go(onArchive)} aria-current={view === 'archive' ? 'page' : undefined}>
+                    개념 정리
+                  </button>
+                )}
+                {moreItems.length > 0 && (
+                  <>
+                    <button
+                      className="study-header-link study-menu-toggle"
+                      type="button"
+                      ref={moreButton}
+                      aria-expanded={expanded}
+                      aria-controls={moreMenuId}
+                      data-active={moreItems.some((item) => item.view === view) || undefined}
+                      onClick={() => setExpanded((open) => !open)}
+                    >
+                      더보기 <span className="study-menu-chevron" aria-hidden="true" />
+                    </button>
+                    <div className={`study-menu-extra${expanded ? ' study-menu-extra-open' : ''}`} id={moreMenuId}>
+                      {moreItems.map(({ label, view: itemView, action }) => action && (
+                        <button key={itemView} className="study-header-link" type="button" onClick={() => go(action)} aria-current={view === itemView ? 'page' : undefined}>{label}</button>
+                      ))}
+                    </div>
+                  </>
+                )}
+              </nav>
+            )}
+            <span className="study-demo">연습용 데모</span>
+          </div>
+        </div>
+      </header>
+      <main className="study-main">{children}</main>
+    </div>
+  );
+}
+
+export function StudyError({ message }: { message?: string }) {
+  return message ? <p className="study-message study-message-error" role="alert">{message}</p> : null;
+}
+
+export interface BankFilters {
+  search: string;
+  category: string;
+  categories: readonly { id: string; label: string }[];
+  count: number;
+  onSearch: (value: string) => void;
+  onCategory: (value: string) => void;
+  onCount: (value: number) => void;
+  onReset: () => void;
+}
+
+export function BankView({
+  questions,
+  onStart,
+  resume,
+  onResume,
+  onStartNew,
+  filters,
+  busy = false,
+  error,
+}: {
+  questions: readonly BankQuestionSummary[];
+  onStart: () => void;
+  resume?: { position: number; total: number };
+  onResume?: () => void;
+  onStartNew?: () => void;
+  filters?: BankFilters;
+  busy?: boolean;
+  error?: string;
+}) {
+  const active = !!resume && !!onResume;
+  const maxCount = Math.min(maxSessionQuestions, questions.length);
+  return (
+    <>
+      <section className="study-bank-intro" aria-labelledby="bank-heading">
+        <h1 id="bank-heading">NCLEX 연습 문제</h1>
+        <p>문제를 풀고 정답의 근거를 확인하세요.</p>
+        <div className="study-actions study-bank-actions">
+          {resume && onResume && (
+            <button className="study-button" type="button" onClick={onResume} disabled={busy}>
+              이어 풀기<span className="study-resume-position">{resume.position}/{resume.total}</span>
+            </button>
+          )}
+          {(!active || onStartNew) && (
+            <button
+              className={`study-button${active ? ' study-button-secondary' : ''}`}
+              type="button"
+              onClick={active ? onStartNew : onStart}
+              disabled={busy || !maxCount}
+            >
+              {active ? '새 세션 시작' : '연습 시작'} <span aria-hidden="true">→</span>
+            </button>
+          )}
+        </div>
+        <StudyError message={error} />
+      </section>
+
+      <section className="study-bank-list" aria-labelledby="bank-questions-heading">
+        <div className="study-section-heading">
+          <h2 id="bank-questions-heading">연습 문제</h2>
+          <span role="status">{questions.length}문항</span>
+        </div>
+        {filters && (
+          <div className="study-filters">
+            <label className="study-filter-search">
+              <span>문제 검색</span>
+              <input type="search" value={filters.search} placeholder="한국어 또는 영어로 검색" onChange={(event) => filters.onSearch(event.currentTarget.value)} />
+            </label>
+            <label>
+              <span>분야</span>
+              <select value={filters.category} onChange={(event) => filters.onCategory(event.currentTarget.value)}>
+                <option value="">전체 분야</option>
+                {filters.categories.map((category) => <option key={category.id} value={category.id}>{category.label}</option>)}
+              </select>
+            </label>
+            <label>
+              <span>문제 수</span>
+              <select value={maxCount ? Math.min(Math.max(filters.count, 1), maxCount) : 0} disabled={!maxCount} onChange={(event) => filters.onCount(Number(event.currentTarget.value))}>
+                {!maxCount && <option value={0}>0</option>}
+                {Array.from({ length: maxCount }, (_, index) => index + 1).map((count) => <option key={count} value={count}>{count}</option>)}
+              </select>
+            </label>
+          </div>
+        )}
+        {questions.length ? (
+          <ul className="study-question-list">
+            {questions.map((question) => (
+              <li key={question.id} className="study-question-preview">
+                <div className="study-question-meta">
+                  <span>{question.category}</span>
+                  <span>{questionKindLabels[question.kind]}</span>
+                </div>
+                <h3>{question.topic}</h3>
+                <p lang={question.language}>{question.prompt}</p>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <div className="study-empty">
+            <p>{busy ? '문제를 불러오는 중입니다.' : filters ? '조건에 맞는 문제가 없습니다.' : '연습할 문제가 없습니다.'}</p>
+            {!busy && filters && (filters.search || filters.category) && (
+              <button className="study-button study-button-secondary" type="button" onClick={filters.onReset}>필터 초기화</button>
+            )}
+          </div>
+        )}
+      </section>
+    </>
+  );
+}
+
+export function QuizView({
+  question,
+  position,
+  total,
+  selectedIds,
+  feedback,
+  onSelect,
+  onSubmit,
+  onNext,
+  onSkip,
+  bookmarked = false,
+  onToggleBookmark,
+  bookmarkBusy = false,
+  notice,
+  busy = false,
+  submitDisabled = false,
+  error,
+}: {
+  question: QuizQuestion;
+  position: number;
+  total: number;
+  selectedIds: readonly string[];
+  feedback?: QuizFeedback;
+  onSelect: (ids: string[]) => void;
+  onSubmit: () => void;
+  onNext: () => void;
+  onSkip?: () => void;
+  bookmarked?: boolean;
+  onToggleBookmark?: () => void;
+  bookmarkBusy?: boolean;
+  notice?: string;
+  busy?: boolean;
+  submitDisabled?: boolean;
+  error?: string;
+}) {
+  const name = useId();
+  const heading = useRef<HTMLHeadingElement>(null);
+  const nextButton = useRef<HTMLButtonElement>(null);
+  const submitButton = useRef<HTMLButtonElement>(null);
+  const focusNext = useRef(false);
+  const multiple = question.kind === 'multiple_select';
+  const canSubmit = !feedback && !busy && !submitDisabled && selectedIds.length > 0;
+
+  useEffect(() => {
+    heading.current?.focus();
+  }, [question.id]);
+
+  useEffect(() => {
+    if (feedback && focusNext.current) {
+      focusNext.current = false;
+      nextButton.current?.focus();
+    }
+    if (error) focusNext.current = false;
+  }, [feedback, error]);
+
+  return (
+    <div className="study-quiz">
+      {notice && <p className="study-notice" role="status">{notice}</p>}
+      <div className="study-progress">
+        <span>풀이 진행</span>
+        <span><strong>{position}</strong> / {total}</span>
+        <progress aria-label="현재 문항 위치" value={position} max={total} />
+      </div>
+      <section className="study-quiz-card" aria-labelledby={`${name}-heading`}>
+        <div className="study-quiz-heading-row">
+          <div className="study-question-meta">
+            <span>{question.category}</span>
+            <span>{questionKindLabels[question.kind]}</span>
+          </div>
+          {onToggleBookmark && (
+            <button className="study-bookmark" type="button" aria-pressed={bookmarked} onClick={onToggleBookmark} disabled={bookmarkBusy}>
+              <span aria-hidden="true">{bookmarked ? '★' : '☆'}</span> 북마크
+            </button>
+          )}
+        </div>
+        <h1 id={`${name}-heading`} ref={heading} tabIndex={-1}>{question.topic}</h1>
+        <form onSubmit={(event) => {
+          event.preventDefault();
+          if (canSubmit) {
+            focusNext.current = document.activeElement === submitButton.current;
+            onSubmit();
+          }
+        }}>
+          <fieldset className="study-answers" disabled={!!feedback} aria-describedby={`${name}-hint`}>
+            <legend lang={question.language}>{question.prompt}</legend>
+            <p id={`${name}-hint`} className="study-answer-hint">
+              {multiple ? '해당하는 답을 모두 선택하세요.' : '답을 하나 선택하세요.'}
+            </p>
+            <div className="study-option-list">
+              {question.options.map((option) => {
+                const selected = selectedIds.includes(option.id);
+                const correct = feedback?.correctOptionIds.includes(option.id);
+                const tone = feedback && correct ? ' correct' : feedback && selected ? ' incorrect' : selected ? ' selected' : '';
+                return (
+                  <label key={option.id} className={`study-option${tone}`}>
+                    <input
+                      type={multiple ? 'checkbox' : 'radio'}
+                      name={name}
+                      checked={selected}
+                      onChange={(event) => {
+                        if (!multiple) onSelect([option.id]);
+                        else if (event.currentTarget.checked) onSelect([...selectedIds, option.id]);
+                        else onSelect(selectedIds.filter((id) => id !== option.id));
+                      }}
+                    />
+                    <span className="study-option-text" lang={question.language}>{option.text}</span>
+                    {feedback && (correct || selected) && (
+                      <span className="study-option-status">
+                        {correct ? selected ? '선택한 정답' : '정답' : '선택한 오답'}
+                      </span>
+                    )}
+                  </label>
+                );
+              })}
+            </div>
+          </fieldset>
+          <div aria-live="polite" aria-atomic="true">
+            {feedback && (
+              <section className={`study-feedback${feedback.correct ? ' correct' : ' incorrect'}`} aria-label="채점 결과">
+                <h2>{feedback.correct ? '정답입니다' : '오답입니다'}</h2>
+                <p>{feedback.rationale}</p>
+              </section>
+            )}
+          </div>
+          <StudyError message={error} />
+          <div className="study-actions study-quiz-actions">
+            {feedback ? (
+              <button className="study-button" ref={nextButton} type="button" onClick={onNext} disabled={busy}>
+                {position === total ? '결과 보기' : '다음 문제'} <span aria-hidden="true">→</span>
+              </button>
+            ) : (
+              <>
+                {onSkip && <button className="study-button study-button-secondary" type="button" onClick={onSkip} disabled={busy}>건너뛰기</button>}
+                <button className="study-button" ref={submitButton} type="submit" disabled={!canSubmit}>
+                  답 제출
+                </button>
+              </>
+            )}
+          </div>
+        </form>
+      </section>
+    </div>
+  );
+}
+
+export interface ReviewEntry {
+  id: string;
+  question?: BankQuestionSummary;
+  unavailableLabel?: string;
+}
+
+export function ReviewView({
+  tab,
+  onTab,
+  entries,
+  onStart,
+  onRemoveBookmark,
+  busy = false,
+  error,
+}: {
+  tab: ReviewTab;
+  onTab: (tab: ReviewTab) => void;
+  entries: readonly ReviewEntry[];
+  onStart: (ids: string[]) => void;
+  onRemoveBookmark?: (id: string) => void;
+  busy?: boolean;
+  error?: string;
+}) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  const available = entries.flatMap((entry) => entry.question ? [entry.id] : []);
+
+  useEffect(() => {
+    heading.current?.focus();
+  }, []);
+
+  return (
+    <section className="study-review" aria-labelledby="study-review-heading">
+      <h1 id="study-review-heading" ref={heading} tabIndex={-1}>복습</h1>
+      <div className="study-review-toolbar">
+        <div className="study-tab-group" role="group" aria-label="복습 목록">
+          <button type="button" aria-pressed={tab === 'incorrect'} onClick={() => onTab('incorrect')}>남은 오답</button>
+          <button type="button" aria-pressed={tab === 'bookmarked'} onClick={() => onTab('bookmarked')}>북마크</button>
+        </div>
+        {available.length > 0 && (
+          <button className="study-button" type="button" onClick={() => onStart(available)} disabled={busy}>
+            {available.length > maxSessionQuestions ? `처음 ${maxSessionQuestions}문항 다시 풀기` : '전체 다시 풀기'} <span aria-hidden="true">→</span>
+          </button>
+        )}
+      </div>
+      <StudyError message={error} />
+      {entries.length > 0 ? (
+        <ul className="study-review-list" aria-label={tab === 'incorrect' ? '남은 오답 문항' : '북마크 문항'}>
+          {entries.map(({ id, question, unavailableLabel }) => (
+            <li key={id} className="study-review-entry">
+              <div>
+                {question ? (
+                  <>
+                    <div className="study-question-meta"><span>{question.category}</span><span>{questionKindLabels[question.kind]}</span></div>
+                    <h2>{question.topic}</h2>
+                    <p lang={question.language}>{question.prompt}</p>
+                  </>
+                ) : (
+                  <>
+                    <h2>{unavailableLabel ?? '이용할 수 없는 문항'}</h2>
+                    <p>현재 문제은행에서 이 문항을 찾을 수 없습니다.</p>
+                  </>
+                )}
+              </div>
+              <div className="study-actions">
+                {question && (
+                  <button className="study-button study-button-secondary" type="button" onClick={() => onStart([id])} disabled={busy} aria-label={`${question.topic} 다시 풀기`}>
+                    다시 풀기
+                  </button>
+                )}
+                {tab === 'bookmarked' && onRemoveBookmark && (
+                  <button className="study-bookmark" type="button" onClick={() => onRemoveBookmark(id)} disabled={busy} aria-label={`${question?.topic ?? unavailableLabel ?? '이용할 수 없는 문항'} 북마크 제거`}>
+                    북마크 제거
+                  </button>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="study-empty" role="status">
+          {busy ? '복습 목록을 불러오는 중입니다.' : tab === 'incorrect' ? '다시 풀 오답이 없습니다.' : '저장한 북마크가 없습니다.'}
+        </p>
+      )}
+    </section>
+  );
+}
+
+export function ResultsView({
+  total,
+  correct,
+  incorrect,
+  skipped,
+  excluded,
+  onBank,
+  onRestart,
+  reattemptIds,
+  onReattempt,
+  items,
+  busy = false,
+  error,
+}: {
+  total: number;
+  correct: number;
+  incorrect: number;
+  skipped?: number;
+  excluded?: number;
+  onBank: () => void;
+  onRestart?: () => void;
+  reattemptIds?: readonly string[];
+  onReattempt?: (ids: string[]) => void;
+  items?: readonly { id: string; prompt: string; correct: boolean; rationale?: string }[];
+  busy?: boolean;
+  error?: string;
+}) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  const graded = correct + incorrect;
+  const percent = graded ? Math.round(correct / graded * 100) : undefined;
+  const ungraded = total - graded - (skipped ?? 0) - (excluded ?? 0);
+  const canReattempt = !!onReattempt && !!reattemptIds?.length;
+
+  useEffect(() => {
+    heading.current?.focus();
+  }, []);
+
+  return (
+    <section className="study-results" aria-labelledby="results-heading">
+      <div className="study-results-heading">
+        <h1 id="results-heading" ref={heading} tabIndex={-1}>연습 결과</h1>
+        <p>전체 {total}문항 중 {graded}문항을 풀었습니다.</p>
+      </div>
+      <div className="study-score">
+        <div className="study-score-main">
+          <span>정답률</span>
+          <strong>{percent === undefined ? '—' : `${percent}%`}</strong>
+          <span>채점한 문항 기준</span>
+        </div>
+        <dl className="study-score-breakdown">
+          <div><dt>정답</dt><dd>{correct}</dd></div>
+          <div><dt>오답</dt><dd>{incorrect}</dd></div>
+          {skipped !== undefined && <div><dt>미응답</dt><dd>{skipped}</dd></div>}
+          {excluded !== undefined && <div><dt>제외</dt><dd>{excluded}</dd></div>}
+          {ungraded > 0 && <div><dt>미채점</dt><dd>{ungraded}</dd></div>}
+        </dl>
+      </div>
+      {items && items.length > 0 && (
+        <section className="study-result-items" aria-labelledby="results-items-heading">
+          <h2 id="results-items-heading">문항별 결과</h2>
+          {items.map((item) => (
+            <details key={item.id} className="study-result-item">
+              <summary>
+                <span className={`study-result-status${item.correct ? ' correct' : ' incorrect'}`}>
+                  {item.correct ? '정답' : '오답'}
+                </span>
+                <span>{item.prompt}</span>
+              </summary>
+              {item.rationale ? <p>{item.rationale}</p> : <p>확인할 수 있는 해설이 없습니다.</p>}
+            </details>
+          ))}
+        </section>
+      )}
+      <StudyError message={error} />
+      <div className="study-actions study-results-actions">
+        <button className={`study-button${onRestart || canReattempt ? ' study-button-secondary' : ''}`} type="button" onClick={onBank}>문제은행으로</button>
+        {onRestart && (
+          <button className={`study-button${canReattempt ? ' study-button-secondary' : ''}`} type="button" onClick={onRestart} disabled={busy}>다시 풀기 <span aria-hidden="true">↻</span></button>
+        )}
+        {onReattempt && reattemptIds && reattemptIds.length > 0 && (
+          <button className="study-button" type="button" onClick={() => onReattempt([...reattemptIds])} disabled={busy}>오답 다시 풀기 <span aria-hidden="true">→</span></button>
+        )}
+      </div>
+    </section>
+  );
+}

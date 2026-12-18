@@ -1,0 +1,46 @@
+.author-page { max-width: 48rem; margin-inline: auto; }
+.author-panel { min-width: 0; border: 1px solid var(--study-border); border-radius: 1.2rem; padding: clamp(1rem, 5vw, 2rem); background: var(--study-paper); }
+.author-panel + .author-panel { margin-top: 1rem; }
+.author-heading { display: grid; justify-items: start; gap: .75rem; background: var(--study-tint); }
+.author-panel h1 { font-size: clamp(1.65rem, 4vw, 2.45rem); letter-spacing: -.045em; }
+.author-panel h2 { font-size: 1.24rem; letter-spacing: -.03em; }
+.author-heading > p, .author-subtle, .author-options > p { color: var(--study-muted); }
+.author-editor { display: grid; gap: 1rem; }
+.author-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.author-panel label:not(.author-correct) { display: grid; gap: .28rem; min-width: 0; color: var(--study-muted); font-size: .88rem; font-weight: 700; }
+.author-heading label { width: min(100%, 28rem); }
+.author-panel :is(select, textarea, input[type='text']) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #aeb9ce;
+  border-radius: .58rem;
+  padding: .46rem .62rem;
+  background: var(--study-paper);
+  color: var(--study-ink);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.author-panel textarea { resize: vertical; }
+.author-panel :is(select, textarea):focus-visible { outline: 3px solid #566de1; outline-offset: 2px; }
+.author-options { min-width: 0; margin: 0; border: 1px solid var(--study-border); border-radius: .75rem; padding: .75rem; }
+.author-options legend { padding-inline: .3rem; font-weight: 700; }
+.author-options > p { font-size: .88rem; }
+.author-option { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: end; gap: .55rem; margin-top: .7rem; }
+.author-correct { display: flex; align-items: center; gap: .34rem; min-height: 44px; font-size: .88rem; cursor: pointer; white-space: nowrap; }
+.author-correct input { width: 1rem; height: 1rem; margin: 0; accent-color: var(--study-accent); }
+.author-options > button { margin-top: .8rem; }
+.author-errors ul { margin: 0; padding-inline-start: 1.25rem; }
+.author-preview > div { margin-top: .65rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.author-preview strong { color: var(--study-accent); }
+
+@media (max-width: 34rem) {
+  .author-option:has(> button) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: .15rem;
+  }
+
+  .author-option:has(> button) > label:first-child { grid-column: 1 / -1; }
+  .author-option > button { justify-self: end; }
+}

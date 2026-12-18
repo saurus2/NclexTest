@@ -1,0 +1,53 @@
+{
+  "bankSchemaVersion": 1,
+  "bankVersion": "demo-2",
+  "categories": [
+    { "id": "shapes", "label": "도형" },
+    { "id": "numbers", "label": "수리" }
+  ],
+  "topics": [
+    {
+      "id": "demo-shapes",
+      "categoryId": "shapes",
+      "title": { "ko": "기본 도형", "en": "Basic shapes" },
+      "tags": ["기하", "geometry"]
+    },
+    {
+      "id": "demo-numbers",
+      "categoryId": "numbers",
+      "title": { "ko": "짝수와 홀수", "en": "Even and odd numbers" },
+      "tags": ["수학", "math"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "demo-single",
+      "revision": 1,
+      "topicIds": ["demo-shapes"],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "제시된 보기에서 세모를 고르세요.",
+      "options": [
+        { "id": "triangle", "text": "세모" },
+        { "id": "circle", "text": "동그라미" }
+      ],
+      "correctOptionId": "triangle",
+      "explanation": "세모는 변이 세 개입니다."
+    },
+    {
+      "id": "demo-multiple",
+      "revision": 1,
+      "topicIds": ["demo-numbers"],
+      "lang": "en",
+      "kind": "multiple_select",
+      "stem": "Select all even numbers.",
+      "options": [
+        { "id": "two", "text": "2" },
+        { "id": "three", "text": "3" },
+        { "id": "four", "text": "4" }
+      ],
+      "correctOptionIds": ["two", "four"],
+      "explanation": "2와 4는 2로 나누어떨어지는 짝수입니다."
+    }
+  ]
+}

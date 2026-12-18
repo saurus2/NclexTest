@@ -1,0 +1,65 @@
+.study-status {
+  width: min(100% - 2rem, 44rem);
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.study-status--action {
+  margin-top: -1rem;
+}
+
+.study-status button {
+  min-height: 44px;
+  margin: 0 0.25rem;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid currentColor;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.study-confirm {
+  width: min(100% - 2rem, 30rem);
+  padding: 1.5rem;
+  border: 1px solid #a9b5b2;
+  border-radius: 0.75rem;
+  background: #fff;
+  color: #183932;
+}
+
+.study-confirm::backdrop {
+  background: rgb(17 40 34 / 60%);
+}
+
+.study-confirm h2 {
+  margin: 0;
+}
+
+.study-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.study-confirm-actions button {
+  min-height: 44px;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid #30685b;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.study-confirm-actions button:last-child {
+  background: #225a4d;
+  color: #fff;
+}
+
+.study-confirm-actions button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

@@ -1,0 +1,42 @@
+.pdf-study {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.pdf-study-panel {
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--study-border);
+  border-radius: 1rem;
+  background: var(--study-paper);
+}
+
+.pdf-study-header, .pdf-study-page, .pdf-study-prose { display: grid; gap: .85rem; }
+.pdf-study-header h1 { font-size: clamp(1.65rem, 6vw, 2.5rem); letter-spacing: -.04em; }
+.pdf-study-source { font-weight: 700; }
+.pdf-study-meta { color: var(--study-muted); font-size: .9rem; }
+
+.pdf-study-select, .pdf-study-actions, .pdf-study-page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+}
+
+.pdf-study-select select {
+  min-height: 2.75rem;
+  padding-inline: .6rem;
+  border: 1px solid var(--study-border);
+  border-radius: .55rem;
+  color: var(--study-ink);
+  background: var(--study-paper);
+  font: inherit;
+}
+
+.pdf-study-page-header { justify-content: space-between; }
+.pdf-study-page-header h2 { scroll-margin-top: .75rem; }
+.pdf-study-prose p { white-space: pre-line; word-break: keep-all; overflow-wrap: anywhere; font-size: 1.0625rem; line-height: 1.65; }
+.pdf-study-actions { border-top: 1px solid var(--study-border); padding-top: .85rem; }
+.pdf-study-original { min-height: 2.75rem; display: inline-flex; align-items: center; color: var(--study-accent); }
+.pdf-study :is(select, a):focus-visible { outline: 3px solid #566de1; outline-offset: 3px; }
