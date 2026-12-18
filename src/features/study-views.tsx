@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
-export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author';
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map';
 export type QuestionKind = 'single_select' | 'multiple_select';
 export type ReviewTab = 'incorrect' | 'bookmarked';
 
@@ -36,6 +36,7 @@ export function StudyShell({
   onBank,
   onArchive,
   onPdf,
+  onMap,
   onSources,
   onAuthor,
   onReview,
@@ -46,6 +47,7 @@ export function StudyShell({
   onBank: () => void;
   onArchive?: () => void;
   onPdf?: () => void;
+  onMap?: () => void;
   onSources?: () => void;
   onAuthor?: () => void;
   onReview?: () => void;
@@ -56,6 +58,7 @@ export function StudyShell({
   const moreMenuId = useId();
   const moreButton = useRef<HTMLButtonElement>(null);
   const moreItems = [
+    { label: '학습 지도', view: 'map', action: onMap },
     { label: 'PDF 학습', view: 'pdf', action: onPdf },
     { label: '자료 현황', view: 'sources', action: onSources },
     { label: '새 문항 제작', view: 'author', action: onAuthor },
@@ -135,10 +138,12 @@ export function StudyError({ message }: { message?: string }) {
 export interface BankFilters {
   search: string;
   category: string;
+  kind: QuestionKind | '';
   categories: readonly { id: string; label: string }[];
   count: number;
   onSearch: (value: string) => void;
   onCategory: (value: string) => void;
+  onKind: (value: QuestionKind | '') => void;
   onCount: (value: number) => void;
   onReset: () => void;
 }
@@ -208,6 +213,17 @@ export function BankView({
               </select>
             </label>
             <label>
+              <span>문항 형식</span>
+              <select value={filters.kind} onChange={(event) => {
+                const value = event.currentTarget.value;
+                filters.onKind(value === 'single_select' || value === 'multiple_select' ? value : '');
+              }}>
+                <option value="">전체 형식</option>
+                <option value="single_select">단일 선택</option>
+                <option value="multiple_select">복수 선택</option>
+              </select>
+            </label>
+            <label>
               <span>문제 수</span>
               <select value={maxCount ? Math.min(Math.max(filters.count, 1), maxCount) : 0} disabled={!maxCount} onChange={(event) => filters.onCount(Number(event.currentTarget.value))}>
                 {!maxCount && <option value={0}>0</option>}
@@ -232,7 +248,7 @@ export function BankView({
         ) : (
           <div className="study-empty">
             <p>{busy ? '문제를 불러오는 중입니다.' : filters ? '조건에 맞는 문제가 없습니다.' : '연습할 문제가 없습니다.'}</p>
-            {!busy && filters && (filters.search || filters.category) && (
+            {!busy && filters && (filters.search || filters.category || filters.kind) && (
               <button className="study-button study-button-secondary" type="button" onClick={filters.onReset}>필터 초기화</button>
             )}
           </div>

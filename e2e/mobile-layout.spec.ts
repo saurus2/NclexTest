@@ -23,9 +23,10 @@ async function assertFits(page: Page, width: number, context: string) {
 const screens = [
   { path: '/', heading: 'NCLEX 연습 문제' },
   { path: '/archive?view=overview', heading: '학습 아카이브' },
-  { path: '/archive?topic=demo-assessment', heading: '건강 사정' },
+  { path: '/archive?topic=copd-assessment', heading: 'COPD 증상 사정' },
   { path: '/pdf?page=2', heading: '시험 직전 정리' },
   { path: '/sources', heading: '자료 현황' },
+  { path: '/study-map', heading: '학습 지도' },
   { path: '/today', heading: '오늘 복습' },
   { path: '/review?tab=incorrect', heading: '복습' },
   { path: '/review?tab=bookmarked', heading: '복습' },
@@ -73,7 +74,7 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await page.goto('./#/review?tab=incorrect')
   const menu = page.getByRole('navigation', { name: '학습 메뉴' })
   const more = menu.getByRole('button', { name: '더보기' })
-  await expect(menu.getByRole('button')).toHaveCount(7)
+  await expect(menu.getByRole('button')).toHaveCount(8)
   await expect(more).toBeHidden()
 
   await page.setViewportSize({ width: 768, height: 800 })
@@ -83,6 +84,6 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await assertFits(page, 768, 'tablet menu expanded')
 
   await page.setViewportSize({ width: 1024, height: 800 })
-  await expect(menu.getByRole('button')).toHaveCount(7)
+  await expect(menu.getByRole('button')).toHaveCount(8)
   await assertFits(page, 1024, 'desktop menu restored')
 })

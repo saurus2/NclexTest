@@ -3,6 +3,7 @@ import { searchCatalog } from '../domain/catalog'
 import type { StudySession } from '../domain/models'
 import { maxSessionQuestions } from '../domain/study'
 import { BankView } from '../features/study-views'
+import type { QuestionKind } from '../features/study-views'
 import { studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
 import { summarizeQuestion } from './study-bank'
@@ -19,6 +20,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   const [loadVersion, setLoadVersion] = useState(0)
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState('')
+  const [kind, setKind] = useState<QuestionKind | ''>('')
   const [requestedCount, setRequestedCount] = useState(defaultCount)
 
   useEffect(() => {
@@ -45,6 +47,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   }
 
   const matches = searchCatalog(bank.catalog, search, category)
+    .filter(({ question }) => !kind || question.kind === kind)
   const count = Math.min(requestedCount, matches.length, maxSessionQuestions)
   const begin = () => { void start.start(matches.slice(0, count).map(({ question }) => question)) }
   const resume = active && {
@@ -59,14 +62,17 @@ export function BankPage({ bank }: { bank: StudyBank }) {
         filters={{
           search,
           category,
+          kind,
           categories: bank.categories,
           count,
           onSearch: setSearch,
           onCategory: setCategory,
+          onKind: setKind,
           onCount: setRequestedCount,
           onReset: () => {
             setSearch('')
             setCategory('')
+            setKind('')
             setRequestedCount(defaultCount)
           },
         }}

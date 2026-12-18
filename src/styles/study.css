@@ -163,7 +163,7 @@ body { margin: 0; }
 
 .study-filters {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(9rem, .38fr) minmax(6rem, .22fr);
+  grid-template-columns: minmax(0, 1fr) repeat(2, minmax(7rem, .42fr)) minmax(5.5rem, .25fr);
   gap: .75rem;
   border: 1px solid var(--study-border);
   border-radius: 1rem;

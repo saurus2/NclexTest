@@ -3,21 +3,23 @@ import { expect, test } from '@playwright/test'
 
 test.use({ viewport: { width: 360, height: 800 }, isMobile: true, hasTouch: true })
 
-test('opens the synthetic PDF learning page directly and navigates between pages', async ({ page }) => {
+test('opens the public review guide, changes topics and opens a sourced concept', async ({ page }) => {
   await page.goto('./#/pdf')
   await expect(page.getByRole('heading', { name: '시험 직전 정리', level: 1 })).toBeVisible()
-  await expect(page.getByRole('heading', { name: '1쪽', exact: true })).toBeVisible()
-  await expect(page.getByText('시험 직전 학습 자료의 화면 예시입니다.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: '감염 예방과 환자 안전', exact: true })).toBeVisible()
+  await expect(page.getByText('장갑을 벗은 뒤에도 손위생을 합니다.')).toBeVisible()
   await expect(page.getByRole('link', { name: /^PDF 원본 .* 열기$/ })).toHaveCount(0)
 
-  const pageSelector = page.getByRole('combobox', { name: '페이지 이동' })
-  await page.getByRole('link', { name: '다음 쪽' }).tap()
-  await expect(page.getByRole('heading', { name: '2쪽', exact: true })).toBeVisible()
+  const pageSelector = page.getByRole('combobox', { name: '주제 이동' })
+  await page.getByRole('link', { name: '다음 주제' }).tap()
+  await expect(page.getByRole('heading', { name: '환자 변화와 가족 교육', exact: true })).toBeVisible()
   await expect(pageSelector).toHaveValue('2')
   await page.reload()
   await expect(pageSelector).toHaveValue('2')
   await pageSelector.selectOption('1')
-  await expect(page.getByRole('heading', { name: '1쪽', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '감염 예방과 환자 안전', exact: true })).toBeVisible()
+  await page.getByRole('link', { name: '손위생과 장갑', exact: true }).tap()
+  await expect(page.getByRole('heading', { name: '손위생과 장갑', level: 1 })).toBeVisible()
 })
 
 test('fits the mobile navigation and links the source status to both learning collections', async ({ page }) => {
@@ -27,8 +29,8 @@ test('fits the mobile navigation and links the source status to both learning co
   await expect(menu.getByRole('button')).toHaveCount(3)
   await expect(more).toHaveAttribute('aria-expanded', 'false')
   await more.tap()
-  await expect(menu.getByRole('button')).toHaveCount(8)
-  for (const name of ['문제 풀기', '개념 정리', 'PDF 학습', '자료 현황', '새 문항 제작', '오늘 복습', '오답·북마크']) {
+  await expect(menu.getByRole('button')).toHaveCount(9)
+  for (const name of ['문제 풀기', '개념 정리', '학습 지도', 'PDF 학습', '자료 현황', '새 문항 제작', '오늘 복습', '오답·북마크']) {
     await expect(menu.getByRole('button', { name, exact: true })).toBeInViewport()
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
@@ -42,7 +44,6 @@ test('fits the mobile navigation and links the source status to both learning co
   await expect(page.getByRole('heading', { name: '자료 현황', level: 1 })).toBeVisible()
   await expect(page.getByRole('heading', { name: '자료 목록' })).toBeVisible()
   await expect(page.getByRole('heading', { name: '자료에 기록된 날짜' })).toBeVisible()
-  await expect(page.getByRole('link', { name: /2026-06-12/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /날짜 미확인/ })).toBeVisible()
 
   await page.getByRole('link', { name: '개념 정리 보기', exact: true }).tap()
@@ -63,7 +64,7 @@ test('references a concept and exports an original multiple-select draft for rev
   await menu.getByRole('button', { name: '새 문항 제작', exact: true }).tap()
   await expect(page.getByRole('heading', { name: '새 문항 제작', level: 1 })).toBeVisible()
 
-  await page.getByRole('combobox', { name: '개념 참고' }).selectOption('demo-assessment')
+  await page.getByRole('combobox', { name: '개념 참고' }).selectOption('copd-assessment')
   await page.getByRole('button', { name: '초안 틀 만들기' }).tap()
   await expect(page.getByLabel('문제 본문', { exact: true })).toHaveValue('')
   await page.getByRole('combobox', { name: '문항 유형' }).selectOption({ label: '복수 선택' })
@@ -89,10 +90,27 @@ test('references a concept and exports an original multiple-select draft for rev
   expect(draft).toMatchObject({
     draftSchemaVersion: 1,
     status: 'needs_review',
-    concept: { id: 'demo-assessment', title: '건강 사정' },
+    concept: { id: 'copd-assessment', title: 'COPD 증상 사정' },
     question: { kind: 'multiple_select', stem, explanation },
   })
   expect(draft.question.options.map(({ text }: { text: string }) => text)).toEqual(options)
   const [first, second] = draft.question.options
   expect(draft.question.correctOptionIds).toEqual([first.id, second.id])
+})
+
+test('opens reviewed study groups and archive categories from the study map', async ({ page }) => {
+  await page.goto('./#/study-map')
+  await expect(page.getByRole('heading', { name: '학습 지도', level: 1 })).toBeVisible()
+  await expect(page.getByText(/공개 개념 14개/)).toBeVisible()
+  const groups = page.getByRole('region', { name: '공개 개념으로 복습하기' })
+  const categories = page.getByRole('region', { name: '분야별 공개 개념' })
+  await expect(groups.getByRole('link')).toHaveCount(3)
+  await expect(categories.getByRole('link')).toHaveCount(8)
+  await categories.getByRole('link', { name: /기본간호/ }).tap()
+  await expect(page.getByRole('combobox', { name: '분야', exact: true })).toHaveValue('cat-fund')
+  await expect(page.getByRole('link', { name: '손위생과 장갑', exact: true })).toBeVisible()
+  await page.goBack()
+  await groups.getByRole('link', { name: '감염 예방과 환자 안전' }).tap()
+  await expect(page.getByRole('heading', { name: '감염 예방과 환자 안전', exact: true })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
 })

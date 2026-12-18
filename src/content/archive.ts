@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { z } from 'zod'
+import { publishedConcepts } from './published-concepts'
 
 const runSchema = z.object({ text: z.string(), bold: z.boolean().optional() })
 const runList = z.array(z.array(runSchema))
@@ -12,6 +13,7 @@ const archiveSchema = z.object({
     title: z.string().min(1),
     englishTitle: z.string(),
     tag: z.string(),
+    reference: z.object({ label: z.string().min(1), url: z.url({ protocol: /^https$/ }) }).optional(),
     summary: z.string(),
     paragraphs: runList,
     situations: runList,
@@ -35,28 +37,15 @@ const categories = [
   { id: 'cat-comm', label: '지역사회보건' },
 ]
 
-const examples = [
-  ['demo-assessment', '건강 사정', 'Health Assessment', '관찰한 내용을 구체적으로 기록합니다.'],
-  ['demo-family', '가족 중심 돌봄', 'Family-Centered Care', '환자와 가족이 이해한 내용을 확인합니다.'],
-  ['demo-maternity', '산전 교육', 'Prenatal Education', '교육에서 다룬 주제와 남은 질문을 정리합니다.'],
-  ['demo-communication', '치료적 의사소통', 'Therapeutic Communication', '상대의 말을 듣고 이해한 내용을 확인합니다.'],
-  ['demo-safety', '안전 확인', 'Safety Check', '절차마다 확인할 항목을 구분해 기억합니다.'],
-  ['demo-medication', '약물 정보', 'Medication Information', '약물 이름과 학습에 참고한 근거를 함께 정리합니다.'],
-  ['demo-handoff', '인계 의사소통', 'Handoff Communication', '이미 확인한 사실과 추가로 확인할 내용을 구분합니다.'],
-  ['demo-community', '지역사회 자원', 'Community Resources', '지원 자원의 대상과 이용 경로를 정리합니다.'],
-] as const
-
-const publicArchive: Archive = {
-  source: { title: '합성 개념 예시' },
+export const publicArchive: Archive = {
+  source: { title: '공개 간호 학습 개념' },
   categories,
-  topics: examples.map(([id, title, englishTitle, summary], index) => ({
-    id, categoryId: categories[index].id, title, englishTitle, summary, tag: '합성 예시',
-    paragraphs: [[{ text: summary, bold: true }]],
-    situations: index === 0 ? [[{ text: '자료의 상황 메모가 표시되는 예시입니다.' }]] : [],
+  topics: publishedConcepts.map(({ notes, ...concept }) => ({
+    ...concept,
+    paragraphs: [[{ text: concept.summary, bold: true }], ...notes.map((text) => [{ text }])],
+    situations: [],
     notes: [],
-    occurrences: index === 0
-      ? [{ raw: '예시 기록 2026-06-12', date: '2026-06-12' }]
-      : index === 1 ? [{ raw: '날짜 미확인 예시', date: null }] : [],
+    occurrences: [],
   })),
 }
 
@@ -81,14 +70,14 @@ interface ArchiveState {
   error?: string
 }
 
-const demoState: ArchiveState = { archive: publicArchive, isLocal: false, loading: false }
+const publicState: ArchiveState = { archive: publicArchive, isLocal: false, loading: false }
 
-export function useArchive(): ArchiveState {
+export function useArchive(preferPublic = false): ArchiveState {
   const [state, setState] = useState<ArchiveState>(
-    import.meta.env.DEV ? { archive: null, isLocal: false, loading: true } : demoState,
+    import.meta.env.DEV ? { archive: null, isLocal: false, loading: true } : publicState,
   )
   useEffect(() => {
-    if (!import.meta.env.DEV) return
+    if (!import.meta.env.DEV || preferPublic) return
 
     const controller = new AbortController()
     async function load() {
@@ -97,7 +86,7 @@ export function useArchive(): ArchiveState {
         signal: controller.signal,
       })
       if (response.status === 404) {
-        setState(demoState)
+        setState(publicState)
         return
       }
       if (!response.ok) throw new Error('Archive unavailable')
@@ -107,10 +96,10 @@ export function useArchive(): ArchiveState {
 
     void load().catch(() => {
       if (!controller.signal.aborted) {
-        setState({ ...demoState, error: '로컬 원본을 읽지 못해 연습용 개념을 표시해요.' })
+        setState({ ...publicState, error: '로컬 원본을 읽지 못해 공개 학습 개념을 표시해요.' })
       }
     })
     return () => { controller.abort() }
-  }, [])
-  return state
+  }, [preferPublic])
+  return preferPublic ? publicState : state
 }

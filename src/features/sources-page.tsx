@@ -40,14 +40,14 @@ export default function SourcesPage() {
               <h3>{archive?.source.title ?? 'HTML 개념 아카이브'}</h3>
               <p className="archive-card-summary">
                 {archive
-                  ? `${isLocal ? '로컬 원본' : '화면 검증용 예시'} · ${archive.categories.length}개 분야 · ${archive.topics.length}개 학습 주제`
+                  ? `${isLocal ? '로컬 원본' : '공개 개념 요약'} · ${archive.categories.length}개 분야 · ${archive.topics.length}개 학습 주제`
                   : loading ? '개념 자료를 불러오는 중이에요.' : '표시할 개념 자료가 없어요.'}
               </p>
               <Link className="archive-back" to="/archive">개념 정리 보기</Link>
             </li>
             <li className="archive-panel archive-card">
               <h3>시험 직전 정리</h3>
-              <p className="archive-card-summary">PDF 자료를 페이지별로 읽어요.</p>
+              <p className="archive-card-summary">시험 직전 핵심 개념을 묶음별로 읽어요.</p>
               <Link className="archive-back" to="/pdf">PDF 학습 보기</Link>
             </li>
           </ul>
@@ -55,6 +55,9 @@ export default function SourcesPage() {
         {archive && (
           <section className="archive-group" aria-labelledby="sources-dates">
             <div className="archive-group-heading"><h2 id="sources-dates">자료에 기록된 날짜</h2></div>
+            {!archive.topics.some(({ occurrences }) => occurrences.length) && (
+              <p className="archive-card-summary">공개 개념에는 확인된 시험일이 없습니다. <Link to="/archive?date=unknown">날짜 미확인</Link></p>
+            )}
             <ul className="archive-card-list" role="list">
               {dateGroups(archive).map(([key, group]) => (
                 <li className="archive-panel archive-card archive-card-compact" key={key}>

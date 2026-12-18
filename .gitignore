@@ -15,3 +15,4 @@
 # Local reference snapshot, available only from the loopback dev server.
 /.nclex-local-archive.json
 /.nclex-local-pdf-study.json
+/KakaoTalk_Photo_*.jpeg

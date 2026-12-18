@@ -11,6 +11,7 @@ export function Screen({ view, children }: { view: StudyView; children: ReactNod
       onBank={() => navigate('/')}
       onArchive={() => navigate('/archive')}
       onPdf={() => navigate('/pdf')}
+      onMap={() => navigate('/study-map')}
       onSources={() => navigate('/sources')}
       onAuthor={() => navigate('/author')}
       onReview={() => navigate('/review?tab=incorrect')}

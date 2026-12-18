@@ -141,3 +141,12 @@ test('confirms replacing an active session and keeps its submitted result', asyn
   await expect(page.getByText('0%', { exact: true })).toBeVisible()
   await expect(page.getByText('미응답', { exact: true }).locator('..')).toHaveText(/미응답\s*1/)
 })
+
+test('starts a practice session with the chosen question format', async ({ page }) => {
+  await page.goto('./')
+  await page.getByRole('combobox', { name: '문항 형식' }).selectOption('multiple_select')
+  await expect(page.getByText('1문항', { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: '연습 시작' }).click()
+  await expect(page.getByRole('checkbox', { name: '2', exact: true })).toBeVisible()
+  await expect(page.getByRole('radio')).toHaveCount(0)
+})

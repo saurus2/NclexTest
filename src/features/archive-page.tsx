@@ -55,6 +55,7 @@ function TopicContent({ topic, overview = false }: { topic: ArchiveTopic; overvi
   const Heading = overview ? 'h4' : 'h2'
   return (
     <div className="archive-topic-content">
+      {topic.reference && <Heading>핵심 정리</Heading>}
       <Paragraphs paragraphs={topic.paragraphs} />
       {topic.situations.length > 0 && (
         <div className="archive-topic-note">
@@ -111,13 +112,14 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
     const index = archive.topics.map((topic) => ({ topic, searchable: archiveTopicText(topic) }))
     const occurrences = archive.topics.flatMap(({ occurrences }) => occurrences)
     const dates = [...new Set(occurrences.flatMap(({ date }) => date ? [date] : []))].sort().reverse()
-    return { index, dates, hasUnknown: occurrences.some(({ date }) => !date) }
+    return { index, dates, hasUnknown: occurrences.some(({ date }) => !date) || archive.topics.some((topic) => !topic.occurrences.length) }
   }, [archive.topics])
 
   const tokens = normalize(query).trim().split(/\s+/).filter(Boolean)
   const matching = index.filter(({ topic, searchable }) =>
     (!categoryId || topic.categoryId === categoryId) &&
-    (!dateFilter || topic.occurrences.some(({ date }) => (date ?? unknownDate) === dateFilter)) &&
+    (!dateFilter || topic.occurrences.some(({ date }) => (date ?? unknownDate) === dateFilter) ||
+      (dateFilter === unknownDate && !topic.occurrences.length)) &&
     tokens.every((token) => searchable.includes(token)),
   )
 
@@ -153,6 +155,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
   function clearFilters() {
     const next = new URLSearchParams()
     if (isOverview) next.set('view', overviewView)
+    if (params.get('scope') === 'public') next.set('scope', 'public')
     setParams(next, { replace: true })
   }
 
@@ -178,9 +181,12 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
             <h1 ref={heading} tabIndex={-1}>{selectedTopic.title}</h1>
             {selectedTopic.englishTitle && <p className="archive-topic-english" lang="en">{selectedTopic.englishTitle}</p>}
             <TopicContent topic={selectedTopic} />
+            {!selectedTopic.occurrences.length && <p className="archive-source">기록 날짜 미확인</p>}
             <section className="archive-topic-source" aria-label="자료 출처">
               <h2>자료 출처</h2>
-              <p>{archive.source.title}</p>
+              <p>{selectedTopic.reference
+                ? <a href={selectedTopic.reference.url} target="_blank" rel="noreferrer">{selectedTopic.reference.label}</a>
+                : archive.source.title}</p>
               {category && <p>{category.label} · {archive.topics.filter(({ categoryId }) => categoryId === category.id).findIndex(({ id }) => id === selectedTopic.id) + 1}번째 카드</p>}
             </section>
           </>
@@ -194,7 +200,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
     <div className="archive-library">
       <header className="archive-hero archive-panel">
         <h1 ref={heading} tabIndex={-1}>학습 아카이브</h1>
-        <p className="archive-source">{isLocal ? '원본 HTML 개념 정리' : '연습용 개념 예시'}</p>
+        <p className="archive-source">{isLocal ? '원본 HTML 개념 정리' : archive.source.title}</p>
         <div className="archive-toolbar">
           <label className="archive-search">
             아카이브 검색
@@ -281,7 +287,8 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
 }
 
 export default function ArchivePage() {
-  const { archive, error, loading, isLocal } = useArchive()
+  const [params] = useSearchParams()
+  const { archive, error, loading, isLocal } = useArchive(params.get('scope') === 'public')
 
   return (
     <Screen view="archive">

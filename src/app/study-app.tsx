@@ -10,6 +10,7 @@ import { TodayPage } from './today-page'
 const ArchivePage = lazy(() => import('../features/archive-page'))
 const PdfStudyPage = lazy(() => import('../features/pdf-study-page'))
 const SourcesPage = lazy(() => import('../features/sources-page'))
+const StudyMapPage = lazy(() => import('../features/study-map-page'))
 const QuestionAuthorPage = lazy(() => import('../features/question-author-page'))
 
 function loadBank() {
@@ -46,6 +47,7 @@ export function StudyApp() {
         </Suspense>
       )} />
       <Route path="/pdf" element={<Suspense fallback={<Screen view="pdf"><Notice>PDF 학습을 불러오는 중이에요.</Notice></Screen>}><PdfStudyPage /></Suspense>} />
+      <Route path="/study-map" element={<Suspense fallback={<Screen view="map"><Notice>학습 지도를 불러오는 중이에요.</Notice></Screen>}><StudyMapPage /></Suspense>} />
       <Route path="/sources" element={<Suspense fallback={<Screen view="sources"><Notice>자료 현황을 불러오는 중이에요.</Notice></Screen>}><SourcesPage /></Suspense>} />
       <Route path="/author" element={<Suspense fallback={<Screen view="author"><Notice>문항 제작을 불러오는 중이에요.</Notice></Screen>}><QuestionAuthorPage /></Suspense>} />
       <Route path="/quiz/:sessionId" element={<SessionRoute bank={bank} view="quiz" />} />

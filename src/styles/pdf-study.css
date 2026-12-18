@@ -40,3 +40,35 @@
 .pdf-study-actions { border-top: 1px solid var(--study-border); padding-top: .85rem; }
 .pdf-study-original { min-height: 2.75rem; display: inline-flex; align-items: center; color: var(--study-accent); }
 .pdf-study :is(select, a):focus-visible { outline: 3px solid #566de1; outline-offset: 3px; }
+
+.pdf-study-select select {
+  max-width: 100%;
+}
+
+.pdf-study-concepts {
+  display: grid;
+  gap: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pdf-study-concepts li + li {
+  border-top: 1px solid var(--study-border);
+}
+
+.pdf-study-concepts li {
+  padding-block: .45rem .85rem;
+}
+
+.pdf-study-concepts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--study-accent);
+  font-weight: 700;
+}
+
+.pdf-study-concepts p {
+  line-height: 1.65;
+}
