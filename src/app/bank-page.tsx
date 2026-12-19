@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useSearchParams } from 'react-router'
 import { searchCatalog } from '../domain/catalog'
 import type { StudySession } from '../domain/models'
 import { maxSessionQuestions } from '../domain/study'
@@ -13,14 +14,19 @@ import { errorMessage, Notice, Screen } from './study-screen'
 const defaultCount = 10
 
 export function BankPage({ bank }: { bank: StudyBank }) {
+  const [params, setParams] = useSearchParams()
   const start = useSessionStart(bank.bankVersion)
   const [active, setActive] = useState<StudySession | null>(null)
   const [loading, setLoading] = useState(true)
   const [loadError, setLoadError] = useState<string>()
   const [loadVersion, setLoadVersion] = useState(0)
-  const [search, setSearch] = useState('')
-  const [category, setCategory] = useState('')
-  const [kind, setKind] = useState<QuestionKind | ''>('')
+  const search = params.get('q') ?? ''
+  const requestedCategory = params.get('category')
+  const category = bank.practiceCategories.some(({ id }) => id === requestedCategory) ? requestedCategory ?? '' : ''
+  const topicId = params.get('topic')
+  const topic = bank.practiceTopics.find(({ id }) => id === topicId)
+  const requestedKind = params.get('kind')
+  const kind: QuestionKind | '' = requestedKind === 'single_select' || requestedKind === 'multiple_select' ? requestedKind : ''
   const [requestedCount, setRequestedCount] = useState(defaultCount)
 
   useEffect(() => {
@@ -46,7 +52,15 @@ export function BankPage({ bank }: { bank: StudyBank }) {
     setLoadVersion((version) => version + 1)
   }
 
+  function setFilter(key: string, value: string) {
+    const next = new URLSearchParams(params)
+    if (value) next.set(key, value)
+    else next.delete(key)
+    setParams(next, { replace: true })
+  }
+
   const matches = searchCatalog(bank.practiceCatalog, search, category)
+    .filter(({ question }) => !topic || question.topicIds.includes(topic.id))
     .filter(({ question }) => !kind || question.kind === kind)
   const count = Math.min(requestedCount, matches.length, maxSessionQuestions)
   const begin = () => { void start.start(matches.slice(0, count).map(({ question }) => question)) }
@@ -63,16 +77,16 @@ export function BankPage({ bank }: { bank: StudyBank }) {
           search,
           category,
           kind,
+          topic: topic?.title.ko,
           categories: bank.practiceCategories,
           count,
-          onSearch: setSearch,
-          onCategory: setCategory,
-          onKind: setKind,
+          onSearch: (value) => setFilter('q', value),
+          onCategory: (value) => setFilter('category', value),
+          onKind: (value) => setFilter('kind', value),
+          onClearTopic: () => setFilter('topic', ''),
           onCount: setRequestedCount,
           onReset: () => {
-            setSearch('')
-            setCategory('')
-            setKind('')
+            setParams({}, { replace: true })
             setRequestedCount(defaultCount)
           },
         }}
@@ -80,6 +94,10 @@ export function BankPage({ bank }: { bank: StudyBank }) {
         onResume={active ? () => start.resume(active) : undefined}
         onStart={begin}
         onStartNew={begin}
+        onStartQuestion={(id) => {
+          const match = matches.find(({ question }) => question.id === id)
+          if (match) void start.start([match.question])
+        }}
         busy={loading || start.busy}
         error={loadError ?? (start.confirmation ? undefined : start.error)}
       />

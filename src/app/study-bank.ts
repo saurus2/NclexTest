@@ -12,6 +12,7 @@ export function readStudyBank() {
     bankVersion: bank.bankVersion,
     practiceCatalog,
     practiceCategories: bank.categories,
+    practiceTopics: bank.topics,
     practiceQuestions: bank.questions,
     categories: [...bank.categories, ...legacy.categories],
     questions: [...bank.questions, ...legacy.questions],

@@ -1,0 +1,11 @@
+.source-public { margin-top: .65rem; }
+
+.source-details {
+  display: grid;
+  gap: .55rem;
+}
+
+.study-app .source-details { margin-block: .8rem .2rem; }
+.source-details dt { color: var(--study-muted); font-size: .86rem; font-weight: 700; }
+.source-details dd { overflow-wrap: anywhere; }
+.source-actions { display: flex; flex-wrap: wrap; gap: 0 .9rem; }

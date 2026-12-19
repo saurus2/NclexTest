@@ -105,10 +105,34 @@ export const publishedConcepts: PublishedConcept[] = [
     notes: ['재난 대비 교육에서는 기본 물품뿐 아니라 평소 쓰는 약, 의료정보, 보조기기처럼 사람마다 다른 필요를 확인합니다.', '누가 어떤 지원을 제공할 수 있는지도 미리 정리하면 교육 내용이 더 구체적이 됩니다.'],
     reference: { label: 'CDC · 개인별 비상 물품과 준비', url: 'https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html' },
   },
+  {
+    id: 'heart-failure-tracking', categoryId: 'cat-med', title: '심부전 증상 추적', englishTitle: 'Heart failure symptom tracking', tag: '심혈관',
+    summary: '체중과 발목 부종, 호흡의 변화를 평소 상태와 비교합니다.',
+    notes: ['체중은 같은 저울로 비슷한 조건에서 재고 흐름을 기록하면 비교하기 쉽습니다.', '체중이 갑자기 늘거나 다리와 발목이 더 붓는 등 새 변화가 있으면 진료팀에 지체 없이 알립니다. 체중을 어느 정도 보고할지는 진료팀과 미리 정합니다.'],
+    reference: { label: 'AHA · 심부전 환자가 보고할 변화', url: 'https://www.heart.org/en/health-topics/heart-failure/living-with-heart-failure-and-managing-advanced-hf/physical-changes-to-report-for-heart-failure' },
+  },
+  {
+    id: 'stroke-warning-signs', categoryId: 'cat-med', title: '뇌졸중 경고 신호', englishTitle: 'Stroke warning signs', tag: '신경계',
+    summary: '갑자기 얼굴이 처지거나 한쪽 팔이 약해지고 말이 어눌해지면 응급 상황으로 봅니다.',
+    notes: ['갑작스러운 균형이나 시야 변화도 경고 신호입니다. 증상이 잠시 뒤 사라져도 즉시 응급 평가가 필요합니다.', '응급 도움을 요청하고 증상이 처음 나타난 시각을 의료진에게 전달합니다.'],
+    reference: { label: 'CDC · 뇌졸중 증상과 응급 대응', url: 'https://www.cdc.gov/stroke/signs-symptoms/index.html' },
+  },
+  {
+    id: 'orthostatic-assessment', categoryId: 'cat-med', title: '기립성 혈압 사정', englishTitle: 'Orthostatic blood pressure assessment', tag: '순환 사정',
+    summary: '누웠을 때와 일어선 뒤의 혈압·맥박 및 증상을 함께 비교합니다.',
+    notes: ['CDC STEADI의 사정 예시는 누워서 5분 쉰 뒤의 측정값과 일어선 뒤 1분 및 3분에 다시 잰 값을 비교합니다.', '자세와 측정 시점 외에 어지러움이나 휘청거림 같은 증상도 기록합니다.'],
+    reference: { label: 'CDC STEADI · 기립성 혈압 측정', url: 'https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-measuringbp-508.pdf' },
+  },
+  {
+    id: 'sleep-habits', categoryId: 'cat-psych', title: '수면 습관 교육', englishTitle: 'Healthy sleep habits', tag: '수면',
+    summary: '일정한 취침·기상 시간을 유지하고 오후와 저녁의 카페인을 피합니다.',
+    notes: ['매일 비슷한 시각에 자고 일어나며, 잠자리를 조용하고 편안하게 유지합니다.', '오후와 저녁의 카페인 섭취가 수면을 방해할 수 있습니다. 수면 문제가 반복되면 의료진과 상의합니다.'],
+    reference: { label: 'CDC · 건강한 수면 습관', url: 'https://www.cdc.gov/sleep/about/index.html' },
+  },
 ]
 
 export const publishedReviewGroups = [
   { title: '감염 예방과 환자 안전', topicIds: ['hand-hygiene', 'transmission-precautions', 'fall-risk', 'child-medication-safety'] },
-  { title: '환자 변화와 가족 교육', topicIds: ['copd-assessment', 'postoperative-breathing', 'child-milestones', 'postpartum-warning-signs', 'breastfeeding-support'] },
-  { title: '의사소통과 안전한 돌봄 전환', topicIds: ['therapeutic-communication', 'medication-reconciliation', 'sbar-handoff', 'nursing-delegation', 'community-preparedness'] },
+  { title: '환자 변화와 가족 교육', topicIds: ['copd-assessment', 'postoperative-breathing', 'child-milestones', 'postpartum-warning-signs', 'breastfeeding-support', 'heart-failure-tracking', 'stroke-warning-signs', 'orthostatic-assessment'] },
+  { title: '의사소통과 안전한 돌봄 전환', topicIds: ['therapeutic-communication', 'medication-reconciliation', 'sbar-handoff', 'nursing-delegation', 'community-preparedness', 'sleep-habits'] },
 ]

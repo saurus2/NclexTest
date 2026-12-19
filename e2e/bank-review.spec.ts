@@ -10,7 +10,7 @@ test('shows practice questions in all eight published categories on mobile', asy
   const count = page.getByRole('status').filter({ hasText: /\d문항/ })
   const start = page.getByRole('button', { name: '연습 시작' })
   for (const [id, size] of [
-    ['cat-med', 2], ['cat-peds', 2], ['cat-mat', 2], ['cat-psych', 1],
+    ['cat-med', 5], ['cat-peds', 2], ['cat-mat', 2], ['cat-psych', 2],
     ['cat-fund', 3], ['cat-pharm', 1], ['cat-mgmt', 2], ['cat-comm', 1],
   ] as const) {
     await category.selectOption(id)
@@ -27,7 +27,7 @@ test('filters practice questions by Korean and English text and category', async
   const category = page.getByRole('combobox', { name: '분야', exact: true })
   const size = page.getByRole('combobox', { name: '문제 수' })
   const count = page.getByRole('status').filter({ hasText: /\d문항/ })
-  await expect(count).toHaveText('14문항')
+  await expect(count).toHaveText('18문항')
   await size.selectOption('2')
 
   await search.fill('평소와 달라졌는지')
@@ -163,7 +163,7 @@ test('starts a practice session with the chosen question format', async ({ page 
   await page.goto('./')
   await page.getByRole('combobox', { name: '분야', exact: true }).selectOption('cat-med')
   await page.getByRole('combobox', { name: '문항 형식' }).selectOption('multiple_select')
-  await expect(page.getByText('1문항', { exact: true })).toBeVisible()
+  await expect(page.getByText('2문항', { exact: true })).toBeVisible()
   await page.getByRole('button', { name: '연습 시작' }).click()
   await expect(page.getByRole('checkbox', { name: multiple.first, exact: true })).toBeVisible()
   await expect(page.getByRole('radio')).toHaveCount(0)

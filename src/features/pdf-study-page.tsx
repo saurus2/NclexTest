@@ -25,12 +25,36 @@ type DocumentState =
 
 const publicState: Extract<DocumentState, { status: 'ready' }> = { status: 'ready', document: publicDocument, local: false }
 
+function FullStudyPdfLink() {
+  const [available, setAvailable] = useState(false)
+
+  useEffect(() => {
+    const controller = new AbortController()
+    void fetch('/__nclex_full_study.pdf', {
+      method: 'HEAD', cache: 'no-store', signal: controller.signal,
+    }).then((response) => {
+      if (!controller.signal.aborted) {
+        setAvailable(response.ok && response.headers.get('content-type') === 'application/pdf')
+      }
+    }).catch(() => {})
+    return () => controller.abort()
+  }, [])
+
+  return available ? (
+    <a className="pdf-study-original" href="/__nclex_full_study.pdf" target="_blank" rel="noreferrer">
+      전범위 PDF 원본 열기
+    </a>
+  ) : null
+}
+
 function PdfReader({
   document,
   local,
   missing,
+  allowLocalSource,
 }: {
   document: StudyDocument; local: boolean; missing?: boolean
+  allowLocalSource: boolean
 }) {
   const [params, setParams] = useSearchParams()
   const requestedPage = params.get('page')
@@ -67,6 +91,7 @@ function PdfReader({
           {local ? 'PDF 페이지에서 추출한 텍스트입니다. 표, 강조, 읽기 순서는 원본에서 확인할 수 있어요.' : '공개 보건·간호 자료를 근거로 정리한 학습 요약입니다.'}
         </p>
         {missing && <p role="status" className="pdf-study-meta">로컬 PDF 텍스트가 준비되면 여기에 표시됩니다.</p>}
+        {import.meta.env.DEV && allowLocalSource && <FullStudyPdfLink />}
         <label className="pdf-study-select">
           {local ? '페이지 이동' : '주제 이동'}
           <select value={page.number} onChange={(event) => setParams(pageParams(Number(event.currentTarget.value)))}>
@@ -111,7 +136,7 @@ function PdfReader({
               {local ? '다음 쪽' : '다음 주제'}
             </Link>
           )}
-          {local && (
+          {import.meta.env.DEV && local && (
             <a className="pdf-study-original" href={`/__nclex_pdf_study.pdf#page=${page.number}`} target="_blank" rel="noreferrer">
               PDF 원본 {page.number}쪽 열기
             </a>
@@ -151,7 +176,7 @@ export default function PdfStudyPage() {
 
   return (
     <Screen view="pdf">
-      {state.status === 'ready' && <PdfReader document={state.document} local={state.local} missing={state.missing} />}
+      {state.status === 'ready' && <PdfReader document={state.document} local={state.local} missing={state.missing} allowLocalSource={!preferPublic} />}
       {state.status === 'loading' && <Notice>PDF 학습 자료를 불러오는 중입니다.</Notice>}
       {state.status === 'error' && (
         <Notice onRetry={() => {

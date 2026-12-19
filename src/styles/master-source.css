@@ -1,0 +1,18 @@
+.master-source .archive-card h2 { font-size: 1rem; }
+.master-source .archive-card a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.master-preview {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  white-space: pre-line;
+}
+
+.master-pagination { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; margin-top: 1rem; }
+.study-app .master-stem { margin-block: 1rem; font-size: 1.0625rem; white-space: pre-line; }
+.master-fields { display: grid; gap: .7rem; }
+.master-fields h2, .master-answer h2 { font-size: 1rem; }
+.master-detail li { overflow-wrap: anywhere; white-space: pre-line; }
+.master-answer { margin-top: 1rem; padding-top: .5rem; border-top: 1px solid var(--study-border); }
+.master-answer summary { min-height: 2.75rem; cursor: pointer; font-weight: 700; padding-block: .55rem; }
+.study-app .master-answer p { margin-block: .55rem; white-space: pre-line; }

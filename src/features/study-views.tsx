@@ -134,7 +134,6 @@ export function StudyShell({
                 )}
               </nav>
             )}
-            <span className="study-demo">연습용 데모</span>
           </div>
         </div>
       </header>
@@ -151,11 +150,13 @@ export interface BankFilters {
   search: string;
   category: string;
   kind: QuestionKind | '';
+  topic?: string;
   categories: readonly { id: string; label: string }[];
   count: number;
   onSearch: (value: string) => void;
   onCategory: (value: string) => void;
   onKind: (value: QuestionKind | '') => void;
+  onClearTopic: () => void;
   onCount: (value: number) => void;
   onReset: () => void;
 }
@@ -166,6 +167,7 @@ export function BankView({
   resume,
   onResume,
   onStartNew,
+  onStartQuestion,
   filters,
   busy = false,
   error,
@@ -175,6 +177,7 @@ export function BankView({
   resume?: { position: number; total: number };
   onResume?: () => void;
   onStartNew?: () => void;
+  onStartQuestion?: (id: string) => void;
   filters?: BankFilters;
   busy?: boolean;
   error?: string;
@@ -244,6 +247,12 @@ export function BankView({
             </label>
           </div>
         )}
+        {filters?.topic && (
+          <div className="study-topic-filter">
+            <span>주제 · {filters.topic}</span>
+            <button type="button" className="study-button study-button-secondary" onClick={filters.onClearTopic}>전체 주제</button>
+          </div>
+        )}
         {questions.length ? (
           <ul className="study-question-list">
             {questions.map((question) => (
@@ -254,13 +263,22 @@ export function BankView({
                 </div>
                 <h3>{question.topic}</h3>
                 <p lang={question.language}>{question.prompt}</p>
+                {onStartQuestion && (
+                  <button
+                    className="study-button study-button-secondary study-start-question"
+                    type="button"
+                    aria-label={`${question.topic} 문제 풀기`}
+                    onClick={() => onStartQuestion(question.id)}
+                    disabled={busy}
+                  >문제 풀기 <span aria-hidden="true">↗</span></button>
+                )}
               </li>
             ))}
           </ul>
         ) : (
           <div className="study-empty">
             <p>{busy ? '문제를 불러오는 중입니다.' : filters ? '조건에 맞는 문제가 없습니다.' : '연습할 문제가 없습니다.'}</p>
-            {!busy && filters && (filters.search || filters.category || filters.kind) && (
+            {!busy && filters && (filters.search || filters.category || filters.kind || filters.topic) && (
               <button className="study-button study-button-secondary" type="button" onClick={filters.onReset}>필터 초기화</button>
             )}
           </div>
@@ -307,7 +325,7 @@ export function QuizView({
 }) {
   const name = useId();
   const heading = useRef<HTMLHeadingElement>(null);
-  const nextButton = useRef<HTMLButtonElement>(null);
+  const feedbackHeading = useRef<HTMLHeadingElement>(null);
   const submitButton = useRef<HTMLButtonElement>(null);
   const focusNext = useRef(false);
   const multiple = question.kind === 'multiple_select';
@@ -320,7 +338,7 @@ export function QuizView({
   useEffect(() => {
     if (feedback && focusNext.current) {
       focusNext.current = false;
-      nextButton.current?.focus();
+      feedbackHeading.current?.focus();
     }
     if (error) focusNext.current = false;
   }, [feedback, error]);
@@ -359,7 +377,7 @@ export function QuizView({
               {multiple ? '해당하는 답을 모두 선택하세요.' : '답을 하나 선택하세요.'}
             </p>
             <div className="study-option-list">
-              {question.options.map((option) => {
+              {question.options.map((option, index) => {
                 const selected = selectedIds.includes(option.id);
                 const correct = feedback?.correctOptionIds.includes(option.id);
                 const tone = feedback && correct ? ' correct' : feedback && selected ? ' incorrect' : selected ? ' selected' : '';
@@ -375,7 +393,10 @@ export function QuizView({
                         else onSelect(selectedIds.filter((id) => id !== option.id));
                       }}
                     />
-                    <span className="study-option-text" lang={question.language}>{option.text}</span>
+                    <span className="study-option-content">
+                      <span className="study-option-letter" aria-hidden="true">{index + 1}</span>
+                      <span className="study-option-text" lang={question.language}>{option.text}</span>
+                    </span>
                     {feedback && (correct || selected) && (
                       <span className="study-option-status">
                         {correct ? selected ? '선택한 정답' : '정답' : '선택한 오답'}
@@ -389,7 +410,7 @@ export function QuizView({
           <div aria-live="polite" aria-atomic="true">
             {feedback && (
               <section className={`study-feedback${feedback.correct ? ' correct' : ' incorrect'}`} aria-label="채점 결과">
-                <h2>{feedback.correct ? '정답입니다' : '오답입니다'}</h2>
+                <h2 ref={feedbackHeading} tabIndex={-1}>{feedback.correct ? '정답입니다' : '오답입니다'}</h2>
                 <p>{feedback.rationale}</p>
                 {feedback.concept && <RationaleLinks concept={feedback.concept} />}
               </section>
@@ -398,7 +419,7 @@ export function QuizView({
           <StudyError message={error} />
           <div className="study-actions study-quiz-actions">
             {feedback ? (
-              <button className="study-button" ref={nextButton} type="button" onClick={onNext} disabled={busy}>
+              <button className="study-button" type="button" onClick={onNext} disabled={busy}>
                 {position === total ? '결과 보기' : '다음 문제'} <span aria-hidden="true">→</span>
               </button>
             ) : (
