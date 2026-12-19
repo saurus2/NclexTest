@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark } from '../domain/models'
 import { ReviewView } from '../features/study-views'
+import { StudyStorage } from '../features/study-storage'
 import { studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
 import { summarizeQuestion } from './study-bank'
@@ -85,6 +86,7 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
           setLoadVersion((version) => version + 1)
         }}>복습 기록을 다시 불러올 수 있어요.</Notice>
       )}
+      <StudyStorage />
       <SessionStartDialog start={start} />
     </Screen>
   )

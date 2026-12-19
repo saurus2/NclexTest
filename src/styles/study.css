@@ -292,6 +292,10 @@ body { margin: 0; }
 .study-review-entry > div:first-child { flex: 1 1 20rem; min-width: 0; }
 .study-review-entry h2 { margin-top: .38rem; font-size: 1.08rem; line-height: 1.45; }
 .study-review-entry p { margin-top: .28rem; color: var(--study-muted); font-size: .92rem; }
+.study-record-storage { margin-top: 1.25rem; border: 1px solid var(--study-border); border-radius: 1rem; padding: 1rem; background: var(--study-paper); }
+.study-record-storage h2 { font-size: 1.05rem; }
+.study-record-storage p { margin-block: .45rem; color: var(--study-muted); font-size: .92rem; }
+.study-record-storage .study-button { margin-top: .25rem; }
 
 .study-today-heading { border: 1px solid #d2dcff; border-radius: 1.2rem; padding: clamp(1rem, 4vw, 2rem); background: var(--study-tint); }
 .study-today-heading-info { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .65rem; margin-top: .75rem; }
