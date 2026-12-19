@@ -1,0 +1,788 @@
+[
+  {
+    "concept": {
+      "id": "preeclampsia-warning-symptoms",
+      "categoryId": "cat-mat",
+      "title": "자간전증의 위험 증상",
+      "englishTitle": "Warning symptoms of pre-eclampsia",
+      "tag": "산전 합병증",
+      "summary": "임신 중 혈압이 높은 상태에서 심한 두통, 시야 이상, 갈비뼈 아래 통증이 생기면 바로 평가가 필요합니다.",
+      "notes": [
+        "자간전증의 초기 징후는 고혈압과 소변 속 단백질인데, 본인이 알아차리기 어렵습니다. 그래서 산전 방문 때마다 혈압과 소변을 검사합니다. 임신 20주 이후에 가장 흔하지만 출산 후 며칠~몇 주 사이에 생기기도 합니다.",
+        "진통제로 낫지 않는 심한 두통, 흐린 시야나 번쩍이는 빛, 갈비뼈 아래 통증, 얼굴·손·발이 갑자기 붓는 것, 구토는 즉시 확인해야 합니다. 경련(자간증), HELLP 증후군, 뇌졸중으로 이어질 수 있습니다."
+      ],
+      "reference": {
+        "label": "NHS · 자간전증",
+        "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+      }
+    },
+    "question": {
+      "id": "practice-preeclampsia-warning-symptoms",
+      "revision": 1,
+      "topicIds": [
+        "preeclampsia-warning-symptoms"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "임신 33주인 임신부가 혈압이 높아 외래에서 추적 관찰 중입니다. 전화로 다음 증상을 말합니다. 바로 병원에서 평가받아야 하는 증상을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "진통제를 먹어도 낫지 않는 심한 두통"
+        },
+        {
+          "id": "b",
+          "text": "눈앞에 번쩍이는 빛이 보이고 시야가 흐림"
+        },
+        {
+          "id": "c",
+          "text": "오래 서 있었던 날 저녁에 발목이 조금 부음"
+        },
+        {
+          "id": "d",
+          "text": "갈비뼈 바로 아래의 통증"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "진통제로 낫지 않는 심한 두통, 흐린 시야나 번쩍이는 빛, 갈비뼈 아래 통증은 모두 자간전증의 위험 증상이라 즉시 확인해야 합니다. 위험 증상 목록에 있는 부종은 얼굴·손·발이 갑자기 붓는 것입니다. 서 있었던 날 저녁에 발목이 조금 붓는 것은 여기에 해당하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "placental-abruption-signs",
+      "categoryId": "cat-mat",
+      "title": "태반조기박리의 징후",
+      "englishTitle": "Signs of placental abruption",
+      "tag": "산전 합병증",
+      "summary": "태반이 자궁벽에서 떨어지기 시작하면 복통, 질 출혈, 잦은 수축이 생깁니다. 통증 없는 선홍색 출혈이 특징인 전치태반과 구별합니다.",
+      "notes": [
+        "위험 요인은 복부 외상, 흡연, 코카인 사용, 고혈압입니다. 태반조기박리는 조산, 태아 성장 문제, 사산 위험을 높입니다.",
+        "출산 예정일에 가까우면 바로 분만해야 하며 제왕절개를 권할 수 있습니다. 아기가 매우 이르고 박리가 경미하면 입원해서 면밀히 관찰합니다. 반면 저위태반·전치태반은 임신 마지막 3개월에 통증 없는 선홍색 출혈을 일으킬 수 있습니다."
+      ],
+      "reference": {
+        "label": "NHS · 태반 합병증",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/placenta-complications/"
+      }
+    },
+    "question": {
+      "id": "practice-placental-abruption-signs",
+      "revision": 1,
+      "topicIds": [
+        "placental-abruption-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "고혈압이 있는 임신 35주 임신부가 교통사고로 배를 부딪힌 뒤 복통, 질 출혈, 잦은 자궁 수축을 호소합니다. 간호사가 가장 먼저 의심해야 할 상태와 근거로 옳은 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "전치태반: 통증 없는 선홍색 출혈이 특징이므로"
+        },
+        {
+          "id": "b",
+          "text": "태반조기박리: 복통·질 출혈·잦은 수축이 있고 복부 외상과 고혈압이 위험 요인이므로"
+        },
+        {
+          "id": "c",
+          "text": "잔류태반: 태반 일부가 자궁에 남아 출혈하므로"
+        },
+        {
+          "id": "d",
+          "text": "전치태반: 고혈압이 있으면 태반이 자궁경부를 덮게 되므로"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "태반조기박리는 복통, 질 출혈, 잦은 수축을 일으키며 복부 외상, 흡연, 코카인 사용, 고혈압이 위험 요인입니다. 전치태반은 통증 없는 선홍색 출혈이 특징이고, 고혈압 때문에 생기는 것이 아닙니다. 잔류태반은 출산 후 태반 일부가 자궁에 남는 상태입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "ruptured-ectopic-pregnancy",
+      "categoryId": "cat-mat",
+      "title": "자궁외임신 파열의 응급 징후",
+      "englishTitle": "Emergency signs of a ruptured ectopic pregnancy",
+      "tag": "산전 합병증",
+      "summary": "임신 초기에 갑작스럽고 심한 복통, 심한 어지럼이나 실신, 창백함이 함께 나타나면 난관 파열을 의심하고 응급으로 대응합니다.",
+      "notes": [
+        "자궁외임신 증상은 대개 임신 4~12주에 나타납니다. 한쪽 아랫배 통증, 질 출혈이나 갈색 물 같은 분비물, 어깨 끝 통증, 배변·배뇨 시 불편감이 있을 수 있습니다. 어깨 끝 통증은 내출혈 신호일 수 있어 바로 진료가 필요합니다.",
+        "파열되면 가능한 한 빨리 수술해야 합니다. 위험 요인은 골반염, 이전 자궁외임신, 난관 수술, 체외수정 같은 난임 치료, 자궁내장치 사용 중 임신, 흡연, 35세 이상입니다."
+      ],
+      "reference": {
+        "label": "NHS · 자궁외임신",
+        "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+      }
+    },
+    "question": {
+      "id": "practice-ruptured-ectopic-pregnancy",
+      "revision": 1,
+      "topicIds": [
+        "ruptured-ectopic-pregnancy"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "마지막 월경 후 7주가 된 여성이 갑자기 시작된 심한 아랫배 통증과 어깨 끝 통증을 호소합니다. 매우 어지럽고 얼굴이 창백합니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "진통제를 주고 1시간 뒤 통증을 다시 평가한다."
+        },
+        {
+          "id": "b",
+          "text": "다음 날 외래 초음파 검사를 예약하도록 안내한다."
+        },
+        {
+          "id": "c",
+          "text": "소변 임신검사 결과가 나올 때까지 기다린 뒤 보고한다."
+        },
+        {
+          "id": "d",
+          "text": "응급 상황으로 보고 즉시 의료진에게 알려 응급 수술에 대비한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "임신 초기의 갑작스럽고 심한 복통, 심한 어지럼, 창백함은 난관 파열을 시사합니다. 파열은 생명을 위협할 수 있어 가능한 한 빨리 수술해야 합니다. 진통제를 주고 기다리거나 검사를 미루는 것은 치료를 늦춥니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "gbs-intrapartum-antibiotics",
+      "categoryId": "cat-mat",
+      "title": "B군 연쇄상구균 양성 임신부의 분만 중 항생제",
+      "englishTitle": "Antibiotics during labor for group B strep",
+      "tag": "산전 검사",
+      "summary": "모든 임신부는 B군 연쇄상구균(GBS) 선별검사를 받습니다. 양성이면 진통 중에 정맥 항생제를 맞습니다.",
+      "notes": [
+        "GBS는 분만 중 아기에게 옮을 수 있습니다. 분만 중 항생제는 주로 페니실린이나 암피실린 같은 베타락탐 계열을 정맥으로 줍니다.",
+        "항생제는 진통 중에 맞아야만 아기를 보호합니다. 진통 전에 투여하면 균이 금방 다시 자라기 때문에 미리 치료하지 않습니다. 양성 산모에게서 태어난 아기 대부분은 치료가 필요 없습니다."
+      ],
+      "reference": {
+        "label": "CDC · 신생아 GBS 질환 예방",
+        "url": "https://www.cdc.gov/group-b-strep/prevention/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-gbs-intrapartum-antibiotics",
+      "revision": 1,
+      "topicIds": [
+        "gbs-intrapartum-antibiotics"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "임신 36주에 GBS 양성 결과를 받은 임신부에게 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"지금 항생제를 먹어 두면 진통할 때는 맞지 않아도 되겠네요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"진통이 시작되면 병원에 가서 정맥으로 항생제를 맞을 거예요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"분만할 때 아기에게 균이 옮을 수 있어서 항생제를 맞는 거죠.\""
+        },
+        {
+          "id": "d",
+          "text": "\"양성이어도 아기 대부분은 따로 치료가 필요 없대요.\""
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "GBS 예방 항생제는 진통 중에 정맥으로 맞아야만 아기를 보호합니다. 진통 전에 투여하면 균이 금방 다시 자라므로 미리 먹어 두는 것은 효과가 없습니다. 나머지 말은 모두 옳습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "rubella-nonimmune-postpartum-mmr",
+      "categoryId": "cat-mat",
+      "title": "풍진 비면역 산모의 MMR 접종 시기",
+      "englishTitle": "MMR timing for rubella-susceptible mothers",
+      "tag": "산후 간호",
+      "summary": "MMR 백신은 임신 중 금기입니다. 풍진 면역이 없는 여성은 임신이 끝나는 대로 접종하고 접종 후 28일 동안 임신을 피합니다.",
+      "notes": [
+        "임신 때문에 MMR을 맞지 못한 풍진 감수성 여성은 임신이 끝나면 가능한 한 빨리 접종합니다.",
+        "접종 후 28일 동안은 임신을 피하도록 교육합니다. 백신 바이러스가 모유로 나올 수는 있지만 대개 아기를 감염시키지 않습니다."
+      ],
+      "reference": {
+        "label": "CDC · 임신부 예방접종 지침",
+        "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-rubella-nonimmune-postpartum-mmr",
+      "revision": 1,
+      "topicIds": [
+        "rubella-nonimmune-postpartum-mmr"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "출산 다음 날인 산모의 산전 검사에서 풍진 면역이 없는 것으로 나왔습니다. 산모는 모유수유 중입니다. 간호 계획으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "모유수유가 끝날 때까지 MMR 접종을 미룬다."
+        },
+        {
+          "id": "b",
+          "text": "다음 임신 때 산전 방문에서 접종하도록 안내한다."
+        },
+        {
+          "id": "c",
+          "text": "출산 후인 지금 MMR을 접종하고 28일 동안 임신을 피하도록 교육한다."
+        },
+        {
+          "id": "d",
+          "text": "생백신이므로 가임기 여성에게는 접종하지 않는다고 설명한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "풍진 감수성 여성은 임신이 끝나면 가능한 한 빨리 MMR을 접종하고, 접종 후 28일 동안 임신을 피합니다. MMR은 임신 중 금기이므로 다음 임신 때 맞을 수 없습니다. 백신 바이러스는 대개 모유로 아기를 감염시키지 않으므로 수유 때문에 미룰 필요도 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "shoulder-dystocia-first-actions",
+      "categoryId": "cat-mat",
+      "title": "어깨 난산 인지와 첫 대응",
+      "englishTitle": "Recognizing and responding to shoulder dystocia",
+      "tag": "분만 합병증",
+      "summary": "머리가 나온 뒤 부드럽게 당겨도 어깨가 나오지 않고 머리가 회음부 쪽으로 당겨 들어가면(거북이 징후) 어깨 난산입니다. 시각을 알리고 즉시 도움을 요청합니다.",
+      "notes": [
+        "인지 징후는 부드러운 견인으로 분만되지 않음, 거북이 징후, 머리의 외회전이 일어나지 않음입니다. 인지 시각을 소리 내어 알리고 추가 간호사, 분만 담당 의료진, 마취과, 소아과 의료진을 부릅니다. 기록 담당과 가족 소통 담당도 정합니다.",
+        "산모의 엉덩이를 분만대 끝으로 옮기고, 맥로버츠 수기(다리를 배 쪽으로 과굴곡)와 치골상부 압박(주먹으로 치골 위를 안쪽·아래로 누름)을 함께 시행합니다. 한 가지 수기에 30초 넘게 쓰지 않고 다음 수기로 넘어갑니다."
+      ],
+      "reference": {
+        "label": "AHRQ · 분만실 안전: 어깨 난산",
+        "url": "https://www.ahrq.gov/patient-safety/settings/labor-delivery/perinatal-care/modules/strategies/labor-delivery-unit/tool-shoulder-dystocia.html"
+      }
+    },
+    "question": {
+      "id": "practice-shoulder-dystocia-first-actions",
+      "revision": 1,
+      "topicIds": [
+        "shoulder-dystocia-first-actions"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "태아 머리가 나왔지만 부드럽게 당겨도 어깨가 나오지 않고 턱이 회음부 쪽으로 당겨 들어갑니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "어깨 난산을 소리 내어 알리고 시각을 기록하며 즉시 추가 인력을 부른다."
+        },
+        {
+          "id": "b",
+          "text": "다음 수축까지 기다리며 산모에게 계속 힘을 주게 한다."
+        },
+        {
+          "id": "c",
+          "text": "산모를 옆으로 눕혀 쉬게 하고 태아 심박을 다시 측정한다."
+        },
+        {
+          "id": "d",
+          "text": "자궁 수축을 강하게 하려고 옥시토신 주입 속도를 올린다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "거북이 징후와 함께 부드러운 견인으로 어깨가 나오지 않으면 어깨 난산입니다. 첫 단계는 인지 시각을 알리고 추가 간호사, 의료진, 마취과, 소아과를 부르는 것입니다. 이후 맥로버츠 수기와 치골상부 압박을 시행합니다. 각 수기에 30초 이상 쓰지 않을 만큼 시간이 중요하므로 기다리거나 다른 처치로 시간을 보내면 안 됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "epidural-labor-monitoring",
+      "categoryId": "cat-mat",
+      "title": "경막외마취 후 산모 관찰",
+      "englishTitle": "Monitoring after a labor epidural",
+      "tag": "분만 간호",
+      "summary": "경막외마취 중에는 정맥 수액을 유지하며 혈압 저하를 살피고, 자궁 수축과 태아 심박을 지속 감시하며 배뇨를 확인합니다.",
+      "notes": [
+        "경막외마취 전에 팔 정맥으로 수액을 연결합니다. 이 수액이 혈압 유지를 도와 혈압 저하는 드물지만 부작용으로 생길 수 있습니다.",
+        "자궁 수축과 태아 심박을 지속적으로 감시합니다. 다리가 무겁게 느껴질 수 있고, 소변보기 어려우면 도뇨관을 넣을 수 있습니다. 분만 2기가 길어져 겸자나 흡입 분만이 필요할 수 있고, 약 100명 중 1명에게 두통이 생깁니다."
+      ],
+      "reference": {
+        "label": "NHS · 분만 중 통증 완화",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/pain-relief-in-labour/"
+      }
+    },
+    "question": {
+      "id": "practice-epidural-labor-monitoring",
+      "revision": 1,
+      "topicIds": [
+        "epidural-labor-monitoring"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "진통 중인 산모가 방금 경막외마취를 받았습니다. 간호로 적절한 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "마취 효과를 확인하기 위해 바로 혼자 걸어서 화장실에 다녀오게 한다."
+        },
+        {
+          "id": "b",
+          "text": "정맥 수액을 유지하고 혈압이 떨어지는지 관찰한다."
+        },
+        {
+          "id": "c",
+          "text": "자궁 수축과 태아 심박을 지속적으로 감시한다."
+        },
+        {
+          "id": "d",
+          "text": "방광이 차오르는지 확인하고 소변을 보기 어려우면 도뇨를 고려한다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "경막외마취 시에는 정맥 수액으로 혈압을 유지하면서 혈압 저하를 살피고, 자궁 수축과 태아 심박을 지속 감시합니다. 소변보기 어려울 수 있어 필요하면 도뇨관을 넣습니다. 다리가 무거워질 수 있고 언제 침대에서 일어나도 되는지는 의료진이 알려 주므로 혼자 걷게 하면 안 됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "normal-lochia-progression",
+      "categoryId": "cat-mat",
+      "title": "정상 오로의 변화",
+      "englishTitle": "Normal changes in lochia after birth",
+      "tag": "산후 간호",
+      "summary": "출산 후 질 출혈(오로)은 처음에는 많고, 몇 주에 걸쳐 갈색으로 변하며 줄다가 멈춥니다. 큰 핏덩어리가 나오면 알립니다.",
+      "notes": [
+        "모유수유를 하면 자궁이 수축해 출혈이 더 붉고 많아질 수 있으며 생리통 같은 경련이 느껴질 수 있습니다.",
+        "6주 산후 검진 전에는 감염 위험 때문에 탐폰을 쓰지 않고 패드를 씁니다. 패드는 자주 갈고 갈기 전후로 손을 씻습니다. 갑자기 또는 매우 많이 출혈하면서 어지럽거나 맥박이 빠르면 산후출혈일 수 있어 즉시 알립니다."
+      ],
+      "reference": {
+        "label": "NHS · 출산 후 몸의 변화",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/your-body/"
+      }
+    },
+    "question": {
+      "id": "practice-normal-lochia-progression",
+      "revision": 1,
+      "topicIds": [
+        "normal-lochia-progression"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "질식분만 후 퇴원을 앞둔 산모에게 오로에 대해 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"젖을 먹일 때 피가 더 붉고 많아질 수 있군요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"몇 주 지나면 갈색으로 바뀌면서 점점 줄어들겠네요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"패드가 불편하면 이번 주부터 탐폰을 써도 되겠어요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"큰 핏덩어리가 나오면 조산사나 간호사에게 알릴게요.\""
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "출산 후에는 태반이 붙어 있던 자리에 상처가 있어, 6주 산후 검진 전에 탐폰을 쓰면 감염 위험이 커집니다. 수유 중 출혈이 붉고 많아지는 것, 몇 주에 걸쳐 갈색으로 변하며 줄어드는 것은 정상입니다. 큰 핏덩어리는 알려야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "mastitis-keep-breastfeeding",
+      "categoryId": "cat-mat",
+      "title": "유방염과 수유 지속",
+      "englishTitle": "Mastitis: keep breastfeeding",
+      "tag": "산후 간호",
+      "summary": "수유 중 한쪽 유방이 붓고 뜨겁고 아프며 독감 같은 증상이 생기면 유방염을 의심합니다. 수유를 계속하는 것이 기본입니다.",
+      "notes": [
+        "증상은 대개 한쪽에 빠르게 나타납니다. 뜨겁고 아픈 부위, 쐐기 모양의 덩어리나 단단한 부위, 타는 듯한 통증, 유두 분비물이 있을 수 있고, 발열·오한·피로가 동반될 수 있습니다.",
+        "아기가 원할 때 계속 수유하고, 너무 아프면 손으로 젖을 짭니다. 자세와 젖 물리기를 확인하고, 1시간마다 10분씩 냉찜질합니다. 아세트아미노펜(파라세타몰)이나 이부프로펜은 먹을 수 있지만 아스피린은 먹지 않습니다. 12~24시간 자가 관리로 나아지지 않으면 진료를 받습니다."
+      ],
+      "reference": {
+        "label": "NHS · 유방염",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    },
+    "question": {
+      "id": "practice-mastitis-keep-breastfeeding",
+      "revision": 1,
+      "topicIds": [
+        "mastitis-keep-breastfeeding"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "모유수유 중인 산후 3주 산모가 오른쪽 유방이 붉고 뜨겁고 아프며 오한이 난다고 합니다. 간호사의 교육으로 적절한 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "아기가 원할 때마다 아픈 쪽을 포함해 계속 수유한다."
+        },
+        {
+          "id": "b",
+          "text": "증상이 나아질 때까지 수유를 갑자기 중단한다."
+        },
+        {
+          "id": "c",
+          "text": "통증이 있는 부위에 1시간마다 10분씩 냉찜질을 한다."
+        },
+        {
+          "id": "d",
+          "text": "통증과 열을 줄이기 위해 아스피린을 먹는다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "유방염일 때는 아기가 원할 때 계속 수유하고, 1시간마다 10분씩 냉찜질하면 통증이 줄어듭니다. 수유를 갑자기 중단하지 않습니다. 통증과 열에는 아세트아미노펜(파라세타몰)이나 이부프로펜을 쓰고 아스피린은 먹지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "postpartum-depression-vs-baby-blues",
+      "categoryId": "cat-mat",
+      "title": "산후우울증과 베이비 블루스 구분",
+      "englishTitle": "Postpartum depression versus the baby blues",
+      "tag": "산후 정신건강",
+      "summary": "출산 후 며칠 동안 우울하거나 불안한 것은 흔하고 보통 2주 안에 사라집니다. 이보다 오래가거나 심해지면 산후우울증을 의심합니다.",
+      "notes": [
+        "산후우울증 증상은 우울감, 즐거움을 느끼기 어려움, 무력감, 죄책감, 지속적인 불안, 쉬어도 잠들기 어려움, 아기와의 유대 어려움, 자해나 아기를 해치는 생각입니다. 임신 중부터 출산 후 1년까지 시작될 수 있습니다.",
+        "위험 요인은 이전 정신질환, 최근의 힘든 사건, 조산이나 아픈 아기, 다태아, 사회적 지지 부족, 관계 문제, 가정폭력입니다. 치료는 인지행동치료 같은 대화치료와 항우울제이며, 많은 항우울제를 수유 중에도 쓸 수 있습니다."
+      ],
+      "reference": {
+        "label": "NHS · 산후우울증",
+        "url": "https://www.nhs.uk/mental-health/conditions/postnatal-depression/"
+      }
+    },
+    "question": {
+      "id": "practice-postpartum-depression-vs-baby-blues",
+      "revision": 1,
+      "topicIds": [
+        "postpartum-depression-vs-baby-blues"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "출산 5주 된 산모가 \"거의 매일 우울하고 아무것도 즐겁지 않아요. 아기한테 정이 안 들고 쉬어도 잠이 안 와요\"라고 말합니다. 간호사의 판단과 대응으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "흔한 베이비 블루스이므로 며칠 안에 저절로 좋아진다고 안심시킨다."
+        },
+        {
+          "id": "b",
+          "text": "모유수유 중에는 우울증 약을 쓸 수 없으니 수유를 끊어야 한다고 설명한다."
+        },
+        {
+          "id": "c",
+          "text": "출산 후 1년이 지나야 진단할 수 있으므로 그때 다시 평가하자고 한다."
+        },
+        {
+          "id": "d",
+          "text": "2주가 넘게 이어진 증상이므로 산후우울증 가능성을 두고 자해나 아기를 해칠 생각이 있는지 묻고 평가에 연결한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "베이비 블루스는 보통 출산 후 2주 안에 사라집니다. 5주째에도 우울감, 즐거움 상실, 유대 어려움, 수면 곤란이 있으면 산후우울증을 의심하고 자해나 아기를 해치는 생각이 있는지 확인해야 합니다. 많은 항우울제는 수유 중에도 쓸 수 있습니다. 산후우울증은 출산 후 1년 안 언제든 시작될 수 있으므로 평가를 미루지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "infant-of-diabetic-mother-hypoglycemia",
+      "categoryId": "cat-mat",
+      "title": "당뇨병 산모 신생아의 저혈당",
+      "englishTitle": "Low blood glucose in babies of mothers with diabetes",
+      "tag": "신생아 간호",
+      "summary": "임신 중 혈당이 높았던 산모의 아기는 출생 직후 저혈당과 호흡 문제가 생길 수 있고 체격이 큰 경우가 많습니다. 출생 직후 혈당을 살핍니다.",
+      "notes": [
+        "임신 중 고혈당은 조산, 평균보다 큰 아기, 출생 직후 호흡 문제, 출생 직후 저혈당 위험을 높입니다. 저혈당 위험이 있으면 분만 후 특수 치료실에서 관찰하도록 권할 수 있습니다.",
+        "산모의 혈당도 분만 후 매우 빠르게 떨어질 수 있습니다. 출산 후 인슐린 요구량이 급격히 줄어들므로 처음 며칠은 혈당을 자주 재며 저혈당을 살핍니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 당뇨병과 임신",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy"
+      }
+    },
+    "question": {
+      "id": "practice-infant-of-diabetic-mother-hypoglycemia",
+      "revision": 1,
+      "topicIds": [
+        "infant-of-diabetic-mother-hypoglycemia"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "임신 중 혈당 조절이 잘 되지 않은 당뇨병 산모에게서 평균보다 큰 신생아가 태어났습니다. 출생 직후 간호사가 특히 주의해서 관찰해야 할 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "생후 2~3일에 나타나는 피부 황달"
+        },
+        {
+          "id": "b",
+          "text": "혈당 저하"
+        },
+        {
+          "id": "c",
+          "text": "고관절 탈구 여부"
+        },
+        {
+          "id": "d",
+          "text": "청력 선별검사 결과"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "임신 중 산모의 혈당이 높았으면 아기는 출생 직후 저혈당과 호흡 문제가 생길 위험이 큽니다. 그래서 출생 직후 혈당을 살피고, 위험이 있으면 특수 치료실에서 관찰합니다. 나머지 항목도 신생아 사정에 포함되지만, 이 상황에서 출생 직후 가장 먼저 우려해야 할 문제는 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "neonatal-opioid-withdrawal-signs",
+      "categoryId": "cat-mat",
+      "title": "신생아 오피오이드 금단 징후",
+      "englishTitle": "Signs of neonatal opioid withdrawal",
+      "tag": "신생아 간호",
+      "summary": "임신 중 오피오이드에 오래 노출된 신생아는 보통 생후 72시간 안에 떨림, 과민함, 수유 곤란 같은 금단 징후를 보입니다.",
+      "notes": [
+        "신생아 금단증후군(NAS)은 신생아가 오피오이드 등 물질에서 금단을 겪는 상태입니다. 신생아 오피오이드 금단증후군(NOWS)은 출생 전 오피오이드에 오래 노출되어 생후 28일 안에 나타나는 금단입니다.",
+        "징후는 떨림이나 경련, 고음의 과도한 울음, 잘 빨지 못하고 잘 먹지 못함, 반사 항진, 수면 문제, 하품·코막힘·재채기, 묽은 변·탈수·구토, 땀이 많이 남입니다. 임신부는 처방약을 끊거나 바꾸기 전에 의사와 상의해야 합니다."
+      ],
+      "reference": {
+        "label": "CDC · 임신 중 오피오이드 사용",
+        "url": "https://www.cdc.gov/opioid-use-during-pregnancy/about/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-neonatal-opioid-withdrawal-signs",
+      "revision": 1,
+      "topicIds": [
+        "neonatal-opioid-withdrawal-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "임신 중 오피오이드 사용장애 약물치료를 받은 산모의 신생아가 생후 36시간입니다. 금단을 시사하는 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "손발이 떨린다."
+        },
+        {
+          "id": "b",
+          "text": "반사가 약하고 땀이 거의 나지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "자주 재채기하고 하품하며 코가 막혀 있다."
+        },
+        {
+          "id": "d",
+          "text": "고음으로 오래 울며 달래기 어렵다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "신생아 금단 징후는 보통 생후 72시간 안에 시작되며 떨림, 고음의 과도한 울음, 재채기·하품·코막힘이 포함됩니다. 금단에서는 반사가 오히려 항진되고 땀이 많아지므로, 반사가 약하고 땀이 없는 것은 금단 소견에 맞지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "newborn-vitamin-k-injection",
+      "categoryId": "cat-mat",
+      "title": "신생아 비타민 K 주사",
+      "englishTitle": "Vitamin K shot for newborns",
+      "tag": "신생아 간호",
+      "summary": "신생아는 비타민 K 저장량이 매우 적고 모유에도 비타민 K가 적어, 출생 때 허벅지 근육에 비타민 K를 1회 주사합니다.",
+      "notes": [
+        "비타민 K 결핍 출혈(VKDB)은 흔히 장이나 뇌로 출혈합니다. 출생 때 주사를 맞지 않은 아기는 생후 6개월까지 언제든 생길 수 있습니다.",
+        "출생 때 비타민 K 주사를 맞지 않은 아기는 맞은 아기보다 후기 VKDB가 생길 가능성이 81배 높습니다."
+      ],
+      "reference": {
+        "label": "CDC · 비타민 K 결핍 출혈",
+        "url": "https://www.cdc.gov/vitamin-k-deficiency/about/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-newborn-vitamin-k-injection",
+      "revision": 1,
+      "topicIds": [
+        "newborn-vitamin-k-injection"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "완전 모유수유를 계획한 부모가 \"모유만 먹일 거니까 비타민 K 주사는 안 맞혀도 되죠?\"라고 묻습니다. 간호사의 대답으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"네, 모유를 먹으면 비타민 K가 충분히 보충돼요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"분유를 먹는 아기만 맞으면 돼요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"생후 6개월이 지나서 맞혀도 효과는 같아요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"아기는 비타민 K를 아주 적게 갖고 태어나고 모유에도 적어서, 출혈을 막으려면 주사가 필요해요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "신생아는 비타민 K 저장량이 매우 적고 모유에도 비타민 K가 적게 들어 있습니다. 그래서 모유수유아도 출생 때 허벅지 근육에 비타민 K 주사를 맞습니다. 주사를 맞지 않으면 생후 6개월까지 언제든 장이나 뇌 출혈이 생길 수 있으므로 미루면 안 됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "infant-safe-sleep",
+      "categoryId": "cat-mat",
+      "title": "영아 안전 수면",
+      "englishTitle": "Safe sleep for infants",
+      "tag": "신생아 간호",
+      "summary": "낮잠과 밤잠 모두 아기를 등을 대고 눕히고, 몸에 맞는 시트만 깐 단단하고 평평한 곳에서 재웁니다. 같은 방, 다른 잠자리가 원칙입니다.",
+      "notes": [
+        "조산아와 역류가 있는 아기를 포함한 모든 아기는 1세까지 등을 대고 재웁니다. 옆으로나 엎드려 재우는 것은 낮잠이라도 안전하지 않습니다. 아기가 양방향으로 스스로 뒤집을 수 있게 되면 등으로 눕힌 뒤 아기가 바꾼 자세는 그대로 두어도 됩니다.",
+        "소파, 물침대, 푹신한 매트리스, 두꺼운 이불처럼 부드러운 표면은 안전하지 않습니다. 범퍼, 이불, 장난감 같은 물건은 잠자리에 두지 않습니다. 최소 6개월 동안 부모 방에 아기만의 잠자리를 두고 같은 방에서 잡니다."
+      ],
+      "reference": {
+        "label": "NICHD Safe to Sleep · 영아 수면 위험 줄이기",
+        "url": "https://safetosleep.nichd.nih.gov/reduce-risk/reduce"
+      }
+    },
+    "question": {
+      "id": "practice-infant-safe-sleep",
+      "revision": 1,
+      "topicIds": [
+        "infant-safe-sleep"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "신생아 부모에게 수면 안전을 교육했습니다. 추가 교육이 필요한 말을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"역류가 있으니 옆으로 눕혀 재울게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"아기 침대에는 몸에 맞는 시트만 깔게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"포근하도록 침대 범퍼와 두꺼운 이불을 넣어 둘게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"처음 6개월은 우리 방에 둔 아기 침대에서 재울게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "역류가 있는 아기도 1세까지 등을 대고 재워야 하며 옆으로 눕히는 것은 안전하지 않습니다. 범퍼와 두꺼운 이불 같은 부드러운 물건은 질식과 영아돌연사 위험과 관련이 있어 잠자리에 두지 않습니다. 몸에 맞는 시트만 까는 것과 최소 6개월 동안 같은 방의 별도 잠자리에서 재우는 것은 옳습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "antenatal-corticosteroids-preterm",
+      "categoryId": "cat-mat",
+      "title": "조산 진통 시 산전 스테로이드",
+      "englishTitle": "Antenatal steroids in preterm labor",
+      "tag": "산전 합병증",
+      "summary": "임신 37주 전에 진통이 오면 아기가 태어나서 숨 쉴 수 있도록 폐 성숙을 돕는 스테로이드 주사를 줄 수 있습니다.",
+      "notes": [
+        "37주 전에 규칙적인 수축, 생리통 같은 통증, 질에서 물이 왈칵 나오거나 새는 것, 평소와 다른 요통이 있으면 바로 분만실에 연락하도록 교육합니다.",
+        "36주 이후에는 아기 폐가 준비되었을 가능성이 커서 스테로이드를 권하지 않을 수 있습니다. 24~29주에 조산 진통이 있으면 아기 뇌를 보호하기 위해 황산마그네슘을 정맥으로 투여하고, 30~33주에도 투여할 수 있습니다."
+      ],
+      "reference": {
+        "label": "NHS · 조산 진통과 출산",
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/"
+      }
+    },
+    "question": {
+      "id": "practice-antenatal-corticosteroids-preterm",
+      "revision": 1,
+      "topicIds": [
+        "antenatal-corticosteroids-preterm"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "임신 31주에 조산 진통으로 입원한 임신부가 \"방금 맞은 스테로이드 주사는 무엇 때문에 맞는 거예요?\"라고 묻습니다. 간호사의 설명으로 옳은 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"자궁 수축을 멈추게 하는 약이에요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"아기가 태어났을 때 숨을 잘 쉬도록 폐를 준비시키는 약이에요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"양수의 감염을 치료하는 약이에요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"아기 뇌를 보호해 뇌성마비 위험을 줄이는 약이에요.\""
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "조산이 예상될 때 주는 스테로이드 주사는 아기 폐가 출생 후 숨 쉴 준비를 하도록 돕습니다. 수축을 늦추는 약, 감염에 쓰는 항생제, 아기 뇌를 보호하는 황산마그네슘은 각각 다른 약입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "methylergonovine-hypertension",
+      "categoryId": "cat-mat",
+      "title": "메틸에르고노빈 투여 전 혈압 확인",
+      "englishTitle": "Checking blood pressure before methylergonovine",
+      "tag": "산후 약물",
+      "summary": "메틸에르고노빈은 산후 자궁 이완과 출혈에 쓰지만 고혈압과 임신중독증(자간전증)이 있으면 금기입니다. 투여 전에 혈압을 확인합니다.",
+      "notes": [
+        "적응증은 태반 만출 후 자궁 이완, 출혈, 자궁퇴축부전입니다. 금기는 고혈압, 임신중독증, 임신, 과민증입니다. 가장 흔한 이상반응은 고혈압이며 경련이나 두통이 함께 나타난 사례가 있습니다.",
+        "갑작스러운 고혈압과 뇌혈관 사고 위험 때문에 정맥으로 일상 투여하지 않습니다. 생명을 구하려고 꼭 필요하면 60초 이상에 걸쳐 천천히 주고 혈압을 면밀히 감시합니다. 냉장 보관하고, 신생아용 약으로 잘못 투여된 사례가 있어 신생아 약과 따로 보관합니다."
+      ],
+      "reference": {
+        "label": "DailyMed · 메틸에르고노빈 주사",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8"
+      }
+    },
+    "question": {
+      "id": "practice-methylergonovine-hypertension",
+      "revision": 1,
+      "topicIds": [
+        "methylergonovine-hypertension"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "자간전증으로 치료받던 산모가 분만 후 자궁 이완으로 출혈이 많아 메틸에르고노빈 근육주사가 처방되었습니다. 현재 혈압은 164/108 mmHg입니다. 간호사가 할 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "처방대로 바로 근육주사한다."
+        },
+        {
+          "id": "b",
+          "text": "빨리 효과가 나도록 정맥으로 빠르게 주사한다."
+        },
+        {
+          "id": "c",
+          "text": "투여를 보류하고 혈압과 함께 처방자에게 즉시 알린다."
+        },
+        {
+          "id": "d",
+          "text": "용량을 절반으로 줄여 근육주사한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "메틸에르고노빈은 고혈압과 임신중독증(자간전증)에 금기이며, 가장 흔한 이상반응도 고혈압입니다. 따라서 투여를 보류하고 처방자에게 알려 다른 처치를 논의해야 합니다. 정맥으로 빠르게 주면 갑작스러운 고혈압과 뇌혈관 사고 위험이 있고, 용량을 임의로 줄이는 것도 금기를 해결하지 못합니다."
+    }
+  }
+]

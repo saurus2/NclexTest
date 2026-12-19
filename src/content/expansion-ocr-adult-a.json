@@ -1,0 +1,787 @@
+[
+  {
+    "concept": {
+      "id": "abdominal-aortic-aneurysm-rupture",
+      "categoryId": "cat-med",
+      "title": "복부 대동맥류 파열 경고 증상",
+      "englishTitle": "Warning signs of a ruptured abdominal aortic aneurysm",
+      "tag": "순환기",
+      "summary": "복부 대동맥류는 대개 증상이 없지만, 커지면 배나 등의 통증, 배에서 맥박이 뛰는 느낌이 생길 수 있습니다. 갑작스럽고 심한 배·등 통증은 파열 신호일 수 있는 생명을 위협하는 응급입니다.",
+      "notes": [
+        "파열이 의심되는 신호는 갑작스럽고 심한 배나 등 통증, 숨쉬기 어려움, 창백하거나 잿빛인 피부, 의식 소실입니다. 가능한 한 빨리 병원 치료가 필요하고, 파열되면 응급 수술을 합니다.",
+        "65세 이상 남성, 현재 또는 과거 흡연, 고혈압, 고콜레스테롤, 가족력, 관상동맥·말초동맥 질환이 있으면 위험이 높습니다. 작으면 금연과 건강한 식사, 정기 초음파로 추적하고, 5.5cm 이상이거나 빨리 커지거나 통증이 있으면 수술을 고려합니다."
+      ],
+      "reference": {
+        "label": "NHS · 복부 대동맥류",
+        "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+      }
+    },
+    "question": {
+      "id": "practice-abdominal-aortic-aneurysm-rupture",
+      "revision": 1,
+      "topicIds": [
+        "abdominal-aortic-aneurysm-rupture"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "4.8cm 복부 대동맥류로 정기 초음파 추적 중인 72세 남성이 갑자기 심한 허리 통증을 호소합니다. 피부가 창백하고 잿빛을 띱니다. 간호사가 가장 먼저 할 일은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "근육통일 수 있으므로 온찜질을 하고 30분 뒤 다시 평가한다."
+        },
+        {
+          "id": "b",
+          "text": "다음 정기 초음파 때 통증을 알리도록 기록해 둔다."
+        },
+        {
+          "id": "c",
+          "text": "통증이 줄어드는지 보려고 자세를 바꿔 주고 걷게 한다."
+        },
+        {
+          "id": "d",
+          "text": "동맥류 파열을 의심하고 즉시 응급 대응을 요청한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "복부 대동맥류가 있는 사람에게 갑작스럽고 심한 배·등 통증과 창백하거나 잿빛인 피부가 나타나면 파열을 의심해야 합니다. 파열은 생명을 위협하는 응급으로 가능한 한 빨리 병원 치료(응급 수술)가 필요합니다. 온찜질, 기록 후 대기, 걷게 하는 것은 모두 치료를 늦춥니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "peripheral-artery-disease-claudication",
+      "categoryId": "cat-med",
+      "title": "말초동맥질환과 간헐적 파행",
+      "englishTitle": "Peripheral artery disease and intermittent claudication",
+      "tag": "순환기",
+      "summary": "말초동맥질환의 주 증상은 걸을 때 다리(주로 종아리)가 아프다가 몇 분 쉬면 사라지는 간헐적 파행입니다. 다리로 가는 동맥이 좁아지거나 막혀 생깁니다.",
+      "notes": [
+        "다리 피부가 반들거리거나 색이 변하고, 다리가 약하거나 저리며 차갑고, 잘 낫지 않는 상처와 느리게 자라거나 잘 부서지는 발톱이 생길 수 있습니다. 악화되면 가만히 있어도 통증이 계속되고 밤에 심해질 수 있습니다.",
+        "치료에는 운동 프로그램, 약물, 동맥을 넓히거나 뚫는 수술이 있습니다. 흡연은 증상을 악화시키므로 끊고, 당뇨병이 있으면 발을 잘 관리하고 혈당을 조절합니다."
+      ],
+      "reference": {
+        "label": "NHS · 말초동맥질환",
+        "url": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/"
+      }
+    },
+    "question": {
+      "id": "practice-peripheral-artery-disease-claudication",
+      "revision": 1,
+      "topicIds": [
+        "peripheral-artery-disease-claudication"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "걸으면 종아리가 아프다가 쉬면 사라지는 말초동맥질환 환자에게 교육했습니다. 환자의 말 중 교육을 바르게 이해한 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"의료진과 상의해서 운동 프로그램을 시작할게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"걸으면 다리가 아프니까 되도록 걷지 않고 쉴게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"담배는 증상을 악화시키니 끊을게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"당뇨병이 있으니 발을 잘 살피고 혈당을 조절할게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "말초동맥질환 치료에는 운동 프로그램이 포함되므로 걷기를 피하는 것은 맞지 않습니다. 흡연은 증상을 악화시키므로 끊어야 하고, 당뇨병이 있으면 발 관리와 혈당 조절이 권고됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "cardiac-tamponade-pericarditis",
+      "categoryId": "cat-med",
+      "title": "심낭염 합병증: 심장눌림증",
+      "englishTitle": "Cardiac tamponade as a complication of pericarditis",
+      "tag": "순환기",
+      "summary": "심장눌림증(심낭압전)은 심장 주위에 액체가 너무 많이 고여 심장을 누르는 상태입니다. 심장이 혈액을 채우고 내보내기 어려워져 혈압이 위험하게 떨어질 수 있고, 치료하지 않으면 생명을 위협합니다.",
+      "notes": [
+        "심장눌림증과 만성 수축성 심낭염은 심낭염의 두 가지 심각한 합병증입니다. 수축성 심낭염은 드물고 대개 서서히 생기며, 흉터 조직이 심낭을 뻣뻣하게 만들어 심장을 조입니다.",
+        "청진에서 심장 주위(심낭 삼출)나 폐에 액체가 고였다는 소리가 들릴 수 있습니다. 흉부 X선과 심장초음파로 심장 주위의 액체를 확인할 수 있습니다."
+      ],
+      "reference": {
+        "label": "American Heart Association · 심낭염 증상과 진단",
+        "url": "https://www.heart.org/en/health-topics/pericarditis/symptoms-and-diagnosis-of-pericarditis"
+      }
+    },
+    "question": {
+      "id": "practice-cardiac-tamponade-pericarditis",
+      "revision": 1,
+      "topicIds": [
+        "cardiac-tamponade-pericarditis"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "급성 심낭염으로 입원한 환자의 혈압이 몇 시간 사이에 크게 떨어졌습니다. 간호사가 가장 먼저 의심해야 할 상황은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "심장 주위에 고인 액체가 심장을 누르는 심장눌림증"
+        },
+        {
+          "id": "b",
+          "text": "흉터 조직이 서서히 심낭을 조이는 만성 수축성 심낭염"
+        },
+        {
+          "id": "c",
+          "text": "심낭염이 회복되면서 나타나는 정상적인 변화"
+        },
+        {
+          "id": "d",
+          "text": "앞으로 숙인 자세 때문에 생긴 일시적인 측정 오류"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "심낭염 환자에게 혈압이 위험하게 떨어지면 심장 주위에 액체가 많이 고여 심장이 혈액을 채우고 내보내지 못하는 심장눌림증을 의심합니다. 치료하지 않으면 생명을 위협합니다. 수축성 심낭염은 대개 오랜 시간에 걸쳐 생기므로 몇 시간 사이의 급격한 혈압 저하를 설명하기 어렵고, 혈압 저하를 정상 변화나 측정 오류로 넘기면 안 됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "acute-pericarditis-chest-pain",
+      "categoryId": "cat-med",
+      "title": "급성 심낭염의 흉통 특징",
+      "englishTitle": "Chest pain features of acute pericarditis",
+      "tag": "순환기",
+      "summary": "심낭염의 주 증상은 흉통입니다. 깊이 숨쉬거나 삼키거나 기침하거나 누우면 심해지고, 앞으로 숙이면 나아지는 것이 특징입니다.",
+      "notes": [
+        "통증은 어깨, 팔, 배로 퍼질 수 있고 고열이나 오한이 함께 올 수 있습니다. 감기나 독감 같은 바이러스 감염 뒤에 잘 생깁니다. 청진으로 심장 소리 변화를 확인하고 흉부 X선이나 심전도로 확인합니다.",
+        "소염진통제를 쓰고, 앉거나 앞으로 숙이면 통증이 덜합니다. 반면 팔·등·목·턱으로 퍼지고 가슴이 조이거나 무거운 갑작스러운 흉통이 15분 넘게 계속되면 응급 진료가 필요합니다."
+      ],
+      "reference": {
+        "label": "NHS · 심낭염",
+        "url": "https://www.nhs.uk/conditions/pericarditis/"
+      }
+    },
+    "question": {
+      "id": "practice-acute-pericarditis-chest-pain",
+      "revision": 1,
+      "topicIds": [
+        "acute-pericarditis-chest-pain"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "감기를 앓고 난 뒤 흉통으로 내원한 환자를 사정하고 있습니다. 환자의 말 중 급성 심낭염을 가장 시사하는 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"누워 있으면 통증이 줄어들어요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"앞으로 숙이고 앉으면 통증이 덜해요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"숨을 깊이 쉬어도 통증은 전혀 변하지 않아요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"가슴이 무겁게 조이고 턱까지 퍼진 지 20분이 넘었어요.\""
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "심낭염의 흉통은 깊은 호흡, 삼킴, 기침, 눕기로 심해지고 앞으로 숙이면 나아집니다. 누우면 줄어든다거나 호흡과 무관하다는 말은 심낭염 양상과 맞지 않습니다. 턱으로 퍼지며 조이는 흉통이 15분 넘게 계속되는 것은 응급 진료가 필요한 다른 위험 신호입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "infective-endocarditis-dental-prophylaxis",
+      "categoryId": "cat-med",
+      "title": "감염성 심내막염 예방과 치과 치료",
+      "englishTitle": "Preventing infective endocarditis around dental care",
+      "tag": "순환기",
+      "summary": "감염성 심내막염은 혈류로 들어간 병원체가 심장으로 가서 생기는 감염입니다. 위험이 가장 높은 사람은 특정 치과 시술 전에 예방적 항생제를 권고받을 수 있습니다.",
+      "notes": [
+        "예방적 항생제가 권고될 수 있는 사람은 인공 심장판막이나 판막 수리 재료가 있는 사람, 이전에 심내막염을 앓은 사람, 특정 선천성 심질환자입니다. 대상 시술은 잇몸 조직을 다루거나, 치아 뿌리 주변을 작업하거나, 입 안 점막을 뚫는 시술입니다.",
+        "규칙적인 칫솔질과 치실, 정기 치과 진료로 위험을 낮춥니다. 예방적 항생제가 필요하면 안내 카드를 치과의사와 의료진에게 보여 주고 약물 알레르기를 알립니다. 급성 심내막염은 발열·오한, 빠른 심박, 피로, 야간 발한으로 갑자기 시작할 수 있습니다."
+      ],
+      "reference": {
+        "label": "American Heart Association · 감염성 심내막염",
+        "url": "https://www.heart.org/en/health-topics/infective-endocarditis"
+      }
+    },
+    "question": {
+      "id": "practice-infective-endocarditis-dental-prophylaxis",
+      "revision": 1,
+      "topicIds": [
+        "infective-endocarditis-dental-prophylaxis"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "인공 심장판막 치환술을 받은 환자에게 감염성 심내막염 예방을 교육했습니다. 환자의 말 중 교육을 바르게 이해한 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"잇몸에서 피가 날 수 있으니 칫솔질과 치실은 당분간 쉴게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"치과 진료 전에 인공판막이 있다고 알리고 안내 카드를 보여 줄게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"열과 오한이 나도 감기일 테니 며칠 지켜볼게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"약물 알레르기가 있으면 의료진에게 미리 알릴게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "인공 심장판막이 있는 사람은 심내막염 위험이 가장 높은 군에 속해 특정 치과 시술 전 예방적 항생제가 권고될 수 있으므로, 치과에 알리고 카드를 보여 주며 약물 알레르기를 알려야 합니다. 규칙적인 칫솔질과 치실은 위험을 낮추는 방법이므로 중단하면 안 됩니다. 발열과 오한은 심내막염 증상일 수 있어 지켜보기만 하면 안 됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "pacemaker-insertion-teaching",
+      "categoryId": "cat-med",
+      "title": "인공심박동기 삽입 후 교육",
+      "englishTitle": "Teaching after pacemaker insertion",
+      "tag": "순환기",
+      "summary": "심박동기 삽입 후 4~6주 동안은 팔꿈치를 어깨 높이 위로 들지 않고, 무거운 물건 들기와 격한 운동을 피합니다. 심박동기 ID 카드를 받아 치료 전에 의료진과 치과의사에게 보여 줍니다.",
+      "notes": [
+        "상처를 깨끗하게 유지하고, 의료진이 권한 어깨 운동을 하며, 적어도 첫 주는 운전하지 않습니다. 공항 보안 검색은 통과해도 되지만 휴대용 금속탐지기를 심박동기 위에 대지 않게 하고 손 검색을 요청할 수 있습니다.",
+        "상처가 더 붓거나 아프거나 붉어지거나, 피·고름·맑은 액체가 나오거나, 고열·오한이 있거나, 시술 전 증상이 다시 생기면 연락합니다. 심한 호흡곤란, 가슴이 조이거나 무거운 느낌, 갑작스러운 혼돈은 응급입니다."
+      ],
+      "reference": {
+        "label": "NHS · 심박동기 삽입 후 회복",
+        "url": "https://www.nhs.uk/tests-and-treatments/pacemaker-implantation/recovery/"
+      }
+    },
+    "question": {
+      "id": "practice-pacemaker-insertion-teaching",
+      "revision": 1,
+      "topicIds": [
+        "pacemaker-insertion-teaching"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "어제 인공심박동기를 삽입한 환자에게 퇴원 교육을 했습니다. 환자의 말 중 추가 교육이 필요한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"치과 치료를 받기 전에 심박동기 ID 카드를 보여 줄게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"공항에서는 휴대용 금속탐지기 대신 손 검색을 요청할게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"상처가 더 붓고 붉어지거나 고름이 나오면 연락할게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"다음 주부터는 높은 선반의 물건을 꺼내려고 팔을 머리 위로 들어도 돼요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "심박동기 삽입 후 4~6주 동안은 팔꿈치를 어깨 높이 위로 들지 말아야 하므로, 다음 주부터 팔을 머리 위로 든다는 말은 추가 교육이 필요합니다. ID 카드를 의료진과 치과의사에게 보여 주기, 공항에서 손 검색 요청하기, 상처 감염 징후를 알리기는 모두 바른 내용입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "ards-oxygen-and-ventilation",
+      "categoryId": "cat-med",
+      "title": "ARDS의 산소 요법과 호흡 보조",
+      "englishTitle": "Oxygen therapy and breathing support in ARDS",
+      "tag": "호흡기",
+      "summary": "ARDS 치료의 목표는 산소 수치를 높이고 원인을 치료하는 것이며, 산소 요법이 주 치료입니다. 증상이 심하면 BiPAP·CPAP 같은 비침습 환기나 인공호흡기로 호흡을 보조합니다.",
+      "notes": [
+        "엎드린 자세는 폐로 더 많은 산소가 가도록 돕습니다. 환기만으로 산소를 충분히 공급할 수 없으면 ECMO가 인공 폐처럼 이산화탄소를 제거하고 산소가 풍부한 혈액을 몸으로 돌려보냅니다.",
+        "인공호흡기 사용의 위험에는 폐렴과 기흉이 있어 새 감염 징후를 검사합니다. 산소는 화재 위험이 있으므로 산소 사용 중에는 담배를 피우거나 인화성 물질을 쓰면 안 됩니다."
+      ],
+      "reference": {
+        "label": "NHLBI · ARDS 치료",
+        "url": "https://www.nhlbi.nih.gov/health/ards/treatment"
+      }
+    },
+    "question": {
+      "id": "practice-ards-oxygen-and-ventilation",
+      "revision": 1,
+      "topicIds": [
+        "ards-oxygen-and-ventilation"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "폐렴 후 ARDS가 생긴 환자가 안면 마스크로 산소를 받고 있는데도 산소포화도가 계속 떨어지고 호흡이 점점 빨라집니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "같은 산소를 유지하고 1시간 뒤 다시 평가한다."
+        },
+        {
+          "id": "b",
+          "text": "불안 때문일 수 있으므로 마스크를 잠시 벗기고 진정시킨다."
+        },
+        {
+          "id": "c",
+          "text": "의료진에게 즉시 알리고 비침습 환기나 인공호흡기 같은 추가 호흡 보조를 준비한다."
+        },
+        {
+          "id": "d",
+          "text": "가래를 묽게 하려고 물을 많이 마시게 한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "ARDS의 치료 목표는 산소 수치를 높이는 것이며, 산소 요법만으로 부족하면 BiPAP·CPAP 같은 비침습 환기나 인공호흡기가 필요할 수 있습니다. 산소 공급에도 산소포화도가 떨어지면 즉시 알려 호흡 보조를 준비합니다. 기다리거나 마스크를 벗기면 저산소가 악화되고, 물을 마시게 하는 것은 산소 수치를 올리지 못합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "acute-pancreatitis-pain-position",
+      "categoryId": "cat-med",
+      "title": "급성 췌장염의 통증 양상",
+      "englishTitle": "Pain pattern in acute pancreatitis",
+      "tag": "소화기",
+      "summary": "급성 췌장염의 주 증상은 복통으로, 먹거나 움직이거나 누우면 심해지고 앞으로 숙이거나 무릎을 가슴 쪽으로 당기면 나아집니다. 병원에서 바로 치료해야 하는 심각한 상태입니다.",
+      "notes": [
+        "통증이 등으로 퍼지거나, 복부 팽만이 계속되거나, 빠른 심박이나 호흡곤란, 배꼽·허리·허벅지 바깥쪽 피부가 멍든 듯 변하면 응급입니다. 고열과 오심·구토가 함께 올 수 있습니다.",
+        "혈액검사와 때로 CT로 진단하고, 병원에서 정맥으로 수액과 영양을 공급하며 감염이 있으면 항생제를 씁니다. 가장 흔한 원인은 담석과 과음이므로 재발을 막으려면 술을 줄이거나 끊습니다."
+      ],
+      "reference": {
+        "label": "NHS · 급성 췌장염",
+        "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+      }
+    },
+    "question": {
+      "id": "practice-acute-pancreatitis-pain-position",
+      "revision": 1,
+      "topicIds": [
+        "acute-pancreatitis-pain-position"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "담석 병력이 있는 환자가 등으로 퍼지는 심한 상복부 통증으로 입원했습니다. 통증을 덜어 줄 수 있는 자세로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "앞으로 숙여 앉거나 무릎을 가슴 쪽으로 당긴 자세"
+        },
+        {
+          "id": "b",
+          "text": "베개 없이 똑바로 누운 자세"
+        },
+        {
+          "id": "c",
+          "text": "식사 후 복도를 천천히 걷는 것"
+        },
+        {
+          "id": "d",
+          "text": "배를 부드럽게 문질러 주며 바로 누운 자세"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "급성 췌장염의 통증은 앞으로 숙이거나 무릎을 가슴 쪽으로 당긴 자세(태아 자세)에서 나아집니다. 눕기, 식사, 움직임은 통증을 악화시킬 수 있으므로 나머지 선택지는 적절하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "peptic-ulcer-bleeding-signs",
+      "categoryId": "cat-med",
+      "title": "소화성 궤양의 출혈 징후",
+      "englishTitle": "Bleeding signs in peptic ulcer disease",
+      "tag": "소화기",
+      "summary": "소화성 궤양은 흔히 상복부 통증을 일으킵니다. 검거나 타르 같은 변, 커피 찌꺼기 같은 구토, 어지럼과 빠른 맥박은 출혈 같은 합병증 신호이므로 바로 진료가 필요합니다.",
+      "notes": [
+        "바로 진료가 필요한 증상: 검거나 타르 같은 변 또는 붉은·적갈색 피가 섞인 변, 붉은 피나 커피 찌꺼기 같은 구토, 갑작스럽고 날카롭거나 심한 복통, 어지럼이나 실신, 빠른 맥박 등 쇼크 증상, 궤양 증상의 변화나 악화.",
+        "통증은 둔하거나 타는 듯하며, 공복이나 밤에 생겼다가 먹으면 잠시 나아지기도 합니다. 가장 흔한 원인은 헬리코박터 파일로리 감염과 아스피린·이부프로펜·나프록센 같은 NSAIDs입니다. 합병증이 생길 때까지 증상이 없는 사람도 많습니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 소화성 궤양 증상과 원인",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes"
+      }
+    },
+    "question": {
+      "id": "practice-peptic-ulcer-bleeding-signs",
+      "revision": 1,
+      "topicIds": [
+        "peptic-ulcer-bleeding-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "소화성 궤양으로 치료 중인 환자를 사정하고 있습니다. 즉시 보고해야 할 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "커피 찌꺼기처럼 보이는 구토"
+        },
+        {
+          "id": "b",
+          "text": "검고 타르 같은 변"
+        },
+        {
+          "id": "c",
+          "text": "공복에 생겼다가 먹으면 잠시 나아지는 둔한 상복부 통증"
+        },
+        {
+          "id": "d",
+          "text": "일어설 때 어지럽고 맥박이 빠름"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "커피 찌꺼기 같은 구토, 검거나 타르 같은 변, 어지럼과 빠른 맥박은 궤양 출혈과 쇼크를 시사하는 합병증 신호로 바로 보고합니다. 공복에 생겼다가 먹으면 잠시 나아지는 둔한 통증은 소화성 궤양의 흔한 증상입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "lactulose-hepatic-encephalopathy",
+      "categoryId": "cat-med",
+      "title": "간성뇌증과 락툴로오스 투여 목표",
+      "englishTitle": "Lactulose goals in hepatic encephalopathy",
+      "tag": "소화기",
+      "summary": "락툴로오스는 간성뇌증(문맥-전신 뇌증)의 예방과 치료에 쓰는 결장 산성화제입니다. 하루 2~3번 무른 변이 나오도록 용량을 조절합니다.",
+      "notes": [
+        "락툴로오스는 혈중 암모니아를 25~50% 낮추며, 대개 정신 상태 개선이 함께 나타납니다. 다른 완하제는 무른 변 때문에 용량이 충분하다고 잘못 판단하게 할 수 있으므로, 특히 치료 초기에는 함께 쓰지 않습니다.",
+        "과량이면 설사와 함께 수분 손실, 저칼륨혈증, 고나트륨혈증이 생길 수 있습니다. 갈락토스와 유당이 들어 있어 당뇨병 환자에게는 주의해서 씁니다."
+      ],
+      "reference": {
+        "label": "DailyMed · 락툴로오스 용액(Enulose) 허가정보",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c42c5c-d19e-4130-aa08-a8bbd47d3e5b"
+      }
+    },
+    "question": {
+      "id": "practice-lactulose-hepatic-encephalopathy",
+      "revision": 1,
+      "topicIds": [
+        "lactulose-hepatic-encephalopathy"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "간경변으로 혼돈이 생긴 환자에게 락툴로오스를 투여하고 있습니다. 용량이 적절하다는 것을 가장 잘 보여 주는 소견은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "하루 8~10번의 물 같은 설사"
+        },
+        {
+          "id": "b",
+          "text": "하루 2~3번의 무른 변"
+        },
+        {
+          "id": "c",
+          "text": "이틀째 배변은 없지만 배가 편안함"
+        },
+        {
+          "id": "d",
+          "text": "다른 완하제를 추가한 뒤 하루 1번의 무른 변"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "간성뇌증에서 락툴로오스는 하루 2~3번 무른 변이 나오도록 용량을 조절합니다. 물 같은 설사가 잦으면 과량으로 수분 손실과 저칼륨혈증 위험이 있고, 배변이 없으면 목표에 미치지 못합니다. 다른 완하제를 함께 쓰면 무른 변 때문에 락툴로오스 용량이 충분하다고 잘못 판단할 수 있습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "intestinal-obstruction-signs",
+      "categoryId": "cat-med",
+      "title": "장폐색의 징후",
+      "englishTitle": "Signs of intestinal obstruction",
+      "tag": "소화기",
+      "summary": "장폐색은 음식이나 변이 장을 통과하지 못하는 상태입니다. 부분 폐색일 수도 완전 폐색일 수도 있으며, 완전 폐색은 대개 수술이 필요한 응급입니다.",
+      "notes": [
+        "흔한 원인은 유착, 탈장, 암, 특정 약물입니다.",
+        "증상은 심한 복통이나 경련, 구토, 더부룩함, 큰 장음, 배가 부풀어 오름, 가스를 내보내지 못함, 변비입니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 장폐색",
+        "url": "https://medlineplus.gov/intestinalobstruction.html"
+      }
+    },
+    "question": {
+      "id": "practice-intestinal-obstruction-signs",
+      "revision": 1,
+      "topicIds": [
+        "intestinal-obstruction-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "개복 수술을 두 번 받은 적이 있는 환자가 복통으로 내원했습니다. 환자의 말 중 장폐색을 가장 시사하는 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"속이 쓰린데 뭘 먹으면 잠깐 나아져요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"소변볼 때 따끔거리고 자주 마려워요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"트림이 자주 나고 식후에 가슴이 타는 듯해요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"배가 쥐어짜듯 아프고 토했어요. 어제부터 방귀가 전혀 안 나와요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "유착은 장폐색의 흔한 원인이며, 심한 경련성 복통, 구토, 가스를 내보내지 못함은 장폐색의 증상입니다. 완전 폐색은 응급이므로 바로 보고합니다. 나머지 말은 장폐색의 증상 목록과 맞지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "diverticulitis-diet-during-flare",
+      "categoryId": "cat-med",
+      "title": "게실염 치료 중 식이와 재발 예방",
+      "englishTitle": "Diet during and after diverticulitis",
+      "tag": "소화기",
+      "summary": "합병증 없는 게실염은 집에서 치료할 수 있습니다. 잠시 맑은 유동식으로 대장을 쉬게 한 뒤 증상이 나아지면 고형식을 천천히 늘리고, 재발 예방에는 섬유질이 많고 적색육이 적은 식사가 도움이 될 수 있습니다.",
+      "notes": [
+        "통증에는 NSAIDs 대신 진경제나 아세트아미노펜을 권할 수 있습니다. NSAIDs는 게실염 합병증 위험을 높일 수 있습니다. 모든 게실염 환자에게 항생제가 필요한 것은 아닙니다.",
+        "심하거나 합병증이 있거나 위험이 높으면 입원 치료가 필요하고, 치료에 반응하지 않거나 합병증이 생기면 대장 일부를 절제할 수 있습니다. 대장에서 피가 나면 양이 적어도 바로 진료를 받습니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 게실 질환 치료",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/treatment"
+      }
+    },
+    "question": {
+      "id": "practice-diverticulitis-diet-during-flare",
+      "revision": 1,
+      "topicIds": [
+        "diverticulitis-diet-during-flare"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "합병증 없는 게실염으로 집에서 치료받을 환자에게 교육합니다. 적절한 교육 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"증상이 있는 동안 잠시 맑은 유동식을 먹고, 좋아지면 고형식을 천천히 늘리세요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"통증에는 이부프로펜 같은 소염진통제를 먼저 드세요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"회복 후 재발을 줄이려면 섬유질이 많은 식사에 대해 의사와 상의하세요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"변에 피가 조금 보이는 정도면 다음 외래까지 기다려도 됩니다.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "게실염 치료 중에는 잠시 맑은 유동식으로 대장을 쉬게 하고 증상이 나아지면 고형식을 천천히 늘립니다. 섬유질이 많고 적색육이 적은 식사는 게실염 위험을 낮출 수 있습니다. NSAIDs는 합병증 위험을 높일 수 있어 진경제나 아세트아미노펜을 대신 권하며, 대장 출혈은 양이 적어도 바로 진료가 필요합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "peritoneal-dialysis-peritonitis",
+      "categoryId": "cat-med",
+      "title": "복막투석 중 복막염 징후",
+      "englishTitle": "Peritonitis during peritoneal dialysis",
+      "tag": "신장",
+      "summary": "복막염은 복막투석에서 가장 심각한 문제 중 하나인 감염입니다. 사용한 투석액이 뿌옇거나 색이 이상하고 복통이나 발열이 있으면 즉시 진료가 필요합니다.",
+      "notes": [
+        "복막염 증상: 복통, 발열, 오심·구토, 카테터 주위의 발적이나 통증, 사용한 투석액의 이상한 색이나 혼탁, 카테터 커프가 밖으로 밀려 나옴. 세균은 백을 연결하거나 분리할 때 카테터를 통해 들어갈 수 있습니다.",
+        "출구 부위 감염은 발적, 고름, 부종이나 돌출, 압통으로 나타나며 항생제로 치료합니다. 복막염은 투석액에 항생제를 섞어 대개 집에서 치료하며, 빨리 치료하면 추가 문제를 막을 수 있습니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 복막투석",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis"
+      }
+    },
+    "question": {
+      "id": "practice-peritoneal-dialysis-peritonitis",
+      "revision": 1,
+      "topicIds": [
+        "peritoneal-dialysis-peritonitis"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "집에서 복막투석을 하는 환자가 전화로 \"오늘 빼낸 투석액이 뿌옇고 배가 아파요\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"복막염일 수 있으니 지금 바로 진료를 받으셔야 합니다.\""
+        },
+        {
+          "id": "b",
+          "text": "\"다음 교환 때 다시 보시고 계속 뿌연 경우에 연락 주세요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"투석액 양을 늘려서 배 안을 씻어 내 보세요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"진통제를 드시고 오늘은 투석을 한 번 건너뛰세요.\""
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "사용한 투석액의 혼탁과 복통은 복막투석의 심각한 감염인 복막염의 증상입니다. 감염 징후가 있으면 즉시 진료를 받아야 하며, 빨리 치료하면 추가 문제를 막을 수 있습니다. 기다리거나 스스로 투석 방법을 바꾸게 하면 치료가 늦어집니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "hemodialysis-av-fistula-care",
+      "categoryId": "cat-med",
+      "title": "혈액투석 동정맥루 관리",
+      "englishTitle": "Caring for a hemodialysis AV fistula",
+      "tag": "신장",
+      "summary": "동정맥루는 동맥과 정맥을 연결해 만든 혈액투석 접근로로, 가장 좋은 장기 접근로로 여겨집니다. 잘 기능하면 그 부위에서 진동이 느껴지며, 진동이 느껴지지 않으면 투석 센터에 알려야 합니다.",
+      "notes": [
+        "매일 비누와 따뜻한 물로 접근로 주변을 씻고 열감이나 발적 같은 감염 징후를 확인합니다. 동정맥루는 혈류가 많고 감염이나 혈전이 덜 생기며 오래갑니다.",
+        "투석을 시작하기 전부터 팔 정맥을 보호해야 합니다. 콩팥병이 있으면 채혈과 정맥주사는 손등처럼 손목 아래 정맥에서 하도록 의료진에게 알립니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 혈액투석",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis"
+      }
+    },
+    "question": {
+      "id": "practice-hemodialysis-av-fistula-care",
+      "revision": 1,
+      "topicIds": [
+        "hemodialysis-av-fistula-care"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "팔에 동정맥루가 있는 혈액투석 환자에게 접근로 관리를 교육했습니다. 환자의 말 중 추가 교육이 필요한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"매일 비누와 따뜻한 물로 동정맥루 주변을 씻을게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"그 부위가 뜨겁거나 붉어지면 알릴게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"진동이 느껴지지 않으면 다음 투석 날까지 지켜볼게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"채혈할 때는 손등 정맥을 써 달라고 말할게요.\""
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "동정맥루가 잘 기능하면 그 부위에서 진동이 느껴지므로, 진동이 느껴지지 않으면 투석 센터에 알려야 합니다. 다음 투석까지 지켜보겠다는 말은 추가 교육이 필요합니다. 매일 씻기, 열감·발적 같은 감염 징후 알리기, 손목 아래 정맥으로 채혈 요청하기는 바른 내용입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "kidney-stone-home-care",
+      "categoryId": "cat-med",
+      "title": "요로결석 통증과 집에서의 관리",
+      "englishTitle": "Kidney stone pain and home care",
+      "tag": "신장",
+      "summary": "큰 신장결석은 옆구리나 허리에서 시작해 사타구니 쪽으로 퍼지는 심한 통증을 일으키며, 통증이 심해졌다 덜해졌다를 반복할 수 있습니다. 대부분 물을 많이 마시고 약을 쓰며 집에서 치료하고, 배출된 결석은 검사를 위해 모으기도 합니다.",
+      "notes": [
+        "고열·오한, 오심·구토가 함께 올 수 있습니다. 심한 통증이나 고열·오한이 있으면 급히 진료를 받습니다. 진통제, 구토 억제제, 결석 배출을 돕는 약을 쓸 수 있고, 큰 결석은 충격파 등으로 깨거나 제거합니다.",
+        "예방을 위해 성인은 하루 2.5~3L의 물을 마시고, 탄산·카페인·알코올 음료를 많이 마시지 않으며, 식사로 칼슘을 충분히 섭취합니다. 소변이 진하면 물을 더 마시고, 소금은 성인 하루 6g 미만으로 줄입니다."
+      ],
+      "reference": {
+        "label": "NHS · 신장결석",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/"
+      }
+    },
+    "question": {
+      "id": "practice-kidney-stone-home-care",
+      "revision": 1,
+      "topicIds": [
+        "kidney-stone-home-care"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "요로결석으로 집에서 치료받는 환자에게 교육합니다. 적절한 교육 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"결석이 생기지 않도록 칼슘이 든 음식은 최대한 피하세요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"물을 충분히 많이 드세요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"소변으로 나온 결석은 안내받은 방법으로 모아서 검사받으세요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"통증이 잠시 사라지면 결석이 다 나온 것이니 물을 줄이셔도 됩니다.\""
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "요로결석은 대개 물을 많이 마시며 집에서 치료하고, 배출된 결석은 검사를 위해 모으도록 안내받을 수 있습니다. 예방에는 칼슘을 충분히 섭취하는 것이 권고되므로 피하라는 말은 틀립니다. 결석 통증은 사라졌다가 다시 심해질 수 있어 통증이 잠시 없다고 결석이 다 나왔다고 볼 수 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "turp-recovery-warning-signs",
+      "categoryId": "cat-med",
+      "title": "TURP 후 회복과 보고할 증상",
+      "englishTitle": "Recovery and warning signs after TURP",
+      "tag": "신장",
+      "summary": "TURP 후 며칠 동안은 카테터 백의 소변에 피가 섞여 보일 수 있고, 수술 10~14일 뒤 다시 피가 비칠 수도 있습니다. 이는 회복 과정의 일부입니다. 반면 작은 젤리 덩어리 같은 핏덩어리가 섞인 소변, 갑자기 소변을 못 보는 것, 고열은 급히 진료를 받아야 할 신호입니다.",
+      "notes": [
+        "수술 후에는 방광을 비우도록 카테터를 넣으며, 카테터를 세척해야 할 수 있습니다. 카테터를 뺀 뒤 며칠은 소변이 자주 마렵고, 화끈거리거나 피가 조금 섞일 수 있으며, 소변 조절이 잘 안 될 수 있습니다.",
+        "처음 며칠은 방광 감염 위험을 줄이기 위해 수분을 많이 마시고, 골반저근 운동을 가능한 한 빨리 시작하며, 약 6주 동안 무거운 물건 들기와 격한 운동을 피합니다. 음경 출혈, 음경이 붓거나 붉어지는 것도 급히 진료를 받아야 할 증상입니다."
+      ],
+      "reference": {
+        "label": "NHS · 경요도 전립선 절제술(TURP)",
+        "url": "https://www.nhs.uk/conditions/transurethral-resection-of-the-prostate-turp/"
+      }
+    },
+    "question": {
+      "id": "practice-turp-recovery-warning-signs",
+      "revision": 1,
+      "topicIds": [
+        "turp-recovery-warning-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "경요도 전립선 절제술(TURP)을 받은 지 이틀째인 환자를 사정하고 있습니다. 간호사가 바로 보고해야 할 소견은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "카테터 백의 소변에 피가 약간 섞여 분홍빛을 띤다."
+        },
+        {
+          "id": "b",
+          "text": "수술 부위가 조금 쓰리다고 말한다."
+        },
+        {
+          "id": "c",
+          "text": "소변에 작은 젤리 덩어리 같은 핏덩어리가 섞여 나오다가 갑자기 소변이 나오지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "골반저근 운동을 시작했다고 말한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "TURP 후 며칠 동안 카테터 백에 피 섞인 소변이 보이는 것과 수술 부위의 약간의 쓰림은 흔한 회복 과정입니다. 작은 젤리 덩어리 같은 핏덩어리가 섞인 소변과 갑자기 소변이 나오지 않는 것은 급히 진료가 필요한 신호이므로 바로 보고합니다. 골반저근 운동은 가능한 한 빨리 시작하도록 권장됩니다."
+    }
+  }
+]

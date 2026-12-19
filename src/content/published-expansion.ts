@@ -7,6 +7,13 @@ import systemsAdult from './expansion-systems-adult.json'
 import systemsFamily from './expansion-systems-family.json'
 import systemsPsychPharm from './expansion-systems-psych-pharm.json'
 import systemsSafetyCare from './expansion-systems-safety-care.json'
+import ocrAdultA from './expansion-ocr-adult-a.json'
+import ocrAdultB from './expansion-ocr-adult-b.json'
+import ocrMaternity from './expansion-ocr-maternity.json'
+import ocrPediatrics from './expansion-ocr-pediatrics.json'
+import ocrPharm from './expansion-ocr-pharm.json'
+import ocrPsychMgmt from './expansion-ocr-psych-mgmt.json'
+import ocrFundComm from './expansion-ocr-fund-comm.json'
 
 const collections = [
   { title: '성인·약리·정신간호 추가 연습', entries: adult },
@@ -18,6 +25,13 @@ const collections = [
   { title: '아동·모성간호 핵심', entries: systemsFamily },
   { title: '정신간호·약리 고위험', entries: systemsPsychPharm },
   { title: '감염·관리·지역사회 핵심', entries: systemsSafetyCare },
+  { title: '성인 심폐·소화·신장 보강', entries: ocrAdultA },
+  { title: '성인 내분비·신경 보강', entries: ocrAdultB },
+  { title: '모성간호 빈출 보강', entries: ocrMaternity },
+  { title: '아동간호 빈출 보강', entries: ocrPediatrics },
+  { title: '약리 빈출 보강', entries: ocrPharm },
+  { title: '정신간호·관리 보강', entries: ocrPsychMgmt },
+  { title: '기본간호·지역사회 보강', entries: ocrFundComm },
 ]
 
 export const expandedEntries = collections.flatMap(({ entries }) => entries)
