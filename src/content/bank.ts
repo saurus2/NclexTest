@@ -3,6 +3,7 @@ import type { PracticeQuestion, Topic } from '../domain/models'
 import { correctOptionIds } from '../domain/study'
 import demoBank from './demo-bank.json'
 import { publishedCategories, publishedConcepts } from './published-concepts'
+import { expandedEntries } from './published-expansion'
 import publishedQuestions from './published-questions.json'
 
 const text = z.string().trim().min(1)
@@ -82,7 +83,7 @@ export function loadDemoBank(): QuestionBank {
 export function loadPublishedBank(): QuestionBank {
   return parseBank({
     bankSchemaVersion: 1,
-    bankVersion: 'published-2',
+    bankVersion: 'published-3',
     categories: publishedCategories,
     topics: publishedConcepts.map(({ id, categoryId, title, englishTitle, tag }) => ({
       id,
@@ -90,6 +91,6 @@ export function loadPublishedBank(): QuestionBank {
       title: { ko: title, en: englishTitle },
       tags: [tag],
     })),
-    questions: publishedQuestions,
+    questions: [...publishedQuestions, ...expandedEntries.map(({ question }) => question)],
   })
 }

@@ -1,4 +1,12 @@
 import questions from '../src/content/published-questions.json' with { type: 'json' }
+import adult from '../src/content/expansion-adult.json' with { type: 'json' }
+import family from '../src/content/expansion-family.json' with { type: 'json' }
+import safety from '../src/content/expansion-safety.json' with { type: 'json' }
+import pdf from '../src/content/expansion-pdf.json' with { type: 'json' }
+import clinical from '../src/content/expansion-clinical.json' with { type: 'json' }
+
+export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical]
+export const practiceCount = questions.length + newPractice.length
 
 const [copd, postoperative] = questions
 

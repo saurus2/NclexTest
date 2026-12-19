@@ -79,6 +79,18 @@ export function StudyShell({
   ].filter(({ action }) => action);
   const hasNav = !!onArchive || moreItems.length > 0;
 
+  // Listen on the document: after a touch tap (or a click in Safari) focus may not be inside the nav.
+  useEffect(() => {
+    if (!expanded) return;
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key !== 'Escape' || !moreButton.current?.getClientRects().length) return;
+      setExpanded(false);
+      moreButton.current.focus();
+    }
+    document.addEventListener('keydown', closeOnEscape);
+    return () => document.removeEventListener('keydown', closeOnEscape);
+  }, [expanded]);
+
   function go(action: () => void) {
     setExpanded(false);
     action();
@@ -94,16 +106,7 @@ export function StudyShell({
           </button>
           <div className="study-header-links">
             {hasNav && (
-              <nav
-                className="study-menu"
-                aria-label="학습 메뉴"
-                onKeyDown={(event) => {
-                  if (event.key === 'Escape' && expanded && moreButton.current?.getClientRects().length) {
-                    setExpanded(false);
-                    moreButton.current.focus();
-                  }
-                }}
-              >
+              <nav className="study-menu" aria-label="학습 메뉴">
                 <button className="study-header-link" type="button" onClick={() => go(onBank)} aria-current={view === 'bank' || view === 'quiz' || view === 'results' ? 'page' : undefined}>
                   문제 풀기
                 </button>

@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import { expect, test } from '@playwright/test'
+import { practiceCount } from './practice-fixtures'
 
 test.use({ viewport: { width: 360, height: 800 }, isMobile: true, hasTouch: true })
 
@@ -101,10 +102,10 @@ test('references a concept and exports an original multiple-select draft for rev
 test('opens reviewed study groups and archive categories from the study map', async ({ page }) => {
   await page.goto('./#/study-map')
   await expect(page.getByRole('heading', { name: '학습 지도', level: 1 })).toBeVisible()
-  await expect(page.getByText(/공개 개념 18개/)).toBeVisible()
+  await expect(page.getByText(new RegExp(`공개 개념 ${practiceCount}개`))).toBeVisible()
   const groups = page.getByRole('region', { name: '공개 개념으로 복습하기' })
   const categories = page.getByRole('region', { name: '분야별 공개 개념' })
-  await expect(groups.getByRole('link')).toHaveCount(3)
+  await expect(groups.getByRole('link')).toHaveCount(8)
   await expect(categories.getByRole('link')).toHaveCount(8)
   await categories.getByRole('link', { name: /기본간호/ }).tap()
   await expect(page.getByRole('combobox', { name: '분야', exact: true })).toHaveValue('cat-fund')
@@ -143,4 +144,25 @@ test('keeps the local reference readers out of the public build', async ({ page 
   await expect(page.getByRole('link', { name: /로컬 문항|전범위 PDF 열람/ })).toHaveCount(0)
   await page.goto('./#/master-source')
   await expect(page.getByText('요청한 화면을 찾을 수 없어요.')).toBeVisible()
+})
+
+test('studies a newly published PDF topic and restores its answer on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 })
+  await page.goto('./#/pdf')
+  await page.getByRole('combobox', { name: '주제 이동' }).selectOption({
+    label: '시험 직전 PDF에서 확장한 개념',
+  })
+  await page.getByRole('link', { name: '골다공증과 골절 위험' }).tap()
+  await expect(page.getByRole('heading', { name: '골다공증과 골절 위험', level: 1 })).toBeVisible()
+  await page.getByRole('link', { name: '관련 문제 풀기' }).tap()
+  await page.getByRole('button', { name: '골다공증과 골절 위험 문제 풀기' }).tap()
+  await page.getByRole('radio', { name: /통증이 없어도 뼈가 약해져/ }).check()
+  await page.getByRole('button', { name: '답 제출' }).tap()
+  await expect(page.getByRole('heading', { name: '정답입니다' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'NIAMS · 골다공증' })).toHaveAttribute(
+    'href', 'https://www.niams.nih.gov/health-topics/osteoporosis',
+  )
+  await page.reload()
+  await expect(page.getByRole('heading', { name: '정답입니다' })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
 })

@@ -1,3 +1,5 @@
+import { expandedEntries, expandedReviewGroups } from './published-expansion'
+
 export interface PublishedConcept {
   id: string
   categoryId: string
@@ -20,7 +22,7 @@ export const publishedCategories = [
   { id: 'cat-comm', label: '지역사회보건' },
 ]
 
-export const publishedConcepts: PublishedConcept[] = [
+const coreConcepts: PublishedConcept[] = [
   {
     id: 'copd-assessment', categoryId: 'cat-med', title: 'COPD 증상 사정', englishTitle: 'COPD symptom assessment', tag: '호흡',
     summary: '호흡곤란, 기침, 가래의 평소 양상과 달라진 점을 구분합니다.',
@@ -131,8 +133,14 @@ export const publishedConcepts: PublishedConcept[] = [
   },
 ]
 
+export const publishedConcepts: PublishedConcept[] = [
+  ...coreConcepts,
+  ...expandedEntries.map(({ concept }) => concept),
+]
+
 export const publishedReviewGroups = [
   { title: '감염 예방과 환자 안전', topicIds: ['hand-hygiene', 'transmission-precautions', 'fall-risk', 'child-medication-safety'] },
   { title: '환자 변화와 가족 교육', topicIds: ['copd-assessment', 'postoperative-breathing', 'child-milestones', 'postpartum-warning-signs', 'breastfeeding-support', 'heart-failure-tracking', 'stroke-warning-signs', 'orthostatic-assessment'] },
   { title: '의사소통과 안전한 돌봄 전환', topicIds: ['therapeutic-communication', 'medication-reconciliation', 'sbar-handoff', 'nursing-delegation', 'community-preparedness', 'sleep-habits'] },
+  ...expandedReviewGroups,
 ]

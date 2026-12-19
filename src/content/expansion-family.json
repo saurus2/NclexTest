@@ -1,0 +1,392 @@
+[
+  {
+    "concept": {
+      "id": "toddler-meal-choking-prevention",
+      "categoryId": "cat-peds",
+      "title": "유아 식사 중 질식 예방",
+      "englishTitle": "Choking prevention at toddler meals",
+      "tag": "식사 안전",
+      "summary": "음식의 크기와 질감을 조절하고 아이가 앉아서 먹는 모습을 지켜봅니다.",
+      "notes": [
+        "자르지 않은 포도나 단단한 생채소 조각은 질식 위험을 높일 수 있습니다.",
+        "아이의 발달에 맞게 음식을 작게 자르거나 으깨 주세요. 식사 중에는 아이를 안전하게 앉히고 곁에서 살핍니다."
+      ],
+      "reference": {
+        "label": "CDC · 영유아 질식 위험",
+        "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html"
+      }
+    },
+    "question": {
+      "id": "practice-toddler-meal-choking-prevention",
+      "revision": 1,
+      "topicIds": [
+        "toddler-meal-choking-prevention"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "가족이 공원에서 두 살 아이에게 간식을 주려고 합니다. 질식 위험을 줄일 방법을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "잘 익은 부드러운 배를 아이가 먹기 쉬운 작은 조각으로 자른다."
+        },
+        {
+          "id": "b",
+          "text": "아이가 조용히 걸어 다니는 동안 간식을 먹게 한다."
+        },
+        {
+          "id": "c",
+          "text": "포도가 작으면 통째로 건넨다."
+        },
+        {
+          "id": "d",
+          "text": "아이가 안전하게 앉아 먹을 때 곁에서 살핀다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "음식을 씹고 삼키기 쉬운 크기와 질감으로 준비하고, 앉아서 먹도록 하며 계속 지켜봅니다. 걸으면서 먹거나 포도를 통째로 먹으면 질식 위험이 커질 수 있습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "newborn-jaundice-observation",
+      "categoryId": "cat-peds",
+      "title": "신생아 황달 관찰",
+      "englishTitle": "Newborn jaundice observation",
+      "tag": "신생아 사정",
+      "summary": "눈과 피부의 색 변화가 언제 시작됐는지 확인합니다. 출생 첫날 나타난 황달은 즉시 평가해야 합니다.",
+      "notes": [
+        "피부의 노란색이 잘 보이지 않으면 눈 흰자와 입 안의 색도 함께 확인합니다.",
+        "출생 후 첫 24시간에 황달이 의심되면 진료팀에 즉시 알립니다. 황달이 있는 아기가 수유를 하지 못하거나 깨우기 어렵다면 즉시 평가가 필요합니다."
+      ],
+      "reference": {
+        "label": "NHS · 신생아 황달",
+        "url": "https://www.nhs.uk/conditions/jaundice-in-babies/"
+      }
+    },
+    "question": {
+      "id": "practice-newborn-jaundice-observation",
+      "revision": 1,
+      "topicIds": [
+        "newborn-jaundice-observation"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "신생아실의 저녁 인계 전, 출생한 지 17시간 된 아기의 눈 흰자가 노랗게 보입니다. 다음 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "다음 날 수유를 마친 뒤 색을 다시 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "색 변화와 출생 후 지난 시간을 진료팀에 바로 알린다."
+        },
+        {
+          "id": "c",
+          "text": "피부에서 같은 색이 보일 때까지 관찰한다."
+        },
+        {
+          "id": "d",
+          "text": "기록만 남기고 예정된 퇴원 검진을 기다린다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "출생 첫 24시간에 생긴 황달은 바로 평가가 필요합니다. 눈 흰자의 색 변화를 발견했다면 다른 부위의 변화나 다음 검진을 기다리지 않고 진료팀에 알립니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "pediatric-inhaler-spacer-technique",
+      "categoryId": "cat-peds",
+      "title": "아동 흡입기 보조기 사용",
+      "englishTitle": "Pediatric inhaler spacer technique",
+      "tag": "천식 교육",
+      "summary": "입에 무는 흡입기 보조기를 사용할 때는 입술을 밀착하고 천천히 들이쉽니다.",
+      "notes": [
+        "정량분무 흡입기(MDI)에 연결한 보조기(spacer)는 분무된 약이 기도로 들어가는 것을 돕습니다.",
+        "아동에게 맞는 기기와 사용법은 의료진과 확인합니다. 입에 물고 쓰는 보조기는 입술을 밀착해 사용합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 보조기를 연결한 흡입기 사용",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000042.htm"
+      }
+    },
+    "question": {
+      "id": "practice-pediatric-inhaler-spacer-technique",
+      "revision": 1,
+      "topicIds": [
+        "pediatric-inhaler-spacer-technique"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "학령기 아동이 천식 교육에서 연습용 흡입기와 입에 무는 보조기를 사용합니다. 숨을 들이쉴 때 입술과 보조기 사이에 틈이 보입니다. 어떤 안내가 적절한가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "보조기 입구를 코에 대고 숨을 쉰다."
+        },
+        {
+          "id": "b",
+          "text": "입술의 틈을 유지한 채 더 빠르게 들이쉰다."
+        },
+        {
+          "id": "c",
+          "text": "입술을 보조기 입구에 밀착하고 입으로 천천히 들이쉰다."
+        },
+        {
+          "id": "d",
+          "text": "보조기를 문 채로 먼저 보조기 안에 숨을 내쉰다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "입술을 보조기 입구에 밀착하면 틈으로 공기가 새는 것을 줄일 수 있습니다. 입으로 천천히 들이쉬는 동작을 다시 시범 보이고 아동의 동작을 확인합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "reduced-fetal-movement",
+      "categoryId": "cat-mat",
+      "title": "태동 감소에 대한 대응",
+      "englishTitle": "Responding to reduced fetal movement",
+      "tag": "산전 교육",
+      "summary": "태동이 평소보다 줄거나 멈췄다고 느끼면 바로 평가받습니다.",
+      "notes": [
+        "태동의 정상 횟수를 모든 임신에 동일하게 적용할 수는 없습니다. 평소와 달라진 움직임을 살핍니다.",
+        "움직임이 줄거나 멈췄다고 느끼면 지체 없이 산과 진료팀에 연락해 평가받습니다."
+      ],
+      "reference": {
+        "label": "CDC · 임신 중 긴급 경고 신호",
+        "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-reduced-fetal-movement",
+      "revision": 1,
+      "topicIds": [
+        "reduced-fetal-movement"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "산전 교육 모임에서 한 참여자가 태동이 줄었을 때 어떻게 할지 자기 말로 설명합니다. 교육을 정확히 이해한 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "“평소보다 태동이 줄거나 멈췄다고 느끼면 산과 진료팀에 바로 연락할게요.”"
+        },
+        {
+          "id": "b",
+          "text": "“한 번이라도 움직이면 다음 진료일까지 기다릴게요.”"
+        },
+        {
+          "id": "c",
+          "text": "“움직임이 줄어도 통증이 생길 때만 연락할게요.”"
+        },
+        {
+          "id": "d",
+          "text": "“정해 둔 횟수에 미달해도 하루가 지나면 다시 확인할게요.”"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "평소에 비해 태동이 줄거나 멈춘 것은 평가할 경고 신호입니다. 움직임이 한 번 있었다는 이유로 기다리거나 다른 증상이 생길 때까지 미루지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "gestational-diabetes-screening",
+      "categoryId": "cat-mat",
+      "title": "임신성 당뇨병 선별검사",
+      "englishTitle": "Gestational diabetes screening",
+      "tag": "산전 검사",
+      "summary": "증상이 없어도 권장 시기에 임신성 당뇨병 선별검사를 받습니다.",
+      "notes": [
+        "임신성 당뇨병은 뚜렷한 증상 없이 생길 수 있습니다. 보통 임신 24~28주에 검사합니다.",
+        "위험이 높은 경우 진료팀이 더 이른 혈당 평가를 권할 수 있습니다. 개인 검사 일정은 산전 진료에서 확인합니다."
+      ],
+      "reference": {
+        "label": "CDC · 임신성 당뇨병 검사",
+        "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html"
+      }
+    },
+    "question": {
+      "id": "practice-gestational-diabetes-screening",
+      "revision": 1,
+      "topicIds": [
+        "gestational-diabetes-screening"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "산전 진료를 준비하는 임신부가 “갈증이나 다른 증상이 없는데 혈당 검사를 꼭 받아야 하나요?”라고 묻습니다. 적절한 설명을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "갈증이 생길 때까지 예정된 검사를 미뤄도 된다."
+        },
+        {
+          "id": "b",
+          "text": "증상이 없어도 일반적으로 임신 24~28주에 검사한다."
+        },
+        {
+          "id": "c",
+          "text": "별다른 증상이 없으면 검사 대상에서 제외된다."
+        },
+        {
+          "id": "d",
+          "text": "위험이 높으면 더 이른 혈당 평가가 필요한지 진료팀에 확인한다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "임신성 당뇨병은 증상만으로 확인하기 어려워 권장 시기에 검사합니다. 위험이 높으면 더 이른 혈당 평가가 필요할 수 있습니다. 갈증 여부를 근거로 예정된 검사를 미루지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "prenatal-dental-care",
+      "categoryId": "cat-mat",
+      "title": "임신 중 정기 치과 진료",
+      "englishTitle": "Routine dental care during pregnancy",
+      "tag": "구강 건강",
+      "summary": "임신 중에도 정기 치과 검진과 필요한 치과 진료가 가능합니다.",
+      "notes": [
+        "구강 건강 관리는 산전 건강 관리에 포함됩니다. 임신 중에도 예방 목적의 치과 검진을 받을 수 있습니다.",
+        "임신만을 이유로 예약을 모두 출산 뒤로 미루기보다 치과에서 상태와 필요한 관리를 상담합니다."
+      ],
+      "reference": {
+        "label": "CDC · 임신 중 구강 건강",
+        "url": "https://www.cdc.gov/oral-health/hcp/conversation-tips/talking-to-pregnant-women-about-oral-health.html"
+      }
+    },
+    "question": {
+      "id": "practice-prenatal-dental-care",
+      "revision": 1,
+      "topicIds": [
+        "prenatal-dental-care"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "임신부가 “정기 치과 검진이 예약돼 있는데 출산 뒤로 미뤄야 하나요?”라고 묻습니다. 가장 적절한 답은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "“통증이 없다면 임신 중 치과 검진은 생략하세요.”"
+        },
+        {
+          "id": "b",
+          "text": "“출산 후에 치과에 다시 예약하는 편이 좋습니다.”"
+        },
+        {
+          "id": "c",
+          "text": "“치과 검진은 잇몸에 문제가 생긴 뒤 받으세요.”"
+        },
+        {
+          "id": "d",
+          "text": "“임신 중에도 정기 검진을 받을 수 있어요. 치과에 상태를 알려 상담하세요.”"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "임신 중에도 정기 치과 검진과 필요한 치과 진료를 받을 수 있습니다. 구강 증상이 생길 때까지 기다리거나 임신만을 이유로 출산 후로 일괄 미룰 필요는 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "team-check-back",
+      "categoryId": "cat-mgmt",
+      "title": "팀 전달 내용 되확인",
+      "englishTitle": "Team check-back communication",
+      "tag": "팀 의사소통",
+      "summary": "받은 사람이 핵심 내용을 되말하고, 처음 전달한 사람이 맞는지 확인합니다.",
+      "notes": [
+        "되확인(Check-back)은 말로 전달한 내용이 상대에게 정확히 전달됐는지 확인하는 방법입니다.",
+        "상대가 다르게 이해했다면 내용을 바로잡고, 수정한 내용을 상대가 다시 말하면 맞는지 확인합니다."
+      ],
+      "reference": {
+        "label": "AHRQ · TeamSTEPPS 되확인",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+      }
+    },
+    "question": {
+      "id": "practice-team-check-back",
+      "revision": 1,
+      "topicIds": [
+        "team-check-back"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "간호사가 이송 담당자에게 “환자는 10시 30분에 출발해요”라고 알렸습니다. 담당자는 “10시 50분 출발이군요”라고 답합니다. 되확인을 마치는 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "간호사가 맞는 시간을 말하고 담당자가 다시 되말하면 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "간호사가 맞는 시간을 한 번 더 말하고 바로 대화를 끝낸다."
+        },
+        {
+          "id": "c",
+          "text": "간호사가 일정표에 맞는 시간만 적고 담당자에게 답하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "담당자가 처음 되말한 시간을 간호사가 기록하고 나중에 수정한다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "잘못 들은 내용을 바로잡은 뒤, 들은 사람이 수정된 시간을 되말하면 처음 전달한 사람이 정확한지 확인합니다. 이 마지막 확인까지 해야 전달 내용의 차이를 해소할 수 있습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "informed-consent-understanding",
+      "categoryId": "cat-mgmt",
+      "title": "설명과 동의 과정의 이해 확인",
+      "englishTitle": "Checking understanding in informed consent",
+      "tag": "환자 의사결정",
+      "summary": "환자가 설명을 이해하고 질문한 뒤 스스로 선택할 수 있도록 돕습니다.",
+      "notes": [
+        "설명과 동의 과정에서는 예상되는 이점, 위험, 다른 선택지를 환자가 이해할 수 있게 설명합니다.",
+        "이미 서명했어도 환자가 궁금한 점을 말하면 설명을 요청할 기회를 제공합니다."
+      ],
+      "reference": {
+        "label": "AHRQ · 설명을 바탕으로 한 동의와 선택",
+        "url": "https://www.ahrq.gov/health-literacy/professional-training/informed-choice/audio-script.html"
+      }
+    },
+    "question": {
+      "id": "practice-informed-consent-understanding",
+      "revision": 1,
+      "topicIds": [
+        "informed-consent-understanding"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "예정된 시술을 앞둔 환자가 서명을 마친 뒤 “다른 선택지가 어떤 것인지 잘 모르겠어요”라고 말합니다. 간호사의 대응으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "시술 준비를 잠시 멈추고 담당 의료진에게 환자의 질문을 전달한다."
+        },
+        {
+          "id": "b",
+          "text": "서명을 확인한 뒤 시술 후에 선택지를 설명하도록 한다."
+        },
+        {
+          "id": "c",
+          "text": "동의서 요약을 건네고 질문이 없는 것으로 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "보호자가 이해했다면 환자의 질문은 다음 진료로 미룬다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "서명은 논의가 이뤄졌음을 기록하는 수단입니다. 환자가 대안을 이해하지 못했다고 말하면 시술 전에 질문을 해소하고 본인이 결정하도록 설명할 기회를 마련합니다."
+    }
+  }
+]

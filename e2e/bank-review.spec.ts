@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 
-import { single, multiple } from './practice-fixtures'
+import { single, multiple, newPractice, practiceCount } from './practice-fixtures'
 
 test('shows practice questions in all eight published categories on mobile', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 800 })
@@ -14,7 +14,8 @@ test('shows practice questions in all eight published categories on mobile', asy
     ['cat-fund', 3], ['cat-pharm', 1], ['cat-mgmt', 2], ['cat-comm', 1],
   ] as const) {
     await category.selectOption(id)
-    await expect(count).toHaveText(`${size}문항`)
+    const added = newPractice.filter(({ concept }) => concept.categoryId === id).length
+    await expect(count).toHaveText(`${size + added}문항`)
     await expect(start).toBeEnabled()
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
@@ -27,7 +28,7 @@ test('filters practice questions by Korean and English text and category', async
   const category = page.getByRole('combobox', { name: '분야', exact: true })
   const size = page.getByRole('combobox', { name: '문제 수' })
   const count = page.getByRole('status').filter({ hasText: /\d문항/ })
-  await expect(count).toHaveText('18문항')
+  await expect(count).toHaveText(`${practiceCount}문항`)
   await size.selectOption('2')
 
   await search.fill('평소와 달라졌는지')
@@ -163,7 +164,9 @@ test('starts a practice session with the chosen question format', async ({ page 
   await page.goto('./')
   await page.getByRole('combobox', { name: '분야', exact: true }).selectOption('cat-med')
   await page.getByRole('combobox', { name: '문항 형식' }).selectOption('multiple_select')
-  await expect(page.getByText('2문항', { exact: true })).toBeVisible()
+  const added = newPractice.filter(({ concept, question }) =>
+    concept.categoryId === 'cat-med' && question.kind === 'multiple_select').length
+  await expect(page.getByText(`${2 + added}문항`, { exact: true })).toBeVisible()
   await page.getByRole('button', { name: '연습 시작' }).click()
   await expect(page.getByRole('checkbox', { name: multiple.first, exact: true })).toBeVisible()
   await expect(page.getByRole('radio')).toHaveCount(0)
