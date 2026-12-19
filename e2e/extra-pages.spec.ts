@@ -25,6 +25,8 @@ test('opens the public review guide, changes topics and opens a sourced concept'
 
 test('fits the mobile navigation and links the source status to both learning collections', async ({ page }) => {
   await page.goto('./#/sources')
+  // The lazy page replaces its loading screen (and that screen's menu) once loaded.
+  await expect(page.getByRole('heading', { name: '자료 현황', level: 1 })).toBeVisible()
   const menu = page.getByRole('navigation', { name: '학습 메뉴' })
   const more = menu.getByRole('button', { name: '더보기', exact: true })
   await expect(menu.getByRole('button')).toHaveCount(3)
@@ -105,7 +107,7 @@ test('opens reviewed study groups and archive categories from the study map', as
   await expect(page.getByText(new RegExp(`공개 개념 ${practiceCount}개`))).toBeVisible()
   const groups = page.getByRole('region', { name: '공개 개념으로 복습하기' })
   const categories = page.getByRole('region', { name: '분야별 공개 개념' })
-  await expect(groups.getByRole('link')).toHaveCount(8)
+  await expect(groups.getByRole('link')).toHaveCount(12)
   await expect(categories.getByRole('link')).toHaveCount(8)
   await categories.getByRole('link', { name: /기본간호/ }).tap()
   await expect(page.getByRole('combobox', { name: '분야', exact: true })).toHaveValue('cat-fund')

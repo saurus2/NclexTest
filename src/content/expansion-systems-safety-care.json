@@ -1,0 +1,1080 @@
+[
+  {
+    "concept": {
+      "id": "ppe-donning-doffing-order",
+      "categoryId": "cat-fund",
+      "title": "개인보호구 착용·탈의 순서",
+      "englishTitle": "Order for putting on and removing PPE",
+      "tag": "감염관리",
+      "summary": "CDC 예시 순서로 착용은 가운 → 마스크(또는 호흡기) → 고글(또는 안면보호구) → 장갑, 탈의는 장갑 → 고글(또는 안면보호구) → 가운 → 마스크(또는 호흡기)입니다.",
+      "notes": [
+        "장갑은 맨 마지막에 착용합니다. 벗을 때는 장갑을 먼저 벗고 마스크나 호흡기를 가장 마지막에 벗습니다. 가운과 장갑을 한꺼번에 벗는 방법(CDC 예시 2)도 있습니다.",
+        "모든 보호구를 벗은 직후 바로 손위생(비누와 물 또는 알코올 손소독제)을 합니다. 벗는 도중 손이 오염되면 단계 사이에도 손위생을 합니다."
+      ],
+      "reference": {
+        "label": "CDC · 개인보호구 착용·탈의 순서",
+        "url": "https://www.cdc.gov/infection-control/media/pdfs/Toolkits-PPE-Sequence-P.pdf"
+      }
+    },
+    "question": {
+      "id": "practice-ppe-donning-doffing-order",
+      "revision": 1,
+      "topicIds": [
+        "ppe-donning-doffing-order"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "간호사가 가운, 마스크, 고글, 장갑을 착용하고 격리 환자를 돌본 뒤 보호구를 벗으려 합니다. CDC 탈의 예시 1에 맞는 순서는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "마스크 → 고글 → 가운 → 장갑 → 손위생"
+        },
+        {
+          "id": "b",
+          "text": "가운 → 장갑 → 마스크 → 고글 → 손위생"
+        },
+        {
+          "id": "c",
+          "text": "장갑 → 고글 → 가운 → 마스크 → 손위생"
+        },
+        {
+          "id": "d",
+          "text": "고글 → 마스크 → 장갑 → 가운 → 손위생"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "CDC 탈의 예시 1은 장갑을 먼저 벗고, 고글이나 안면보호구, 가운, 마스크 순서로 벗은 뒤 바로 손위생을 합니다. 마스크나 고글을 먼저 벗거나 장갑을 나중에 벗는 순서는 이 예시와 맞지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "isolation-room-cohorting",
+      "categoryId": "cat-fund",
+      "title": "격리 환자의 병실 배정(코호트)",
+      "englishTitle": "Room placement and cohorting for isolation patients",
+      "tag": "감염관리",
+      "summary": "접촉주의나 비말주의가 필요한 환자는 가능하면 1인실에 배정합니다. 1인실이 없으면 같은 병원체에 감염된 환자끼리 같은 병실(코호트)을 쓰게 합니다.",
+      "notes": [
+        "1인실이 부족하면 전파를 쉽게 일으킬 수 있는 환자를 먼저 배정합니다. 비말주의 환자 중에는 기침과 가래가 많은 환자가 1인실 우선입니다.",
+        "감염되면 결과가 나빠질 위험이 큰 환자와는 같은 병실에 두지 않습니다. 병실을 함께 쓸 때는 침대 사이를 3피트(약 0.9m)보다 넓게 띄우고 침대 사이 커튼을 칩니다."
+      ],
+      "reference": {
+        "label": "CDC · 격리주의 권고 요약",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html"
+      }
+    },
+    "question": {
+      "id": "practice-isolation-room-cohorting",
+      "revision": 1,
+      "topicIds": [
+        "isolation-room-cohorting"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "비말주의가 필요한 감염으로 확진된 환자가 입원합니다. 병동에 빈 1인실이 없습니다. 간호사가 선택할 가장 적절한 병실은 어디인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "같은 병원체로 확진되어 비말주의 중인 환자가 있는 2인실의 빈 침대"
+        },
+        {
+          "id": "b",
+          "text": "항암치료로 면역이 떨어진 환자가 있는 2인실의 빈 침대"
+        },
+        {
+          "id": "c",
+          "text": "다른 호흡기 병원체로 비말주의 중인 환자가 있는 2인실의 빈 침대"
+        },
+        {
+          "id": "d",
+          "text": "감염이 없는 수술 후 환자가 있는 병실로, 침대 사이를 약 50cm 띄운 자리"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "1인실이 없으면 같은 병원체에 감염된 환자끼리 같은 병실을 쓰게 합니다. 면역이 떨어진 환자는 감염 시 결과가 나빠질 위험이 커서 같은 병실을 피합니다. 다른 병원체 환자와 함께 두면 서로 감염될 수 있습니다. 같은 병실을 쓸 때 침대 간격은 3피트(약 0.9m)보다 넓어야 하므로 50cm는 부족합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "crusted-scabies-control",
+      "categoryId": "cat-fund",
+      "title": "각화형(딱지) 옴 유행 관리",
+      "englishTitle": "Controlling crusted scabies in institutions",
+      "tag": "감염관리",
+      "summary": "각화형 옴 환자는 가운·일회용 장갑·덧신을 쓰는 접촉주의를 하고, 피부를 긁어낸 검체가 음성이 될 때까지 유지합니다.",
+      "notes": [
+        "노출된 환자·입소자, 직원, 가족을 같은 시기에 함께 치료해야 다시 노출되어 전파가 이어지는 것을 막을 수 있습니다.",
+        "침구와 옷 등은 뜨거운 물로 세탁하고 고온으로 건조합니다. 새로 들어오는 환자·입소자와 직원도 옴이 있는지 선별합니다."
+      ],
+      "reference": {
+        "label": "CDC · 시설 내 각화형 옴 유행 대응",
+        "url": "https://www.cdc.gov/scabies/php/public-health-strategy-crusted/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-crusted-scabies-control",
+      "revision": 1,
+      "topicIds": [
+        "crusted-scabies-control"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "요양시설에서 각화형 옴 환자가 확인되었습니다. 간호사가 관리 계획에 포함할 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "환자를 돌볼 때 가운, 일회용 장갑, 덧신을 착용한다."
+        },
+        {
+          "id": "b",
+          "text": "가려움을 호소하는 직원만 먼저 치료하고 나머지는 지켜본다."
+        },
+        {
+          "id": "c",
+          "text": "환자의 침구와 옷은 뜨거운 물로 세탁하고 고온으로 건조한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 치료제를 바른 직후 접촉주의를 해제한다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "각화형 옴은 가운·일회용 장갑·덧신으로 접촉주의를 하고 침구와 옷은 뜨거운 물로 세탁해 고온 건조합니다. 노출된 사람은 같은 시기에 함께 치료해야 재노출을 막을 수 있어, 일부만 먼저 치료하는 것은 맞지 않습니다. 접촉주의는 피부 검체가 음성이 될 때까지 유지하므로 첫 치료 직후 해제하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "tuberculin-skin-test-reading",
+      "categoryId": "cat-fund",
+      "title": "결핵 피부반응검사 판독",
+      "englishTitle": "Reading the tuberculin skin test",
+      "tag": "감염관리",
+      "summary": "투여 후 48~72시간 사이에 훈련받은 의료인이 판독합니다. 붉은 부위(발적)가 아니라 단단하게 부푼 경결의 지름을 mm로 잽니다.",
+      "notes": [
+        "HIV 감염인, 감염성 결핵 환자의 최근 접촉자, 장기이식 수혜자, 프레드니손을 하루 15mg 이상 장기간 쓰는 사람처럼 면역이 억제된 사람은 경결 5mm 이상이면 양성입니다.",
+        "결핵이 흔한 나라 출신, 고위험 집단시설 거주자, 5세 미만 아동 등은 10mm 이상, 알려진 결핵 위험요인이 없는 사람은 15mm 이상이면 양성입니다."
+      ],
+      "reference": {
+        "label": "CDC · 결핵 피부반응검사",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html"
+      }
+    },
+    "question": {
+      "id": "practice-tuberculin-skin-test-reading",
+      "revision": 1,
+      "topicIds": [
+        "tuberculin-skin-test-reading"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "HIV 감염 환자에게 결핵 피부반응검사를 하고 60시간 뒤 판독합니다. 붉은 부위의 지름은 12mm, 만졌을 때 단단한 경결의 지름은 6mm입니다. 올바른 해석은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "붉은 부위가 10mm를 넘으므로 양성이다."
+        },
+        {
+          "id": "b",
+          "text": "경결이 5mm 이상이므로 양성이다."
+        },
+        {
+          "id": "c",
+          "text": "경결이 15mm 미만이므로 음성이다."
+        },
+        {
+          "id": "d",
+          "text": "판독 시간이 지났으므로 결과를 해석할 수 없다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "결핵 피부반응검사는 발적이 아니라 경결을 잽니다. HIV 감염인은 경결 5mm 이상이면 양성이므로 6mm는 양성입니다. 15mm 기준은 위험요인이 없는 사람에게 쓰고, 60시간은 판독 시간(48~72시간) 안에 들어갑니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "herpes-zoster-isolation",
+      "categoryId": "cat-fund",
+      "title": "대상포진·수두 격리 종류",
+      "englishTitle": "Isolation for herpes zoster and varicella",
+      "tag": "감염관리",
+      "summary": "파종성 대상포진과, 면역저하 환자의 국소 대상포진(파종이 배제될 때까지)은 공기주의·접촉주의·표준주의를 함께 적용합니다. 수두도 공기·접촉·표준주의입니다.",
+      "notes": [
+        "면역이 정상이고 병변을 덮을 수 있는 국소 대상포진은 표준주의로 충분하며, 병변이 마르고 딱지가 앉을 때까지 유지합니다. 수두의 격리도 병변이 마르고 딱지가 앉을 때까지입니다.",
+        "같은 포진 계열이라도 파종성이거나 중증인 단순포진은 접촉주의·표준주의만 적용합니다. 질환마다 필요한 격리 종류를 따로 확인합니다."
+      ],
+      "reference": {
+        "label": "CDC · 감염 질환별 격리 종류와 기간",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    },
+    "question": {
+      "id": "practice-herpes-zoster-isolation",
+      "revision": 1,
+      "topicIds": [
+        "herpes-zoster-isolation"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "공기주의, 접촉주의, 표준주의를 모두 적용해야 하는 환자를 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "면역이 정상이며 한 피부분절의 병변을 드레싱으로 덮은 대상포진 환자"
+        },
+        {
+          "id": "b",
+          "text": "여러 피부분절에 걸쳐 수포가 퍼진 파종성 대상포진 환자"
+        },
+        {
+          "id": "c",
+          "text": "입술과 얼굴에 넓게 퍼진 중증 단순포진 환자"
+        },
+        {
+          "id": "d",
+          "text": "전신에 새 수포가 생기고 있는 수두 환자"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "파종성 대상포진과 수두는 공기·접촉·표준주의를 함께 적용합니다. 면역이 정상이고 병변을 덮을 수 있는 국소 대상포진은 표준주의로 충분합니다. 중증 또는 파종성 단순포진은 접촉·표준주의를 적용하며 공기주의는 필요하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "cane-walking-technique",
+      "categoryId": "cat-fund",
+      "title": "지팡이 보행법",
+      "englishTitle": "Walking with a cane",
+      "tag": "보행보조",
+      "summary": "지팡이는 수술한 다리나 약한 다리의 반대쪽 손에 쥡니다. 약한 다리를 내딛을 때 지팡이도 같은 거리만큼 함께 앞으로 옮깁니다.",
+      "notes": [
+        "손잡이는 손목 높이에 오고, 쥐었을 때 팔꿈치가 약간 구부러져야 합니다. 방향을 바꿀 때는 약한 다리가 아니라 튼튼한 다리를 축으로 돕니다.",
+        "계단을 오를 때는 튼튼한 다리 → 약한 다리 → 지팡이 순서, 내려갈 때는 지팡이 → 약한 다리 → 튼튼한 다리 순서로 움직입니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 지팡이 사용법",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000343.htm"
+      }
+    },
+    "question": {
+      "id": "practice-cane-walking-technique",
+      "revision": 1,
+      "topicIds": [
+        "cane-walking-technique"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "오른쪽 무릎 수술을 받은 환자에게 지팡이 사용법을 교육했습니다. 환자가 올바르게 이해했음을 보여 주는 말을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"계단을 오를 때는 수술한 오른쪽 다리부터 올릴게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"방향을 바꿀 때는 왼쪽 다리를 축으로 돌게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"손잡이를 허리 높이에 맞추고 팔꿈치를 쭉 펴서 잡을게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"지팡이는 왼손으로 잡을게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "지팡이는 수술한 다리의 반대쪽 손에 쥐고, 방향을 바꿀 때는 튼튼한 다리를 축으로 돕니다. 계단을 오를 때는 튼튼한 다리가 먼저입니다. 손잡이는 손목 높이에 맞추고 팔꿈치는 약간 구부러져야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "tracheostomy-home-care",
+      "categoryId": "cat-fund",
+      "title": "기관절개관 가정 관리",
+      "englishTitle": "Home tracheostomy care",
+      "tag": "호흡기 간호",
+      "summary": "기관절개관 고정끈을 바꿀 때는 관을 손으로 잡고 있어야 합니다. 끈 아래에 손가락 2개가 들어가는지 확인해 너무 조이지 않게 합니다.",
+      "notes": [
+        "관이 막힐 때를 대비해 여분의 관을 늘 지니고 다닙니다. 진한 가래로 막히면 식염수 몇 방울을 관에 넣고 깊게 숨 쉰 뒤 기침해 가래를 뱉습니다.",
+        "관과 목 사이의 거즈는 더러워지면 바꾸고 최소 하루 한 번 교체합니다. 관이 빠졌는데 다시 넣지 못하면 바로 응급 번호로 연락합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 기관절개관 관리",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000076.htm"
+      }
+    },
+    "question": {
+      "id": "practice-tracheostomy-home-care",
+      "revision": 1,
+      "topicIds": [
+        "tracheostomy-home-care"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "간호사가 기관절개관을 가진 환자의 가족에게 고정끈 교체 방법을 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"끈을 바꾸는 동안 관을 손으로 잡고 있을게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"끈 아래에 손가락 두 개가 들어가는지 확인할게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"외출할 때도 여분의 관을 꼭 챙길게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"관이 빠지지 않도록 손가락이 들어가지 않을 만큼 끈을 꽉 묶을게요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "고정끈은 아래에 손가락 2개가 들어갈 정도로 묶어야 너무 조이지 않습니다. 끈을 바꾸는 동안 관을 잡고 있는 것과 여분의 관을 지니는 것은 올바른 관리입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "chemical-eye-splash-flushing",
+      "categoryId": "cat-fund",
+      "title": "눈 화학물질 노출 시 세척",
+      "englishTitle": "Flushing a chemical splash in the eye",
+      "tag": "응급처치",
+      "summary": "화학물질이 눈에 들어가면 곧바로 시원한 수돗물을 부드럽게 흘려 최소 15분 동안 눈을 씻어냅니다.",
+      "notes": [
+        "눈꺼풀을 벌린 상태로 흐르는 물이 눈을 씻어내게 합니다. 다친 눈을 누르거나 비비지 않습니다.",
+        "콘택트렌즈가 물에 씻겨 나오지 않았다면 세척을 마친 뒤에 빼도록 합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 눈 응급상황",
+        "url": "https://medlineplus.gov/ency/article/000054.htm"
+      }
+    },
+    "question": {
+      "id": "practice-chemical-eye-splash-flushing",
+      "revision": 1,
+      "topicIds": [
+        "chemical-eye-splash-flushing"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "콘택트렌즈를 낀 환자가 청소 중 세정제가 한쪽 눈에 튀었다며 통증을 호소합니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "눈꺼풀을 벌리고 흐르는 시원한 물로 최소 15분 동안 눈을 씻게 한다."
+        },
+        {
+          "id": "b",
+          "text": "콘택트렌즈를 먼저 뺀 뒤 세척을 시작한다."
+        },
+        {
+          "id": "c",
+          "text": "눈을 감게 하고 안대를 붙인 뒤 진료를 기다리게 한다."
+        },
+        {
+          "id": "d",
+          "text": "물로 1~2분 헹군 뒤 통증이 계속되는지 지켜본다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "화학물질이 눈에 들어가면 즉시 흐르는 물로 최소 15분 씻어내는 것이 먼저입니다. 렌즈는 세척 뒤에 빼도록 하므로 세척을 미루지 않습니다. 안대를 붙이거나 짧게만 헹구면 화학물질이 남습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "root-cause-analysis",
+      "categoryId": "cat-mgmt",
+      "title": "근본원인분석(RCA)",
+      "englishTitle": "Root cause analysis",
+      "tag": "질 향상",
+      "summary": "근본원인분석은 심각한 위해사건을 구조적으로 분석해 오류가 생기게 만든 숨은 시스템 문제를 찾는 방법입니다.",
+      "notes": [
+        "핵심은 개인의 실수에만 초점을 맞추지 않고 오류 가능성을 높이는 근본 문제를 찾는 것입니다. 최종 목표는 위해사건 밑에 숨은 잠재 오류를 없애 앞으로의 위해를 막는 것입니다.",
+        "미국 Joint Commission은 1997년부터 수술 부위 오류 같은 적신호 사건(sentinel event)에 근본원인분석을 요구해 왔습니다."
+      ],
+      "reference": {
+        "label": "AHRQ PSNet · 근본원인분석",
+        "url": "https://psnet.ahrq.gov/primer/root-cause-analysis"
+      }
+    },
+    "question": {
+      "id": "practice-root-cause-analysis",
+      "revision": 1,
+      "topicIds": [
+        "root-cause-analysis"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "병동에서 투약 오류로 환자에게 위해가 생겨 근본원인분석을 시작합니다. 간호관리자의 접근으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "오류를 낸 간호사를 찾아 징계하는 데 분석의 초점을 둔다."
+        },
+        {
+          "id": "b",
+          "text": "업무 흐름, 장비, 의사소통 등 오류가 생기게 만든 시스템 요인을 찾아 개선한다."
+        },
+        {
+          "id": "c",
+          "text": "오류 건수만 집계해 다음 달 회의에 보고한다."
+        },
+        {
+          "id": "d",
+          "text": "경력이 짧은 간호사는 당분간 투약 업무에서 빼는 것으로 마무리한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "근본원인분석은 개인의 실수에 초점을 맞추는 함정을 피하고 오류 가능성을 높인 근본적인 시스템 문제를 찾아 없애는 방법입니다. 징계, 단순 집계, 특정 집단 배제는 숨은 원인을 해결하지 못합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "surgical-time-out",
+      "categoryId": "cat-mgmt",
+      "title": "시술 전 타임아웃",
+      "englishTitle": "Time-out before a procedure",
+      "tag": "환자안전",
+      "summary": "타임아웃은 시술을 시작하기 직전에 참여하는 모든 인원이 잠시 멈추고 시술의 중요한 사항을 함께 확인하는 절차입니다.",
+      "notes": [
+        "Universal Protocol은 모든 시술 전에 타임아웃을 하도록 정합니다. 처음에는 수술실용으로 만들어졌지만 지금은 모든 침습적 시술 전에 요구됩니다.",
+        "수술 부위 표시도 Universal Protocol의 핵심 요소입니다. 다만 오류는 환자가 수술실에 오기 전에도 생길 수 있고, 타임아웃을 서두르면 제 역할을 하지 못할 수 있습니다."
+      ],
+      "reference": {
+        "label": "AHRQ PSNet · 수술 부위·시술·환자 오류",
+        "url": "https://psnet.ahrq.gov/primer/wrong-site-wrong-procedure-and-wrong-patient-surgery"
+      }
+    },
+    "question": {
+      "id": "practice-surgical-time-out",
+      "revision": 1,
+      "topicIds": [
+        "surgical-time-out"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "병동 처치실에서 침습적 시술을 준비하고 있습니다. 타임아웃에 대한 설명으로 옳은 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "타임아웃은 수술실에서만 필요하므로 병동 시술에서는 생략한다."
+        },
+        {
+          "id": "b",
+          "text": "동의서를 받을 때 한 번 확인했다면 시술 직전에는 다시 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "시술 시작 직전에 참여자 모두가 잠시 멈추고 시술의 중요한 사항을 함께 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "시술이 끝난 뒤 의사와 간호사가 기록을 함께 확인하는 것으로 대신한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "타임아웃은 시술을 시작하기 직전에 참여자 모두가 멈추고 중요한 사항을 확인하는 절차이며, 지금은 수술실뿐 아니라 모든 침습적 시술 전에 요구됩니다. 동의서 확인이나 시술 후 기록 확인으로 대신할 수 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "disruptive-behavior-safety-culture",
+      "categoryId": "cat-mgmt",
+      "title": "무례·위협 행동과 안전 문화",
+      "englishTitle": "Disruptive behavior and safety culture",
+      "tag": "직장문화",
+      "summary": "동료를 무시하거나 위협하는 행동은 안전 문화를 무너뜨리고, 오류가 보고되거나 바로잡힐 가능성을 낮춥니다.",
+      "notes": [
+        "타인을 존중하지 않는 행동이나 환자 돌봄을 방해하는 대인 관계 행동이 모두 포함되며, 의사뿐 아니라 간호사 사이에서도 나타납니다(수평적 폭력). 일선 직원이 자주 깎아내려지는 환경은 권위의 위계를 가파르게 만들고 소통을 막습니다.",
+        "Joint Commission은 모든 직원을 대상으로 한 명시적인 행동강령을 요구하고 위협적·방해적 행동에 '무관용' 접근을 권고합니다. 관리자에게 갈등 해결과 협력적 실무를 교육하는 것도 도움이 됩니다."
+      ],
+      "reference": {
+        "label": "AHRQ PSNet · 방해적·비전문적 행동",
+        "url": "https://psnet.ahrq.gov/primer/disruptive-and-unprofessional-behavior"
+      }
+    },
+    "question": {
+      "id": "practice-disruptive-behavior-safety-culture",
+      "revision": 1,
+      "topicIds": [
+        "disruptive-behavior-safety-culture"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "신규간호사가 질문할 때마다 선임간호사가 다른 직원들 앞에서 면박을 줍니다. 환자 안전 측면에서 가장 우려되는 결과는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "신규간호사가 혼나면서 업무를 더 빨리 익힌다."
+        },
+        {
+          "id": "b",
+          "text": "위계가 분명해져 병동의 의사결정이 빨라진다."
+        },
+        {
+          "id": "c",
+          "text": "선임간호사가 신규간호사의 업무를 모두 다시 확인하게 되어 오류가 줄어든다."
+        },
+        {
+          "id": "d",
+          "text": "직원들이 의문이나 오류를 말하기 어려워져 오류가 보고되거나 바로잡힐 가능성이 낮아진다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "깎아내리고 위협하는 환경은 권위의 위계를 가파르게 하고 소통을 막아 오류가 보고되거나 바로잡힐 가능성을 낮춥니다. 이런 행동이 학습이나 안전을 높인다는 생각은 맞지 않으며, 기관은 행동강령과 무관용 원칙으로 대응합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "healthcare-workplace-violence",
+      "categoryId": "cat-mgmt",
+      "title": "의료기관 내 폭력 예방",
+      "englishTitle": "Preventing workplace violence in healthcare",
+      "tag": "직장안전",
+      "summary": "직장 폭력은 신체 폭행뿐 아니라 위협, 괴롭힘, 협박, 언어폭력까지 포함합니다. 의료 현장에서는 실제보다 훨씬 적게 보고되는 것으로 봅니다.",
+      "notes": [
+        "폭력 전력이 있거나 불안정하고 흥분하기 쉬운 사람을 돌보는 것은 알려진 위험요인입니다. 직원은 환자와 방문객을 대할 때 주의하고, 안전 교육에 참여하며, 기관의 폭력 예방 정책과 절차를 익혀 둡니다.",
+        "고용주가 줄 수 있는 가장 좋은 보호책 중 하나는 무관용 정책입니다. 모든 직원이 정책을 알고, 모든 직장 폭력 신고가 신속히 조사되고 조치된다는 것을 이해해야 합니다."
+      ],
+      "reference": {
+        "label": "OSHA · 의료기관 직장 폭력",
+        "url": "https://www.osha.gov/healthcare/workplace-violence"
+      }
+    },
+    "question": {
+      "id": "practice-healthcare-workplace-violence",
+      "revision": 1,
+      "topicIds": [
+        "healthcare-workplace-violence"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "환자의 보호자가 간호사에게 고함을 지르며 \"오늘 밤 두고 보자\"라고 위협했습니다. 신체 접촉은 없었습니다. 간호사의 대처로 적절한 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "신체 접촉이 없었으므로 폭력으로 보지 않고 기록하지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "위협도 직장 폭력에 해당하므로 기관 정책에 따라 보고한다."
+        },
+        {
+          "id": "c",
+          "text": "이후 이 보호자를 대할 때 주의를 기울이고 기관의 폭력 예방 절차를 따른다."
+        },
+        {
+          "id": "d",
+          "text": "보호자의 불만이므로 간호사가 개인적으로 해결하고 관리자에게는 알리지 않는다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "직장 폭력에는 위협과 언어폭력도 포함되며 보고되지 않는 경우가 많아 기관 정책에 따라 보고해야 합니다. 직원은 환자·방문객을 대할 때 주의하고 기관의 예방 절차를 따릅니다. 신체 접촉이 없다는 이유로 넘기거나 혼자 해결하려 하면 조사와 조치가 이루어지지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "qualified-medical-interpreter",
+      "categoryId": "cat-mgmt",
+      "title": "자격 있는 의료통역 활용",
+      "englishTitle": "Using qualified medical interpreters",
+      "tag": "의사소통",
+      "summary": "영어가 아닌 언어를 쓰기 원하는 환자에게는 자격을 갖춘 의료통역사나 능력이 확인된 이중언어 의료진을 이용합니다. 미성년 자녀는 절대 통역자로 쓰지 않습니다.",
+      "notes": [
+        "모든 환자에게 어떤 언어로 말하고 읽기를 원하는지 묻고 의무기록에 남깁니다. 전화나 화상 의료통역 서비스도 허용되는 방법입니다.",
+        "가족이나 친구는 자격 있는 통역사가 아니라면 쓰지 않습니다. 환자와 비밀 대화가 어렵고, 환자 대신 자기 의견을 전할 수 있기 때문입니다. 환자가 가족 통역을 고집하면 존중하되 정확한 전달을 위해 자격 있는 통역사도 함께 둡니다."
+      ],
+      "reference": {
+        "label": "AHRQ · 언어 차이 해결하기(도구 9)",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html"
+      }
+    },
+    "question": {
+      "id": "practice-qualified-medical-interpreter",
+      "revision": 1,
+      "topicIds": [
+        "qualified-medical-interpreter"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "스페인어만 쓰는 환자에게 퇴원 교육을 해야 합니다. 함께 온 12세 딸이 영어를 잘한다며 통역하겠다고 합니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "전화나 화상 의료통역 서비스를 연결해 교육한다."
+        },
+        {
+          "id": "b",
+          "text": "딸에게 통역을 맡기고 영어로 된 안내문을 함께 준다."
+        },
+        {
+          "id": "c",
+          "text": "스페인어를 조금 하는 동료에게 능력 확인 없이 통역을 부탁한다."
+        },
+        {
+          "id": "d",
+          "text": "그림이 많은 영어 안내문만 주고 궁금한 점은 전화로 묻게 한다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "미성년 자녀는 통역자로 쓰지 않으며, 자격을 갖춘 의료통역사나 능력이 확인된 이중언어 직원을 이용해야 합니다. 전화·화상 의료통역은 허용되는 방법입니다. 능력이 확인되지 않은 직원이나 영어 안내문만으로는 정확한 전달을 보장할 수 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "adverse-event-disclosure",
+      "categoryId": "cat-mgmt",
+      "title": "의료오류 공개",
+      "englishTitle": "Disclosing medical errors to patients",
+      "tag": "환자안전",
+      "summary": "환자는 위해를 준 오류를 모두 알려 주고, 왜 생겼는지, 영향을 어떻게 줄일지, 재발을 어떻게 막을지 설명해 주기를 원합니다.",
+      "notes": [
+        "완전한 공개에는 이 내용과 함께 책임 인정과 사과가 들어갑니다. 공개 과정은 환자와 가족이 멀어지지 않도록 신중하고 세심하게 진행해야 합니다.",
+        "소통·해결 프로그램은 방어적인 대응 대신 위해사건을 일찍 공개하고 적절히 조사하며 재발 방지 체계를 만드는 것을 강조합니다."
+      ],
+      "reference": {
+        "label": "AHRQ PSNet · 오류 공개",
+        "url": "https://psnet.ahrq.gov/primer/disclosure-errors"
+      }
+    },
+    "question": {
+      "id": "practice-adverse-event-disclosure",
+      "revision": 1,
+      "topicIds": [
+        "adverse-event-disclosure"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "환자에게 위해를 준 투약 오류에 대해 의료팀이 환자와 가족에게 공개 면담을 준비합니다. 면담에 포함할 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "오류가 왜 발생했는지에 대한 설명"
+        },
+        {
+          "id": "b",
+          "text": "법적 책임이 생길 수 있으므로 사과는 하지 않는다는 원칙"
+        },
+        {
+          "id": "c",
+          "text": "오류의 영향을 줄이기 위해 무엇을 할 것인지"
+        },
+        {
+          "id": "d",
+          "text": "재발을 막기 위해 의료진과 기관이 취할 조치"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "환자가 원하는 공개 내용은 위해를 준 오류 사실, 발생 이유, 영향을 줄이는 방법, 재발 방지 조치이며, 완전한 공개에는 책임 인정과 사과도 포함됩니다. 사과를 피하는 방어적 태도는 권장되지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "hipaa-permitted-disclosures",
+      "categoryId": "cat-mgmt",
+      "title": "환자 허가 없이 가능한 건강정보 공개",
+      "englishTitle": "Health information disclosures permitted without authorization",
+      "tag": "법적/윤리",
+      "summary": "HIPAA 개인정보 보호 규칙은 보호대상 건강정보의 사용과 공개를 규정합니다. 치료·지불·의료기관 운영과 법이 정한 공익 목적에는 환자의 허가 없이 공개할 수 있습니다.",
+      "notes": [
+        "허가 없이 공개할 수 있는 공익 목적에는 법이 요구할 때, 공중보건 활동, 학대·방임·가정폭력 피해자 관련, 건강이나 안전에 대한 심각한 위협을 막기 위한 경우 등이 있습니다.",
+        "그 밖의 공개는 환자에게 직접 묻는 등 동의하거나 반대할 기회를 준 뒤에 할 수 있습니다. 허용된 공개라도 전문직 윤리와 판단에 따라 신중하게 결정합니다."
+      ],
+      "reference": {
+        "label": "CDC · HIPAA 개인정보 보호 규칙",
+        "url": "https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html"
+      }
+    },
+    "question": {
+      "id": "practice-hipaa-permitted-disclosures",
+      "revision": 1,
+      "topicIds": [
+        "hipaa-permitted-disclosures"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "다음 중 간호사가 환자의 별도 허가 없이 건강정보를 공유할 수 있는 경우는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "환자의 직장 상사가 전화로 진단명을 묻는 경우"
+        },
+        {
+          "id": "b",
+          "text": "환자를 담당하지 않는 다른 병동 동료가 상태를 궁금해하는 경우"
+        },
+        {
+          "id": "c",
+          "text": "법에 따라 신고해야 하는 감염병 정보를 보건당국에 보고하는 경우"
+        },
+        {
+          "id": "d",
+          "text": "환자에게 묻지 않은 상태에서 친구가 검사 결과를 묻는 경우"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "법이 요구하는 경우와 공중보건 활동은 환자 허가 없이 건강정보를 공개할 수 있는 공익 목적에 해당합니다. 직장 상사, 담당하지 않는 동료, 친구에게 알리는 것은 치료 목적도 공익 목적도 아니며, 친구나 가족에게는 환자에게 동의나 반대할 기회를 먼저 주어야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "capacity-treatment-refusal",
+      "categoryId": "cat-mgmt",
+      "title": "의사결정능력 있는 성인의 치료 거부",
+      "englishTitle": "Treatment refusal by an adult with capacity",
+      "tag": "법적/윤리",
+      "summary": "의사결정능력이 있는 성인이 자발적으로, 충분한 설명을 듣고 치료를 거부하면 그 결과가 사망이더라도 결정을 존중해야 합니다.",
+      "notes": [
+        "유효한 동의는 자발적이고, 충분한 정보에 근거하며, 결정할 능력이 있는 사람이 해야 합니다. 이미 동의한 환자도 시술 전 언제든 마음을 바꿔 동의를 철회할 수 있습니다.",
+        "의식이 없는 등 능력이 없는 사람에게 생명을 구하는 응급치료가 필요하면 동의 없이 시행할 수 있으며, 회복한 뒤 치료가 필요했던 이유를 충분히 설명해야 합니다."
+      ],
+      "reference": {
+        "label": "NHS · 치료 동의",
+        "url": "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/"
+      }
+    },
+    "question": {
+      "id": "practice-capacity-treatment-refusal",
+      "revision": 1,
+      "topicIds": [
+        "capacity-treatment-refusal"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "수술 동의서에 서명했던 환자가 수술 전 투약 직전에 \"생각해 보니 수술을 받지 않겠어요\"라고 말합니다. 환자는 의식이 명료하고 의사결정능력이 있습니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "이미 동의서에 서명했으므로 예정대로 수술 준비를 계속한다."
+        },
+        {
+          "id": "b",
+          "text": "수술 준비를 멈추고 담당 의료진에게 알려 환자의 결정을 확인하게 한다."
+        },
+        {
+          "id": "c",
+          "text": "불안 때문일 수 있으므로 진정제를 투여하고 수술을 진행한다."
+        },
+        {
+          "id": "d",
+          "text": "가족에게 연락해 환자 대신 수술에 동의해 달라고 요청한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "동의한 환자도 시술 전 언제든 동의를 철회할 수 있고, 능력이 있는 성인의 거부는 존중해야 합니다. 서명했다는 이유로 진행하거나 진정제를 쓰거나 가족 동의로 대신하는 것은 환자의 결정을 무시하는 것입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "vaccine-contraindications",
+      "categoryId": "cat-comm",
+      "title": "예방접종 금기와 잘못 알려진 금기",
+      "englishTitle": "True and false vaccine contraindications",
+      "tag": "예방접종",
+      "summary": "이전 접종이나 백신 성분에 대한 중증 알레르기(아나필락시스)는 금기입니다. 반면 열이 있든 없든 가벼운 급성 질환은 금기가 아닙니다.",
+      "notes": [
+        "생백신은 심한 면역저하자에게 일반적으로 투여하지 않습니다. 임신부도 태아에 대한 위험 가능성 때문에 약독화 생바이러스 백신을 피합니다.",
+        "B형간염 백신은 효모 과민증이 있는 사람에게 금기입니다."
+      ],
+      "reference": {
+        "label": "CDC · 예방접종 금기와 주의사항",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html"
+      }
+    },
+    "question": {
+      "id": "practice-vaccine-contraindications",
+      "revision": 1,
+      "topicIds": [
+        "vaccine-contraindications"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "보건소 간호사가 성인 예방접종 전 선별 질문을 합니다. 접종을 보류하고 확인해야 하는 경우를 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "효모 과민증이 있는 사람의 B형간염 백신 접종"
+        },
+        {
+          "id": "b",
+          "text": "37.8℃ 미열이 있는 가벼운 중이염 환자의 불활화 백신 접종"
+        },
+        {
+          "id": "c",
+          "text": "열 없이 콧물만 있는 가벼운 감기 환자의 불활화 백신 접종"
+        },
+        {
+          "id": "d",
+          "text": "임신 20주 여성의 MMR(생백신) 접종"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "B형간염 백신은 효모 과민증이 있으면 금기이고, 임신부는 약독화 생바이러스 백신을 피합니다. 열이 있든 없든 가벼운 급성 질환은 금기가 아니므로 미열을 동반한 가벼운 중이염이나 가벼운 감기만으로 접종을 미루지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "expedited-partner-therapy",
+      "categoryId": "cat-comm",
+      "title": "신속 파트너 치료(EPT)",
+      "englishTitle": "Expedited partner therapy",
+      "tag": "성매개감염",
+      "summary": "신속 파트너 치료는 클라미디아나 임질 진단을 받은 환자의 성 파트너를 진찰하지 않고, 약이나 처방을 환자를 통해 전달해 치료하는 방법입니다.",
+      "notes": [
+        "특히 클라미디아나 임질에 걸린 여성의 남성 파트너를 치료할 때 유용합니다.",
+        "파트너 치료의 기본은 파트너에게 알리는 것으로, 환자 본인이나 의료인 또는 그 대리인이 할 수 있습니다."
+      ],
+      "reference": {
+        "label": "CDC · 신속 파트너 치료",
+        "url": "https://www.cdc.gov/sti/hcp/clinical-guidance/expedited-partner-therapy.html"
+      }
+    },
+    "question": {
+      "id": "practice-expedited-partner-therapy",
+      "revision": 1,
+      "topicIds": [
+        "expedited-partner-therapy"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "클라미디아 진단을 받은 여성 환자가 \"남자친구가 병원에 가기 싫어해요\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"진찰 없이도 파트너가 먹을 약을 환자분을 통해 전달하는 방법이 있어요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"남자친구가 직접 병원에서 진찰받기 전에는 치료할 방법이 없어요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"환자분만 치료를 끝내면 남자친구는 따로 치료하지 않아도 돼요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"남자친구에게 증상이 없다면 치료가 필요 없어요.\""
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "신속 파트너 치료는 클라미디아나 임질 환자의 파트너를 진찰 없이 환자를 통해 치료하는 방법이며, 특히 감염된 여성의 남성 파트너에게 유용합니다. 파트너를 치료하지 않으면 다시 감염될 수 있으므로 환자만 치료하거나 증상 유무로 판단하는 것은 맞지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "category-a-bioterrorism-agents",
+      "categoryId": "cat-comm",
+      "title": "생물테러 A군 병원체",
+      "englishTitle": "Category A bioterrorism agents",
+      "tag": "생물테러",
+      "summary": "A군은 쉽게 퍼지거나 사람 간 전파되고, 사망률이 높으며, 공포와 사회 혼란을 일으킬 수 있어 공중보건 차원의 특별한 대비가 필요한 최우선 병원체입니다.",
+      "notes": [
+        "A군에는 천연두, 탄저, 페스트, 보툴리눔 독소(보툴리누스중독), 야토병, 에볼라·마버그 같은 필로바이러스, 라싸열 같은 아레나바이러스가 포함됩니다.",
+        "은밀한 공격의 첫 환자는 일차 의료인이 발견할 가능성이 큽니다. 일선 의료인은 의심스러운 질병과 손상을 보고하기 가장 좋은 위치에 있으므로 늘 경계해야 합니다."
+      ],
+      "reference": {
+        "label": "CDC · 생물·화학 테러 대비 전략(MMWR)",
+        "url": "https://www.cdc.gov/mmWr/preview/mmwrhtml/rr4904a1.htm"
+      }
+    },
+    "question": {
+      "id": "practice-category-a-bioterrorism-agents",
+      "revision": 1,
+      "topicIds": [
+        "category-a-bioterrorism-agents"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "응급실 직원 교육에서 생물테러 A군 병원체를 다룹니다. A군에 해당하는 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "살모넬라균"
+        },
+        {
+          "id": "b",
+          "text": "탄저균"
+        },
+        {
+          "id": "c",
+          "text": "결핵균"
+        },
+        {
+          "id": "d",
+          "text": "페스트균"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "CDC가 분류한 A군에는 천연두, 탄저, 페스트, 보툴리눔 독소, 야토병, 필로바이러스, 아레나바이러스가 포함됩니다. 살모넬라균과 결핵균은 A군 목록에 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "carbon-monoxide-prevention",
+      "categoryId": "cat-comm",
+      "title": "가정 일산화탄소 중독 예방",
+      "englishTitle": "Preventing carbon monoxide poisoning at home",
+      "tag": "환경보건",
+      "summary": "일산화탄소 중독의 흔한 증상은 두통, 어지럼, 쇠약, 메스꺼움, 구토, 흉통, 혼돈으로 흔히 '독감 같다'고 표현됩니다. 잠들었거나 술에 취한 사람은 증상이 나타나기 전에 사망할 수 있습니다.",
+      "notes": [
+        "침실 근처마다 배터리식 또는 배터리 백업 일산화탄소 경보기를 두고, 봄·가을에 시계를 바꿀 때 배터리를 점검합니다.",
+        "발전기는 실외에서 창문·문·환기구로부터 20피트(약 6m)보다 멀리 두고, 문을 열어 두더라도 집이나 차고 안에서는 쓰지 않습니다. 가스 오븐으로 난방하지 않고, 집에 붙은 차고에서는 문을 열어도 차 시동을 켜 두지 않습니다."
+      ],
+      "reference": {
+        "label": "CDC · 일산화탄소 중독 기본 정보",
+        "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-carbon-monoxide-prevention",
+      "revision": 1,
+      "topicIds": [
+        "carbon-monoxide-prevention"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "겨울 폭풍으로 정전이 된 가정을 방문한 간호사가 일산화탄소 중독 예방을 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"침실 근처에 배터리식 일산화탄소 경보기를 둘게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"발전기는 밖에서 창문과 문으로부터 20피트보다 멀리 두고 쓸게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"가스 오븐을 켜서 집을 데우지는 않을게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"차고 문을 활짝 열어 두면 차고 안에서 발전기를 돌려도 괜찮아요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "발전기는 문과 창문을 열어 두더라도 집이나 차고 안에서 쓰면 안 됩니다. 침실 근처의 경보기, 창문·문·환기구에서 20피트보다 먼 실외 발전기, 가스 오븐 난방 금지는 올바른 내용입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "levels-of-prevention",
+      "categoryId": "cat-comm",
+      "title": "1차·2차·3차 예방",
+      "englishTitle": "Primary, secondary, and tertiary prevention",
+      "tag": "예방수준",
+      "summary": "1차 예방은 질병이나 손상이 생기기 전, 2차 예방은 질병이 시작됐지만 증상이 나타나기 전(선별검사와 치료), 3차 예방은 질병이나 손상이 자리잡은 뒤 후유증을 막는 중재입니다.",
+      "notes": [
+        "1차 예방의 예로 예방접종, 수돗물 불소화, 치아 홈메우기가 있습니다. 2차 예방의 예로 유방촬영술을 이용한 유방암 발견, 성매개감염자의 접촉자를 찾아 검사하고 치료하는 것이 있습니다.",
+        "3차 예방의 예로 부상 후 재활, 침상에 누워 지내는 사람의 욕창 예방, 휠체어 사용자의 어깨 과사용 증후군 예방이 있습니다."
+      ],
+      "reference": {
+        "label": "CDC · 질병·손상 예방 효과 평가 틀(MMWR)",
+        "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00016403.htm"
+      }
+    },
+    "question": {
+      "id": "practice-levels-of-prevention",
+      "revision": 1,
+      "topicIds": [
+        "levels-of-prevention"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "지역사회 간호사가 계획한 활동 중 2차 예방에 해당하는 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "노숙인 쉼터에서 인플루엔자 예방접종을 한다."
+        },
+        {
+          "id": "b",
+          "text": "초등학교에서 치아 홈메우기 사업을 한다."
+        },
+        {
+          "id": "c",
+          "text": "증상이 없는 여성에게 유방촬영술 선별검사를 연계한다."
+        },
+        {
+          "id": "d",
+          "text": "뇌졸중 후 퇴원한 주민의 재활 운동을 지원한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "2차 예방은 질병이 시작됐지만 증상이 나타나기 전에 찾아내 치료하는 것으로, 유방촬영술 선별검사가 대표적입니다. 예방접종과 치아 홈메우기는 1차 예방, 재활은 3차 예방입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "colorectal-cancer-screening",
+      "categoryId": "cat-comm",
+      "title": "대장암 선별검사",
+      "englishTitle": "Colorectal cancer screening",
+      "tag": "건강검진",
+      "summary": "미국 예방서비스특별위원회(USPSTF)는 증상이 없고 평균 위험인 성인에게 45~75세에 대장암 선별검사를 권고하고, 76~85세는 개인의 건강 상태와 선호를 고려해 선택적으로 시행합니다.",
+      "notes": [
+        "대표적인 검사 간격은 고감도 대변잠혈검사나 FIT 매년, 대변 DNA-FIT 1~3년마다, CT 대장조영술 5년마다, 대장내시경 10년마다입니다.",
+        "대변검사, 구불결장경검사, CT 대장조영술에서 이상이 나오면 대장내시경으로 추가 확인해야 선별검사의 이득을 얻을 수 있습니다."
+      ],
+      "reference": {
+        "label": "USPSTF · 대장암 선별검사",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+      }
+    },
+    "question": {
+      "id": "practice-colorectal-cancer-screening",
+      "revision": 1,
+      "topicIds": [
+        "colorectal-cancer-screening"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "증상이 없고 평균 위험인 47세 남성이 매년 받는 FIT(분변면역화학검사)에서 양성 결과를 받았습니다. 간호사의 설명으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"1년 뒤 FIT를 다시 받아 보시면 됩니다.\""
+        },
+        {
+          "id": "b",
+          "text": "\"대장내시경으로 추가 확인을 받으셔야 합니다.\""
+        },
+        {
+          "id": "c",
+          "text": "\"대장암 선별검사는 50세부터 권고되므로 지금은 신경 쓰지 않으셔도 됩니다.\""
+        },
+        {
+          "id": "d",
+          "text": "\"증상이 없으니 이번 결과는 무시하셔도 됩니다.\""
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "대변검사에서 이상이 나오면 대장내시경으로 추가 확인해야 선별검사의 이득을 얻을 수 있습니다. 선별검사 권고 연령은 45~75세로 넓어졌으므로 47세도 대상이며, 증상이 없다는 이유로 양성 결과를 넘기지 않습니다."
+    }
+  }
+]

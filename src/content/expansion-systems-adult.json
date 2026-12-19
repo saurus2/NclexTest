@@ -1,0 +1,594 @@
+[
+  {
+    "concept": {
+      "id": "atrial-fibrillation-stroke-risk",
+      "categoryId": "cat-med",
+      "title": "심방세동과 뇌졸중 위험",
+      "englishTitle": "Atrial fibrillation and stroke risk",
+      "tag": "순환기",
+      "summary": "심방세동에서는 심방이 제대로 수축하지 못해 피가 고이고 혈전이 생길 수 있습니다. 이 혈전이 뇌로 가면 뇌졸중이 됩니다.",
+      "notes": [
+        "증상이 없어도 심방세동은 뇌졸중과 관련 심장 문제의 위험을 높입니다. 심실은 분당 80~180회까지 빠르고 불규칙하게 뛸 수 있습니다(정상 60~100회).",
+        "심장이 피를 앞으로 잘 내보내지 못하면 심부전으로 이어질 수 있습니다. 폐에 체액이 차서 피로와 숨가쁨이 생기고, 발·발목·다리가 붓고 체중이 늘 수 있습니다."
+      ],
+      "reference": {
+        "label": "American Heart Association · 심방세동이 중요한 이유",
+        "url": "https://www.heart.org/en/health-topics/atrial-fibrillation/why-atrial-fibrillation-af-or-afib-matters"
+      }
+    },
+    "question": {
+      "id": "practice-atrial-fibrillation-stroke-risk",
+      "revision": 1,
+      "topicIds": [
+        "atrial-fibrillation-stroke-risk"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "새로 심방세동을 진단받은 환자가 \"가슴이 두근거리지도 않고 아무렇지 않으니 심방세동은 신경 쓰지 않아도 되겠죠?\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"증상이 없어도 심방에 피가 고여 혈전이 생길 수 있고, 그 혈전이 뇌로 가면 뇌졸중이 생길 수 있어요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"증상이 없다면 심방세동이 몸에 해를 주지 않으니 걱정하지 않으셔도 돼요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"심장이 빨리 뛰면 피를 더 많이 내보내기 때문에 오히려 순환에 도움이 돼요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"심방세동은 곧바로 심장을 멈추게 하므로 증상이 없어도 바로 제세동을 받아야 해요.\""
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "심방세동에서는 심방이 불규칙하게 떨려 피를 다 짜내지 못하고, 고인 피에서 혈전이 생겨 뇌로 가면 색전성 뇌졸중이 됩니다. 증상이 없어도 이 위험은 남아 있습니다. 심장이 너무 빠르거나 고르지 않게 뛰면 오히려 피가 충분히 채워지고 나가지 못합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "pulmonary-embolism-warning-signs",
+      "categoryId": "cat-med",
+      "title": "폐색전증 경고 증상",
+      "englishTitle": "Warning signs of pulmonary embolism",
+      "tag": "호흡기",
+      "summary": "갑자기 생긴 호흡곤란과 숨을 들이쉴 때 심해지는 가슴 통증은 폐색전증 신호일 수 있으며 바로 응급 도움이 필요합니다.",
+      "notes": [
+        "폐색전증은 대개 혈전이 폐혈관으로 올라가 막히면서 생깁니다. 다리(주로 종아리)나 팔의 통증과 부종 같은 심부정맥혈전증 증상이 함께 있을 수 있습니다.",
+        "갑작스러운 호흡곤란, 가슴이나 등 위쪽 통증, 매우 빠른 심장박동, 실신은 응급 신호입니다. 병원에서는 검사 결과가 나오기 전에 항응고제 주사를 시작할 수 있습니다."
+      ],
+      "reference": {
+        "label": "NHS · 폐색전증",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    },
+    "question": {
+      "id": "practice-pulmonary-embolism-warning-signs",
+      "revision": 1,
+      "topicIds": [
+        "pulmonary-embolism-warning-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "수술 후 3일째인 환자가 어제부터 오른쪽 종아리가 붓고 아프다고 했습니다. 오늘 갑자기 숨이 차고, 숨을 들이쉴 때 가슴이 더 아프다고 하며 심박수가 매우 빠릅니다. 간호사가 해야 할 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "수술 부위 통증일 수 있으므로 진통제를 주고 1시간 뒤 다시 평가한다."
+        },
+        {
+          "id": "b",
+          "text": "다음 정규 회진 때 의사에게 증상을 보고한다."
+        },
+        {
+          "id": "c",
+          "text": "폐색전증을 의심하고 즉시 응급 도움을 요청해 의사에게 알린다."
+        },
+        {
+          "id": "d",
+          "text": "기침할 때 피가 섞여 나오는지 확인될 때까지 관찰한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "종아리 부종·통증 뒤에 갑자기 생긴 호흡곤란, 들숨에 심해지는 가슴 통증, 빠른 심장박동은 폐색전증 신호이며 바로 응급 도움이 필요합니다. 폐색전증은 빨리 치료하지 않으면 생명을 위협할 수 있으므로 진통제 후 재평가, 회진까지 대기, 객혈이 생길 때까지 관찰하는 것은 모두 치료를 늦춥니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "cirrhosis-complication-care",
+      "categoryId": "cat-med",
+      "title": "간경변 합병증 관리",
+      "englishTitle": "Managing complications of cirrhosis",
+      "tag": "소화기",
+      "summary": "간경변은 문맥고혈압으로 복수, 다리 부종, 식도·위 정맥류, 간성뇌증 같은 합병증을 일으킵니다. 합병증을 치료하면 악화를 막는 데 도움이 됩니다.",
+      "notes": [
+        "복수와 다리 부종에는 체액을 빼는 약과 나트륨 제한을 씁니다. 복수가 많으면 바늘이나 관으로 배액하고 감염 여부를 검사합니다. 알코올 관련 간질환이면 술을 완전히 끊어야 합니다.",
+        "피를 토하거나 변이 검거나 피가 섞이면 정맥류 출혈일 수 있으므로 바로 병원에 가야 합니다. 뇌에 독소가 쌓이면(간성뇌증) 혼돈, 사고 곤란, 기억력 저하, 성격 변화, 수면 장애가 생깁니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 간경변 치료",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment"
+      }
+    },
+    "question": {
+      "id": "practice-cirrhosis-complication-care",
+      "revision": 1,
+      "topicIds": [
+        "cirrhosis-complication-care"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "알코올 관련 간경변과 복수가 있는 환자에게 퇴원 교육을 했습니다. 환자의 말 중 교육을 바르게 이해한 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"음식과 음료에서 나트륨(소금)을 줄일게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"피를 토하거나 변이 까맣게 나오면 바로 병원에 갈게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"배가 더 불러 오면 나트륨이 든 음식을 더 먹어서 체액을 맞출게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"술은 양을 줄이는 게 아니라 완전히 끊을게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "간경변 복수와 부종에는 나트륨 제한이 권고되므로 배가 더 불러 올 때 나트륨을 더 먹는 것은 잘못입니다. 피를 토하거나 검은 변·혈변이 있으면 정맥류 출혈일 수 있어 바로 병원에 가야 합니다. 알코올 관련 간질환에서는 술을 완전히 끊는 것이 권고됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "acute-kidney-injury-risk",
+      "categoryId": "cat-med",
+      "title": "급성신손상의 원인과 위험요인",
+      "englishTitle": "Causes and risk factors of acute kidney injury",
+      "tag": "신장",
+      "summary": "급성신손상은 콩팥 기능이 갑자기 떨어지는 상태입니다. 원인은 콩팥 자체에 있을 수도 있고, 탈수·저혈압·출혈이나 결석·전립선 염증 같은 막힘처럼 몸의 다른 곳에 있을 수도 있습니다.",
+      "notes": [
+        "NSAIDs, ACE 억제제, 이뇨제를 오래 쓰거나 CT·혈관조영술 조영제를 맞은 경우에도 생길 수 있습니다. 65세 이상, 이전 급성신손상, 최근 수술은 위험을 높입니다.",
+        "소변량이 평소보다 크게 줄고, 갈증, 오심·구토, 다리 부종, 혼돈, 누우면 심해지는 숨가쁨이 생길 수 있지만 증상이 없을 때도 많습니다. 혈액 크레아티닌으로 진단하고, 원인에 따라 수액, 약 중단, 방광 카테터, 일시적 투석 등을 합니다."
+      ],
+      "reference": {
+        "label": "NHS · 급성신손상",
+        "url": "https://www.nhs.uk/conditions/acute-kidney-injury/"
+      }
+    },
+    "question": {
+      "id": "practice-acute-kidney-injury-risk",
+      "revision": 1,
+      "topicIds": [
+        "acute-kidney-injury-risk"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "72세 환자가 이틀 전 수술을 받았습니다. 관절염 때문에 수년째 이부프로펜(NSAID)을 먹어 왔고, 오늘 소변량이 평소보다 크게 줄었습니다. 이 환자에게서 급성신손상 위험을 높이는 요인을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "65세 이상의 나이"
+        },
+        {
+          "id": "b",
+          "text": "하루 종일 소변이 연한 색으로 규칙적으로 나왔던 기록"
+        },
+        {
+          "id": "c",
+          "text": "최근에 받은 수술"
+        },
+        {
+          "id": "d",
+          "text": "소염진통제(NSAID)의 장기 복용"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "65세 이상의 나이와 최근 수술은 급성신손상이 더 흔해지는 조건이고, NSAIDs 같은 약의 장기 복용은 급성신손상의 원인이 될 수 있습니다. 소변이 연하고 규칙적으로 나온다는 것은 수분 섭취가 충분하다는 표시로, 급성신손상 예방을 위해 권장하는 상태이지 위험요인이 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "meningitis-emergency-signs",
+      "categoryId": "cat-med",
+      "title": "수막염 응급 징후",
+      "englishTitle": "Emergency signs of meningitis",
+      "tag": "신경",
+      "summary": "수막염은 뇌와 척수를 덮는 막의 감염입니다. 증상이 갑자기 생기며, 세균성 수막염은 빨리 치료하지 않으면 생명을 위협할 수 있습니다.",
+      "notes": [
+        "성인의 경고 징후는 점점 심해지는 심한 두통, 매우 높거나 낮은 체온, 목이 뻣뻣하고 밝은 빛을 보기 힘듦, 혼돈, 처음 생긴 경련, 유리컵으로 눌러도 사라지지 않는 발진입니다. 초기 증상은 독감과 비슷할 수 있습니다.",
+        "침이나 오랜 밀접 접촉으로 퍼집니다. 바이러스성은 대개 7~10일 안에 저절로 좋아지지만, 세균성은 입원해서 보통 1주 이상 정맥 수액 등으로 치료해야 합니다."
+      ],
+      "reference": {
+        "label": "NHS · 수막염",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      }
+    },
+    "question": {
+      "id": "practice-meningitis-emergency-signs",
+      "revision": 1,
+      "topicIds": [
+        "meningitis-emergency-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "기숙사에 사는 20세 대학생이 전화로 상담합니다. 몇 시간 전부터 열이 나고 두통이 점점 심해지며, 목이 뻣뻣하고 밝은 빛을 보기 힘들다고 합니다. 다리에 붉은 반점이 생겼는데 유리컵으로 눌러도 사라지지 않는다고 합니다. 간호사의 가장 적절한 안내는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "독감 증상과 비슷하므로 집에서 쉬면서 진통제를 먹고 내일 다시 연락하게 한다."
+        },
+        {
+          "id": "b",
+          "text": "바이러스 감염은 7~10일이면 좋아지므로 수분을 충분히 마시게 한다."
+        },
+        {
+          "id": "c",
+          "text": "발진은 피부과 문제이므로 가까운 피부과 외래 예약을 잡게 한다."
+        },
+        {
+          "id": "d",
+          "text": "수막염이 의심되므로 즉시 응급 의료 도움을 받게 한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "목 경직, 밝은 빛을 보기 힘듦, 심해지는 두통, 눌러도 사라지지 않는 발진은 수막염의 경고 징후이므로 즉시 의료 도움을 받아야 합니다. 초기 증상이 독감과 비슷해도 세균성 수막염은 생명을 위협할 수 있어 집에서 지켜보거나 외래 예약을 기다리면 안 됩니다. 원인이 바이러스인지 세균인지는 병원 검사로 확인해야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "head-injury-deterioration-signs",
+      "categoryId": "cat-med",
+      "title": "두부손상 후 악화 징후",
+      "englishTitle": "Signs of worsening after a head injury",
+      "tag": "신경",
+      "summary": "외상성 뇌손상은 다친 뒤 몇 시간에서 몇 주에 걸쳐 이차 손상이 생길 수 있습니다. 뇌부종으로 두개내압이 오르면 뇌조직이 손상되고 뇌혈류와 산소 공급이 줄어듭니다.",
+      "notes": [
+        "특히 다친 뒤 24시간 안에 동공 크기가 다르거나 커짐, 코나 귀에서 맑은 액체가 나옴, 경련, 구토, 의식 저하(깨우기 어려움), 말이 어눌함이나 팔다리·얼굴 위약 같은 새 신경학적 문제가 보이면 즉시 진료가 필요합니다.",
+        "다친 직후 생긴 두통, 어지럼, 혼돈, 피로는 시간이 지나며 대개 나아집니다. 응급 치료에서는 뇌혈류, 뇌 온도, 두개내압, 뇌 산소 공급을 모니터합니다."
+      ],
+      "reference": {
+        "label": "NINDS · 외상성 뇌손상",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi"
+      }
+    },
+    "question": {
+      "id": "practice-head-injury-deterioration-signs",
+      "revision": 1,
+      "topicIds": [
+        "head-injury-deterioration-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "6시간 전 계단에서 넘어져 머리를 부딪힌 환자를 관찰하고 있습니다. 즉시 보고해야 할 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "다친 직후 있던 두통이 시간이 지나며 조금씩 줄어든다."
+        },
+        {
+          "id": "b",
+          "text": "양쪽 동공의 크기가 서로 다르다."
+        },
+        {
+          "id": "c",
+          "text": "코에서 맑은 액체가 흘러나온다."
+        },
+        {
+          "id": "d",
+          "text": "이전보다 깨우기가 어렵다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "동공 크기 차이, 코나 귀에서 나오는 맑은 액체, 깨우기 어려운 의식 저하는 다친 뒤 특히 24시간 안에 즉시 진료가 필요한 징후입니다. 다친 직후 생긴 두통은 시간이 지나며 나아지는 경우가 많으므로, 점점 줄어드는 두통만으로는 즉시 보고할 악화 징후에 해당하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "post-neck-surgery-hypocalcemia",
+      "categoryId": "cat-med",
+      "title": "목 수술 후 저칼슘 증상",
+      "englishTitle": "Low calcium after neck surgery",
+      "tag": "내분비",
+      "summary": "갑상선 수술처럼 목을 수술할 때 부갑상선이 손상되면 칼슘 수치가 떨어질 수 있습니다(부갑상선기능저하증). 수술 직후 혈액 칼슘을 검사하기도 합니다.",
+      "notes": [
+        "손가락·발가락·얼굴이 저리거나 화끈거리고, 근육 통증·뻣뻣함·경련이 생길 수 있습니다. 칼슘이 너무 낮아지면 발작과 심각한 심장 문제가 생겨 입원해 정맥으로 칼슘을 맞아야 합니다.",
+        "치료는 칼슘과 비타민 D 보충제이며 보통 평생 먹습니다. 정기적으로 혈액 칼슘을 검사하고, 유제품·녹색 잎채소·두부처럼 칼슘이 많은 음식을 먹도록 권합니다."
+      ],
+      "reference": {
+        "label": "NHS · 부갑상선기능저하증",
+        "url": "https://www.nhs.uk/conditions/hypoparathyroidism/"
+      }
+    },
+    "question": {
+      "id": "practice-post-neck-surgery-hypocalcemia",
+      "revision": 1,
+      "topicIds": [
+        "post-neck-surgery-hypocalcemia"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "갑상선 전절제술 다음 날, 환자가 손가락과 얼굴이 저리고 손과 다리 근육에 쥐가 난다고 호소합니다. 간호사가 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "수술 후 불안 때문일 수 있으므로 심호흡을 격려하고 지켜본다."
+        },
+        {
+          "id": "b",
+          "text": "증상을 즉시 보고하고 혈액 칼슘 수치를 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "다음 식사에 칼슘이 많은 음식을 넣고 경과를 본다."
+        },
+        {
+          "id": "d",
+          "text": "근육 경련 부위에 온찜질을 해 준다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "목 수술 중 부갑상선이 손상되면 칼슘이 떨어져 손가락·얼굴 저림과 근육 경련이 생길 수 있습니다. 칼슘이 너무 낮아지면 발작과 심각한 심장 문제로 이어져 정맥 칼슘이 필요하므로 바로 보고하고 혈액 칼슘을 확인해야 합니다. 불안으로 보고 지켜보거나 식사·온찜질로 넘기면 저칼슘혈증 발견이 늦어집니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "diabetic-ketoacidosis-sick-day",
+      "categoryId": "cat-med",
+      "title": "당뇨병케톤산증 징후와 아플 때 관리",
+      "englishTitle": "Diabetic ketoacidosis signs and sick-day care",
+      "tag": "내분비",
+      "summary": "당뇨병케톤산증은 인슐린이 부족해 케톤이 혈액에 쌓이는 상태로, 생명을 위협할 수 있어 입원 치료가 필요합니다. 아프거나 수술·손상, 인슐린을 덜 맞은 것이 원인이 될 수 있습니다.",
+      "notes": [
+        "갈증, 잦은 소변, 복통·구토, 평소보다 깊은 호흡, 과일 냄새 나는 숨, 졸림·혼돈, 흐린 시야가 생기며 대개 24시간에 걸쳐 나타납니다. 병원에서는 정맥으로 인슐린과 수액을 줍니다.",
+        "혈당이 높거나 아플 때 케톤을 검사합니다. 혈중 케톤이 3 mmol/L를 넘거나 소변 케톤이 2+를 넘으면 응급입니다. 먹지 못해도 인슐린을 끊지 않습니다."
+      ],
+      "reference": {
+        "label": "NHS · 당뇨병케톤산증",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      }
+    },
+    "question": {
+      "id": "practice-diabetic-ketoacidosis-sick-day",
+      "revision": 1,
+      "topicIds": [
+        "diabetic-ketoacidosis-sick-day"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "인슐린을 쓰는 제1형 당뇨병 환자에게 아플 때의 관리를 교육했습니다. 교육을 바르게 이해한 환자의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"아파서 밥을 못 먹어도 인슐린은 끊지 않고, 혈당이 높으면 케톤을 검사할게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"밥을 못 먹는 날에는 저혈당이 걱정되니 인슐린을 건너뛸게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"혈중 케톤이 3 mmol/L를 넘으면 2시간 뒤에 다시 재 볼게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"혈당이 높아도 특별한 증상이 없으면 케톤 검사는 하지 않아도 돼요.\""
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "아플 때는 먹지 못해도 인슐린을 끊지 않고, 혈당이 높을 때와 아플 때 케톤을 검사해야 합니다. 인슐린을 덜 맞는 것은 당뇨병케톤산증의 원인입니다. 혈중 케톤이 3 mmol/L를 넘으면 2시간 뒤 재검이 아니라 즉시 응급 도움이 필요합니다(2시간 뒤 재검은 0.6~1.5 mmol/L일 때입니다)."
+    }
+  },
+  {
+    "concept": {
+      "id": "neutropenia-infection-signs",
+      "categoryId": "cat-med",
+      "title": "호중구감소증 환자의 감염 징후",
+      "englishTitle": "Infection signs during neutropenia",
+      "tag": "혈액·종양",
+      "summary": "항암치료는 감염과 싸우는 백혈구(호중구)를 줄여 감염 위험을 높입니다. 치료 중 감염은 생명을 위협할 수 있어 징후가 보이면 바로 의료진에게 연락해야 합니다.",
+      "notes": [
+        "38°C(100.5°F) 이상 발열, 오한, 기침·인후통, 설사, 입안 궤양이나 흰 막, 카테터 부위의 붓기·발적, 혈뇨·탁한 소변이나 배뇨통이 감염 징후입니다. 해열제는 더 심각한 문제를 가릴 수 있으므로 먹기 전에 의료진과 상의합니다.",
+        "손을 자주 잘 씻고, 아픈 사람과 사람이 많은 곳, 수두·소아마비·홍역 같은 생백신을 막 맞은 사람을 피합니다. 고기·생선·달걀은 완전히 익혀 먹고, 과일과 채소는 껍질을 벗기거나 잘 씻습니다."
+      ],
+      "reference": {
+        "label": "NCI · 암 치료 중 감염과 호중구감소증",
+        "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/infection"
+      }
+    },
+    "question": {
+      "id": "practice-neutropenia-infection-signs",
+      "revision": 1,
+      "topicIds": [
+        "neutropenia-infection-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "항암화학요법 중인 환자가 집에서 전화를 걸어 \"체온이 38.3°C인데 다른 데는 괜찮아요. 이부프로펜을 먹고 내일까지 지켜봐도 될까요?\"라고 묻습니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"다른 증상이 없으면 해열제를 드시고 내일 다시 체온을 재 보세요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"38.5°C가 넘을 때까지는 집에서 지켜보셔도 괜찮아요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"치료 중 발열은 응급일 수 있어요. 해열제를 먹기 전에 지금 바로 치료팀의 진료를 받으세요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"물을 충분히 마시고 미지근한 물로 몸을 닦으면 열이 떨어질 거예요.\""
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "항암치료 중에는 백혈구가 줄어 감염 위험이 높고, 38°C(100.5°F) 이상 발열은 감염 징후입니다. 치료 중 감염은 생명을 위협할 수 있어 긴급한 진료가 필요합니다. 이부프로펜 같은 해열제는 열을 낮추지만 더 심각한 문제를 가릴 수 있으므로 먹기 전에 의료진과 상의해야 합니다. 집에서 지켜보는 선택지는 모두 진료를 늦춥니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "melanoma-abcde-signs",
+      "categoryId": "cat-med",
+      "title": "흑색종 ABCDE 사정",
+      "englishTitle": "ABCDE signs of melanoma",
+      "tag": "피부",
+      "summary": "ABCDE는 초기 흑색종의 특징입니다. 비대칭(A), 불규칙한 경계(B), 고르지 않은 색(C), 크기 증가(D), 최근 몇 주~몇 달 사이의 변화(E)를 봅니다.",
+      "notes": [
+        "흔한 점은 보통 5 mm보다 작고, 둥글거나 타원형이며, 경계가 뚜렷하고 색이 고릅니다. 흑색종은 대부분 6 mm보다 크지만 아주 작을 수도 있고, ABCDE 중 한두 가지만 보일 수도 있습니다.",
+        "흑색종의 첫 신호는 흔히 기존 점의 모양·색·크기·촉감 변화입니다. 진행하면 표면이 헐거나 딱딱해지고, 진물이 나거나 피가 나며, 가렵거나 아플 수 있습니다."
+      ],
+      "reference": {
+        "label": "NCI · 흔한 점, 이형성 모반, 흑색종",
+        "url": "https://www.cancer.gov/types/skin/moles-fact-sheet"
+      }
+    },
+    "question": {
+      "id": "practice-melanoma-abcde-signs",
+      "revision": 1,
+      "topicIds": [
+        "melanoma-abcde-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "간호사가 외래 환자의 피부를 사정하고 있습니다. 흑색종을 의심해 의사에게 알려야 할 점의 특징을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "점의 한쪽 절반과 다른 쪽 절반의 모양이 다르다."
+        },
+        {
+          "id": "b",
+          "text": "가장자리가 들쭉날쭉하고 주변 피부로 번진 듯 흐릿하다."
+        },
+        {
+          "id": "c",
+          "text": "지난 몇 주 사이에 크기와 색이 달라졌다."
+        },
+        {
+          "id": "d",
+          "text": "지름 약 3 mm의 둥근 점으로 경계가 뚜렷하고 색이 고른 갈색이다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "비대칭(A), 불규칙하거나 흐릿한 경계(B), 최근의 크기·색 변화(D·E)는 흑색종의 ABCDE 특징입니다. 5 mm보다 작고 둥글며 경계가 뚜렷하고 색이 고른 점은 흔한 점의 특징입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "amputation-residual-limb-care",
+      "categoryId": "cat-med",
+      "title": "절단 후 잔존지 관리",
+      "englishTitle": "Residual limb care after amputation",
+      "tag": "근골격",
+      "summary": "절단 후 잔존지(절단 부위)가 붓는 것은 정상입니다. 상처가 아물면 압박 의복을 입어 부종을 줄이고 모양을 잡으며, 환상통을 줄이는 데도 도움이 될 수 있습니다.",
+      "notes": [
+        "압박 의복은 매일 입고 잘 때는 벗습니다. 잔존지는 하루 한 번 이상 순한 무향 비누와 따뜻한 물로 씻고 잘 말립니다. 목욕할 때 오래 물에 담가 두면 피부가 물러져 다치기 쉽습니다. 매일 붓기 증가 같은 감염 징후를 확인합니다.",
+        "없어진 팔다리에서 느껴지는 환상지 감각과 통증은 상상이 아니라 실제 현상이며 뇌영상으로도 확인되었습니다. 대개 시간이 지나며 나아지고 치료로 완화할 수 있습니다."
+      ],
+      "reference": {
+        "label": "NHS · 절단술",
+        "url": "https://www.nhs.uk/conditions/amputation/"
+      }
+    },
+    "question": {
+      "id": "practice-amputation-residual-limb-care",
+      "revision": 1,
+      "topicIds": [
+        "amputation-residual-limb-care"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "무릎 아래 절단술을 받은 환자에게 잔존지 관리를 교육했습니다. 추가 교육이 필요한 환자의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"매일 순한 비누와 따뜻한 물로 씻고 물기를 잘 말릴게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"압박 의복은 매일 입고, 잘 때는 벗을게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"매일 잔존지를 살펴서 붓기가 늘었는지 확인할게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"목욕할 때 잔존지를 물에 오래 담가서 피부를 부드럽게 할게요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "잔존지를 물에 오래 담그면 피부가 물러져 다치기 쉬우므로 피해야 합니다. 매일 순한 비누와 따뜻한 물로 씻고 말리기, 압박 의복을 매일 입고 잘 때 벗기, 매일 붓기 증가 같은 감염 징후 확인은 모두 올바른 관리입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "acute-angle-closure-glaucoma",
+      "categoryId": "cat-med",
+      "title": "급성 폐쇄각 녹내장",
+      "englishTitle": "Acute angle-closure glaucoma",
+      "tag": "감각",
+      "summary": "폐쇄각 녹내장은 홍채 가장자리가 눈 앞쪽의 방수 배출을 막아 안압이 갑자기 오르는 응급 상황입니다. 치료하지 않으면 며칠 만에 실명할 수 있습니다.",
+      "notes": [
+        "갑자기 심한 눈 통증, 오심, 눈 충혈, 흐린 시야가 생기면 바로 안과나 응급실로 가야 합니다. 레이저 치료와 약으로 방수 배출을 도와 안압을 낮추며, 한쪽만 생겨도 양쪽 눈을 치료하기도 합니다.",
+        "미국에서 가장 흔한 개방각 녹내장은 시력을 잃기 시작할 때까지 증상이 거의 없습니다. 그래서 위험이 높은 사람은 정기적으로 검사를 받아야 합니다."
+      ],
+      "reference": {
+        "label": "NEI · 녹내장의 종류",
+        "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma/types-glaucoma"
+      }
+    },
+    "question": {
+      "id": "practice-acute-angle-closure-glaucoma",
+      "revision": 1,
+      "topicIds": [
+        "acute-angle-closure-glaucoma"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "65세 환자가 1시간 전부터 오른쪽 눈이 갑자기 심하게 아프고 충혈되었으며, 시야가 흐리고 메스껍다고 호소합니다. 간호사의 판단으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "메스꺼움이 있으므로 위장 문제로 보고 진토제를 먼저 요청한다."
+        },
+        {
+          "id": "b",
+          "text": "급성 폐쇄각 녹내장을 의심하고 즉시 응급 안과 진료를 받게 한다."
+        },
+        {
+          "id": "c",
+          "text": "녹내장은 천천히 진행하므로 다음 정기 검진 때 안압을 재게 한다."
+        },
+        {
+          "id": "d",
+          "text": "눈의 피로일 수 있으므로 하룻밤 쉬고 아침에 다시 평가한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "갑자기 생긴 심한 눈 통증, 충혈, 흐린 시야, 오심은 급성 폐쇄각 녹내장의 증상이며 의료 응급입니다. 안압이 빠르게 올라 치료하지 않으면 며칠 만에 실명할 수 있으므로 즉시 진료가 필요합니다. 천천히 진행하고 초기 증상이 없는 것은 개방각 녹내장의 특징이며, 오심을 위장 문제로만 보거나 다음 날까지 기다리면 치료가 늦어집니다."
+    }
+  }
+]

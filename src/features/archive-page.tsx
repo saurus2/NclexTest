@@ -92,6 +92,19 @@ function TopicContent({ topic, overview = false }: { topic: ArchiveTopic; overvi
   )
 }
 
+function OccurrenceSummary({ occurrences }: { occurrences: Archive['topics'][number]['occurrences'] }) {
+  if (!occurrences.length) return null
+  const dates = [...new Set(occurrences.flatMap(({ date }) => date ? [date] : []))].sort().reverse()
+  const undated = occurrences.filter(({ date }) => !date).length
+  return (
+    <p className="archive-card-dates">
+      <span>자료 기록 {occurrences.length}회</span>
+      {dates.map((date) => <time key={date} dateTime={date}>{date}</time>)}
+      {undated > 0 && <span>날짜 미확인 {undated}</span>}
+    </p>
+  )
+}
+
 function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boolean }) {
   const location = useLocation()
   const navigate = useNavigate()
@@ -276,6 +289,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
                   </h3>
                   {topic.englishTitle && <p className="archive-topic-english" lang="en">{topic.englishTitle}</p>}
                   {isOverview ? <TopicContent topic={topic} overview /> : <p className="archive-card-summary">{topic.summary}</p>}
+                  {!isOverview && <OccurrenceSummary occurrences={topic.occurrences} />}
                 </li>
               ))}
             </ul>

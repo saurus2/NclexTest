@@ -4,8 +4,13 @@ import family from '../src/content/expansion-family.json' with { type: 'json' }
 import safety from '../src/content/expansion-safety.json' with { type: 'json' }
 import pdf from '../src/content/expansion-pdf.json' with { type: 'json' }
 import clinical from '../src/content/expansion-clinical.json' with { type: 'json' }
+import systemsAdult from '../src/content/expansion-systems-adult.json' with { type: 'json' }
+import systemsFamily from '../src/content/expansion-systems-family.json' with { type: 'json' }
+import systemsPsychPharm from '../src/content/expansion-systems-psych-pharm.json' with { type: 'json' }
+import systemsSafetyCare from '../src/content/expansion-systems-safety-care.json' with { type: 'json' }
 
-export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical]
+export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical,
+  ...systemsAdult, ...systemsFamily, ...systemsPsychPharm, ...systemsSafetyCare]
 export const practiceCount = questions.length + newPractice.length
 
 const [copd, postoperative] = questions

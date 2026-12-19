@@ -1,0 +1,789 @@
+[
+  {
+    "concept": {
+      "id": "suicide-warning-signs",
+      "categoryId": "cat-psych",
+      "title": "자살 경고 신호와 즉시 대응",
+      "englishTitle": "Suicide warning signs and immediate response",
+      "tag": "위기",
+      "summary": "물건을 나눠 주거나 신변을 정리하는 말, 불안 뒤 갑작스러운 평온은 자살 경고 신호일 수 있으므로 무시하지 말고 바로 알립니다.",
+      "notes": [
+        "자살 시도 전에는 소지품을 남에게 주기, \"일을 정리해야 한다\"는 말, 불안하던 사람이 갑자기 차분해지는 행동 변화, 절망감이나 죄책감을 말하기 같은 신호가 나타날 수 있습니다.",
+        "자살 생각이 있어 보이면 관심을 끌려는 행동으로 넘기지 말고 바로 의료진에게 알려 정신건강 진료를 받게 합니다. 자살 위협이나 시도는 언제나 심각하게 받아들이고, 시도한 사람은 도움을 요청한 뒤에도 혼자 두지 않습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 자살과 자살 행동",
+        "url": "https://medlineplus.gov/ency/article/001554.htm"
+      }
+    },
+    "question": {
+      "id": "practice-suicide-warning-signs",
+      "revision": 1,
+      "topicIds": [
+        "suicide-warning-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "우울증으로 입원한 환자가 며칠 동안 초조해하다가 오늘은 갑자기 차분해졌습니다. 아끼던 시계를 다른 환자에게 주며 \"이제 다 정리됐어요\"라고 말합니다. 간호사가 할 가장 적절한 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "기분이 나아진 신호이므로 퇴원 교육을 시작한다."
+        },
+        {
+          "id": "b",
+          "text": "물건을 주는 것은 환자의 선택이므로 따로 기록하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "자살 경고 신호로 보고 환자를 가까이서 계속 관찰하며 즉시 의료진에게 알린다."
+        },
+        {
+          "id": "d",
+          "text": "관심을 끌려는 행동이므로 반응하지 않고 평소대로 대한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "소지품을 나눠 주는 행동, 신변을 정리했다는 말, 불안 뒤 갑작스러운 평온은 자살 시도 전에 보일 수 있는 신호입니다. 이런 신호는 무시하거나 관심 끌기로 넘기면 안 되고 바로 의료진에게 알려야 합니다. 기분이 좋아졌다고 판단해 퇴원 교육을 시작하거나 기록하지 않으면 위험을 놓칩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "alcohol-withdrawal-timeline",
+      "categoryId": "cat-psych",
+      "title": "알코올 금단의 시간 경과와 위험 신호",
+      "englishTitle": "Alcohol withdrawal timeline and danger signs",
+      "tag": "중독",
+      "summary": "알코올 금단 증상은 보통 마지막 음주 후 8시간 안에 시작해 24~72시간에 가장 심해지며, 경련·발열·심한 혼돈·환각은 응급 신호입니다.",
+      "notes": [
+        "금단 증상은 대개 마지막 음주 후 8시간 안에 나타나지만 며칠 뒤에 생길 수도 있습니다. 24~72시간 사이에 가장 심해지고 몇 주 이어질 수 있습니다. 불안, 손 떨림, 땀, 빠른 맥박, 불면, 메스꺼움이 흔합니다.",
+        "진전섬망은 심한 금단으로 초조, 갑작스러운 심한 혼돈, 발열, 환각, 경련이 생기고 사망할 수도 있습니다. 경련, 발열, 심한 혼돈, 환각, 불규칙한 심장박동은 응급 대응이 필요합니다. 입원 환자는 혈압·체온·맥박을 자주 확인하고 환각 등 진전섬망 징후를 면밀히 관찰합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 알코올 금단",
+        "url": "https://medlineplus.gov/ency/article/000764.htm"
+      }
+    },
+    "question": {
+      "id": "practice-alcohol-withdrawal-timeline",
+      "revision": 1,
+      "topicIds": [
+        "alcohol-withdrawal-timeline"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "매일 많은 양의 술을 마셔 온 환자가 골절로 입원했고 마지막 음주는 30시간 전입니다. 간호사가 즉시 보고해야 할 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "잠들기 어렵다고 말한다."
+        },
+        {
+          "id": "b",
+          "text": "벽에 벌레가 기어 다닌다며 겁에 질려 있다."
+        },
+        {
+          "id": "c",
+          "text": "식욕이 줄었다고 말한다."
+        },
+        {
+          "id": "d",
+          "text": "온몸이 뻣뻣해지며 떨리는 경련을 보인다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "금단 증상은 24~72시간에 가장 심해질 수 있어 30시간째는 위험한 시기입니다. 환각과 경련은 진전섬망을 포함한 심한 금단의 신호로 응급 대응이 필요합니다. 불면과 식욕 저하도 금단 증상이지만 흔한 증상이므로 계속 관찰하며 기록합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "serotonin-syndrome-recognition",
+      "categoryId": "cat-psych",
+      "title": "세로토닌 증후군 알아차리기",
+      "englishTitle": "Recognizing serotonin syndrome",
+      "tag": "정신약물",
+      "summary": "세로토닌에 작용하는 약을 함께 쓰거나 용량을 늘린 뒤 초조, 반사 항진, 발열, 설사, 빠른 맥박이 생기면 세로토닌 증후군을 의심합니다.",
+      "notes": [
+        "SSRI나 SNRI 항우울제를 트립탄 계열 편두통약과 함께 먹을 때처럼 세로토닌에 작용하는 약 두 가지 이상을 함께 쓰면 생길 수 있습니다. MAOI, 메페리딘, 펜타닐, 덱스트로메토르판과의 병용도 원인이 됩니다. 약을 처음 시작하거나 용량을 늘릴 때 더 잘 생깁니다.",
+        "증상은 복용 후 몇 분에서 몇 시간 안에 나타나며 초조, 환각, 빠른 맥박과 고혈압, 체온 상승, 반사 항진, 떨림, 땀, 설사가 있습니다. 치료는 원인 약을 중단하는 것이며, 치료하지 않으면 생명이 위험할 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 세로토닌 증후군",
+        "url": "https://medlineplus.gov/ency/article/007272.htm"
+      }
+    },
+    "question": {
+      "id": "practice-serotonin-syndrome-recognition",
+      "revision": 1,
+      "topicIds": [
+        "serotonin-syndrome-recognition"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "서트랄린을 복용하는 환자가 어제 편두통으로 수마트립탄을 처방받아 먹기 시작했습니다. 오늘 환자는 안절부절못하고 땀을 많이 흘리며 설사를 했고, 체온 38.6℃, 맥박 118회/분이며 무릎 반사가 매우 항진되어 있습니다. 간호사가 할 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "세로토닌 증후군을 의심하고 해당 약을 더 주지 않은 채 즉시 의료진에게 보고한다."
+        },
+        {
+          "id": "b",
+          "text": "우울 증상이 악화된 것이므로 서트랄린 증량을 요청한다."
+        },
+        {
+          "id": "c",
+          "text": "편두통이 다시 생길 수 있으므로 수마트립탄을 한 번 더 준다."
+        },
+        {
+          "id": "d",
+          "text": "불안 반응이므로 심호흡을 교육하고 다음 근무조에 다시 확인한다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "SSRI와 트립탄을 함께 쓰기 시작한 뒤 초조, 땀, 설사, 발열, 빈맥, 반사 항진이 나타났으므로 세로토닌 증후군을 의심해야 합니다. 치료는 원인 약을 중단하는 것이므로 약을 더 주지 않고 바로 보고합니다. 증량하거나 같은 약을 더 주면 악화되고, 불안으로 보고 지켜보면 치료가 늦어집니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "neuroleptic-malignant-syndrome",
+      "categoryId": "cat-psych",
+      "title": "신경이완제 악성증후군",
+      "englishTitle": "Neuroleptic malignant syndrome",
+      "tag": "정신약물",
+      "summary": "항정신병약 복용 중 고열, 근육 경직, 의식 변화, 자율신경 불안정이 함께 나타나면 생명을 위협하는 신경이완제 악성증후군을 의심합니다.",
+      "notes": [
+        "할로페리돌 같은 항정신병약과 관련해 보고된 증후군으로 치명적일 수 있습니다. 주요 소견은 고열, 근육 경직, 의식 변화, 그리고 불규칙한 맥박이나 혈압, 빈맥, 발한, 부정맥 같은 자율신경 불안정입니다. 크레아틴인산활성효소(CPK) 상승, 미오글로빈뇨(횡문근융해), 급성 신부전이 동반될 수 있습니다.",
+        "처치는 항정신병약과 꼭 필요하지 않은 약을 즉시 중단하고 집중적인 증상 치료와 감시를 하는 것입니다. 회복 후 다시 항정신병약을 쓰면 재발할 수 있어 주의 깊게 관찰합니다."
+      ],
+      "reference": {
+        "label": "DailyMed · 할로페리돌 정제 설명서",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afb3ac3e-7459-42d3-b5ca-e0d6d27ced73"
+      }
+    },
+    "question": {
+      "id": "practice-neuroleptic-malignant-syndrome",
+      "revision": 1,
+      "topicIds": [
+        "neuroleptic-malignant-syndrome"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "조현병으로 할로페리돌을 복용 중인 환자를 사정하고 있습니다. 신경이완제 악성증후군을 의심할 수 있는 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "체온 40℃"
+        },
+        {
+          "id": "b",
+          "text": "팔다리 근육이 뻣뻣하게 굳어 있음"
+        },
+        {
+          "id": "c",
+          "text": "피부가 차고 건조하며 맥박이 규칙적임"
+        },
+        {
+          "id": "d",
+          "text": "질문에 엉뚱하게 답하는 등 의식 변화"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "신경이완제 악성증후군의 주요 소견은 고열, 근육 경직, 의식 변화, 자율신경 불안정입니다. 자율신경 불안정은 불규칙한 맥박이나 혈압, 빈맥, 발한으로 나타나므로 차고 건조한 피부와 규칙적인 맥박은 이 증후군과 맞지 않습니다. 의심되면 항정신병약을 즉시 중단해야 하므로 바로 보고합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "delirium-acute-confusion",
+      "categoryId": "cat-psych",
+      "title": "섬망: 갑자기 생긴 혼돈",
+      "englishTitle": "Delirium: sudden confusion",
+      "tag": "인지장애",
+      "summary": "섬망은 신체 질환이나 약물 때문에 갑자기 생기는 심한 혼돈으로, 대개 일시적이고 원인을 치료하면 회복될 수 있으므로 급격한 정신상태 변화는 바로 알립니다.",
+      "notes": [
+        "섬망은 감염(요로감염, 폐렴), 전해질 이상, 진통제·진정제·항콜린제 같은 약물, 알코올이나 약물 금단, 수술과 마취 등으로 생깁니다. 무기력과 초조 사이를 빠르게 오가고, 시간과 장소 지남력이 떨어지며, 밤에 더 나빠지는 경향이 있습니다.",
+        "치료 목표는 원인을 찾아 조절하는 것입니다. 정신상태가 급격히 변하면 의료진에게 알립니다. 시계와 달력, 낮과 밤을 구분하는 조명으로 지남력을 돕고, 진정제는 피하거나 낮은 용량으로 씁니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 섬망",
+        "url": "https://medlineplus.gov/ency/article/000740.htm"
+      }
+    },
+    "question": {
+      "id": "practice-delirium-acute-confusion",
+      "revision": 1,
+      "topicIds": [
+        "delirium-acute-confusion"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "요로감염으로 입원한 82세 환자가 어제는 날짜와 장소를 정확히 알았습니다. 오늘은 병원을 집이라고 말하고, 졸려 하다가 갑자기 초조해지기를 반복합니다. 간호사가 할 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "나이에 따른 치매 진행으로 보고 기록만 한다."
+        },
+        {
+          "id": "b",
+          "text": "초조함을 줄이기 위해 진정제 용량을 늘려 달라고 요청한다."
+        },
+        {
+          "id": "c",
+          "text": "하룻밤 지켜본 뒤 내일 아침 다시 사정한다."
+        },
+        {
+          "id": "d",
+          "text": "급격한 정신상태 변화를 의료진에게 즉시 알리고 시계·달력으로 지남력을 돕는다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "하루 사이에 지남력이 떨어지고 의식 수준이 오락가락하는 것은 감염 같은 신체 원인으로 생기는 섬망을 의심할 소견입니다. 섬망은 원인을 치료하면 회복될 수 있으므로 급격한 변화를 바로 알립니다. 치매로 단정하거나 다음 날까지 기다리면 원인 치료가 늦어지고, 진정제는 섬망을 악화시킬 수 있어 피하거나 낮은 용량으로 씁니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "bulimia-purging-signs",
+      "categoryId": "cat-psych",
+      "title": "폭식증의 구토 관련 신체 소견",
+      "englishTitle": "Physical signs of purging in bulimia",
+      "tag": "섭식장애",
+      "summary": "폭식증 환자는 체중이 정상인 경우가 많아 놓치기 쉬우며, 손가락 관절의 굳은살, 치아 법랑질 마모, 저칼륨혈증이 구토의 단서가 됩니다.",
+      "notes": [
+        "폭식 뒤 체중 증가를 막으려 스스로 구토하거나 하제·이뇨제를 쓰거나 지나치게 운동합니다. 체중은 정상인 경우가 많아 주변에서 잘 알아차리지 못합니다. 식사 직후 자주 화장실에 가는 행동이 단서가 될 수 있습니다.",
+        "억지로 구토하면 손가락 관절 위에 작은 상처와 굳은살이 생기고, 위산 때문에 치아 법랑질이 닳습니다. 구토와 하제 남용은 탈수와 저칼륨혈증을 일으켜 위험한 부정맥으로 이어질 수 있습니다. 폭식증 환자는 자살 생각과 시도의 위험도 높습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 폭식증",
+        "url": "https://medlineplus.gov/ency/article/000341.htm"
+      }
+    },
+    "question": {
+      "id": "practice-bulimia-purging-signs",
+      "revision": 1,
+      "topicIds": [
+        "bulimia-purging-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "체중이 정상 범위인 19세 대학생이 식사 직후 자주 화장실에 간다고 룸메이트가 알려 왔습니다. 폭식 후 구토를 의심할 수 있는 사정 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "체중이 정상이므로 섭식장애 가능성은 낮다."
+        },
+        {
+          "id": "b",
+          "text": "손가락 관절 위의 굳은살과 작은 상처"
+        },
+        {
+          "id": "c",
+          "text": "혈청 칼륨 수치 상승"
+        },
+        {
+          "id": "d",
+          "text": "치아 법랑질이 닳거나 패임"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "억지로 구토하면 손가락 관절 위에 굳은살과 상처가 생기고, 위산에 반복 노출되어 치아 법랑질이 닳습니다. 구토와 하제 남용은 칼륨을 떨어뜨리므로 칼륨 상승은 맞지 않습니다. 폭식증 환자는 체중이 정상인 경우가 많아 체중만으로 가능성을 배제하면 안 됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "ect-post-treatment-care",
+      "categoryId": "cat-psych",
+      "title": "전기경련요법 직후 간호",
+      "englishTitle": "Care right after electroconvulsive therapy",
+      "tag": "ECT",
+      "summary": "전기경련요법 직후에는 마취에서 깨며 멍하고 혼돈이나 기억 상실이 흔하므로, 지남력을 돕고 대개 회복된다는 점을 알려 줍니다.",
+      "notes": [
+        "시술 전에 단시간 전신마취와 정맥 근이완제를 투여하며, 마취 담당 의사가 시술 내내 호흡, 심박수, 혈압을 감시합니다. 환자는 시술 후 5~10분 뒤 깨어나고 처음에는 멍할 수 있지만 보통 1시간쯤 지나면 정신이 맑아집니다.",
+        "흔한 부작용은 두통, 속 불편감, 근육통, 기억 상실, 지남력 저하나 혼돈입니다. 특히 치료 시기 전후의 기억을 잃을 수 있으나 대개 치료 과정이 끝난 뒤 며칠에서 몇 주에 걸쳐 나아집니다."
+      ],
+      "reference": {
+        "label": "NIMH · 뇌자극 치료(전기경련요법)",
+        "url": "https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies"
+      }
+    },
+    "question": {
+      "id": "practice-ect-post-treatment-care",
+      "revision": 1,
+      "topicIds": [
+        "ect-post-treatment-care"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "전기경련요법을 받고 15분이 지난 환자가 막 깨어나 \"여기가 어디예요? 오늘 아침에 뭘 했는지 기억이 안 나요\"라고 말합니다. 간호사의 반응으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "뇌손상 가능성이 있으므로 즉시 신속대응팀을 호출한다."
+        },
+        {
+          "id": "b",
+          "text": "장소와 상황을 차분히 알려 주고, 시술 후 혼돈과 기억 상실은 흔하며 대개 나아진다고 설명한다."
+        },
+        {
+          "id": "c",
+          "text": "기억을 되살리도록 오늘 아침 일을 자세히 반복해서 묻는다."
+        },
+        {
+          "id": "d",
+          "text": "깨어났으므로 바로 혼자 걸어서 식당에 가도록 격려한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "전기경련요법 직후의 혼돈과 치료 시기 전후의 기억 상실은 흔한 부작용이며 대개 며칠에서 몇 주에 걸쳐 나아집니다. 간호사는 지남력을 돕고 안심시킵니다. 예상되는 반응이므로 신속대응팀을 부를 상황이 아니고, 기억 상실은 시간이 지나며 대개 나아지므로 캐물어 되살리게 할 필요가 없습니다. 환자는 처음에 멍하고 보통 1시간쯤 지나야 정신이 맑아지므로 바로 혼자 걷게 하는 것은 안전하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "elder-abuse-warning-signs",
+      "categoryId": "cat-psych",
+      "title": "노인 학대 의심 징후",
+      "englishTitle": "Warning signs of elder abuse",
+      "tag": "노인학대",
+      "summary": "설명되지 않는 멍·화상·상처, 욕창과 불량한 위생, 위축이나 우울, 갑작스러운 재정 변화는 노인 학대의 징후일 수 있으며, 다른 사람이 개입해야 멈춥니다.",
+      "notes": [
+        "노인 학대는 주로 돌보는 사람이 가하며 가정이나 요양시설에서 생깁니다. 신체적·성적·정서적 학대, 방임이나 유기, 돈이나 소지품을 가져가는 재정적 학대가 있습니다.",
+        "의심되는 징후는 설명되지 않는 멍, 화상, 상처, 욕창, 불량한 위생, 위축·초조·우울, 갑작스러운 재정 상황 변화입니다. 학대는 저절로 멈추지 않으므로 다른 사람이 개입해야 합니다. 급박한 위험이면 응급 신고를 하고, 그렇지 않으면 성인보호서비스에 연락합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 노인 학대",
+        "url": "https://medlineplus.gov/elderabuse.html"
+      }
+    },
+    "question": {
+      "id": "practice-elder-abuse-warning-signs",
+      "revision": 1,
+      "topicIds": [
+        "elder-abuse-warning-signs"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "아들이 돌보는 78세 환자가 외래에 왔습니다. 팔과 등에 원인을 설명하지 못하는 멍이 여러 개 있고, 천골 부위에 욕창이 있으며 위생 상태가 나쁩니다. 환자는 위축되어 있고 질문에는 아들이 대신 답합니다. 간호사가 할 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "관찰한 소견을 객관적으로 기록하고 기관 절차에 따라 성인보호서비스에 신고한다."
+        },
+        {
+          "id": "b",
+          "text": "가족 내부 문제이므로 개입하지 않고 욕창 드레싱만 한다."
+        },
+        {
+          "id": "c",
+          "text": "아들에게 학대했는지 바로 따져 묻는다."
+        },
+        {
+          "id": "d",
+          "text": "환자가 스스로 학대를 말할 때까지 다음 방문을 기다린다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "설명되지 않는 멍, 욕창, 불량한 위생, 위축은 노인 학대를 의심할 징후입니다. 학대는 저절로 멈추지 않으므로 다른 사람이 개입해야 하며, 급박한 위험이 아니면 성인보호서비스에 연락합니다. 개입하지 않거나 환자가 말할 때까지 기다리면 학대가 계속될 수 있습니다. 돌보는 사람을 직접 추궁하기보다 소견을 기록하고 정해진 기관에 연락하는 것이 적절한 대응입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "ace-inhibitor-angioedema",
+      "categoryId": "cat-pharm",
+      "title": "ACE 억제제와 혈관부종",
+      "englishTitle": "ACE inhibitors and angioedema",
+      "tag": "심혈관 약물",
+      "summary": "리시노프릴 같은 ACE 억제제를 복용하다가 얼굴·입술·혀·목이 붓거나 목이 쉬고 삼키기나 숨쉬기가 어려우면 즉시 알려야 하는 응급 부작용입니다.",
+      "notes": [
+        "흔한 부작용은 기침, 어지러움, 두통입니다. 기침은 심하거나 계속되면 알리도록 합니다. 얼굴·목·혀·입술의 부종, 쉰 목소리, 숨쉬기나 삼키기 어려움은 심각한 부작용이므로 즉시 연락합니다.",
+        "칼륨 보충제나 칼륨이 든 소금 대체품은 의사와 상의 후 사용합니다. 설사, 구토, 수분 부족, 많은 땀은 혈압을 떨어뜨려 어지러움과 실신을 일으킬 수 있습니다. 임신 중에는 복용하지 않습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 리시노프릴",
+        "url": "https://medlineplus.gov/druginfo/meds/a692051.html"
+      }
+    },
+    "question": {
+      "id": "practice-ace-inhibitor-angioedema",
+      "revision": 1,
+      "topicIds": [
+        "ace-inhibitor-angioedema"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "고혈압으로 리시노프릴을 복용하는 환자가 아침 투약 시간에 \"입술과 혀가 부은 것 같고 목소리가 쉬었어요\"라고 말합니다. 간호사가 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "흔한 부작용이므로 예정대로 투약하고 오후에 다시 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "목소리가 쉰 것은 감기 때문일 수 있으므로 따뜻한 물을 권한다."
+        },
+        {
+          "id": "c",
+          "text": "부기를 줄이기 위해 칼륨이 든 소금 대체품을 쓰지 말라고 교육한다."
+        },
+        {
+          "id": "d",
+          "text": "투약하지 않고 호흡 상태를 확인하며 즉시 의료진에게 보고한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "입술과 혀의 부종, 쉰 목소리는 기도를 막을 수 있는 혈관부종의 징후로 즉시 알려야 하는 심각한 부작용입니다. 약을 주지 않고 호흡을 확인하며 바로 보고합니다. 예정대로 투약하거나 감기로 넘기면 위험하고, 소금 대체품 교육은 이 상황에서 우선순위가 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "warfarin-vitamin-k-consistency",
+      "categoryId": "cat-pharm",
+      "title": "와파린과 비타민 K 식이·INR",
+      "englishTitle": "Warfarin, vitamin K foods, and INR",
+      "tag": "항응고제",
+      "summary": "와파린을 복용할 때는 비타민 K가 든 음식을 매주 일정한 양으로 먹고, 정기적인 INR 검사로 약효를 확인합니다.",
+      "notes": [
+        "비타민 K가 든 음식은 와파린 효과에 영향을 줍니다. 비타민 K 함유 음식을 주마다 비슷한 양으로 먹고, 녹색 잎채소나 비타민 K가 많은 식물성 기름을 한꺼번에 많이 먹지 않습니다.",
+        "PT 검사로 보고되는 INR 수치를 정기적으로 측정해 약에 대한 반응을 확인합니다. 아스피린이나 이부프로펜·나프록센 같은 NSAID, 일부 허브 제품은 상호작용할 수 있으므로 의사와 상의 없이 시작하지 않습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 와파린",
+        "url": "https://medlineplus.gov/druginfo/meds/a682277.html"
+      }
+    },
+    "question": {
+      "id": "practice-warfarin-vitamin-k-consistency",
+      "revision": 1,
+      "topicIds": [
+        "warfarin-vitamin-k-consistency"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "와파린 복용을 시작한 환자에게 퇴원 교육을 했습니다. 교육을 제대로 이해한 말을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"시금치나 케일 같은 채소는 매주 비슷한 양으로 먹을게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"무릎이 아프면 집에 있는 이부프로펜을 편하게 먹을게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"INR 피검사 날짜를 빠지지 않고 지킬게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"건강을 위해 이번 주부터 녹색 채소 즙을 매일 많이 마실게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "비타민 K가 든 음식은 와파린 효과를 바꾸므로 주마다 일정한 양을 먹고, 정기적인 INR 검사로 약효를 확인합니다. 녹색 채소를 갑자기 많이 먹으면 섭취량이 크게 달라집니다. 이부프로펜 같은 NSAID는 와파린과 상호작용할 수 있어 상의 없이 먹지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "enoxaparin-injection-technique",
+      "categoryId": "cat-pharm",
+      "title": "에녹사파린 피하주사 방법",
+      "englishTitle": "Enoxaparin subcutaneous injection technique",
+      "tag": "항응고제",
+      "summary": "에녹사파린은 복부에 매번 다른 부위로 주사하고, 주사 전 공기를 빼지 않으며, 주사 후 문지르지 않습니다.",
+      "notes": [
+        "누운 자세에서 복부 피부를 엄지와 검지로 집어 올리고 바늘 전체를 찔러 넣은 뒤 약을 주입합니다. 주사하는 동안 피부를 계속 잡고 있습니다. 미리 채워진 주사기는 의료진이 지시하지 않는 한 주사 전에 공기나 약을 밀어 내지 않습니다.",
+        "주사 후 부위를 문지르지 않고, 매번 복부의 다른 부위를 씁니다. 척추·경막외 마취를 받으면 척추 주위 혈종으로 마비가 생길 수 있어 다른 항응고제 복용 여부를 알립니다. 비정상적인 출혈이나 멍을 관찰합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 에녹사파린 주사",
+        "url": "https://medlineplus.gov/druginfo/meds/a601210.html"
+      }
+    },
+    "question": {
+      "id": "practice-enoxaparin-injection-technique",
+      "revision": 1,
+      "topicIds": [
+        "enoxaparin-injection-technique"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "퇴원 전 에녹사파린 자가주사를 하는 환자를 관찰하고 있습니다. 간호사가 바로잡아야 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "누운 자세에서 복부 피부를 집어 올린다."
+        },
+        {
+          "id": "b",
+          "text": "주사가 끝난 뒤 멍이 들지 않도록 주사 부위를 문지른다."
+        },
+        {
+          "id": "c",
+          "text": "주사 전에 주사기 안의 공기 방울을 빼지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "어제와 다른 복부 부위에 주사한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "에녹사파린 주사 후에는 부위를 문지르지 않아야 하므로 이 행동을 바로잡습니다. 누운 자세에서 복부 피부를 집어 올리는 것, 미리 채워진 주사기의 공기를 빼지 않는 것, 매번 복부의 다른 부위에 주사하는 것은 올바른 방법입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "insulin-onset-peak-duration",
+      "categoryId": "cat-pharm",
+      "title": "인슐린 종류별 작용 시작과 최고 작용 시간",
+      "englishTitle": "Insulin types: onset, peak, and duration",
+      "tag": "당뇨 약물",
+      "summary": "인슐린은 종류마다 작용 시작, 최고 작용(피크), 지속 시간이 달라, 효과가 가장 강한 피크 시간대를 알고 저혈당을 관찰합니다.",
+      "notes": [
+        "초속효성·속효성 인슐린은 약 15분 뒤 작용해 약 1시간에 최고에 이르고 2~4시간 지속됩니다. 레귤러(단시간형) 인슐린은 30분 뒤 작용해 2~3시간에 최고에 이르고 3~6시간 지속됩니다.",
+        "중간형 인슐린은 2~4시간 뒤 작용해 4~12시간에 최고에 이르고 12~18시간 지속됩니다. 장시간형은 약 2시간 뒤 작용하며 뚜렷한 피크 없이 24시간 지속됩니다. 당뇨약은 음식과 활동의 균형이 맞지 않으면 저혈당을 일으킬 수 있습니다."
+      ],
+      "reference": {
+        "label": "NIDDK · 인슐린과 당뇨병 치료",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      }
+    },
+    "question": {
+      "id": "practice-insulin-onset-peak-duration",
+      "revision": 1,
+      "topicIds": [
+        "insulin-onset-peak-duration"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "환자가 오전 7시에 중간형 인슐린을 피하주사로 맞았습니다. 이 인슐린의 효과가 가장 강해 저혈당 증상을 특히 주의 깊게 관찰해야 하는 시간대는 언제인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "오전 11시부터 저녁 7시 사이"
+        },
+        {
+          "id": "b",
+          "text": "주사 직후부터 오전 7시 30분까지"
+        },
+        {
+          "id": "c",
+          "text": "다음 날 오전 7시 이후"
+        },
+        {
+          "id": "d",
+          "text": "주사 후 30분부터 오전 10시까지"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "중간형 인슐린은 2~4시간 뒤 작용하기 시작해 4~12시간에 최고 작용에 이릅니다. 오전 7시에 맞았다면 오전 11시부터 저녁 7시 사이가 효과가 가장 강한 시간대입니다. 주사 직후나 30분~3시간은 아직 작용이 시작되는 시기이고, 다음 날 아침은 지속 시간(12~18시간)이 지난 뒤입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "iv-potassium-chloride-safety",
+      "categoryId": "cat-pharm",
+      "title": "정맥 염화칼륨 안전 투여",
+      "englishTitle": "Safe IV potassium chloride administration",
+      "tag": "고위험 약물",
+      "summary": "염화칼륨 농축액은 반드시 큰 용량의 수액에 희석해 천천히 주입하며, 희석하지 않고 직접 정맥에 주사하면 즉시 사망할 수 있습니다.",
+      "notes": [
+        "희석하지 않은 염화칼륨을 직접 주사하면 치명적인 부정맥과 심정지가 생길 수 있습니다. 농축액은 큰 용량의 수액에 희석하고, 특히 수액백에서는 완전히 섞이도록 합니다. 칼륨 중독을 막기 위해 빠르게 주입하지 않습니다.",
+        "신기능이 떨어진 환자는 생명을 위협하는 고칼륨혈증이 생길 수 있어 고칼륨혈증이나 신부전에서는 금기입니다. 칼륨 치료는 주로 연속 심전도를 보며 조절하고, 심장병이나 신장병이 있으면 심전도 감시를 권합니다."
+      ],
+      "reference": {
+        "label": "DailyMed · 염화칼륨 주사 농축액",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=559a0a8c-a8fe-40a5-b196-21f9308780ab"
+      }
+    },
+    "question": {
+      "id": "practice-iv-potassium-chloride-safety",
+      "revision": 1,
+      "topicIds": [
+        "iv-potassium-chloride-safety"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "저칼륨혈증 환자에게 정맥 염화칼륨이 처방되었습니다. 간호사의 안전한 행동을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "빠른 교정을 위해 농축액을 정맥에 직접 주사한다."
+        },
+        {
+          "id": "b",
+          "text": "주입 부위 통증이 있으면 빨리 끝내기 위해 주입 속도를 높인다."
+        },
+        {
+          "id": "c",
+          "text": "투여 전 신기능 저하 여부를 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "농축액을 큰 용량의 수액에 희석하고 완전히 섞이도록 한다."
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ],
+      "explanation": "염화칼륨 농축액은 반드시 희석해 잘 섞은 뒤 천천히 주입합니다. 희석하지 않고 직접 주사하면 치명적인 부정맥과 심정지가 생길 수 있고, 빠르게 주입하면 칼륨 중독 위험이 있으며, 주입 부위 통증이 있으면 속도를 높이지 말고 견딜 수 있는 정도로 조절합니다. 신기능이 떨어지면 고칼륨혈증이 생길 수 있으므로 투여 전에 확인합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "naloxone-opioid-overdose",
+      "categoryId": "cat-pharm",
+      "title": "오피오이드 과다복용과 날록손",
+      "englishTitle": "Naloxone for opioid overdose",
+      "tag": "해독제",
+      "summary": "오피오이드 과다복용으로 깨우기 어렵고 호흡이 얕거나 멈추고 동공이 작으면 날록손을 투여하고, 다시 처질 수 있으므로 곁에서 계속 관찰합니다.",
+      "notes": [
+        "과다복용 증상은 심한 졸림, 큰 소리로 불러도 깨지 않거나 가슴 중앙을 세게 문질러도 반응하지 않음, 얕거나 멈춘 호흡, 작은 동공입니다. 날록손은 오피오이드의 작용을 차단하는 길항제로, 응급 치료와 함께 사용합니다.",
+        "투여 후에도 곁에 머물며 면밀히 관찰합니다. 깨어나지 않거나 반응했다가 다시 처지면 추가로 투여하며, 비강 스프레이는 2~3분마다 반복할 수 있습니다. 투여 후 몸살, 빠른 맥박, 땀, 오한, 초조 같은 오피오이드 금단 증상이 생길 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 날록손 비강 스프레이",
+        "url": "https://medlineplus.gov/druginfo/meds/a616003.html"
+      }
+    },
+    "question": {
+      "id": "practice-naloxone-opioid-overdose",
+      "revision": 1,
+      "topicIds": [
+        "naloxone-opioid-overdose"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "수술 후 오피오이드 진통제를 맞은 환자가 큰 소리로 불러도 깨지 않고 호흡이 얕으며 동공이 매우 작습니다. 날록손을 투여하자 환자가 깨어나 호흡이 회복되었습니다. 간호사의 다음 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "회복되었으므로 다른 환자를 돌본 뒤 1시간 후에 다시 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "통증을 호소하면 바로 같은 오피오이드를 다시 투여한다."
+        },
+        {
+          "id": "c",
+          "text": "환자 곁에 머물며 의식과 호흡을 계속 관찰하고 다시 처지면 추가 투여할 준비를 한다."
+        },
+        {
+          "id": "d",
+          "text": "땀, 오한, 빠른 맥박이 생겨도 예상된 반응이므로 관찰하지 않는다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "날록손을 투여한 뒤에는 곁에 머물며 면밀히 관찰해야 합니다. 환자가 반응했다가 다시 처지면 추가 투여가 필요할 수 있습니다. 바로 자리를 뜨거나 같은 오피오이드를 다시 주면 위험하고, 땀·오한·빠른 맥박은 오피오이드 금단 증상일 수 있어 관찰하고 보고해야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "levothyroxine-administration",
+      "categoryId": "cat-pharm",
+      "title": "레보티록신 복용 교육",
+      "englishTitle": "Teaching about levothyroxine",
+      "tag": "내분비 약물",
+      "summary": "레보티록신은 하루 한 번 아침 식사 30분~1시간 전 빈속에 먹고, 칼슘제나 철분제와는 최소 4시간 간격을 둡니다.",
+      "notes": [
+        "물 한 컵과 함께 아침 식사 30분~1시간 전 빈속에 먹습니다. 탄산칼슘이나 황산제일철(철분제)은 레보티록신 복용 4시간 전이나 4시간 후에 먹습니다. 갑상선기능저하증을 조절할 뿐 완치하지는 않으므로 좋아져도 임의로 끊지 않습니다.",
+        "증상이 좋아지기까지 몇 주 걸릴 수 있습니다. 가슴 통증, 빠르거나 불규칙한 맥박, 떨림, 신경과민, 불면, 숨참, 과도한 땀이 생기면 의사에게 알립니다. 체중 감량 목적으로 사용하지 않습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 레보티록신",
+        "url": "https://medlineplus.gov/druginfo/meds/a682461.html"
+      }
+    },
+    "question": {
+      "id": "practice-levothyroxine-administration",
+      "revision": 1,
+      "topicIds": [
+        "levothyroxine-administration"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "갑상선기능저하증으로 레보티록신을 처음 처방받은 환자에게 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"아침 식사 30분에서 1시간 전에 물과 함께 먹을게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"효과가 나타나려면 몇 주 걸릴 수 있다는 걸 알겠어요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"가슴이 두근거리거나 아프면 의사에게 알릴게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"잊지 않게 아침에 철분제와 한꺼번에 먹을게요.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "철분제(황산제일철)나 칼슘제는 레보티록신과 최소 4시간 간격을 두어야 하므로 함께 먹겠다는 말은 추가 교육이 필요합니다. 아침 식사 30분~1시간 전 빈속 복용, 효과까지 몇 주 걸린다는 이해, 가슴 통증이나 빠른 맥박을 알리는 것은 올바른 이해입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "ferrous-sulfate-teaching",
+      "categoryId": "cat-pharm",
+      "title": "황산제일철(철분제) 복용 교육",
+      "englishTitle": "Teaching about ferrous sulfate",
+      "tag": "조혈 약물",
+      "summary": "철분제는 빈속에 가장 잘 흡수되고 비타민 C와 함께 먹으면 흡수에 도움이 되지만, 우유·칼슘·제산제와는 2시간 이상 간격을 두며, 검은 변은 정상입니다.",
+      "notes": [
+        "철분은 빈속에 가장 잘 흡수되지만 위경련이나 메스꺼움이 있으면 소량의 음식과 함께 먹을 수 있습니다. 오렌지주스나 비타민 C와 함께 먹으면 흡수에 도움이 됩니다. 우유, 칼슘, 제산제, 고섬유질 음식, 카페인과는 동시에 먹지 않으며 우유·칼슘·제산제는 최소 2시간 간격을 둡니다.",
+        "변비나 설사가 흔하고 검은 변은 정상입니다. 변이 타르처럼 보이거나 붉은 줄이 있거나 복통이 생기면 바로 알립니다. 혈구 수치는 대부분 약 2개월 뒤 정상이 되지만, 골수의 철 저장량을 채우기 위해 6~12개월 더 복용합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 철분제 복용",
+        "url": "https://medlineplus.gov/ency/article/007478.htm"
+      }
+    },
+    "question": {
+      "id": "practice-ferrous-sulfate-teaching",
+      "revision": 1,
+      "topicIds": [
+        "ferrous-sulfate-teaching"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "철결핍성 빈혈로 황산제일철을 처방받은 환자에게 교육했습니다. 올바르게 이해한 말을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"흡수가 잘 되도록 오렌지주스와 함께 먹을게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"변이 검게 나와도 흔한 일이지만, 타르처럼 보이거나 붉은 줄이 있으면 연락할게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"속쓰림을 줄이려고 우유와 함께 먹을게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"피검사 수치가 정상이 되면 바로 끊을게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "비타민 C가 든 오렌지주스는 철분 흡수를 돕고, 검은 변은 정상이지만 타르 같은 변이나 붉은 줄은 바로 알려야 합니다. 우유는 철분과 동시에 먹지 말고 최소 2시간 간격을 둡니다. 혈구 수치가 정상이 된 뒤에도 철 저장량을 채우기 위해 6~12개월 더 복용합니다."
+    }
+  }
+]

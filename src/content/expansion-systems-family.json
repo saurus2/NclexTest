@@ -1,0 +1,791 @@
+[
+  {
+    "concept": {
+      "id": "cystic-fibrosis-enzymes-airway",
+      "categoryId": "cat-peds",
+      "title": "낭포성 섬유증의 영양과 가래 배출",
+      "englishTitle": "Cystic fibrosis: nutrition and airway clearance",
+      "tag": "호흡기·영양",
+      "summary": "낭포성 섬유증 아동은 췌장 효소를 매 끼니 함께 먹고, 끈적한 가래를 빼내는 치료를 꾸준히 받습니다.",
+      "notes": [
+        "췌장 효소는 지방과 단백질 흡수를 돕기 위해 매 식사 때 함께 먹습니다. 단백질과 열량이 높은 식사, 비타민 A·D·E·K 보충도 치료에 들어갑니다.",
+        "땀 염화물 검사(sweat chloride test)가 표준 진단검사로, 땀의 염분이 높으면 낭포성 섬유증을 의심합니다. 가족이나 치료사가 가슴·등·겨드랑이 아래를 가볍게 두드리는 흉부 물리요법과 깊게 숨 쉬게 하는 활동으로 가래 배출을 돕습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 낭포성 섬유증",
+        "url": "https://medlineplus.gov/ency/article/000107.htm"
+      }
+    },
+    "question": {
+      "id": "practice-cystic-fibrosis-enzymes-airway",
+      "revision": 1,
+      "topicIds": [
+        "cystic-fibrosis-enzymes-airway"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "낭포성 섬유증으로 진단받은 7세 아동의 부모에게 가정 관리를 교육합니다. 올바른 교육 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "췌장 효소는 매 식사와 함께 먹인다."
+        },
+        {
+          "id": "b",
+          "text": "살이 찌지 않도록 지방과 열량을 줄인 식사를 준다."
+        },
+        {
+          "id": "c",
+          "text": "비타민 A, D, E, K 보충제를 처방대로 먹인다."
+        },
+        {
+          "id": "d",
+          "text": "가래가 잘 나오도록 가슴과 등을 가볍게 두드리는 흉부 물리요법을 한다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "낭포성 섬유증에서는 지방과 단백질 흡수를 돕기 위해 췌장 효소를 매 끼니 함께 먹고, 비타민 A·D·E·K를 보충합니다. 흉부 물리요법은 가래를 묽게 하고 배출하는 데 쓰입니다. 식사는 오히려 단백질과 열량을 높게 유지하므로 지방과 열량을 줄이는 것은 잘못된 교육입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "spina-bifida-latex-allergy",
+      "categoryId": "cat-peds",
+      "title": "이분척추와 라텍스 알레르기",
+      "englishTitle": "Spina bifida and latex allergy",
+      "tag": "선천기형",
+      "summary": "이분척추가 있는 사람은 라텍스(천연고무)에 민감한 경우가 많아 천연고무 제품을 피합니다.",
+      "notes": [
+        "라텍스 알레르기가 있는 아기와 아동은 천연고무로 만든 물건을 쓰지 않습니다. 고무 젖병 꼭지와 고무 노리개젖꼭지(공갈젖꼭지)도 여기에 포함됩니다.",
+        "영아 때부터 의료용 알림 팔찌를 채워 주변 사람에게 알레르기를 알릴 수 있습니다. 부모와 보호자는 이 문제를 아이의 의료진과 상의합니다."
+      ],
+      "reference": {
+        "label": "CDC · 이분척추 영유아·아동 생활",
+        "url": "https://www.cdc.gov/spina-bifida/living-with/children.html"
+      }
+    },
+    "question": {
+      "id": "practice-spina-bifida-latex-allergy",
+      "revision": 1,
+      "topicIds": [
+        "spina-bifida-latex-allergy"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "이분척추 수술을 받고 라텍스 알레르기가 확인된 영아의 부모가 퇴원 교육을 받았습니다. 추가 교육이 필요한 부모의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "아기에게 의료용 알림 팔찌를 채워 둘게요."
+        },
+        {
+          "id": "b",
+          "text": "젖병 꼭지를 살 때 천연고무 제품이 아닌지 확인할게요."
+        },
+        {
+          "id": "c",
+          "text": "집에 있는 고무 노리개젖꼭지는 계속 써도 괜찮겠죠."
+        },
+        {
+          "id": "d",
+          "text": "진료받을 때마다 라텍스 알레르기를 의료진에게 먼저 말할게요."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "이분척추가 있는 사람은 라텍스에 민감한 경우가 많고, 라텍스 알레르기가 있는 아기는 고무 젖꼭지와 노리개젖꼭지를 포함한 천연고무 제품을 쓰지 않아야 합니다. 의료용 알림 팔찌, 천연고무 제품 확인, 의료진과의 상의는 모두 올바른 이해입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "sickle-cell-tcd-stroke-screening",
+      "categoryId": "cat-peds",
+      "title": "겸상적혈구빈혈 아동의 뇌졸중 선별검사",
+      "englishTitle": "Stroke screening in children with sickle cell anemia",
+      "tag": "혈액",
+      "summary": "겸상적혈구빈혈 아동은 뇌졸중 위험이 높은 아이를 찾기 위해 2세부터 16세까지 매년 경두개 도플러(TCD) 초음파를 받습니다.",
+      "notes": [
+        "경두개 도플러(TCD) 초음파는 뇌졸중 위험이 높은 아동을 찾아낼 수 있는 검사입니다. 겸상적혈구빈혈 아동은 2세부터 16세까지 매년 받도록 권장됩니다.",
+        "갑자기 한쪽 몸이 저리거나 힘이 빠짐, 혼란이나 말을 알아듣기 어려움, 한쪽 또는 양쪽 눈이 잘 안 보임, 원인 모를 심한 두통은 뇌졸중 징후입니다. 증상 없이 생기는 무증상 뇌졸중은 MRI로만 찾을 수 있습니다."
+      ],
+      "reference": {
+        "label": "CDC · 겸상적혈구병 합병증: 뇌졸중",
+        "url": "https://www.cdc.gov/sickle-cell/complications/complications-of-scd-stroke.html"
+      }
+    },
+    "question": {
+      "id": "practice-sickle-cell-tcd-stroke-screening",
+      "revision": 1,
+      "topicIds": [
+        "sickle-cell-tcd-stroke-screening"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "겸상적혈구빈혈이 있는 3세 아동의 부모가 \"아이가 아무 증상이 없는데 왜 매년 경두개 도플러(TCD) 검사를 해야 하나요?\"라고 묻습니다. 간호사의 가장 적절한 답변은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "뇌졸중 위험이 높은 아이를 미리 찾아내는 검사라서, 2세부터 16세까지 매년 받도록 권장돼요."
+        },
+        {
+          "id": "b",
+          "text": "통증 위기가 언제 올지 예측하는 검사라서, 아프지 않을 때 받아야 해요."
+        },
+        {
+          "id": "c",
+          "text": "증상이 없으면 건너뛰고, 두통이 생길 때만 받으면 돼요."
+        },
+        {
+          "id": "d",
+          "text": "초등학교에 들어가기 전에 한 번만 받으면 충분해요."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "경두개 도플러(TCD)는 뇌졸중 위험이 높은 겸상적혈구빈혈 아동을 찾아내는 검사로, 2세부터 16세까지 매년 받도록 권장됩니다. 증상이 없는 아이도 대상이며, 한 번만 받거나 두통이 있을 때만 받는 검사가 아닙니다. 통증 위기를 예측하는 검사도 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "epiglottitis-airway-emergency",
+      "categoryId": "cat-peds",
+      "title": "후두개염의 기도 응급",
+      "englishTitle": "Epiglottitis: an airway emergency",
+      "tag": "호흡기",
+      "summary": "후두개염은 기도가 갑자기 완전히 막힐 수 있는 응급 질환이므로, 혀를 눌러 목 안을 들여다보지 않습니다.",
+      "notes": [
+        "고열과 인후통으로 시작해 침 흘림, 삼키기 어려움, 그렁거리는 숨소리(stridor), 목소리 변화, 청색증이 나타납니다. 숨쉬기 위해 몸을 세우고 앞으로 약간 숙여 앉기도 합니다.",
+        "혀를 눌러 목 안을 보려 하면 상태가 더 나빠질 수 있습니다. 후두 관찰은 갑작스러운 호흡 문제에 바로 대처할 수 있는 수술실 같은 곳에서 하는 것이 가장 좋습니다. Hib 백신이 대부분의 아동을 후두개염으로부터 보호합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 후두개염",
+        "url": "https://medlineplus.gov/ency/article/000605.htm"
+      }
+    },
+    "question": {
+      "id": "practice-epiglottitis-airway-emergency",
+      "revision": 1,
+      "topicIds": [
+        "epiglottitis-airway-emergency"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "4세 아동이 고열, 침 흘림, 그렁거리는 숨소리로 응급실에 왔습니다. 아동은 몸을 세우고 앞으로 숙인 채 앉아 있습니다. 간호사가 가장 먼저 해야 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "설압자로 혀를 눌러 인후를 관찰한다."
+        },
+        {
+          "id": "b",
+          "text": "인후 배양 검체를 얻기 위해 아동을 침대에 눕힌다."
+        },
+        {
+          "id": "c",
+          "text": "목의 통증을 덜도록 찬물을 마시게 한다."
+        },
+        {
+          "id": "d",
+          "text": "아동이 편한 자세를 유지하게 하고 즉시 의료진에게 기도 응급 상황을 알린다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "고열, 침 흘림, 그렁거리는 숨소리, 앞으로 숙여 앉는 자세는 후두개염을 의심하게 하며, 기도가 갑자기 막힐 수 있는 응급 상황입니다. 아이가 숨쉬기 편한 자세를 유지하게 하고 바로 도움을 요청합니다. 혀를 눌러 목 안을 보면 상태가 나빠질 수 있고, 후두 관찰은 호흡 문제에 대처할 수 있는 곳에서 해야 합니다. 삼키기도 어려운 상태이므로 물을 마시게 하는 것도 적절하지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "intussusception-currant-jelly-stool",
+      "categoryId": "cat-peds",
+      "title": "장중첩증의 징후",
+      "englishTitle": "Signs of intussusception in children",
+      "tag": "소화기",
+      "summary": "장중첩증은 갈수록 심해지는 간헐적 복통과 점액·피가 섞인 젤리 같은 변이 특징인 응급 질환입니다.",
+      "notes": [
+        "첫 징후는 흔히 복통으로 인한 갑작스럽고 큰 울음입니다. 통증은 간헐적으로 반복되며 돌아올 때마다 더 강하고 길어집니다. 영아는 울면서 무릎을 가슴 쪽으로 끌어당기기도 하고, 구토와 점액·피가 섞인 젤리 같은 변(currant jelly stool)이 나타납니다.",
+        "먼저 아이를 안정시키고 코위관을 넣고 정맥 수액을 줍니다. 공기나 조영제 관장으로 막힌 장을 풀 수 있고, 효과가 없으면 수술합니다. 정맥 수액과 영양은 정상 배변이 있을 때까지 계속합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 소아 장중첩증",
+        "url": "https://medlineplus.gov/ency/article/000958.htm"
+      }
+    },
+    "question": {
+      "id": "practice-intussusception-currant-jelly-stool",
+      "revision": 1,
+      "topicIds": [
+        "intussusception-currant-jelly-stool"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "10개월 영아가 몇 분 간격으로 갑자기 심하게 울며 무릎을 가슴 쪽으로 끌어당기고, 사이사이에는 비교적 조용합니다. 다음 중 장중첩증을 가장 강하게 시사하는 소견은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "묽은 노란색 변"
+        },
+        {
+          "id": "b",
+          "text": "점액과 피가 섞인 젤리 같은 변"
+        },
+        {
+          "id": "c",
+          "text": "수유 후 조금씩 흘러나오는 젖"
+        },
+        {
+          "id": "d",
+          "text": "단단하고 동글동글한 변"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "장중첩증은 간헐적으로 반복되며 점점 심해지는 복통, 무릎을 가슴으로 당기는 행동, 그리고 점액과 피가 섞인 젤리 같은 변이 특징입니다. 장중첩증은 응급 질환이므로 이런 소견이 보이면 바로 진료를 받아야 합니다. 나머지 선택지는 장중첩증의 특징적인 소견이 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "hip-dysplasia-pavlik-harness",
+      "categoryId": "cat-peds",
+      "title": "발달성 고관절 이형성증과 보조기",
+      "englishTitle": "Developmental hip dysplasia and the Pavlik harness",
+      "tag": "근골격",
+      "summary": "생후 6개월 전에 발견된 고관절 이형성증은 다리를 벌리고 바깥으로 돌린 개구리 다리 자세로 유지하는 보조기로 치료합니다.",
+      "notes": [
+        "신생아는 아무 증상이 없을 수도 있고, 한쪽 다리가 짧아 보이거나 허벅지·엉덩이 피부 주름이 비대칭이거나 탈구된 쪽의 움직임이 줄어들 수 있습니다. 가벼운 경우는 나중에 드러날 수 있어 여러 번 검진합니다.",
+        "보조기(파블릭 보조기, Pavlik harness)는 생후 6개월 전에 시작하면 대부분 효과가 있지만 더 큰 아이에게는 효과가 떨어집니다. 6개월 이후에 진단되거나 호전되지 않으면 수술이 필요할 때가 많습니다. 보조기는 피부 자극을 일으킬 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 발달성 고관절 이형성증",
+        "url": "https://medlineplus.gov/ency/article/000971.htm"
+      }
+    },
+    "question": {
+      "id": "practice-hip-dysplasia-pavlik-harness",
+      "revision": 1,
+      "topicIds": [
+        "hip-dysplasia-pavlik-harness"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "생후 2개월 영아가 발달성 고관절 이형성증으로 파블릭 보조기(Pavlik harness)를 착용하기 시작했습니다. 보조기의 목적을 올바르게 이해한 부모의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "다리를 벌리고 바깥으로 돌린 자세로 잡아 줘서 고관절이 제자리에 있게 하는 거예요."
+        },
+        {
+          "id": "b",
+          "text": "두 다리를 곧게 모아 붙여서 다리 길이를 똑같이 맞추는 거예요."
+        },
+        {
+          "id": "c",
+          "text": "다리 근육을 키워서 걸음마를 빨리 시작하게 하는 거예요."
+        },
+        {
+          "id": "d",
+          "text": "수술 상처를 보호하려고 수술 뒤에만 잠깐 쓰는 거예요."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "생후 6개월 전에 발견된 고관절 이형성증은 다리를 벌리고 바깥으로 돌린 개구리 다리 자세로 유지하는 보조기로 치료하며, 이 자세가 아이가 자라는 동안 고관절을 제자리에 잡아 줍니다. 다리를 모으거나 걸음마를 앞당기려는 장치가 아니며, 수술 뒤에는 보조기가 아니라 깁스를 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "bronchiolitis-distress-signs",
+      "categoryId": "cat-peds",
+      "title": "세기관지염 영아의 호흡곤란 징후",
+      "englishTitle": "Breathing distress signs in infant bronchiolitis",
+      "tag": "호흡기",
+      "summary": "세기관지염은 가벼운 감기로 시작해 2~3일 사이 쌕쌕거림과 기침이 심해질 수 있으며, 청색증·흉곽 함몰·콧구멍 벌렁임은 바로 진료가 필요한 신호입니다.",
+      "notes": [
+        "청색증, 매우 빠른 호흡, 갑자기 심해진 감기, 숨쉬기 힘들어함, 콧구멍 벌렁임이나 흉곽 함몰, 지나친 처짐이 보이면 바로 의료진에게 연락하거나 응급실로 갑니다.",
+        "항생제는 바이러스 감염에 효과가 없습니다. 집에서는 수분을 충분히 먹이고, 가습기로 공기를 촉촉하게 하며, 식염수 점비 후 코 흡인기로 코막힘을 덜어 줍니다. 아이 근처에서는 아무도 담배를 피우지 않게 합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 세기관지염",
+        "url": "https://medlineplus.gov/ency/article/000975.htm"
+      }
+    },
+    "question": {
+      "id": "practice-bronchiolitis-distress-signs",
+      "revision": 1,
+      "topicIds": [
+        "bronchiolitis-distress-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "세기관지염으로 집에서 돌보는 6개월 영아의 부모에게 바로 응급실에 와야 하는 징후를 교육합니다. 포함해야 할 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "입술이나 손톱이 파랗게 보인다."
+        },
+        {
+          "id": "b",
+          "text": "숨 쉴 때 갈비뼈 사이 피부가 쑥 들어간다."
+        },
+        {
+          "id": "c",
+          "text": "맑은 콧물이 나서 식염수 점비 후 흡인해 주어야 한다."
+        },
+        {
+          "id": "d",
+          "text": "숨 쉴 때 콧구멍이 벌렁거린다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "청색증, 흉곽(늑간) 함몰, 콧구멍 벌렁임은 산소가 부족하거나 숨쉬기 힘들다는 신호로 바로 진료가 필요합니다. 맑은 콧물은 집에서 식염수 점비와 코 흡인으로 관리할 수 있는 증상입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "head-lice-treatment-home-care",
+      "categoryId": "cat-peds",
+      "title": "머릿니 치료와 가정 관리",
+      "englishTitle": "Head lice treatment and home care",
+      "tag": "감염",
+      "summary": "머릿니 약은 설명서대로 쓰고 약 전에 컨디셔너를 쓰지 않으며, 알을 죽이지 못하는 약은 약 1주 뒤 다시 치료합니다.",
+      "notes": [
+        "샴푸·컨디셔너 겸용 제품이나 컨디셔너를 약보다 먼저 쓰지 않고, 약을 씻어낸 뒤 1~2일은 머리를 다시 감지 않습니다. 알을 죽이지 못하는 약이면 첫 치료 후 약 1주(약에 따라 7~9일) 뒤 다시 치료하고, 서캐 빗으로 서캐와 이를 빗어 냅니다.",
+        "치료 전 2일 동안 쓴 옷과 침구는 뜨거운 물(130°F, 약 54°C)로 세탁하고 고온 건조합니다. 세탁할 수 없는 물건은 비닐봉지에 2주 동안 밀봉합니다. 훈증 스프레이나 연막제는 흡입하거나 피부로 흡수되면 독성이 있을 수 있어 쓰지 않습니다."
+      ],
+      "reference": {
+        "label": "CDC · 머릿니 치료",
+        "url": "https://www.cdc.gov/lice/treatment/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-head-lice-treatment-home-care",
+      "revision": 1,
+      "topicIds": [
+        "head-lice-treatment-home-care"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "머릿니로 치료약을 처방받은 학령기 아동의 부모에게 교육합니다. 올바른 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "약을 바르기 전에 컨디셔너로 머리를 감겨 엉킨 머리를 풀어 준다."
+        },
+        {
+          "id": "b",
+          "text": "세탁할 수 없는 봉제 인형은 비닐봉지에 넣어 2주 동안 밀봉한다."
+        },
+        {
+          "id": "c",
+          "text": "집 안 전체에 살충 훈증 스프레이를 뿌린다."
+        },
+        {
+          "id": "d",
+          "text": "치료 전 2일 동안 쓴 베개 커버는 뜨거운 물로 빨고 고온 건조한다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "세탁할 수 없는 물건은 비닐봉지에 2주 동안 밀봉하고, 치료 전 2일 동안 쓴 침구와 옷은 뜨거운 물로 빨아 고온 건조합니다. 컨디셔너는 머릿니 약 전에 쓰지 않습니다. 훈증 스프레이나 연막제는 흡입하거나 피부로 흡수되면 독성이 있을 수 있어 쓰지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "placenta-previa-pelvic-rest",
+      "categoryId": "cat-mat",
+      "title": "전치태반과 질 내 금지",
+      "englishTitle": "Placenta previa: nothing in the vagina",
+      "tag": "산전 출혈",
+      "summary": "전치태반은 태반이 자궁경부를 일부 또는 전부 덮는 상태로, 주증상은 갑작스러운 질 출혈이며 질 안에 아무것도 넣지 않습니다.",
+      "notes": [
+        "주증상은 갑작스러운 질 출혈로, 흔히 임신 2기 말이나 3기 초에 시작합니다. 출혈은 심해서 생명을 위협할 수 있고, 저절로 멈췄다가 며칠이나 몇 주 뒤 다시 시작될 수 있습니다.",
+        "태반이 자궁경부를 덮고 있으면 질식 분만이 심한 출혈을 일으킬 수 있어 거의 모두 제왕절개가 필요합니다. 활동 줄이기와 골반 안정(성관계·탐폰·질 세척 금지)을 권하고 질 안에는 아무것도 넣지 않습니다. 출혈이 심하고 조절되지 않으면 응급 제왕절개를 할 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 전치태반",
+        "url": "https://medlineplus.gov/ency/article/000900.htm"
+      }
+    },
+    "question": {
+      "id": "practice-placenta-previa-pelvic-rest",
+      "revision": 1,
+      "topicIds": [
+        "placenta-previa-pelvic-rest"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "임신 32주 임부가 갑작스러운 질 출혈로 입원했고, 초음파에서 태반이 자궁경부를 완전히 덮고 있습니다. 간호사가 수행하기 전에 의료진에게 다시 확인해야 할 처방은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "산모와 태아 상태를 지속적으로 감시한다."
+        },
+        {
+          "id": "b",
+          "text": "출혈량과 패드 사용량을 기록한다."
+        },
+        {
+          "id": "c",
+          "text": "활동을 줄이고 침상 안정을 유지한다."
+        },
+        {
+          "id": "d",
+          "text": "손가락 내진으로 자궁경부 개대 정도를 확인한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "전치태반에서는 질 안에 아무것도 넣지 않습니다. 태반이 자궁경부를 덮고 있으면 내진이 심한 출혈을 일으킬 수 있으므로, 손가락 내진 처방은 수행하기 전에 의료진에게 확인해야 합니다. 산모와 태아 감시, 출혈량 기록, 활동 줄이기는 출혈이 다시 시작될 수 있는 전치태반 관리와 맞습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "postpartum-hemorrhage-uterine-massage",
+      "categoryId": "cat-mat",
+      "title": "산후출혈과 자궁 마사지",
+      "englishTitle": "Postpartum hemorrhage and uterine massage",
+      "tag": "산욕기",
+      "summary": "분만 후에는 자궁 긴장도, 출혈량, 혈압과 맥박을 사정하고, 자궁이 잘 수축되지 않으면 수축될 때까지 마사지합니다.",
+      "notes": [
+        "출혈량은 눈대중이 아니라 객관적으로 측정합니다. 출혈이 500 mL를 넘거나, 300 mL를 넘으면서 경고 징후(심박수 100회/분 초과, 수축기 혈압 100 mmHg 미만 또는 이완기 혈압 60 mmHg 미만, 빠른 출혈, 큰 혈괴)가 있으면 과다 출혈로 판단합니다.",
+        "자궁이 잘 수축되지 않으면 자궁 마사지를 하고 수축될 때까지 계속합니다. 동시에 옥시토신 같은 자궁수축제, 트라넥삼산, 정맥로 확보, 생식기 출혈 부위 확인, 상급 처치 요청을 함께 진행합니다."
+      ],
+      "reference": {
+        "label": "WHO · 산후출혈 대응 카드",
+        "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/pph-quick-card.pdf?sfvrsn=359ae7aa_1"
+      }
+    },
+    "question": {
+      "id": "practice-postpartum-hemorrhage-uterine-massage",
+      "revision": 1,
+      "topicIds": [
+        "postpartum-hemorrhage-uterine-massage"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "질식 분만 1시간 후, 산모의 자궁저부가 물렁하게 만져지고 패드가 빠르게 젖습니다. 맥박은 108회/분입니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30분 뒤 패드를 다시 확인하기로 계획한다."
+        },
+        {
+          "id": "b",
+          "text": "자궁이 단단해질 때까지 자궁저부를 마사지한다."
+        },
+        {
+          "id": "c",
+          "text": "산모에게 물을 충분히 마시도록 권한다."
+        },
+        {
+          "id": "d",
+          "text": "회음부 부기를 줄이기 위해 얼음주머니를 대어 준다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "자궁이 물렁하고(수축 불량) 출혈이 빠르며 심박수가 100회/분을 넘으면 산후출혈을 의심합니다. 자궁이 잘 수축되지 않으면 바로 자궁 마사지를 시작해 수축될 때까지 계속하고, 자궁수축제 투여와 상급 처치 요청을 함께 진행합니다. 30분 뒤 재확인은 처치를 늦추고, 수분 섭취나 회음부 냉찜질은 자궁 수축 불량에 대한 처치가 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "oxytocin-uterine-hyperstimulation",
+      "categoryId": "cat-mat",
+      "title": "옥시토신 투여 중 자궁 과자극",
+      "englishTitle": "Uterine hyperstimulation during oxytocin infusion",
+      "tag": "산과 약물",
+      "summary": "옥시토신 투여 중 자궁 과활동이나 태아 곤란이 보이면 즉시 주입을 멈추고, 산모에게 산소를 주며 옆으로 눕힙니다.",
+      "notes": [
+        "너무 강하거나 오래 지속되는 수축, 또는 수축 사이 자궁 휴지기 압력이 15~20 mmHg 이상인 과자극은 급속 분만, 자궁파열, 경부·질 열상, 산후출혈, 태아 저산소증으로 이어질 수 있습니다. 주입 속도는 수액 펌프로 정확하게 조절합니다.",
+        "옥시토신은 기본 전해질 수액에 피기백으로 연결해, 수액은 유지한 채 옥시토신만 바로 멈출 수 있게 합니다. 옥시토신은 항이뇨 작용이 있어 많은 용량을 오래 주입하면 경련을 동반한 수분 중독이 생길 수 있습니다."
+      ],
+      "reference": {
+        "label": "DailyMed · 피토신(옥시토신) 주사 설명서",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad"
+      }
+    },
+    "question": {
+      "id": "practice-oxytocin-uterine-hyperstimulation",
+      "revision": 1,
+      "topicIds": [
+        "oxytocin-uterine-hyperstimulation"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "옥시토신으로 유도분만 중인 산모의 자궁수축이 매우 강하고 길게 이어지며, 태아 심박동에 감속이 나타납니다. 간호사가 즉시 해야 할 행동을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "옥시토신 주입을 즉시 멈춘다."
+        },
+        {
+          "id": "b",
+          "text": "산모를 옆으로 눕힌다."
+        },
+        {
+          "id": "c",
+          "text": "산모에게 산소를 투여한다."
+        },
+        {
+          "id": "d",
+          "text": "옥시토신이 연결된 기본 수액도 함께 잠근다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "자궁 과활동이나 태아 곤란이 보이면 옥시토신 주입을 즉시 멈추고, 산모에게 산소를 주며 가능하면 옆으로 눕힌 뒤 의료진이 바로 평가하게 합니다. 옥시토신은 기본 수액에 피기백으로 연결해 옥시토신만 멈추고 기본 수액은 계속 들어가게 하므로, 기본 수액까지 잠글 필요는 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "molar-pregnancy-hcg-follow-up",
+      "categoryId": "cat-mat",
+      "title": "포상기태 치료 후 hCG 추적",
+      "englishTitle": "Follow-up after a molar pregnancy",
+      "tag": "임신 초기 합병증",
+      "summary": "포상기태는 제거술 후 hCG 수치를 추적하며, 6~12개월 동안 믿을 만한 피임법으로 임신을 피합니다.",
+      "notes": [
+        "임신 첫 3개월의 질 출혈, 심한 오심·구토, 너무 크거나 작은 자궁, 임신 초기의 고혈압과 부종 같은 증상이 나타날 수 있습니다. 초음파에서는 눈보라(snowstorm) 모양이 보입니다.",
+        "치료 후 hCG를 추적해 비정상 조직이 다시 자라지 않는지 확인합니다. 너무 빨리 다시 임신하면 포상기태가 다시 생길 위험이 높습니다. 일부는 침윤성 기태로 진행하고, 매우 드물게 융모막암종이 생길 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 포상기태",
+        "url": "https://medlineplus.gov/ency/article/000909.htm"
+      }
+    },
+    "question": {
+      "id": "practice-molar-pregnancy-hcg-follow-up",
+      "revision": 1,
+      "topicIds": [
+        "molar-pregnancy-hcg-follow-up"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "흡인 소파술로 포상기태를 제거한 환자에게 퇴원 교육을 했습니다. 교육 내용을 올바르게 이해한 환자의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "hCG 검사가 한 번 정상으로 나오면 바로 임신을 시도해도 되죠."
+        },
+        {
+          "id": "b",
+          "text": "수술로 조직을 다 제거했으니 혈액검사는 더 받지 않아도 돼요."
+        },
+        {
+          "id": "c",
+          "text": "앞으로 6~12개월은 믿을 만한 피임법을 쓰면서 hCG 검사를 계속 받을게요."
+        },
+        {
+          "id": "d",
+          "text": "다음 임신에서는 포상기태가 다시 생길 걱정이 없어요."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "포상기태 치료 후에는 hCG 수치를 추적해 비정상 조직이 다시 자라지 않는지 확인하고, 이를 정확히 평가할 수 있도록 6~12개월 동안 믿을 만한 피임법을 씁니다. 너무 빨리 임신하면 포상기태가 다시 생길 위험이 높으므로 검사 한 번 결과로 바로 임신을 시도하거나 추적검사를 그만두는 것은 잘못된 이해입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "amniocentesis-complication-signs",
+      "categoryId": "cat-mat",
+      "title": "양수천자 후 합병증 관찰",
+      "englishTitle": "Watching for complications after amniocentesis",
+      "tag": "산전 검사",
+      "summary": "양수천자는 가는 바늘로 양수를 조금 빼내는 진단검사로, 위험은 적지만 양수 누출, 질 출혈, 감염, 유산이 생길 수 있습니다.",
+      "notes": [
+        "보통 임신 15~20주에 하며 먼저 초음파로 태아 위치를 확인합니다. 시술 전에 혈액형과 Rh를 확인하고, Rh 음성이면 Rho(D) 면역글로불린 주사를 맞을 수 있습니다.",
+        "모든 임부에게 하는 선별검사가 아니라 위험이 높은 임부에게 제안하는 진단검사입니다. 위험은 적지만 감염이나 태아 손상, 유산, 양수 누출, 질 출혈이 생길 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 양수천자",
+        "url": "https://medlineplus.gov/ency/article/003921.htm"
+      }
+    },
+    "question": {
+      "id": "practice-amniocentesis-complication-signs",
+      "revision": 1,
+      "topicIds": [
+        "amniocentesis-complication-signs"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "임신 17주 임부가 양수천자를 받았습니다. 다음 중 양수천자의 합병증을 시사하는 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "질에서 맑은 액체가 계속 흘러나온다."
+        },
+        {
+          "id": "b",
+          "text": "Rh 음성이어서 시술 전에 면역글로불린 주사를 맞았다."
+        },
+        {
+          "id": "c",
+          "text": "질 출혈이 있다."
+        },
+        {
+          "id": "d",
+          "text": "시술 전에 초음파로 태아 위치를 확인했다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "양수천자의 위험으로는 양수 누출, 질 출혈, 감염, 유산 등이 있으므로 질에서 액체가 새거나 출혈이 있으면 합병증을 의심합니다. Rh 음성 임부의 면역글로불린 주사와 시술 전 초음파 확인은 정상적인 준비 과정이지 합병증이 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "hellp-syndrome-recognition",
+      "categoryId": "cat-mat",
+      "title": "HELLP 증후군 알아보기",
+      "englishTitle": "Recognizing HELLP syndrome",
+      "tag": "고혈압성 질환",
+      "summary": "HELLP 증후군은 용혈, 간 효소 상승, 혈소판 감소가 함께 나타나는 전자간증의 변형으로, 오른쪽 윗배 통증이 중요한 단서입니다.",
+      "notes": [
+        "피로감, 체액 저류와 체중 증가, 두통, 점점 심해지는 오심·구토, 오른쪽 윗배나 윗배 가운데 통증, 흐린 시야가 나타날 수 있습니다. 검사에서는 혈압 상승, 간 효소 상승, 혈소판 감소, 단백뇨가 보일 수 있습니다.",
+        "주된 치료는 아기가 미숙하더라도 가능한 한 빨리 분만하는 것입니다. 경련 예방을 위한 황산마그네슘, 혈압약, 태아 폐 성숙을 위한 코르티코스테로이드를 쓸 수 있습니다. 파종성혈관내응고(DIC), 간 출혈, 태반조기박리 같은 합병증이 생길 수 있습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · HELLP 증후군",
+        "url": "https://medlineplus.gov/ency/article/000890.htm"
+      }
+    },
+    "question": {
+      "id": "practice-hellp-syndrome-recognition",
+      "revision": 1,
+      "topicIds": [
+        "hellp-syndrome-recognition"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "임신 34주 전자간증 임부가 오른쪽 윗배 통증과 점점 심해지는 오심을 호소합니다. 다음 중 HELLP 증후군을 가장 강하게 시사하는 검사 결과 조합은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "간 효소 상승과 혈소판 감소"
+        },
+        {
+          "id": "b",
+          "text": "간 효소 정상과 혈소판 증가"
+        },
+        {
+          "id": "c",
+          "text": "적혈구 증가와 빌리루빈 감소"
+        },
+        {
+          "id": "d",
+          "text": "혈당 상승과 요케톤 양성"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "HELLP는 용혈(H), 간 효소 상승(EL), 혈소판 감소(LP)를 뜻합니다. 전자간증 임부가 오른쪽 윗배 통증과 심해지는 오심을 호소하면서 간 효소가 오르고 혈소판이 줄었다면 HELLP 증후군을 강하게 의심합니다. 용혈이 있으면 적혈구가 파괴되므로 적혈구 증가는 맞지 않고, 혈당과 케톤 이상은 HELLP의 세 가지 핵심 소견에 들지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "mammogram-preparation",
+      "categoryId": "cat-mat",
+      "title": "유방촬영술 전 준비",
+      "englishTitle": "Preparing for a mammogram",
+      "tag": "여성 건강",
+      "summary": "유방촬영 당일에는 겨드랑이와 유방에 데오도란트, 향수, 파우더, 연고를 바르지 않습니다.",
+      "notes": [
+        "이런 물질은 영상 일부를 가리거나 이상 소견처럼 보이는 허상(artifact)을 만들 수 있습니다. 목과 가슴 부위의 장신구도 모두 뺍니다.",
+        "임신 중이거나 수유 중이거나 유방 생검을 받은 적이 있으면 의료진과 방사선사에게 알립니다. 유방을 누를 때 잠깐 아프거나 불편할 수 있지만 좋은 영상을 얻으려면 필요합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 유방촬영술",
+        "url": "https://medlineplus.gov/ency/article/003380.htm"
+      }
+    },
+    "question": {
+      "id": "practice-mammogram-preparation",
+      "revision": 1,
+      "topicIds": [
+        "mammogram-preparation"
+      ],
+      "lang": "ko",
+      "kind": "single_select",
+      "stem": "선별 유방촬영술을 예약한 환자가 검사 당일 준비에 대해 묻습니다. 간호사의 올바른 안내는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "압박할 때 덜 아프도록 유방에 보습 연고를 발라 오세요."
+        },
+        {
+          "id": "b",
+          "text": "땀 냄새가 나지 않도록 데오도란트를 바르고 오세요."
+        },
+        {
+          "id": "c",
+          "text": "목걸이는 영상에 영향을 주지 않으니 하고 오셔도 돼요."
+        },
+        {
+          "id": "d",
+          "text": "겨드랑이와 유방에 데오도란트, 파우더, 연고를 바르지 말고 오세요."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "데오도란트, 향수, 파우더, 연고는 영상 일부를 가리거나 이상 소견처럼 보이는 허상을 만들 수 있으므로 검사 당일 겨드랑이와 유방에 바르지 않습니다. 목과 가슴 부위의 장신구도 빼야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "lymphedema-arm-protection",
+      "categoryId": "cat-mat",
+      "title": "유방암 치료 후 림프부종 팔 관리",
+      "englishTitle": "Protecting the arm with lymphedema after breast cancer treatment",
+      "tag": "여성 건강",
+      "summary": "겨드랑이 림프절을 제거한 유방암 치료 후에는 같은 쪽 팔에 림프부종이 생길 수 있어, 그 팔을 압박과 상처로부터 보호합니다.",
+      "notes": [
+        "림프부종은 치료 직후뿐 아니라 수년 뒤에도 생길 수 있습니다. 팔이 무겁거나 꽉 끼는 느낌, 부기, 저림을 느끼면 바로 의사에게 알립니다. 일찍 치료를 시작할수록 조절하기 쉽습니다.",
+        "혈압 측정과 채혈은 림프부종이 없는 팔에서 합니다. 요리나 정원 일을 할 때는 장갑을 끼고, 꽉 끼는 장신구나 옷, 그 팔로 가방 들기를 피합니다. 붉어짐, 열감, 발열 같은 봉와직염 징후가 있으면 바로 연락합니다."
+      ],
+      "reference": {
+        "label": "NCI · 림프부종과 암",
+        "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+      }
+    },
+    "question": {
+      "id": "practice-lymphedema-arm-protection",
+      "revision": 1,
+      "topicIds": [
+        "lymphedema-arm-protection"
+      ],
+      "lang": "ko",
+      "kind": "multiple_select",
+      "stem": "왼쪽 유방절제술과 겨드랑이 림프절 제거를 받은 뒤 왼팔에 림프부종이 생긴 환자에게 교육합니다. 올바른 내용을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "혈압은 오른팔에서 재 달라고 요청한다."
+        },
+        {
+          "id": "b",
+          "text": "무거운 장바구니는 왼팔에 걸어 든다."
+        },
+        {
+          "id": "c",
+          "text": "정원 일을 할 때 장갑을 낀다."
+        },
+        {
+          "id": "d",
+          "text": "왼팔이 붉어지고 열이 나면 며칠 지켜본 뒤 연락한다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "혈압 측정과 채혈은 림프부종이 없는 팔에서 하고, 정원 일이나 요리를 할 때는 장갑으로 손을 보호합니다. 림프부종이 있는 팔로 가방이나 짐을 드는 것은 피합니다. 붉어짐, 열감, 발열은 생명을 위협할 수 있는 봉와직염의 징후이므로 지켜보지 말고 바로 연락해야 합니다."
+    }
+  }
+]
