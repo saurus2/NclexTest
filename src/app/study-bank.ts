@@ -1,12 +1,22 @@
-import { loadDemoBank } from '../content/bank'
+import { loadDemoBank, loadPublishedBank } from '../content/bank'
 import { makeCatalog } from '../domain/catalog'
 import type { CatalogEntry } from '../domain/catalog'
 
 export type StudyBank = ReturnType<typeof readStudyBank>
 
 export function readStudyBank() {
-  const bank = loadDemoBank()
-  return { ...bank, catalog: makeCatalog(bank.questions, bank.topics) }
+  const bank = loadPublishedBank()
+  const legacy = loadDemoBank()
+  const practiceCatalog = makeCatalog(bank.questions, bank.topics)
+  return {
+    bankVersion: bank.bankVersion,
+    practiceCatalog,
+    practiceCategories: bank.categories,
+    practiceQuestions: bank.questions,
+    categories: [...bank.categories, ...legacy.categories],
+    questions: [...bank.questions, ...legacy.questions],
+    catalog: [...practiceCatalog, ...makeCatalog(legacy.questions, legacy.topics)],
+  }
 }
 
 export function summarizeQuestion(bank: StudyBank, { question, topics }: CatalogEntry) {

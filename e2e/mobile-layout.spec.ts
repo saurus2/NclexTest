@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { single } from './practice-fixtures'
 import type { Page } from '@playwright/test'
 
 test.use({ isMobile: true, hasTouch: true })
@@ -55,14 +56,21 @@ for (const width of [320, 360, 390]) {
     await assertFits(page, width, 'author with validation errors')
 
     await page.goto('./#/')
-    await page.getByRole('searchbox', { name: '문제 검색' }).fill('세모')
+    await page.getByRole('searchbox', { name: '문제 검색' }).fill(single.query)
     await page.getByRole('button', { name: '연습 시작' }).tap()
-    await page.getByRole('radio', { name: '세모', exact: true }).check()
+    await page.getByRole('radio', { name: single.correct, exact: true }).check()
     await expect(page.getByRole('button', { name: '답 제출' })).toBeEnabled()
     await assertFits(page, width, 'quiz with a selection')
     await page.getByRole('button', { name: '답 제출' }).tap()
     await expect(page.getByRole('heading', { name: '정답입니다' })).toBeVisible()
     await assertFits(page, width, 'quiz feedback')
+    const feedback = page.getByRole('region', { name: '채점 결과' })
+    await expect(feedback.getByText(single.explanation)).toBeVisible()
+    await expect(feedback.getByRole('link', { name: 'NHLBI · COPD의 증상' })).toHaveAttribute('href', 'https://www.nhlbi.nih.gov/health/copd/symptoms')
+    await feedback.getByRole('link', { name: '개념 정리', exact: true }).tap()
+    await expect(page.getByRole('heading', { name: single.topic, level: 1 })).toBeVisible()
+    await page.goBack()
+    await expect(feedback.getByText(single.explanation)).toBeVisible()
     await page.getByRole('button', { name: '결과 보기' }).tap()
     await expect(page.getByRole('heading', { name: '연습 결과', level: 1 })).toBeVisible()
     await assertFits(page, width, 'results')

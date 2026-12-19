@@ -2,6 +2,8 @@ import { z } from 'zod'
 import type { PracticeQuestion, Topic } from '../domain/models'
 import { correctOptionIds } from '../domain/study'
 import demoBank from './demo-bank.json'
+import { publishedCategories, publishedConcepts } from './published-concepts'
+import publishedQuestions from './published-questions.json'
 
 const text = z.string().trim().min(1)
 const questionDetails = z.object({
@@ -30,7 +32,7 @@ const bankSchema = z.object({
   questions: z.array(question).min(1),
 })
 
-interface DemoBank {
+interface QuestionBank {
   bankSchemaVersion: 1
   bankVersion: string
   categories: { id: string; label: string }[]
@@ -44,7 +46,7 @@ function uniqueIds(ids: string[], context: string) {
   }
 }
 
-export function parseBank(input: unknown): DemoBank {
+export function parseBank(input: unknown): QuestionBank {
   const bank = bankSchema.parse(input)
   uniqueIds(bank.categories.map(({ id }) => id), '분야')
   const categoryIds = new Set(bank.categories.map(({ id }) => id))
@@ -73,6 +75,21 @@ export function parseBank(input: unknown): DemoBank {
   return bank
 }
 
-export function loadDemoBank(): DemoBank {
+export function loadDemoBank(): QuestionBank {
   return parseBank(demoBank)
+}
+
+export function loadPublishedBank(): QuestionBank {
+  return parseBank({
+    bankSchemaVersion: 1,
+    bankVersion: 'published-1',
+    categories: publishedCategories,
+    topics: publishedConcepts.map(({ id, categoryId, title, englishTitle, tag }) => ({
+      id,
+      categoryId,
+      title: { ko: title, en: englishTitle },
+      tags: [tag],
+    })),
+    questions: publishedQuestions,
+  })
 }

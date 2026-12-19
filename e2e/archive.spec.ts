@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { single } from './practice-fixtures'
 
 const categories = [
   '성인간호',
@@ -96,7 +97,7 @@ test('finds practice from the archive and resumes an answer after visiting it ag
   await menu.getByRole('button', { name: '문제 풀기', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'NCLEX 연습 문제' })).toBeVisible()
   await page.getByRole('button', { name: '연습 시작' }).click()
-  const answer = page.getByRole('radio', { name: '세모', exact: true })
+  const answer = page.getByRole('radio', { name: single.correct, exact: true })
   await answer.check()
   await expect(page.getByRole('button', { name: '답 제출' })).toBeEnabled()
   const sessionUrl = page.url()

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { z } from 'zod'
-import { publishedConcepts } from './published-concepts'
+import { publishedCategories, publishedConcepts } from './published-concepts'
 
 const runSchema = z.object({ text: z.string(), bold: z.boolean().optional() })
 const runList = z.array(z.array(runSchema))
@@ -26,20 +26,9 @@ export type Archive = z.infer<typeof archiveSchema>
 export type ArchiveTopic = Archive['topics'][number]
 export type ArchiveRun = z.infer<typeof runSchema>
 
-const categories = [
-  { id: 'cat-med', label: '성인간호' },
-  { id: 'cat-peds', label: '아동간호' },
-  { id: 'cat-mat', label: '모성간호' },
-  { id: 'cat-psych', label: '정신간호' },
-  { id: 'cat-fund', label: '기본간호 · 안전' },
-  { id: 'cat-pharm', label: '약리' },
-  { id: 'cat-mgmt', label: '관리' },
-  { id: 'cat-comm', label: '지역사회보건' },
-]
-
 export const publicArchive: Archive = {
   source: { title: '공개 간호 학습 개념' },
-  categories,
+  categories: publishedCategories,
   topics: publishedConcepts.map(({ notes, ...concept }) => ({
     ...concept,
     paragraphs: [[{ text: concept.summary, bold: true }], ...notes.map((text) => [{ text }])],

@@ -257,6 +257,8 @@ body { margin: 0; }
 .study-feedback.incorrect { background: #fff2f2; color: #8b373a; }
 .study-feedback h2 { margin-bottom: .22rem; font-size: 1rem; }
 .study-feedback p { color: var(--study-ink); white-space: pre-line; }
+.study-rationale-links { display: flex; flex-wrap: wrap; column-gap: 1rem; margin-top: .25rem; }
+.study-rationale-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--study-ink); font-size: .9rem; font-weight: 600; overflow-wrap: anywhere; }
 .study-quiz-actions, .study-results-actions { justify-content: flex-end; margin-top: 1.25rem; }
 .study-message.study-message-error { background: #fff1f1; border: 1px solid #e9b6bc; color: #812b34; padding: .65rem .9rem; border-radius: .65rem; margin-top: .95rem; }
 

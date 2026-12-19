@@ -41,7 +41,7 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
 
     function refresh() {
       const request = ++generation
-      studyRepository.getLatestAttempts(bank.questions).then(
+      studyRepository.getLatestAttempts(bank.practiceQuestions).then(
         (attempts) => {
           if (request !== generation) return
           setSnapshot({ attempts, today: new Date() })
@@ -73,8 +73,8 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
   }, [bank, loadVersion])
 
   const { entries, byId } = useMemo(() => {
-    const items = snapshot ? buildTodayReview(bank.questions, snapshot.attempts, snapshot.today) : []
-    const catalog = new Map(bank.catalog.map((entry) => [entry.question.id, entry]))
+    const items = snapshot ? buildTodayReview(bank.practiceQuestions, snapshot.attempts, snapshot.today) : []
+    const catalog = new Map(bank.practiceCatalog.map((entry) => [entry.question.id, entry]))
     return {
       byId: new Map(items.map(({ question }) => [question.id, question])),
       entries: items.flatMap(({ question, reason }) => {

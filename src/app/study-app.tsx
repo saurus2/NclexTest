@@ -17,7 +17,7 @@ function loadBank() {
   try {
     return readStudyBank()
   } catch (error) {
-    console.error('Demo bank validation failed.', error)
+    console.error('Question bank validation failed.', error)
     return null
   }
 }

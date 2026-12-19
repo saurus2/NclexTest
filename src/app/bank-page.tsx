@@ -46,7 +46,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
     setLoadVersion((version) => version + 1)
   }
 
-  const matches = searchCatalog(bank.catalog, search, category)
+  const matches = searchCatalog(bank.practiceCatalog, search, category)
     .filter(({ question }) => !kind || question.kind === kind)
   const count = Math.min(requestedCount, matches.length, maxSessionQuestions)
   const begin = () => { void start.start(matches.slice(0, count).map(({ question }) => question)) }
@@ -63,7 +63,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
           search,
           category,
           kind,
-          categories: bank.categories,
+          categories: bank.practiceCategories,
           count,
           onSearch: setSearch,
           onCategory: setCategory,

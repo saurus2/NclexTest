@@ -1,5 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
+import { Link } from 'react-router';
+import type { PublishedConcept } from '../content/published-concepts';
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
@@ -24,6 +26,16 @@ export interface QuizFeedback {
   correct: boolean;
   correctOptionIds: readonly string[];
   rationale: string;
+  concept?: PublishedConcept;
+}
+
+function RationaleLinks({ concept }: { concept: PublishedConcept }) {
+  return (
+    <div className="study-rationale-links">
+      <Link to={`/archive?scope=public&topic=${concept.id}`}>개념 정리</Link>
+      <a href={concept.reference.url} target="_blank" rel="noreferrer">{concept.reference.label}</a>
+    </div>
+  );
 }
 
 const questionKindLabels: Record<QuestionKind, string> = {
@@ -173,7 +185,7 @@ export function BankView({
     <>
       <section className="study-bank-intro" aria-labelledby="bank-heading">
         <h1 id="bank-heading">NCLEX 연습 문제</h1>
-        <p>문제를 풀고 정답의 근거를 확인하세요.</p>
+        <p>분야별 창작 문제를 풀고 해설과 근거 자료를 확인하세요.</p>
         <div className="study-actions study-bank-actions">
           {resume && onResume && (
             <button className="study-button" type="button" onClick={onResume} disabled={busy}>
@@ -379,6 +391,7 @@ export function QuizView({
               <section className={`study-feedback${feedback.correct ? ' correct' : ' incorrect'}`} aria-label="채점 결과">
                 <h2>{feedback.correct ? '정답입니다' : '오답입니다'}</h2>
                 <p>{feedback.rationale}</p>
+                {feedback.concept && <RationaleLinks concept={feedback.concept} />}
               </section>
             )}
           </div>
@@ -513,7 +526,7 @@ export function ResultsView({
   onRestart?: () => void;
   reattemptIds?: readonly string[];
   onReattempt?: (ids: string[]) => void;
-  items?: readonly { id: string; prompt: string; correct: boolean; rationale?: string }[];
+  items?: readonly { id: string; prompt: string; correct: boolean; rationale?: string; concept?: PublishedConcept }[];
   busy?: boolean;
   error?: string;
 }) {
@@ -559,6 +572,7 @@ export function ResultsView({
                 <span>{item.prompt}</span>
               </summary>
               {item.rationale ? <p>{item.rationale}</p> : <p>확인할 수 있는 해설이 없습니다.</p>}
+              {item.concept && <RationaleLinks concept={item.concept} />}
             </details>
           ))}
         </section>

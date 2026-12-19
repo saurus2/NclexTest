@@ -9,6 +9,17 @@ export interface PublishedConcept {
   reference: { label: string; url: string }
 }
 
+export const publishedCategories = [
+  { id: 'cat-med', label: '성인간호' },
+  { id: 'cat-peds', label: '아동간호' },
+  { id: 'cat-mat', label: '모성간호' },
+  { id: 'cat-psych', label: '정신간호' },
+  { id: 'cat-fund', label: '기본간호 · 안전' },
+  { id: 'cat-pharm', label: '약리' },
+  { id: 'cat-mgmt', label: '관리' },
+  { id: 'cat-comm', label: '지역사회보건' },
+]
+
 export const publishedConcepts: PublishedConcept[] = [
   {
     id: 'copd-assessment', categoryId: 'cat-med', title: 'COPD 증상 사정', englishTitle: 'COPD symptom assessment', tag: '호흡',
@@ -20,7 +31,7 @@ export const publishedConcepts: PublishedConcept[] = [
     id: 'postoperative-breathing', categoryId: 'cat-med', title: '수술 후 호흡 관리', englishTitle: 'Postoperative breathing', tag: '수술 후 간호',
     summary: '수술 뒤 심호흡과 기침 교육이 필요한 이유를 설명할 수 있습니다.',
     notes: ['수술 후에는 통증이나 움직임 감소로 깊게 숨쉬기 어려울 수 있습니다. 심호흡과 기침은 폐를 펴고 분비물을 배출하는 데 도움이 됩니다.', '학습할 때는 심호흡의 목적과 기침의 목적을 각각 한 문장으로 설명해 봅니다.'],
-    reference: { label: 'MedlinePlus · 수술 후 심호흡', url: 'https://medlineplus.gov/ency/patientinstructions/000440.htm' },
+    reference: { label: 'NHS · 수술 후 심호흡과 기침', url: 'https://www.cht.nhs.uk/services/clinical-services/enhanced-recovery-after-surgery/deep-breathing-exercises' },
   },
   {
     id: 'child-milestones', categoryId: 'cat-peds', title: '15개월 발달 관찰', englishTitle: '15-month developmental milestones', tag: '성장·발달',
@@ -44,13 +55,13 @@ export const publishedConcepts: PublishedConcept[] = [
     id: 'breastfeeding-support', categoryId: 'cat-mat', title: '모유수유 지원', englishTitle: 'Breastfeeding support', tag: '부모 교육',
     summary: '수유 교육에는 어려움을 말할 수 있는 기회와 지원 연결이 포함됩니다.',
     notes: ['수유에 관한 보호자의 목표와 현재 겪는 어려움을 먼저 묻습니다.', '학습 시에는 출산 전 교육, 출산 직후 지원, 퇴원 후 상담 연결을 구분해 정리합니다.'],
-    reference: { label: 'CDC · 모유수유 권고와 지원 자료', url: 'https://www.cdc.gov/breastfeeding/php/guidelines-recommendations/index.html' },
+    reference: { label: 'CDC · 모유수유 지원', url: 'https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/what-to-expect-while-breastfeeding.html' },
   },
   {
     id: 'therapeutic-communication', categoryId: 'cat-psych', title: '치료적 의사소통', englishTitle: 'Therapeutic communication', tag: '면담',
     summary: '개방형 질문, 경청, 바꾸어 말하기의 역할을 구분합니다.',
     notes: ['개방형 질문은 환자가 자기 말로 상황을 설명하도록 돕습니다. 바꾸어 말하기는 간호사가 이해한 내용이 맞는지 확인하는 방법입니다.', '답변을 연습할 때는 성급한 조언보다 감정과 걱정을 들을 수 있는 응답을 만들어 봅니다.'],
-    reference: { label: 'Open RN · 치료적 의사소통 기법', url: 'https://www.ncbi.nlm.nih.gov/books/NBK610828/table/ptii.tab1/' },
+    reference: { label: 'Open RN · 치료적 의사소통 기법', url: 'https://wtcs.pressbooks.pub/nursingfundamentals/chapter/2-3-communicating-with-patients/' },
   },
   {
     id: 'hand-hygiene', categoryId: 'cat-fund', title: '손위생과 장갑', englishTitle: 'Hand hygiene and gloves', tag: '감염 예방',
@@ -74,7 +85,7 @@ export const publishedConcepts: PublishedConcept[] = [
     id: 'medication-reconciliation', categoryId: 'cat-pharm', title: '약물 목록 대조', englishTitle: 'Medication reconciliation', tag: '투약 안전',
     summary: '환자의 실제 복용 목록과 진료 전환 시 처방을 비교합니다.',
     notes: ['입원·전동·퇴원처럼 진료 장소나 팀이 바뀔 때 기존 복용 정보와 새 처방을 대조합니다.', '누락, 중복, 용량 차이를 발견하면 처방 의도를 확인하고 정리한 목록을 다음 팀이나 환자에게 전달하는 과정을 학습합니다.'],
-    reference: { label: 'AHRQ · 약물 목록 대조 도구', url: 'https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html' },
+    reference: { label: 'AHRQ · 약물 목록 대조 도구', url: 'https://www.ahrq.gov/patient-safety/settings/hospital/match/chapter-3.html' },
   },
   {
     id: 'sbar-handoff', categoryId: 'cat-mgmt', title: 'SBAR 인계', englishTitle: 'SBAR handoff', tag: '인계',

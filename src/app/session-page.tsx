@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router'
+import { publishedConcepts } from '../content/published-concepts'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark, PracticeQuestion, StudySession } from '../domain/models'
 import {
@@ -20,6 +21,8 @@ import { errorMessage, Notice, Screen } from './study-screen'
 type StudyRecord = { session: StudySession; attempts: Attempt[] }
 type Action = () => Promise<void>
 type SessionView = 'quiz' | 'results'
+
+const conceptsById = new Map(publishedConcepts.map((concept) => [concept.id, concept]))
 
 async function readCurrentSession(id: string, questions: readonly PracticeQuestion[]) {
   const record = await studyRepository.readSession(id)
@@ -78,6 +81,7 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
       prompt: question?.stem ?? '이전 버전의 문항',
       correct: attempt.outcome === 'correct',
       rationale: question?.explanation,
+      concept: question && conceptsById.get(question.topicIds[0]),
     }]
   })
 
@@ -278,6 +282,7 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
           correct: attempt.outcome === 'correct',
           correctOptionIds: correctOptionIds(question),
           rationale: question.explanation,
+          concept: conceptsById.get(question.topicIds[0]),
         }}
         busy={busy}
         error={error ?? bookmarkError}
