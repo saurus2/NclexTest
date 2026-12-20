@@ -7,6 +7,7 @@ import { BankView } from '../features/study-views'
 import type { QuestionKind } from '../features/study-views'
 import { studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
+import { useQuestionLanguage } from './question-language'
 import { summarizeQuestion } from './study-bank'
 import type { StudyBank } from './study-bank'
 import { errorMessage, Notice, Screen } from './study-screen'
@@ -28,6 +29,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   const requestedKind = params.get('kind')
   const kind: QuestionKind | '' = requestedKind === 'single_select' || requestedKind === 'multiple_select' ? requestedKind : ''
   const [requestedCount, setRequestedCount] = useState(defaultCount)
+  const [language, setLanguage] = useQuestionLanguage()
 
   useEffect(() => {
     let current = true
@@ -72,7 +74,9 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   return (
     <Screen view="bank">
       <BankView
-        questions={matches.map((entry) => summarizeQuestion(bank, entry))}
+        questions={matches.map((entry) => summarizeQuestion(bank, entry, language))}
+        language={language}
+        onLanguage={setLanguage}
         filters={{
           search,
           category,

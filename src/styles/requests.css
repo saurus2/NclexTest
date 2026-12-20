@@ -1,0 +1,15 @@
+.requests-page textarea { box-sizing: border-box; width: 100%; margin-block: .35rem .6rem; border: 1px solid #ccd5df; border-radius: .6rem; padding: .6rem .7rem; font: inherit; resize: vertical; }
+.requests-form label { font-weight: 700; }
+.requests-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.requests-help { margin-top: .7rem; color: #536273; font-size: .88rem; overflow-wrap: anywhere; }
+.requests-status { margin-top: .5rem; white-space: pre-line; font-weight: 600; }
+.requests-list { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.request-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.request-item p { margin: 0; overflow-wrap: anywhere; }
+.request-item.done { display: block; }
+.request-item.done p + p { margin-top: .35rem; }
+.request-title { font-weight: 700; }
+.request-reply { white-space: pre-line; }
+.request-mark { display: inline-block; min-width: 1.2em; font-size: 1.05em; }
+.request-mark.open { color: #8a96a3; }
+.request-mark.done { color: #1d7a4f; }

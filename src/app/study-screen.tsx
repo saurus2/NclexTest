@@ -16,6 +16,7 @@ export function Screen({ view, children }: { view: StudyView; children: ReactNod
       onAuthor={() => navigate('/author')}
       onReview={() => navigate('/review?tab=incorrect')}
       onToday={() => navigate('/today')}
+      onRequests={() => navigate('/requests')}
     >
       {children}
     </StudyShell>

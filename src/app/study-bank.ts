@@ -1,6 +1,8 @@
 import { loadDemoBank, loadPublishedBank } from '../content/bank'
 import { makeCatalog } from '../domain/catalog'
 import type { CatalogEntry } from '../domain/catalog'
+import { localizeQuestion } from '../content/translations'
+import type { QuestionLanguage } from '../content/translations'
 
 export type StudyBank = ReturnType<typeof readStudyBank>
 
@@ -20,12 +22,14 @@ export function readStudyBank() {
   }
 }
 
-export function summarizeQuestion(bank: StudyBank, { question, topics }: CatalogEntry) {
+export function summarizeQuestion(bank: StudyBank, { question: original, topics }: CatalogEntry, language: QuestionLanguage = 'ko') {
   const category = bank.categories.find(({ id }) => id === topics[0]?.categoryId)
+  const question = localizeQuestion(original, language)
+  const english = question.lang === 'en' && original.lang !== 'en'
 
   return {
     id: question.id,
-    topic: topics[0]?.title.ko ?? '연습 문항',
+    topic: (english ? topics[0]?.title.en : topics[0]?.title.ko) ?? '연습 문항',
     category: category?.label ?? '연습',
     kind: question.kind,
     prompt: question.stem,

@@ -14,6 +14,8 @@ import ocrPediatrics from './expansion-ocr-pediatrics.json'
 import ocrPharm from './expansion-ocr-pharm.json'
 import ocrPsychMgmt from './expansion-ocr-psych-mgmt.json'
 import ocrFundComm from './expansion-ocr-fund-comm.json'
+import sourcedAdultFund from './expansion-sourced-adult-fund.json'
+import sourcedFamilyPsych from './expansion-sourced-family-psych.json'
 
 const collections = [
   { title: '성인·약리·정신간호 추가 연습', entries: adult },
@@ -32,6 +34,8 @@ const collections = [
   { title: '약리 빈출 보강', entries: ocrPharm },
   { title: '정신간호·관리 보강', entries: ocrPsychMgmt },
   { title: '기본간호·지역사회 보강', entries: ocrFundComm },
+  { title: '성인·기본간호 추가', entries: sourcedAdultFund },
+  { title: '모성·아동·정신 추가', entries: sourcedFamilyPsych },
 ]
 
 export const expandedEntries = collections.flatMap(({ entries }) => entries)

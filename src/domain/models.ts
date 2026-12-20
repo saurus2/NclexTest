@@ -54,7 +54,10 @@ export interface Attempt {
   selectedOptionIds: string[]
   outcome: 'correct' | 'incorrect'
   submittedAt: string
-  scoringRuleVersion: 1
+  /** 1: exact match only. 2: also stores +/− partial points for multiple select. */
+  scoringRuleVersion: 1 | 2
+  points?: number
+  maxPoints?: number
 }
 
 export interface Bookmark {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { loadDemoBank } from '../content/bank'
-import { advanceStudySession, createStudySession, excludeChangedItems, gradeCurrentItem, updateDraft } from './study'
+import { advanceStudySession, attemptScore, createStudySession, excludeChangedItems, gradeCurrentItem, scoreSelection, updateDraft } from './study'
 
 const { bankVersion, questions } = loadDemoBank()
 const question = questions[1]
@@ -50,5 +50,27 @@ describe('bank revision changes', () => {
     expect(recovered.status).toBe('active')
     expect(recovered.currentItemId).toBe(questions[1].id)
     expect(recovered.items.map(({ state }) => state)).toEqual(['unavailable', 'pending'])
+  })
+})
+
+describe('+/- partial scoring', () => {
+  it.each([
+    [['two', 'four'], 2],
+    [['two'], 1],
+    [['two', 'three'], 0],
+    [['three'], 0],
+    [['two', 'three', 'four'], 1],
+  ] as const)('scores %j as %i of 2', (ids, points) => {
+    expect(scoreSelection(question, ids)).toMatchObject({ points, maxPoints: 2 })
+  })
+
+  it('stores points on new attempts and recomputes older records', () => {
+    const initial = createStudySession(bankVersion, [question])
+    const draft = updateDraft(initial, initial.items[0], ['two'])
+    const { attempt } = gradeCurrentItem(draft, draft.items[0], question)
+    expect(attempt).toMatchObject({ outcome: 'incorrect', points: 1, maxPoints: 2, scoringRuleVersion: 2 })
+    const legacy = { ...attempt, scoringRuleVersion: 1 as const, points: undefined, maxPoints: undefined }
+    expect(attemptScore(legacy, question)).toEqual({ points: 1, maxPoints: 2 })
+    expect(attemptScore(legacy)).toEqual({ points: 0, maxPoints: 1 })
   })
 })

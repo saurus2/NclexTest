@@ -15,10 +15,13 @@ import ocrPediatrics from '../src/content/expansion-ocr-pediatrics.json' with { 
 import ocrPharm from '../src/content/expansion-ocr-pharm.json' with { type: 'json' }
 import ocrPsychMgmt from '../src/content/expansion-ocr-psych-mgmt.json' with { type: 'json' }
 import ocrFundComm from '../src/content/expansion-ocr-fund-comm.json' with { type: 'json' }
+import sourcedAdultFund from '../src/content/expansion-sourced-adult-fund.json' with { type: 'json' }
+import sourcedFamilyPsych from '../src/content/expansion-sourced-family-psych.json' with { type: 'json' }
 
 export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical,
   ...systemsAdult, ...systemsFamily, ...systemsPsychPharm, ...systemsSafetyCare,
-  ...ocrAdultA, ...ocrAdultB, ...ocrMaternity, ...ocrPediatrics, ...ocrPharm, ...ocrPsychMgmt, ...ocrFundComm]
+  ...ocrAdultA, ...ocrAdultB, ...ocrMaternity, ...ocrPediatrics, ...ocrPharm, ...ocrPsychMgmt, ...ocrFundComm,
+  ...sourcedAdultFund, ...sourcedFamilyPsych]
 export const practiceCount = questions.length + newPractice.length
 
 const [copd, postoperative] = questions

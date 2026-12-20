@@ -5,13 +5,17 @@ import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark, PracticeQuestion, StudySession } from '../domain/models'
 import {
   advanceStudySession,
+  attemptScore,
   correctOptionIds,
+  scoreSelection,
   excludeChangedItems,
   gradeCurrentItem,
   skipCurrentItem,
   updateDraft,
 } from '../domain/study'
+import { localizeQuestion } from '../content/translations'
 import { QuizView, ResultsView } from '../features/study-views'
+import { useQuestionLanguage } from './question-language'
 import { StorageError, studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
 import { summarizeQuestion } from './study-bank'
@@ -65,7 +69,14 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
     return () => { mounted = false }
   }, [attempts, bank])
 
+  const [language] = useQuestionLanguage()
   const correct = attempts.filter((attempt) => attempt.outcome === 'correct').length
+  const questionFor = (attempt: Attempt) => bank.questions.find(({ id, revision }) =>
+    id === attempt.questionId && revision === attempt.questionRevision,
+  )
+  const scores = attempts.map((attempt) => attemptScore(attempt, questionFor(attempt)))
+  const points = scores.reduce((sum, score) => ({ earned: sum.earned + score.points, max: sum.max + score.maxPoints }), { earned: 0, max: 0 })
+  const partial = scores.filter((score) => score.points > 0 && score.points < score.maxPoints).length
   const skipped = session.items.filter(({ state }) => state === 'skipped' || state === 'pending').length
   const excluded = session.items.filter(({ state }) => state === 'unavailable').length
   const attemptsByItem = new Map(attempts.map((attempt) => [attempt.itemId, attempt]))
@@ -73,13 +84,16 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
     const attempt = attemptsByItem.get(id)
     if (!attempt) return []
 
-    const question = bank.questions.find(({ id, revision }) =>
-      id === attempt.questionId && revision === attempt.questionRevision,
-    )
+    const original = questionFor(attempt)
+    const question = original && localizeQuestion(original, language)
+    const score = attemptScore(attempt, original)
     return [{
       id,
       prompt: question?.stem ?? '이전 버전의 문항',
       correct: attempt.outcome === 'correct',
+      points: score.points,
+      maxPoints: score.maxPoints,
+      language: question?.lang,
       rationale: question?.explanation,
       concept: question && conceptsById.get(question.topicIds[0]),
     }]
@@ -91,6 +105,8 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
         total={session.items.length}
         correct={correct}
         incorrect={attempts.length - correct}
+        points={points}
+        partial={partial}
         skipped={skipped}
         excluded={excluded}
         items={items}
@@ -111,6 +127,7 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
 function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: SessionView; sessionId: string }) {
   const navigate = useNavigate()
   const [record, setRecord] = useState<StudyRecord | null>()
+  const [language, setLanguage] = useQuestionLanguage()
   const [loadVersion, setLoadVersion] = useState(0)
   const [loadError, setLoadError] = useState<string>()
   const [busy, setBusy] = useState(false)
@@ -262,9 +279,10 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
   }
 
   const { question } = entry
+  const shown = localizeQuestion(question, language)
   const unsaved = unsavedDraft?.itemId === item.id ? unsavedDraft.ids : undefined
   const options = item.optionOrder
-    .map((id) => question.options.find((option) => option.id === id))
+    .map((id) => shown.options.find((option) => option.id === id))
     .filter((option) => option !== undefined)
   if (options.length !== item.optionOrder.length) {
     return <Screen view={view}><Notice onBank={toBank}>저장된 보기 순서를 불러올 수 없어요.</Notice></Screen>
@@ -274,14 +292,17 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
   return (
     <Screen view={view}>
       <QuizView
-        question={{ ...summarizeQuestion(bank, entry), options }}
+        question={{ ...summarizeQuestion(bank, entry, language), options }}
+        language={language}
+        onLanguage={setLanguage}
         position={position + 1}
         total={session.items.length}
         selectedIds={attempt?.selectedOptionIds ?? unsaved ?? item.draftOptionIds}
         feedback={attempt && {
           correct: attempt.outcome === 'correct',
           correctOptionIds: correctOptionIds(question),
-          rationale: question.explanation,
+          rationale: shown.explanation,
+          score: scoreSelection(question, attempt.selectedOptionIds),
           concept: conceptsById.get(question.topicIds[0]),
         }}
         busy={busy}

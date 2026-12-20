@@ -38,6 +38,41 @@ export function correctOptionIds(question: PracticeQuestion): readonly string[] 
     : question.correctOptionIds
 }
 
+export interface SelectionScore {
+  points: number
+  maxPoints: number
+  hits: number
+  misses: number
+}
+
+/**
+ * NCLEX-style +/− scoring: each correct option chosen is +1, each wrong option chosen is −1,
+ * with a floor of 0. Single select is 1 or 0.
+ */
+export function scoreSelection(question: PracticeQuestion, selectedIds: readonly string[]): SelectionScore {
+  const correct = new Set(correctOptionIds(question))
+  const selected = new Set(selectedIds)
+  const hits = [...selected].filter((id) => correct.has(id)).length
+  const misses = selected.size - hits
+  if (question.kind === 'single_select') {
+    const points = hits === 1 && misses === 0 ? 1 : 0
+    return { points, maxPoints: 1, hits, misses }
+  }
+  return { points: Math.max(0, hits - misses), maxPoints: correct.size, hits, misses }
+}
+
+/** Points for a saved attempt, recomputing older exact-match records when the question is known. */
+export function attemptScore(attempt: Attempt, question?: PracticeQuestion): { points: number; maxPoints: number } {
+  if (attempt.points !== undefined && attempt.maxPoints !== undefined) {
+    return { points: attempt.points, maxPoints: attempt.maxPoints }
+  }
+  if (question && question.id === attempt.questionId && question.revision === attempt.questionRevision) {
+    const { points, maxPoints } = scoreSelection(question, attempt.selectedOptionIds)
+    return { points, maxPoints }
+  }
+  return { points: attempt.outcome === 'correct' ? 1 : 0, maxPoints: 1 }
+}
+
 function replaceItem(session: StudySession, item: SessionItem): StudySession {
   return { ...session, items: session.items.map((entry) => (entry.id === item.id ? item : entry)) }
 }
@@ -85,8 +120,8 @@ export function gradeCurrentItem(
     throw new Error('답을 선택해 주세요.')
   }
 
-  const correct = correctOptionIds(question)
-  const isCorrect = selected.size === correct.length && correct.every((id) => selected.has(id))
+  const { points, maxPoints } = scoreSelection(question, [...selected])
+  const isCorrect = points === maxPoints
 
   return {
     session: replaceItem(session, { ...item, state: 'graded' }),
@@ -98,7 +133,9 @@ export function gradeCurrentItem(
       selectedOptionIds: [...selected],
       outcome: isCorrect ? 'correct' : 'incorrect',
       submittedAt,
-      scoringRuleVersion: 1,
+      scoringRuleVersion: 2,
+      points,
+      maxPoints,
     },
   }
 }

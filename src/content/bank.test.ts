@@ -49,3 +49,24 @@ describe('published question bank', () => {
     for (const group of expandedReviewGroups) expect(group.topicIds.length).toBeGreaterThan(0)
   })
 })
+
+describe('english translations', () => {
+  it('translate every published question with matching option ids and no Korean text', async () => {
+    const { checkTranslations, englishTranslations, localizeQuestion } = await import('./translations')
+    const bank = loadPublishedBank()
+    expect(() => checkTranslations(englishTranslations, bank.questions)).not.toThrow()
+    for (const question of bank.questions) {
+      const english = localizeQuestion(question, 'en')
+      expect(english.lang).toBe('en')
+      expect(english.options.map(({ id }) => id)).toEqual(question.options.map(({ id }) => id))
+      expect(JSON.stringify([english.stem, english.options, english.explanation])).not.toMatch(/[가-힣]/)
+      if (question.kind === 'multiple_select') expect(english.stem).toMatch(/Select all that apply\.$/)
+    }
+  })
+
+  it('reject a translation whose options do not match the question', async () => {
+    const { checkTranslations } = await import('./translations')
+    const [question] = loadPublishedBank().questions
+    expect(() => checkTranslations({ [question.id]: { stem: 's', options: { a: 'x' }, explanation: 'e' } }, [question])).toThrow(/보기 ID/)
+  })
+})

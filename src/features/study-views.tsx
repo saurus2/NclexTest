@@ -5,7 +5,7 @@ import type { PublishedConcept } from '../content/published-concepts';
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
-export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map';
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'requests';
 export type QuestionKind = 'single_select' | 'multiple_select';
 export type ReviewTab = 'incorrect' | 'bookmarked';
 
@@ -27,6 +27,23 @@ export interface QuizFeedback {
   correctOptionIds: readonly string[];
   rationale: string;
   concept?: PublishedConcept;
+  /** +/− score: hits and misses among the chosen options, and the points out of maxPoints. */
+  score?: { points: number; maxPoints: number; hits: number; misses: number };
+}
+
+export type QuestionLanguageChoice = 'ko' | 'en';
+
+export function LanguageToggle({ language, onChange }: { language: QuestionLanguageChoice; onChange: (language: QuestionLanguageChoice) => void }) {
+  return (
+    <div className="study-language-toggle" role="group" aria-label="문제 언어">
+      <button type="button" aria-pressed={language === 'ko'} onClick={() => onChange('ko')}>한국어</button>
+      <button type="button" aria-pressed={language === 'en'} onClick={() => onChange('en')} lang="en">English</button>
+    </div>
+  );
+}
+
+export function scoreLabel(points: number, maxPoints: number) {
+  return points === maxPoints ? '정답' : points > 0 ? '부분 정답' : '오답';
 }
 
 function RationaleLinks({ concept }: { concept: PublishedConcept }) {
@@ -53,6 +70,7 @@ export function StudyShell({
   onAuthor,
   onReview,
   onToday,
+  onRequests,
   children,
 }: {
   view: StudyView;
@@ -64,6 +82,7 @@ export function StudyShell({
   onAuthor?: () => void;
   onReview?: () => void;
   onToday?: () => void;
+  onRequests?: () => void;
   children: ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
@@ -76,6 +95,7 @@ export function StudyShell({
     { label: '새 문항 제작', view: 'author', action: onAuthor },
     { label: '오늘 복습', view: 'today', action: onToday },
     { label: '오답·북마크', view: 'review', action: onReview },
+    { label: '요청', view: 'requests', action: onRequests },
   ].filter(({ action }) => action);
   const hasNav = !!onArchive || moreItems.length > 0;
 
@@ -172,10 +192,14 @@ export function BankView({
   onStartNew,
   onStartQuestion,
   filters,
+  language,
+  onLanguage,
   busy = false,
   error,
 }: {
   questions: readonly BankQuestionSummary[];
+  language?: QuestionLanguageChoice;
+  onLanguage?: (language: QuestionLanguageChoice) => void;
   onStart: () => void;
   resume?: { position: number; total: number };
   onResume?: () => void;
@@ -192,6 +216,7 @@ export function BankView({
       <section className="study-bank-intro" aria-labelledby="bank-heading">
         <h1 id="bank-heading">NCLEX 연습 문제</h1>
         <p>분야별 창작 문제를 풀고 해설과 근거 자료를 확인하세요.</p>
+        {language && onLanguage && <LanguageToggle language={language} onChange={onLanguage} />}
         <div className="study-actions study-bank-actions">
           {resume && onResume && (
             <button className="study-button" type="button" onClick={onResume} disabled={busy}>
@@ -308,8 +333,12 @@ export function QuizView({
   busy = false,
   submitDisabled = false,
   error,
+  language,
+  onLanguage,
 }: {
   question: QuizQuestion;
+  language?: QuestionLanguageChoice;
+  onLanguage?: (language: QuestionLanguageChoice) => void;
   position: number;
   total: number;
   selectedIds: readonly string[];
@@ -349,6 +378,7 @@ export function QuizView({
   return (
     <div className="study-quiz">
       {notice && <p className="study-notice" role="status">{notice}</p>}
+      {language && onLanguage && <LanguageToggle language={language} onChange={onLanguage} />}
       <div className="study-progress">
         <span>풀이 진행</span>
         <span><strong>{position}</strong> / {total}</span>
@@ -377,7 +407,10 @@ export function QuizView({
           <fieldset className="study-answers" disabled={!!feedback} aria-describedby={`${name}-hint`}>
             <legend lang={question.language}>{question.prompt}</legend>
             <p id={`${name}-hint`} className="study-answer-hint">
-              {multiple ? '해당하는 답을 모두 선택하세요.' : '답을 하나 선택하세요.'}
+              {question.language === 'en'
+                ? <span lang="en">{multiple ? 'Select all that apply.' : 'Select one answer.'}</span>
+                : multiple ? '해당하는 답을 모두 선택하세요.' : '답을 하나 선택하세요.'}
+              {multiple && ' 맞게 고른 보기 +1점, 틀리게 고른 보기 −1점(문항 최저 0점)으로 채점합니다.'}
             </p>
             <div className="study-option-list">
               {question.options.map((option, index) => {
@@ -412,9 +445,14 @@ export function QuizView({
           </fieldset>
           <div aria-live="polite" aria-atomic="true">
             {feedback && (
-              <section className={`study-feedback${feedback.correct ? ' correct' : ' incorrect'}`} aria-label="채점 결과">
-                <h2 ref={feedbackHeading} tabIndex={-1}>{feedback.correct ? '정답입니다' : '오답입니다'}</h2>
-                <p>{feedback.rationale}</p>
+              <section className={`study-feedback${feedback.correct ? ' correct' : feedback.score && feedback.score.points > 0 ? ' partial' : ' incorrect'}`} aria-label="채점 결과">
+                <h2 ref={feedbackHeading} tabIndex={-1}>{feedback.score ? `${scoreLabel(feedback.score.points, feedback.score.maxPoints)}입니다` : feedback.correct ? '정답입니다' : '오답입니다'}</h2>
+                {multiple && feedback.score && (
+                  <p className="study-feedback-score">
+                    맞게 고른 보기 {feedback.score.hits}개 +{feedback.score.hits}, 틀리게 고른 보기 {feedback.score.misses}개 −{feedback.score.misses} → <strong>{feedback.score.points}/{feedback.score.maxPoints}점</strong>
+                  </p>
+                )}
+                <p lang={question.language}>{feedback.rationale}</p>
                 {feedback.concept && <RationaleLinks concept={feedback.concept} />}
               </section>
             )}
@@ -538,19 +576,23 @@ export function ResultsView({
   reattemptIds,
   onReattempt,
   items,
+  points,
+  partial,
   busy = false,
   error,
 }: {
   total: number;
   correct: number;
   incorrect: number;
+  points?: { earned: number; max: number };
+  partial?: number;
   skipped?: number;
   excluded?: number;
   onBank: () => void;
   onRestart?: () => void;
   reattemptIds?: readonly string[];
   onReattempt?: (ids: string[]) => void;
-  items?: readonly { id: string; prompt: string; correct: boolean; rationale?: string; concept?: PublishedConcept }[];
+  items?: readonly { id: string; prompt: string; correct: boolean; points?: number; maxPoints?: number; language?: string; rationale?: string; concept?: PublishedConcept }[];
   busy?: boolean;
   error?: string;
 }) {
@@ -575,10 +617,14 @@ export function ResultsView({
           <span>정답률</span>
           <strong>{percent === undefined ? '—' : `${percent}%`}</strong>
           <span>채점한 문항 기준</span>
+          {points && points.max > 0 && (
+            <span className="study-score-points">부분점수 {points.earned}/{points.max}점 ({Math.round(points.earned / points.max * 100)}%)</span>
+          )}
         </div>
         <dl className="study-score-breakdown">
           <div><dt>정답</dt><dd>{correct}</dd></div>
-          <div><dt>오답</dt><dd>{incorrect}</dd></div>
+          {partial !== undefined && partial > 0 && <div><dt>부분 정답</dt><dd>{partial}</dd></div>}
+          <div><dt>오답</dt><dd>{partial ? incorrect - partial : incorrect}</dd></div>
           {skipped !== undefined && <div><dt>미응답</dt><dd>{skipped}</dd></div>}
           {excluded !== undefined && <div><dt>제외</dt><dd>{excluded}</dd></div>}
           {ungraded > 0 && <div><dt>미채점</dt><dd>{ungraded}</dd></div>}
@@ -590,12 +636,13 @@ export function ResultsView({
           {items.map((item) => (
             <details key={item.id} className="study-result-item">
               <summary>
-                <span className={`study-result-status${item.correct ? ' correct' : ' incorrect'}`}>
-                  {item.correct ? '정답' : '오답'}
+                <span className={`study-result-status${item.correct ? ' correct' : item.points ? ' partial' : ' incorrect'}`}>
+                  {item.maxPoints !== undefined && item.points !== undefined ? scoreLabel(item.points, item.maxPoints) : item.correct ? '정답' : '오답'}
+                  {item.maxPoints !== undefined && item.maxPoints > 1 && ` ${item.points}/${item.maxPoints}`}
                 </span>
-                <span>{item.prompt}</span>
+                <span lang={item.language}>{item.prompt}</span>
               </summary>
-              {item.rationale ? <p>{item.rationale}</p> : <p>확인할 수 있는 해설이 없습니다.</p>}
+              {item.rationale ? <p lang={item.language}>{item.rationale}</p> : <p>확인할 수 있는 해설이 없습니다.</p>}
               {item.concept && <RationaleLinks concept={item.concept} />}
             </details>
           ))}
