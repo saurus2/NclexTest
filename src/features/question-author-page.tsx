@@ -1,8 +1,8 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { Screen } from '../app/study-screen'
 import { useArchive } from '../content/archive'
-import type { PracticeQuestion, QuestionDifficulty, QuestionOption } from '../domain/models'
-import { difficulties, difficultyLabels, originLabels, parseDifficulty } from '../domain/question-labels'
+import type { ClientNeed, PracticeQuestion, QuestionDifficulty, QuestionOption } from '../domain/models'
+import { clientNeeds, difficulties, difficultyLabels, originLabels, parseClientNeed, parseDifficulty } from '../domain/question-labels'
 import '../styles/question-author.css'
 
 interface Draft {
@@ -11,6 +11,7 @@ interface Draft {
   lang: PracticeQuestion['lang']
   origin: 'generated' | 'web'
   difficulty: QuestionDifficulty
+  clientNeed: ClientNeed
   stem: string
   options: QuestionOption[]
   correct: string[]
@@ -41,7 +42,7 @@ function checkDraft(draft: Draft) {
   }
   if (!explanation) errors.push('해설을 입력하세요.')
 
-  const fields = { id: draft.id, revision: 1, lang: draft.lang, origin: draft.origin, difficulty: draft.difficulty, stem, options, explanation }
+  const fields = { id: draft.id, revision: 1, lang: draft.lang, origin: draft.origin, difficulty: draft.difficulty, clientNeed: draft.clientNeed, stem, options, explanation }
   const question: DraftQuestion = draft.kind === 'single_select'
     ? { ...fields, kind: draft.kind, correctOptionId: correctOptionIds[0] }
     : { ...fields, kind: draft.kind, correctOptionIds }
@@ -72,6 +73,7 @@ function DraftEditor({ concept }: { concept: ConceptReference | null }) {
     lang: 'ko',
     origin: 'generated',
     difficulty: 2,
+    clientNeed: 'physiological-adaptation',
     stem: '',
     options: [{ id: 'option-1', text: '' }, { id: 'option-2', text: '' }],
     correct: [],
@@ -133,6 +135,12 @@ function DraftEditor({ concept }: { concept: ConceptReference | null }) {
             </select>
           </label>
         </div>
+        <label>
+          NCSBN 출제 영역
+          <select value={draft.clientNeed} onChange={(event) => edit({ clientNeed: parseClientNeed(event.currentTarget.value) ?? 'physiological-adaptation' })}>
+            {clientNeeds.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+          </select>
+        </label>
         <label>
           문제 본문
           <textarea ref={stemInput} value={draft.stem} onChange={(event) => edit({ stem: event.currentTarget.value })} lang={draft.lang} rows={4} />

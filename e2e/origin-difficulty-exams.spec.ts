@@ -59,3 +59,40 @@ test('keeps the recalled-exam collection out of the public build', async ({ page
   await expect(page.locator('main')).not.toContainText(/20\d\d-\d\d-\d\d|20\d\d년 \d+월/)
   await expect(page.getByRole('link', { name: '모의고사' })).toBeVisible()
 })
+
+test('review-mode mock exam flags, moves back and submits everything after a final check', async ({ page }) => {
+  await page.goto('./#/mock')
+  await page.getByRole('checkbox', { name: /검토 허용/ }).check()
+  await page.getByRole('button', { name: /미니 모의고사 시작/ }).click()
+  await expect(page).toHaveURL(/\/#\/quiz\//)
+  await expect(page.getByRole('button', { name: '답 제출' })).toHaveCount(0)
+
+  await page.locator('.study-answers input').first().check()
+  await page.getByRole('button', { name: /표시$/ }).click()
+  await expect(page.getByRole('button', { name: /표시 해제/ })).toHaveAttribute('aria-pressed', 'true')
+  await page.getByRole('button', { name: '다음 →' }).click()
+  await expect(page.locator('.study-progress strong')).toHaveText('2')
+  await page.getByRole('button', { name: '← 이전' }).click()
+  await expect(page.locator('.study-progress strong')).toHaveText('1')
+  await expect(page.locator('.study-answers input').first()).toBeChecked()
+
+  await page.getByText(/문항 목록 · 답함 1\//).click()
+  await page.getByRole('button', { name: '제출 전 검토로' }).click()
+  await expect(page.getByRole('heading', { name: '제출 전 검토' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '1번 답함 표시함' })).toBeVisible()
+  await page.getByRole('button', { name: '최종 제출' }).click()
+
+  await expect(page).toHaveURL(/\/#\/results\//)
+  await expect(page.getByRole('region', { name: 'NCSBN 출제 영역별 득점률 (낮은 순)' })).toBeVisible()
+  await page.getByRole('button', { name: /약한 영역 집중 연습/ }).click()
+  await expect(page).toHaveURL(/\/#\/quiz\//)
+  await expect(page.getByRole('button', { name: '답 제출' })).toBeVisible()
+})
+
+test('filters the bank by NCSBN client need area', async ({ page }) => {
+  const pharmCount = all.filter(({ clientNeed }) => clientNeed === 'pharmacological').length
+  await page.goto('./')
+  await page.getByRole('combobox', { name: '출제 영역' }).selectOption('pharmacological')
+  await expect(page).toHaveURL(/need=pharmacological/)
+  await expect(page.getByRole('status').filter({ hasText: '문항' })).toHaveText(`${pharmCount}문항`)
+})

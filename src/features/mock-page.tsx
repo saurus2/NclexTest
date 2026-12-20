@@ -19,6 +19,14 @@ const rules = [
   '시간이 끝나면 남은 문항은 미응답(0점)으로 처리하고 자동으로 제출해요.',
 ]
 
+const reviewRules = [
+  '답을 고르면 바로 저장돼요. 이전·다음으로 오가며 답을 바꾸고, 다시 볼 문항은 ⚑ 표시해 두세요.',
+  '마지막에 ‘제출 전 검토’에서 답한 문항·안 한 문항·표시한 문항을 확인하고 한 번에 제출해요.',
+  '정답과 해설은 제출한 뒤 리포트에서 보여 줘요. 푸는 동안에는 난이도도 숨겨요.',
+  '복수 선택은 +1/−1 부분점수(문항 최저 0점)로 채점해요.',
+  '일시정지가 없어요. 시간이 끝나면 그때까지 고른 답으로 자동 제출해요.',
+]
+
 function formatDate(value: string) {
   return new Intl.DateTimeFormat('ko-KR', { month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(value))
 }
@@ -28,6 +36,7 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
   const start = useSessionStart(bank.bankVersion)
   const [format, setFormat] = useState<MockFormat>('mini')
   const [preferUnseen, setPreferUnseen] = useState(true)
+  const [review, setReview] = useState(false)
   const [active, setActive] = useState<StudySession | null>(null)
   const [history, setHistory] = useState<History[]>()
   const [seen, setSeen] = useState<Set<string>>()
@@ -56,8 +65,8 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
   const activeMock = active?.mode === 'mock' ? active : undefined
 
   function begin() {
-    const questions = buildMockQuestions(bank.practiceQuestions, bank.practiceTopics, chosen.questions, { seen, preferUnseen })
-    void start.start(questions, undefined, { format, durationMinutes: chosen.minutes })
+    const questions = buildMockQuestions(bank.practiceQuestions, chosen.questions, { seen, preferUnseen })
+    void start.start(questions, undefined, { format, durationMinutes: chosen.minutes, ...(review ? { review: true } : {}) })
   }
 
   return (
@@ -93,11 +102,16 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
             <input type="checkbox" checked={preferUnseen} onChange={(event) => setPreferUnseen(event.currentTarget.checked)} />
             풀어 본 적 없는 문항 먼저
           </label>
+          <label className="mock-check">
+            <input type="checkbox" checked={review} onChange={(event) => setReview(event.currentTarget.checked)} />
+            검토 허용 (문항 표시·이전 문항 이동·제출 전 검토)
+          </label>
+          <p className="archive-source mock-note">실제 NCLEX에는 되돌아가기와 검토가 없어요. 실전처럼 연습하려면 끄고 푸세요.</p>
           <h3>규칙</h3>
           <ol className="mock-rules">
-            {rules.map((rule) => <li key={rule}>{rule}</li>)}
+            {(review ? reviewRules : rules).map((rule) => <li key={rule}>{rule}</li>)}
           </ol>
-          <p className="archive-source">분야 비율은 공개 문제은행의 분야 비율을, 난이도는 쉬움 25% · 보통 50% · 어려움 25%에 가깝게 맞춰요.</p>
+          <p className="archive-source">출제 영역은 NCSBN 2026 RN 시험 계획의 Client Needs 비율(범위의 중간값)에, 난이도는 쉬움 25% · 보통 50% · 어려움 25%에 가깝게 맞춰요.</p>
           {(error || (!start.confirmation && start.error)) && <p className="study-status" role="alert">{error ?? start.error}</p>}
           <button className="study-button mock-start" type="button" onClick={begin} disabled={start.busy || !seen}>
             {chosen.label} 모의고사 시작 <span aria-hidden="true">→</span>

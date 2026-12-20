@@ -25,6 +25,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "psychosocial",
       "kind": "single_select",
       "stem": "조현병으로 입원한 환자가 허공을 바라보며 \"저 목소리가 계속 나를 욕해요\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
       "options": [
@@ -75,6 +76,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "할로페리돌을 시작한 지 이틀째인 20대 남성 환자가 목이 한쪽으로 뒤틀리는 경련과 함께 \"목이 조이고 삼키기가 힘들어요\"라고 호소합니다. 간호사의 우선 행동은 무엇인가요?",
       "options": [
@@ -125,6 +127,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "psychosocial",
       "kind": "single_select",
       "stem": "공황장애 병력이 있는 성인이 가슴 두근거림과 떨림을 호소하며 \"죽을 것 같아요\"라고 말합니다. 간호사가 먼저 할 행동은 무엇인가요?",
       "options": [
@@ -175,6 +178,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "로라제팜을 오래 복용하던 환자가 부스피론으로 바꾸게 되었습니다. 추가 교육이 필요한 환자의 말은 무엇인가요?",
       "options": [
@@ -225,6 +229,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "어머니가 양극성장애인 환자가 우울증으로 항우울제만 복용하기 시작했습니다. 2주 뒤 \"하루 2시간만 자도 전혀 피곤하지 않아요\"라고 하며 말이 빠르고 주제가 계속 바뀝니다. 간호사의 우선 행동은 무엇인가요?",
       "options": [
@@ -275,6 +280,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "psychosocial",
       "kind": "single_select",
       "stem": "경계성 인격장애 환자가 \"어제는 선생님이 최고였는데 오늘은 최악이에요. 다들 결국 저를 버릴 거예요. 차라리 사라지고 싶어요\"라고 말합니다. 간호사의 우선 행동은 무엇인가요?",
       "options": [
@@ -325,6 +331,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "pharmacological",
       "kind": "multiple_select",
       "stem": "ADHD로 메틸페니데이트를 처음 복용하는 8세 아동의 보호자를 교육합니다. 적절한 교육 내용을 모두 고르세요.",
       "options": [
@@ -378,6 +385,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "psychosocial",
       "kind": "single_select",
       "stem": "산후 외래에 온 여성이 배우자와 함께 진료실에 들어왔습니다. 눈에 띄는 외상은 없습니다. 친밀한 파트너 폭력 선별을 위한 간호사의 가장 적절한 행동은 무엇인가요?",
       "options": [
@@ -428,6 +436,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "psychosocial",
       "kind": "multiple_select",
       "stem": "심한 교통사고를 당한 지 2개월 된 성인을 사정합니다. 외상후 스트레스장애 증상으로 볼 수 있는 것을 모두 고르세요.",
       "options": [
@@ -482,6 +491,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "management",
       "kind": "multiple_select",
       "stem": "응급실 분류 간호사가 활력징후가 모두 안정적인 네 환자를 분류합니다. 고위험(2단계)으로 분류해 신속히 진료 구역으로 옮겨야 할 환자를 모두 고르세요.",
       "options": [
@@ -535,6 +545,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "RN이 보조인력에게 맡길 업무를 정하고 있습니다. 위임하기에 가장 적절한 업무는 무엇인가요?",
       "options": [
@@ -585,6 +596,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "새벽 1시, 알코올 금단으로 치료 중인 환자가 \"지금 당장 집에 가겠어요\"라고 말합니다. 간호사가 먼저 할 행동은 무엇인가요?",
       "options": [
@@ -635,6 +647,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "입원 환자가 생전유언에 '심폐소생술을 원하지 않음'이라고 적어 두었다고 말합니다. 의무기록에는 DNR 지시가 없습니다. 간호사의 가장 적절한 행동은 무엇인가요?",
       "options": [
@@ -685,6 +698,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "management",
       "kind": "multiple_select",
       "stem": "간호 관리자가 한 간호사의 근무 기록을 검토합니다. 마약류 전용을 의심할 수 있는 소견을 모두 고르세요.",
       "options": [
@@ -739,6 +753,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "6세 아동이 임질로 진단되었습니다. 보호자는 원인을 모르겠다고 말합니다. 간호사가 해야 할 행동은 무엇인가요?",
       "options": [
@@ -789,6 +804,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "대량재해로 응급실에 환자가 몰려옵니다. 빨강(즉시)으로 분류해야 할 환자는 누구인가요?",
       "options": [
@@ -839,6 +855,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "간호사가 손으로 쓴 처방을 확인하고 있습니다. 잘못 읽혀 10배 용량 오류를 일으킬 수 있어 처방자에게 확인해야 할 표기를 모두 고르세요.",
       "options": [

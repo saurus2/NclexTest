@@ -36,6 +36,7 @@ export interface StudyRepository {
   ): Promise<SubmitResult>
   getLatestAttempts(questions: readonly QuestionVersion[]): Promise<Attempt[]>
   listMockSessions(): Promise<{ session: StudySession; attempts: Attempt[] }[]>
+  finishMockSession(session: StudySession, attempts: readonly Attempt[], expectedVersion: number): Promise<StudySession>
   listBookmarks(): Promise<Bookmark[]>
   setBookmark(questionId: string, bookmarked: boolean): Promise<Bookmark | null>
 }
@@ -326,6 +327,43 @@ export const studyRepository: StudyRepository = {
         [...unique.values()].map((question) => readLatestAttempt(index, question)),
       )
       return latest.filter((attempt) => attempt !== null)
+    })
+  },
+
+  finishMockSession(session, attempts, expectedVersion) {
+    return inTransaction(['sessions', 'attempts', 'metadata'], 'readwrite', async (transaction) => {
+      const current = await readActiveSession(transaction)
+      if (
+        current?.id !== session.id ||
+        current.version !== expectedVersion ||
+        current.mode !== 'mock' ||
+        session.status !== 'completed'
+      ) throw conflict()
+      const byItem = new Map(attempts.map((attempt) => [attempt.itemId, attempt]))
+      if (
+        attempts.some(({ sessionId }) => sessionId !== session.id) ||
+        current.items.length !== session.items.length ||
+        current.items.some((item, index) => {
+          const next = session.items[index]
+          const attempt = byItem.get(item.id)
+          if (!next || next.id !== item.id || next.questionId !== item.questionId || next.questionRevision !== item.questionRevision) return true
+          if (attempt && (item.state !== 'pending' || next.state !== 'graded' || attempt.questionId !== item.questionId)) return true
+          return !attempt && item.state !== next.state && !(item.state === 'pending' && next.state === 'skipped')
+        })
+      ) throw conflict()
+
+      const updated: StudySession = { ...session, version: current.version + 1 }
+      await requestResult(transaction.objectStore('sessions').put(updated))
+      await requestResult(transaction.objectStore('metadata').delete(activeSessionKey))
+      const store = transaction.objectStore('attempts')
+      for (const attempt of attempts) {
+        const latest = await readLatestAttempt(store.index(attemptRevisionIndex), { id: attempt.questionId, revision: attempt.questionRevision })
+        const saved = latest && latest.submittedAt >= attempt.submittedAt
+          ? { ...attempt, submittedAt: new Date(Date.parse(latest.submittedAt) + 1).toISOString() }
+          : attempt
+        await requestResult(store.add(saved))
+      }
+      return updated
     })
   },
 

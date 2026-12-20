@@ -10,6 +10,7 @@ function question(id: string, revision = 1): PracticeQuestion {
     lang: 'ko',
     origin: 'generated',
     difficulty: 1,
+    clientNeed: 'management',
     kind: 'single_select',
     stem: id,
     options: [{ id: 'yes', text: 'Yes' }, { id: 'no', text: 'No' }],

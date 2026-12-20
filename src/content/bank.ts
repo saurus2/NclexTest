@@ -14,6 +14,7 @@ const questionDetails = z.object({
   lang: z.enum(['ko', 'en']),
   origin: z.enum(['generated', 'web', 'recalled']),
   difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  clientNeed: z.enum(['management', 'safety', 'health-promotion', 'psychosocial', 'basic-care', 'pharmacological', 'risk-reduction', 'physiological-adaptation']),
   stem: text,
   options: z.array(z.object({ id: text, text })).min(2),
   explanation: text,
@@ -85,7 +86,7 @@ export function loadDemoBank(): QuestionBank {
 export function loadPublishedBank(): QuestionBank {
   const bank = parseBank({
     bankSchemaVersion: 1,
-    bankVersion: 'published-7',
+    bankVersion: 'published-8',
     categories: publishedCategories,
     topics: publishedConcepts.map(({ id, categoryId, title, englishTitle, tag }) => ({
       id,

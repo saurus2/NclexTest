@@ -1,4 +1,4 @@
-import type { QuestionDifficulty, QuestionOrigin } from './models'
+import type { ClientNeed, QuestionDifficulty, QuestionOrigin } from './models'
 
 export const originLabels: Record<QuestionOrigin, string> = {
   generated: '생성',
@@ -33,4 +33,25 @@ export function parseDifficulty(value: string | null | undefined): QuestionDiffi
 
 export function parseOrigin(value: string | null | undefined): QuestionOrigin | undefined {
   return value === 'generated' || value === 'web' || value === 'recalled' ? value : undefined
+}
+
+/**
+ * NCSBN 2026 NCLEX-RN test plan Client Needs, with the midpoint of each published percentage range
+ * (the 2026 plan keeps the 2023 ranges). Used to weight mock exams.
+ */
+export const clientNeeds: readonly { id: ClientNeed; label: string; english: string; weight: number }[] = [
+  { id: 'management', label: '간호 관리', english: 'Management of Care', weight: 18 },
+  { id: 'safety', label: '안전·감염 관리', english: 'Safety and Infection Prevention and Control', weight: 13 },
+  { id: 'health-promotion', label: '건강 증진·유지', english: 'Health Promotion and Maintenance', weight: 9 },
+  { id: 'psychosocial', label: '심리사회적 통합', english: 'Psychosocial Integrity', weight: 9 },
+  { id: 'basic-care', label: '기본 간호·안위', english: 'Basic Care and Comfort', weight: 9 },
+  { id: 'pharmacological', label: '약물·비경구 요법', english: 'Pharmacological and Parenteral Therapies', weight: 16 },
+  { id: 'risk-reduction', label: '위험 감소', english: 'Reduction of Risk Potential', weight: 12 },
+  { id: 'physiological-adaptation', label: '생리적 적응', english: 'Physiological Adaptation', weight: 14 },
+]
+
+export const clientNeedLabels = Object.fromEntries(clientNeeds.map(({ id, label }) => [id, label])) as Record<ClientNeed, string>
+
+export function parseClientNeed(value: string | null | undefined): ClientNeed | undefined {
+  return clientNeeds.find(({ id }) => id === value)?.id
 }

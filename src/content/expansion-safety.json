@@ -25,6 +25,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "basic-care",
       "kind": "multiple_select",
       "stem": "재활병동 환자가 도움 없이 자세를 바꾸기 어렵습니다. 피부는 아직 손상되지 않았습니다. 압박 손상 예방 계획에 포함할 행동을 모두 고르세요.",
       "options": [
@@ -78,6 +79,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "입원 환자가 두 다리로 체중을 지탱하기 어려워 침대에서 의자로 이동할 때 전적인 도움이 필요합니다. 이동을 시작하기 전에 가장 적절한 준비는 무엇인가요?",
       "options": [
@@ -128,6 +130,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "병동에서 즉각적인 신체 안전을 위해 환자에게 신체 억제를 적용했습니다. 재평가에서 위험 상황이 끝났고 덜 제한적인 방법으로 안전을 유지할 수 있음이 확인됐습니다. 다음 조치로 적절한 것은 무엇인가요?",
       "options": [
@@ -178,6 +181,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "두 환자의 검체 라벨이 바뀐 것을 검사실로 보내기 전 발견해 바로잡았습니다. 환자에게 영향은 없었습니다. 비슷한 오류를 줄이기 위해 가장 적절한 조치는 무엇인가요?",
       "options": [
@@ -228,6 +232,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "현재 스스로 의사결정을 할 수 있는 환자가 “나중에 제가 결정을 못 하게 되면, 제가 믿는 친구가 의료결정을 대신했으면 좋겠어요”라고 말합니다. 환자의 목표와 가장 직접적으로 연결되는 선택은 무엇인가요?",
       "options": [
@@ -278,6 +283,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "지역 건강 행사에서 증상이 없고 고혈압 진단 이력도 없는 성인의 혈압이 검진 기준보다 높게 측정됐습니다. 현장의 대화로 가장 적절한 설명은 무엇인가요?",
       "options": [
@@ -328,6 +334,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "보건소 이용자가 “월말이면 음식값이 부족하고 무료 식품을 받는 곳까지 교통편도 없어요”라고 말합니다. 필요한 지원을 연결하는 데 가장 적절한 행동은 무엇인가요?",
       "options": [
@@ -378,6 +385,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "가정 안전 방문에서 2층 주택의 연기 경보기가 현관에 하나만 있는 것을 확인했습니다. 가정용 연기 경보기 배치 교육에 포함할 내용을 모두 고르세요.",
       "options": [

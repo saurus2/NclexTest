@@ -2,8 +2,8 @@ import { useEffect, useId, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 import type { PublishedConcept } from '../content/published-concepts';
-import type { QuestionDifficulty, QuestionOrigin } from '../domain/models';
-import { difficulties, difficultyDescriptions, difficultyLabels, originDescriptions, originLabels } from '../domain/question-labels';
+import type { ClientNeed, QuestionDifficulty, QuestionOrigin } from '../domain/models';
+import { clientNeeds, difficulties, difficultyDescriptions, difficultyLabels, originDescriptions, originLabels } from '../domain/question-labels';
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
@@ -201,6 +201,7 @@ export interface BankFilters {
   kind: QuestionKind | '';
   difficulty: QuestionDifficulty | '';
   origin: QuestionOrigin | '';
+  need: ClientNeed | '';
   /** Origins present in the bank; the origin filter shows only when there is a choice. */
   origins: readonly QuestionOrigin[];
   topic?: string;
@@ -211,6 +212,7 @@ export interface BankFilters {
   onKind: (value: QuestionKind | '') => void;
   onDifficulty: (value: QuestionDifficulty | '') => void;
   onOrigin: (value: QuestionOrigin | '') => void;
+  onNeed: (value: ClientNeed | '') => void;
   onClearTopic: () => void;
   onCount: (value: number) => void;
   onReset: () => void;
@@ -308,6 +310,16 @@ export function BankView({
                 {difficulties.map((level) => <option key={level} value={level}>{difficultyLabels[level]}</option>)}
               </select>
             </label>
+            <label>
+              <span>출제 영역</span>
+              <select value={filters.need} onChange={(event) => {
+                const value = clientNeeds.find(({ id }) => id === event.currentTarget.value);
+                filters.onNeed(value?.id ?? '');
+              }}>
+                <option value="">전체 영역</option>
+                {clientNeeds.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+              </select>
+            </label>
             {filters.origins.length > 1 && (
               <label>
                 <span>출처</span>
@@ -361,7 +373,7 @@ export function BankView({
         ) : (
           <div className="study-empty">
             <p>{busy ? '문제를 불러오는 중입니다.' : filters ? '조건에 맞는 문제가 없습니다.' : '연습할 문제가 없습니다.'}</p>
-            {!busy && filters && (filters.search || filters.category || filters.kind || filters.difficulty || filters.origin || filters.topic) && (
+            {!busy && filters && (filters.search || filters.category || filters.kind || filters.difficulty || filters.origin || filters.need || filters.topic) && (
               <button className="study-button study-button-secondary" type="button" onClick={filters.onReset}>필터 초기화</button>
             )}
           </div>
@@ -392,10 +404,13 @@ export function QuizView({
   onLanguage,
   timer,
   mockMode = false,
+  reviewControls,
 }: {
   question: QuizQuestion;
   timer?: ReactNode;
   mockMode?: boolean;
+  /** Replaces submit/skip in a review-mode mock exam (previous, flag, next, review). */
+  reviewControls?: ReactNode;
   language?: QuestionLanguageChoice;
   onLanguage?: (language: QuestionLanguageChoice) => void;
   position: number;
@@ -520,7 +535,7 @@ export function QuizView({
           </div>
           <StudyError message={error} />
           <div className="study-actions study-quiz-actions">
-            {feedback ? (
+            {reviewControls ?? (feedback ? (
               <button className="study-button" type="button" onClick={onNext} disabled={busy}>
                 {position === total ? '결과 보기' : '다음 문제'} <span aria-hidden="true">→</span>
               </button>
@@ -531,7 +546,7 @@ export function QuizView({
                   답 제출
                 </button>
               </>
-            )}
+            ))}
           </div>
         </form>
       </section>

@@ -25,6 +25,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "임신 33주인 임신부가 혈압이 높아 외래에서 추적 관찰 중입니다. 전화로 다음 증상을 말합니다. 바로 병원에서 평가받아야 하는 증상을 모두 고르세요.",
       "options": [
@@ -79,6 +80,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "고혈압이 있는 임신 35주 임신부가 교통사고로 배를 부딪힌 뒤 복통, 질 출혈, 잦은 자궁 수축을 호소합니다. 간호사가 가장 먼저 의심해야 할 상태와 근거로 옳은 것은 무엇인가요?",
       "options": [
@@ -129,6 +131,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "마지막 월경 후 7주가 된 여성이 갑자기 시작된 심한 아랫배 통증과 어깨 끝 통증을 호소합니다. 매우 어지럽고 얼굴이 창백합니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
       "options": [
@@ -179,6 +182,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "임신 36주에 GBS 양성 결과를 받은 임신부에게 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
       "options": [
@@ -229,6 +233,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "출산 다음 날인 산모의 산전 검사에서 풍진 면역이 없는 것으로 나왔습니다. 산모는 모유수유 중입니다. 간호 계획으로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -279,6 +284,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "태아 머리가 나왔지만 부드럽게 당겨도 어깨가 나오지 않고 턱이 회음부 쪽으로 당겨 들어갑니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
       "options": [
@@ -329,6 +335,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "risk-reduction",
       "kind": "multiple_select",
       "stem": "진통 중인 산모가 방금 경막외마취를 받았습니다. 간호로 적절한 것을 모두 고르세요.",
       "options": [
@@ -383,6 +390,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "질식분만 후 퇴원을 앞둔 산모에게 오로에 대해 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
       "options": [
@@ -433,6 +441,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "health-promotion",
       "kind": "multiple_select",
       "stem": "모유수유 중인 산후 3주 산모가 오른쪽 유방이 붉고 뜨겁고 아프며 오한이 난다고 합니다. 간호사의 교육으로 적절한 것을 모두 고르세요.",
       "options": [
@@ -486,6 +495,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "psychosocial",
       "kind": "single_select",
       "stem": "출산 5주 된 산모가 \"거의 매일 우울하고 아무것도 즐겁지 않아요. 아기한테 정이 안 들고 쉬어도 잠이 안 와요\"라고 말합니다. 간호사의 판단과 대응으로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -536,6 +546,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "risk-reduction",
       "kind": "single_select",
       "stem": "임신 중 혈당 조절이 잘 되지 않은 당뇨병 산모에게서 평균보다 큰 신생아가 태어났습니다. 출생 직후 간호사가 특히 주의해서 관찰해야 할 것은 무엇인가요?",
       "options": [
@@ -586,6 +597,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "임신 중 오피오이드 사용장애 약물치료를 받은 산모의 신생아가 생후 36시간입니다. 금단을 시사하는 소견을 모두 고르세요.",
       "options": [
@@ -640,6 +652,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "완전 모유수유를 계획한 부모가 \"모유만 먹일 거니까 비타민 K 주사는 안 맞혀도 되죠?\"라고 묻습니다. 간호사의 대답으로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -690,6 +703,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "신생아 부모에게 수면 안전을 교육했습니다. 추가 교육이 필요한 말을 모두 고르세요.",
       "options": [
@@ -743,6 +757,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "임신 31주에 조산 진통으로 입원한 임신부가 \"방금 맞은 스테로이드 주사는 무엇 때문에 맞는 거예요?\"라고 묻습니다. 간호사의 설명으로 옳은 것은 무엇인가요?",
       "options": [
@@ -793,6 +808,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "자간전증으로 치료받던 산모가 분만 후 자궁 이완으로 출혈이 많아 메틸에르고노빈 근육주사가 처방되었습니다. 현재 혈압은 164/108 mmHg입니다. 간호사가 할 행동으로 가장 적절한 것은 무엇인가요?",
       "options": [

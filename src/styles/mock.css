@@ -32,3 +32,4 @@
 .past-topic-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .5rem; }
 .past-topic-head span { color: #536273; font-size: .84rem; overflow-wrap: anywhere; }
 .past-category { border-radius: .35rem; padding: 0 .35rem; background: #eef1f5; }
+.mock-note { margin: .2rem 0 0 1.6rem; font-size: .82rem; }

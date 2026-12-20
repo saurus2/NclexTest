@@ -25,6 +25,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "간호사가 가운, 마스크, 고글, 장갑을 착용하고 격리 환자를 돌본 뒤 보호구를 벗으려 합니다. CDC 탈의 예시 1에 맞는 순서는 무엇인가요?",
       "options": [
@@ -75,6 +76,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "비말주의가 필요한 감염으로 확진된 환자가 입원합니다. 병동에 빈 1인실이 없습니다. 간호사가 선택할 가장 적절한 병실은 어디인가요?",
       "options": [
@@ -125,6 +127,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "요양시설에서 각화형 옴 환자가 확인되었습니다. 간호사가 관리 계획에 포함할 내용을 모두 고르세요.",
       "options": [
@@ -178,6 +181,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "risk-reduction",
       "kind": "single_select",
       "stem": "HIV 감염 환자에게 결핵 피부반응검사를 하고 60시간 뒤 판독합니다. 붉은 부위의 지름은 12mm, 만졌을 때 단단한 경결의 지름은 6mm입니다. 올바른 해석은 무엇인가요?",
       "options": [
@@ -228,6 +232,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "공기주의, 접촉주의, 표준주의를 모두 적용해야 하는 환자를 모두 고르세요.",
       "options": [
@@ -281,6 +286,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "basic-care",
       "kind": "multiple_select",
       "stem": "오른쪽 무릎 수술을 받은 환자에게 지팡이 사용법을 교육했습니다. 환자가 올바르게 이해했음을 보여 주는 말을 모두 고르세요.",
       "options": [
@@ -334,6 +340,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "risk-reduction",
       "kind": "single_select",
       "stem": "간호사가 기관절개관을 가진 환자의 가족에게 고정끈 교체 방법을 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
       "options": [
@@ -384,6 +391,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "콘택트렌즈를 낀 환자가 청소 중 세정제가 한쪽 눈에 튀었다며 통증을 호소합니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
       "options": [
@@ -434,6 +442,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "병동에서 투약 오류로 환자에게 위해가 생겨 근본원인분석을 시작합니다. 간호관리자의 접근으로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -484,6 +493,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "병동 처치실에서 침습적 시술을 준비하고 있습니다. 타임아웃에 대한 설명으로 옳은 것은 무엇인가요?",
       "options": [
@@ -534,6 +544,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "신규간호사가 질문할 때마다 선임간호사가 다른 직원들 앞에서 면박을 줍니다. 환자 안전 측면에서 가장 우려되는 결과는 무엇인가요?",
       "options": [
@@ -584,6 +595,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "환자의 보호자가 간호사에게 고함을 지르며 \"오늘 밤 두고 보자\"라고 위협했습니다. 신체 접촉은 없었습니다. 간호사의 대처로 적절한 것을 모두 고르세요.",
       "options": [
@@ -637,6 +649,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "스페인어만 쓰는 환자에게 퇴원 교육을 해야 합니다. 함께 온 12세 딸이 영어를 잘한다며 통역하겠다고 합니다. 간호사의 가장 적절한 행동은 무엇인가요?",
       "options": [
@@ -687,6 +700,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "management",
       "kind": "multiple_select",
       "stem": "환자에게 위해를 준 투약 오류에 대해 의료팀이 환자와 가족에게 공개 면담을 준비합니다. 면담에 포함할 내용을 모두 고르세요.",
       "options": [
@@ -741,6 +755,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "다음 중 간호사가 환자의 별도 허가 없이 건강정보를 공유할 수 있는 경우는 무엇인가요?",
       "options": [
@@ -791,6 +806,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "management",
       "kind": "single_select",
       "stem": "수술 동의서에 서명했던 환자가 수술 전 투약 직전에 \"생각해 보니 수술을 받지 않겠어요\"라고 말합니다. 환자는 의식이 명료하고 의사결정능력이 있습니다. 간호사의 가장 적절한 행동은 무엇인가요?",
       "options": [
@@ -841,6 +857,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "health-promotion",
       "kind": "multiple_select",
       "stem": "보건소 간호사가 성인 예방접종 전 선별 질문을 합니다. 접종을 보류하고 확인해야 하는 경우를 모두 고르세요.",
       "options": [
@@ -894,6 +911,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "클라미디아 진단을 받은 여성 환자가 \"남자친구가 병원에 가기 싫어해요\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
       "options": [
@@ -944,6 +962,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "multiple_select",
       "stem": "응급실 직원 교육에서 생물테러 A군 병원체를 다룹니다. A군에 해당하는 것을 모두 고르세요.",
       "options": [
@@ -997,6 +1016,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "safety",
       "kind": "single_select",
       "stem": "겨울 폭풍으로 정전이 된 가정을 방문한 간호사가 일산화탄소 중독 예방을 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
       "options": [
@@ -1047,6 +1067,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "지역사회 간호사가 계획한 활동 중 2차 예방에 해당하는 것은 무엇인가요?",
       "options": [
@@ -1097,6 +1118,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "health-promotion",
       "kind": "single_select",
       "stem": "증상이 없고 평균 위험인 47세 남성이 매년 받는 FIT(분변면역화학검사)에서 양성 결과를 받았습니다. 간호사의 설명으로 가장 적절한 것은 무엇인가요?",
       "options": [

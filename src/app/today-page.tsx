@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router'
 import type { Attempt } from '../domain/models'
 import { buildTodayReview, todayReviewLimit } from '../domain/today-review'
+import { weakAreaQuestions, weakAreas } from '../domain/weak-areas'
 import type { TodayReviewItem } from '../domain/today-review'
 import { TodayReviewView } from '../features/today-review'
 import { studyRepository } from '../storage/studyRepository'
@@ -83,6 +84,7 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
       }),
     }
   }, [bank, snapshot])
+  const weak = useMemo(() => snapshot ? weakAreas(bank.practiceQuestions, snapshot.attempts).slice(0, 3) : [], [bank, snapshot])
 
   return (
     <Screen view="today">
@@ -104,6 +106,22 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
           setLoadVersion((version) => version + 1)
         } : undefined}
       />
+      {weak.length > 0 && snapshot && (
+        <section className="study-weak-areas" aria-labelledby="weak-areas-heading">
+          <h2 id="weak-areas-heading">취약 영역</h2>
+          <p>최근 풀이 기준으로 득점률이 낮은 NCSBN 출제 영역이에요. 틀린 문제부터 모아 연습해요.</p>
+          <ul>
+            {weak.map((area) => (
+              <li key={area.need}>
+                <span><strong>{area.label}</strong> {area.percent}% · {area.count}문항 풀이</span>
+                <button className="study-button study-button-secondary" type="button" disabled={start.busy} onClick={() => {
+                  void start.start(weakAreaQuestions(bank.practiceQuestions, [area.need], snapshot.attempts, 10))
+                }}>이 영역 연습</button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <SessionStartDialog start={start} />
     </Screen>
   )

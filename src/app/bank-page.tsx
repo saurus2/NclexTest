@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { searchCatalog } from '../domain/catalog'
 import type { StudySession } from '../domain/models'
-import { origins as allOrigins, parseDifficulty, parseOrigin } from '../domain/question-labels'
+import { origins as allOrigins, parseClientNeed, parseDifficulty, parseOrigin } from '../domain/question-labels'
 import { maxSessionQuestions } from '../domain/study'
 import { BankView } from '../features/study-views'
 import type { QuestionKind } from '../features/study-views'
@@ -32,6 +32,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   const [requestedCount, setRequestedCount] = useState(defaultCount)
   const difficulty = parseDifficulty(params.get('level')) ?? ''
   const origin = parseOrigin(params.get('origin')) ?? ''
+  const need = parseClientNeed(params.get('need')) ?? ''
   const bankOrigins = allOrigins.filter((value) => bank.practiceQuestions.some((question) => question.origin === value))
   const [language, setLanguage] = useQuestionLanguage()
 
@@ -70,6 +71,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
     .filter(({ question }) => !kind || question.kind === kind)
     .filter(({ question }) => !difficulty || question.difficulty === difficulty)
     .filter(({ question }) => !origin || question.origin === origin)
+    .filter(({ question }) => !need || question.clientNeed === need)
   const count = Math.min(requestedCount, matches.length, maxSessionQuestions)
   const begin = () => { void start.start(matches.slice(0, count).map(({ question }) => question)) }
   const resume = active && {
@@ -89,6 +91,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
           kind,
           difficulty,
           origin,
+          need,
           origins: bankOrigins,
           topic: topic?.title.ko,
           categories: bank.practiceCategories,
@@ -98,6 +101,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
           onKind: (value) => setFilter('kind', value),
           onDifficulty: (value) => setFilter('level', value ? String(value) : ''),
           onOrigin: (value) => setFilter('origin', value),
+          onNeed: (value) => setFilter('need', value),
           onClearTopic: () => setFilter('topic', ''),
           onCount: setRequestedCount,
           onReset: () => {

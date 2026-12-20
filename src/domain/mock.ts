@@ -1,5 +1,6 @@
-import type { Attempt, MockFormat, MockSettings, PracticeQuestion, QuestionDifficulty, StudySession, Topic } from './models'
-import { attemptScore } from './study'
+import type { Attempt, ClientNeed, MockFormat, MockSettings, PracticeQuestion, QuestionDifficulty, StudySession } from './models'
+import { clientNeeds } from './question-labels'
+import { attemptScore, scoreSelection } from './study'
 
 export const mockFormats: Record<MockFormat, { label: string; questions: number; minutes: number }> = {
   mini: { label: '미니', questions: 25, minutes: 35 },
@@ -20,60 +21,61 @@ function shuffle<T>(values: readonly T[], random: () => number): T[] {
   return copy
 }
 
-/** Split `total` across keys in proportion to `weights`, keeping every share within its available count. */
-export function apportion<K extends string | number>(total: number, weights: ReadonlyMap<K, number>): Map<K, number> {
-  const sum = [...weights.values()].reduce((left, right) => left + right, 0)
-  const target = Math.min(total, sum)
-  const shares = [...weights].map(([key, weight]) => {
-    const exact = sum ? target * weight / sum : 0
-    return { key, weight, count: Math.min(weight, Math.floor(exact)), rest: exact - Math.floor(exact) }
-  })
-  let left = target - shares.reduce((count, share) => count + share.count, 0)
+/**
+ * Split `total` by weight (largest remainder) without giving any key more than its cap;
+ * what a capped key cannot take goes to the others in proportion to their weights.
+ */
+export function allocate<K>(total: number, entries: readonly { key: K; weight: number; cap: number }[]): Map<K, number> {
+  const result = new Map(entries.map(({ key }) => [key, 0]))
+  let left = Math.min(total, entries.reduce((sum, { cap }) => sum + cap, 0))
   while (left > 0) {
-    const open = shares.filter((share) => share.count < share.weight).sort((a, b) => b.rest - a.rest || b.weight - a.weight)
-    if (!open.length) break
-    for (const share of open) {
-      if (left === 0) break
-      share.count++
-      share.rest = 0
-      left--
+    const open = entries.filter(({ key, cap, weight }) => (result.get(key) ?? 0) < cap && weight > 0)
+    const pool = open.length ? open : entries.filter(({ key, cap }) => (result.get(key) ?? 0) < cap)
+    const weightSum = pool.reduce((sum, { weight }) => sum + (open.length ? weight : 1), 0)
+    const shares = pool.map((entry) => {
+      const exact = left * (open.length ? entry.weight : 1) / weightSum
+      const room = entry.cap - (result.get(entry.key) ?? 0)
+      return { entry, whole: Math.min(room, Math.floor(exact)), rest: exact - Math.floor(exact), room }
+    })
+    let given = shares.reduce((sum, { whole }) => sum + whole, 0)
+    for (const share of shares) result.set(share.entry.key, (result.get(share.entry.key) ?? 0) + share.whole)
+    if (given === 0) {
+      // Hand out single items by largest remainder so small totals still spread out.
+      const order = [...shares].filter(({ room, whole }) => room > whole).sort((a, b) => b.rest - a.rest || b.entry.weight - a.entry.weight)
+      for (const share of order) {
+        if (given === left) break
+        result.set(share.entry.key, (result.get(share.entry.key) ?? 0) + 1)
+        given++
+      }
     }
+    left -= given
   }
-  return new Map(shares.map(({ key, count }) => [key, count]))
+  return result
 }
 
 /**
- * Pick a fixed mock exam: categories in proportion to the bank, roughly 25/50/25 easy/medium/hard inside each,
- * unseen questions first when asked, then shuffled.
+ * Pick a fixed mock exam: NCSBN Client Needs areas weighted by the test plan, roughly 25/50/25
+ * easy/medium/hard inside each area, unseen questions first when asked, then shuffled.
  */
 export function buildMockQuestions(
   questions: readonly PracticeQuestion[],
-  topics: readonly Topic[],
   count: number,
   { seen = new Set<string>(), preferUnseen = true, random = Math.random }: { seen?: ReadonlySet<string>; preferUnseen?: boolean; random?: () => number } = {},
 ): PracticeQuestion[] {
-  const categoryOf = new Map(topics.map((topic) => [topic.id, topic.categoryId]))
-  const byCategory = new Map<string, PracticeQuestion[]>()
-  for (const question of questions) {
-    const category = categoryOf.get(question.topicIds[0]) ?? 'other'
-    byCategory.set(category, [...(byCategory.get(category) ?? []), question])
-  }
-  const perCategory = apportion(count, new Map([...byCategory].map(([key, list]) => [key, list.length])))
+  const byNeed = new Map<ClientNeed, PracticeQuestion[]>()
+  for (const question of questions) byNeed.set(question.clientNeed, [...(byNeed.get(question.clientNeed) ?? []), question])
+  const perNeed = allocate(count, clientNeeds.map(({ id, weight }) => ({ key: id, weight, cap: byNeed.get(id)?.length ?? 0 })))
   const ordered = (list: readonly PracticeQuestion[]) => {
     const mixed = shuffle(list, random)
     return preferUnseen ? [...mixed.filter(({ id }) => !seen.has(id)), ...mixed.filter(({ id }) => seen.has(id))] : mixed
   }
 
   const picked: PracticeQuestion[] = []
-  for (const [category, list] of byCategory) {
-    const want = perCategory.get(category) ?? 0
-    const easy = Math.round(want * difficultyMix[1])
-    const hard = Math.round(want * difficultyMix[3])
-    const target: Record<QuestionDifficulty, number> = { 1: easy, 2: want - easy - hard, 3: hard }
-    const chosen = ([1, 2, 3] as const).flatMap((level) => ordered(list.filter(({ difficulty }) => difficulty === level)).slice(0, target[level]))
-    const missing = want - chosen.length
-    if (missing > 0) chosen.push(...ordered(list.filter((question) => !chosen.includes(question))).slice(0, missing))
-    picked.push(...chosen.slice(0, want))
+  for (const [need, list] of byNeed) {
+    const want = perNeed.get(need) ?? 0
+    const levels = ([1, 2, 3] as const).map((level) => ordered(list.filter(({ difficulty }) => difficulty === level)))
+    const plan = allocate(want, ([1, 2, 3] as const).map((level, index) => ({ key: level, weight: difficultyMix[level], cap: levels[index].length })))
+    picked.push(...([1, 2, 3] as const).flatMap((level, index) => levels[index].slice(0, plan.get(level) ?? 0)))
   }
   return shuffle(picked, random)
 }
@@ -142,4 +144,60 @@ export function scoreBy(
 
 export function percentOf({ earned, max }: { earned: number; max: number }) {
   return max ? Math.round(earned / max * 100) : 0
+}
+
+function requireActive(session: StudySession, itemId: string) {
+  const item = session.items.find(({ id }) => id === itemId)
+  if (session.status !== 'active' || !item || item.state === 'unavailable') throw new Error('이동할 수 없는 문항이에요.')
+  return item
+}
+
+/** Review mode: jump to any answerable item. */
+export function goToItem(session: StudySession, itemId: string): StudySession {
+  requireActive(session, itemId)
+  return { ...session, currentItemId: itemId }
+}
+
+export function toggleFlag(session: StudySession, itemId: string): StudySession {
+  const target = requireActive(session, itemId)
+  return { ...session, items: session.items.map((item) => item.id === itemId ? { ...item, flagged: !target.flagged } : item) }
+}
+
+export function reviewCounts(session: StudySession) {
+  const items = session.items.filter(({ state }) => state !== 'unavailable')
+  return {
+    total: items.length,
+    answered: items.filter(({ draftOptionIds }) => draftOptionIds.length > 0).length,
+    flagged: items.filter(({ flagged }) => flagged).length,
+  }
+}
+
+/** Review mode final submit: every drafted answer is graded at once; items left blank are skipped. */
+export function gradeMockAnswers(
+  session: StudySession,
+  questions: readonly PracticeQuestion[],
+  endedAt = new Date().toISOString(),
+): { session: StudySession; attempts: Attempt[] } {
+  if (session.status !== 'active') throw new Error('이미 끝난 모의고사예요.')
+  const attempts: Attempt[] = []
+  const items = session.items.map((item) => {
+    if (item.state !== 'pending') return item
+    const question = questions.find(({ id, revision }) => id === item.questionId && revision === item.questionRevision)
+    if (!question || !item.draftOptionIds.length) return { ...item, state: 'skipped' as const, draftOptionIds: [] }
+    const { points, maxPoints } = scoreSelection(question, item.draftOptionIds)
+    attempts.push({
+      sessionId: session.id,
+      itemId: item.id,
+      questionId: item.questionId,
+      questionRevision: item.questionRevision,
+      selectedOptionIds: [...item.draftOptionIds],
+      outcome: points === maxPoints ? 'correct' : 'incorrect',
+      submittedAt: endedAt,
+      scoringRuleVersion: 2,
+      points,
+      maxPoints,
+    })
+    return { ...item, state: 'graded' as const }
+  })
+  return { session: { ...session, items, status: 'completed', endedAt }, attempts }
 }

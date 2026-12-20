@@ -49,7 +49,9 @@ npm run dev -- --host 127.0.0.1
 - **모의고사** (`/mock`)
   - 미니 25문항·35분, 표준 75문항·105분, 실전 85문항·120분 중에서 고른다.
   - 푸는 동안에는 피드백도, 되돌아가기도, 건너뛰기도 없다. 시간이 끝나면 자동으로 제출된다.
-  - 끝나면 준비도(자체 기준이며 합격 예측이 아님)와 분야별·난이도별 득점률을 보여 준다.
+  - 끝나면 준비도(자체 기준이며 합격 예측이 아님)와 NCSBN 출제 영역별·분야별·난이도별 득점률을 보여 준다. 약한 영역만 모아 연습할 수 있다.
+  - 출제 영역 비율은 NCSBN 시험 계획의 Client Needs 가중치를 따른다. 문항마다 `clientNeed` 필드가 반드시 있어야 한다.
+  - ‘검토 허용’을 켜면 문항 표시(⚑), 이전 문항 이동, 제출 전 검토를 쓸 수 있다.
 - **기출 모음** (`/past-exams`)
   - 로컬 개발 서버에서만 받은 기출 복기 자료를 시험일별로 보여 준다.
   - 공개 빌드에는 안내문만 있다.
@@ -77,6 +79,7 @@ swift scripts/extract_pdf_study.swift
      - `generated`(생성): 특정 웹 페이지 없이 만든 문항
      - `web`(웹 검색): 웹에서 찾은 공개 자료를 근거로 새로 쓴 문항
      - `recalled`(기출): 받은 파일의 기출 복기 문항. 공개 은행에는 넣을 수 없고 앱이 거부한다.
+   - `clientNeed`(NCSBN 출제 영역)도 반드시 기록한다. 값은 management, safety, health-promotion, psychosocial, basic-care, pharmacological, risk-reduction, physiological-adaptation 중 하나다.
    - `difficulty`(난이도)도 반드시 기록한다. 값은 1 쉬움(기억·이해), 2 보통(상황에 적용), 3 어려움(분석·우선순위, 정답 3개짜리 복수 선택)이다.
 3. 새 파일을 만들었다면 `src/content/published-expansion.ts`의 `collections`와 `e2e/practice-fixtures.ts`에 추가하고, 학습 지도 묶음 수를 확인하는 `e2e/extra-pages.spec.ts`의 기대값을 갱신한다.
 4. 원본 HTML·PDF·Master 문항은 주제를 고르는 참고로만 쓰고, 문장과 보기를 옮기지 않는다. 실제 시험 문항의 복기는 공개 은행에 넣지 않는다.

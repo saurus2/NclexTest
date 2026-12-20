@@ -14,6 +14,16 @@ export interface QuestionOption {
 export type QuestionOrigin = 'generated' | 'web' | 'recalled'
 /** 1 easy (recall), 2 medium (application), 3 hard (analysis / prioritization). */
 export type QuestionDifficulty = 1 | 2 | 3
+/** NCSBN NCLEX-RN test plan Client Needs (sub)category the question mainly tests. */
+export type ClientNeed =
+  | 'management'
+  | 'safety'
+  | 'health-promotion'
+  | 'psychosocial'
+  | 'basic-care'
+  | 'pharmacological'
+  | 'risk-reduction'
+  | 'physiological-adaptation'
 
 interface QuestionDetails {
   id: string
@@ -22,6 +32,7 @@ interface QuestionDetails {
   lang: 'ko' | 'en'
   origin: QuestionOrigin
   difficulty: QuestionDifficulty
+  clientNeed: ClientNeed
   stem: string
   options: QuestionOption[]
   explanation: string
@@ -40,6 +51,8 @@ export interface SessionItem {
   optionOrder: string[]
   draftOptionIds: string[]
   state: 'pending' | 'graded' | 'skipped' | 'unavailable'
+  /** Marked for another look in a review-mode mock exam. */
+  flagged?: boolean
 }
 
 export type MockFormat = 'mini' | 'standard' | 'full'
@@ -48,6 +61,8 @@ export interface MockSettings {
   format: MockFormat
   durationMinutes: number
   startedAt: string
+  /** Review mode allows flagging, moving between items and checking answers before one final submit. */
+  review?: boolean
 }
 
 export interface StudySession {

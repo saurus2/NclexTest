@@ -27,6 +27,7 @@
       "lang": "ko",
       "origin": "generated",
       "difficulty": 1,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "제시된 보기에서 세모를 고르세요.",
       "options": [
@@ -43,6 +44,7 @@
       "lang": "en",
       "origin": "generated",
       "difficulty": 1,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "Select all even numbers.",
       "options": [

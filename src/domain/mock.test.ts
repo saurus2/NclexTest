@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { loadPublishedBank } from '../content/bank'
 import type { StudySession } from './models'
-import { apportion, buildMockQuestions, expireMockSession, formatClock, readiness, remainingMs } from './mock'
+import { allocate, buildMockQuestions, expireMockSession, formatClock, goToItem, gradeMockAnswers, readiness, remainingMs, reviewCounts, toggleFlag } from './mock'
+import { clientNeeds } from './question-labels'
+import { updateDraft } from './study'
 import { groupByExamDate } from './past-exams'
 import { createStudySession } from './study'
 
@@ -16,27 +18,46 @@ function seeded(seed = 7) {
 describe('mock exam', () => {
   const bank = loadPublishedBank()
 
-  it('apportions counts in proportion without exceeding what is available', () => {
-    const shares = apportion(10, new Map([['a', 30], ['b', 10], ['c', 2]]))
+  it('allocates by weight, caps each share and passes leftovers on', () => {
+    const shares = allocate(10, [{ key: 'a', weight: 3, cap: 30 }, { key: 'b', weight: 1, cap: 10 }, { key: 'c', weight: 1, cap: 2 }])
     expect([...shares.values()].reduce((sum, value) => sum + value, 0)).toBe(10)
     expect(shares.get('a')).toBeGreaterThan(shares.get('b') ?? 0)
-    expect(apportion(50, new Map([['a', 3], ['b', 4]]))).toEqual(new Map([['a', 3], ['b', 4]]))
+    expect(allocate(50, [{ key: 'a', weight: 9, cap: 3 }, { key: 'b', weight: 1, cap: 4 }])).toEqual(new Map([['a', 3], ['b', 4]]))
+    expect(allocate(3, [{ key: 'a', weight: 1, cap: 5 }, { key: 'b', weight: 1, cap: 5 }, { key: 'c', weight: 1, cap: 5 }])).toEqual(new Map([['a', 1], ['b', 1], ['c', 1]]))
   })
 
-  it('builds a unique set spread over categories and difficulties, unseen first', () => {
-    const picked = buildMockQuestions(bank.questions, bank.topics, 75, { random: seeded() })
-    expect(picked).toHaveLength(75)
-    expect(new Set(picked.map(({ id }) => id)).size).toBe(75)
-    const categories = new Set(picked.map((question) => bank.topics.find(({ id }) => id === question.topicIds[0])?.categoryId))
-    expect(categories.size).toBe(bank.categories.length)
+  it('weights a full mock by the NCSBN test plan and mixes difficulty, unseen first', () => {
+    const picked = buildMockQuestions(bank.questions, 85, { random: seeded() })
+    expect(picked).toHaveLength(85)
+    expect(new Set(picked.map(({ id }) => id)).size).toBe(85)
+    for (const { id, weight } of clientNeeds) {
+      const share = picked.filter(({ clientNeed }) => clientNeed === id).length
+      expect(Math.abs(share - 85 * weight / 100)).toBeLessThanOrEqual(1)
+    }
     const hard = picked.filter(({ difficulty }) => difficulty === 3).length
-    expect(hard).toBeGreaterThanOrEqual(12)
+    expect(hard).toBeGreaterThanOrEqual(15)
     expect(picked.filter(({ difficulty }) => difficulty === 2).length).toBeGreaterThan(hard)
 
     const seen = new Set(bank.questions.slice(0, 200).map(({ id }) => id))
-    const fresh = buildMockQuestions(bank.questions, bank.topics, 25, { seen, random: seeded(3) })
+    const fresh = buildMockQuestions(bank.questions, 25, { seen, random: seeded(3) })
     expect(fresh.filter(({ id }) => seen.has(id)).length).toBeLessThan(fresh.length)
-    expect(buildMockQuestions(bank.questions, bank.topics, 999, { random: seeded() })).toHaveLength(bank.questions.length)
+    expect(buildMockQuestions(bank.questions, 999, { random: seeded() })).toHaveLength(bank.questions.length)
+  })
+
+  it('lets review mode move, flag and grade every drafted answer at the end', () => {
+    const [single, multiple] = [bank.questions.find(({ kind }) => kind === 'single_select')!, bank.questions.find(({ kind }) => kind === 'multiple_select')!]
+    const third = bank.questions.find(({ id }) => id !== single.id && id !== multiple.id)!
+    let session: StudySession = { ...createStudySession('v', [single, multiple, third]), mode: 'mock' }
+    session = updateDraft(session, session.items[0], [single.kind === 'single_select' ? single.correctOptionId : ''])
+    session = goToItem(session, session.items[1].id)
+    const correct = multiple.kind === 'multiple_select' ? multiple.correctOptionIds : []
+    session = updateDraft(session, session.items[1], [correct[0]])
+    session = toggleFlag(session, session.items[1].id)
+    expect(reviewCounts(session)).toEqual({ total: 3, answered: 2, flagged: 1 })
+    const { session: done, attempts } = gradeMockAnswers(session, bank.questions, 'end')
+    expect(done.status).toBe('completed')
+    expect(done.items.map(({ state }) => state)).toEqual(['graded', 'graded', 'skipped'])
+    expect(attempts.map(({ outcome, points }) => [outcome, points])).toEqual([['correct', 1], ['incorrect', 1]])
   })
 
   it('times out unanswered items and rates readiness on self-set bands', () => {

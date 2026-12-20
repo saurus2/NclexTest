@@ -25,6 +25,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "4.8cm 복부 대동맥류로 정기 초음파 추적 중인 72세 남성이 갑자기 심한 허리 통증을 호소합니다. 피부가 창백하고 잿빛을 띱니다. 간호사가 가장 먼저 할 일은 무엇인가요?",
       "options": [
@@ -75,6 +76,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "걸으면 종아리가 아프다가 쉬면 사라지는 말초동맥질환 환자에게 교육했습니다. 환자의 말 중 교육을 바르게 이해한 것을 모두 고르세요.",
       "options": [
@@ -129,6 +131,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "급성 심낭염으로 입원한 환자의 혈압이 몇 시간 사이에 크게 떨어졌습니다. 간호사가 가장 먼저 의심해야 할 상황은 무엇인가요?",
       "options": [
@@ -179,6 +182,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "감기를 앓고 난 뒤 흉통으로 내원한 환자를 사정하고 있습니다. 환자의 말 중 급성 심낭염을 가장 시사하는 것은 무엇인가요?",
       "options": [
@@ -229,6 +233,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "risk-reduction",
       "kind": "multiple_select",
       "stem": "인공 심장판막 치환술을 받은 환자에게 감염성 심내막염 예방을 교육했습니다. 환자의 말 중 교육을 바르게 이해한 것을 모두 고르세요.",
       "options": [
@@ -282,6 +287,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "risk-reduction",
       "kind": "single_select",
       "stem": "어제 인공심박동기를 삽입한 환자에게 퇴원 교육을 했습니다. 환자의 말 중 추가 교육이 필요한 것은 무엇인가요?",
       "options": [
@@ -332,6 +338,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "폐렴 후 ARDS가 생긴 환자가 안면 마스크로 산소를 받고 있는데도 산소포화도가 계속 떨어지고 호흡이 점점 빨라집니다. 간호사의 가장 적절한 행동은 무엇인가요?",
       "options": [
@@ -382,6 +389,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 1,
+      "clientNeed": "basic-care",
       "kind": "single_select",
       "stem": "담석 병력이 있는 환자가 등으로 퍼지는 심한 상복부 통증으로 입원했습니다. 통증을 덜어 줄 수 있는 자세로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -432,6 +440,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "소화성 궤양으로 치료 중인 환자를 사정하고 있습니다. 즉시 보고해야 할 소견을 모두 고르세요.",
       "options": [
@@ -486,6 +495,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "pharmacological",
       "kind": "single_select",
       "stem": "간경변으로 혼돈이 생긴 환자에게 락툴로오스를 투여하고 있습니다. 용량이 적절하다는 것을 가장 잘 보여 주는 소견은 무엇인가요?",
       "options": [
@@ -536,6 +546,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "개복 수술을 두 번 받은 적이 있는 환자가 복통으로 내원했습니다. 환자의 말 중 장폐색을 가장 시사하는 것은 무엇인가요?",
       "options": [
@@ -586,6 +597,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "합병증 없는 게실염으로 집에서 치료받을 환자에게 교육합니다. 적절한 교육 내용을 모두 고르세요.",
       "options": [
@@ -639,6 +651,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "single_select",
       "stem": "집에서 복막투석을 하는 환자가 전화로 \"오늘 빼낸 투석액이 뿌옇고 배가 아파요\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
       "options": [
@@ -689,6 +702,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "risk-reduction",
       "kind": "single_select",
       "stem": "팔에 동정맥루가 있는 혈액투석 환자에게 접근로 관리를 교육했습니다. 환자의 말 중 추가 교육이 필요한 것은 무엇인가요?",
       "options": [
@@ -739,6 +753,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
       "kind": "multiple_select",
       "stem": "요로결석으로 집에서 치료받는 환자에게 교육합니다. 적절한 교육 내용을 모두 고르세요.",
       "options": [
@@ -792,6 +807,7 @@
       "lang": "ko",
       "origin": "web",
       "difficulty": 3,
+      "clientNeed": "risk-reduction",
       "kind": "single_select",
       "stem": "경요도 전립선 절제술(TURP)을 받은 지 이틀째인 환자를 사정하고 있습니다. 간호사가 바로 보고해야 할 소견은 무엇인가요?",
       "options": [
