@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useNavigate } from 'react-router'
+import { useLocation, useNavigate } from 'react-router'
 import type { MockSettings, PracticeQuestion, StudySession } from '../domain/models'
 import { createStudySession, maxSessionQuestions } from '../domain/study'
 import { StorageError, studyRepository } from '../storage/studyRepository'
@@ -13,6 +13,8 @@ interface Confirmation {
 
 export function useSessionStart(bankVersion: string) {
   const navigate = useNavigate()
+  // A launcher page (/practice) should not stay in history, or Back would start the session again.
+  const replaceHistory = useLocation().pathname === '/practice'
   const [confirmation, setConfirmation] = useState<Confirmation>()
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string>()
@@ -33,7 +35,7 @@ export function useSessionStart(bankVersion: string) {
         setConfirmation({ active: result.session, questions, mock })
       } else {
         setConfirmation(undefined)
-        navigate(`/quiz/${result.session.id}`)
+        navigate(`/quiz/${result.session.id}`, { replace: replaceHistory })
       }
     } catch (reason) {
       setError(errorMessage(reason))
@@ -50,7 +52,7 @@ export function useSessionStart(bankVersion: string) {
     start,
     confirmation,
     dismiss: () => { if (!locked.current) setConfirmation(undefined) },
-    resume: ({ id }: StudySession) => navigate(`/quiz/${id}`),
+    resume: ({ id }: StudySession) => navigate(`/quiz/${id}`, { replace: replaceHistory }),
   }
 }
 

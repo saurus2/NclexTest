@@ -9,7 +9,10 @@ import { minSolvedForVerdict } from '../domain/analytics'
 import { mockFormats } from '../domain/mock'
 import type { Attempt, PracticeQuestion, StudySession } from '../domain/models'
 import { clientNeedLabels, clientNeeds, difficultyLabels, originLabels } from '../domain/question-labels'
+import { mixRecommendations, recommend } from '../domain/recommend'
+import type { Recommendation } from '../domain/recommend'
 import { practiceFor } from '../domain/weak-areas'
+import { chartColors, Donut, resultColors, ScoreRing } from './charts'
 import { studyRepository } from '../storage/studyRepository'
 import type { QuestionKind } from './study-views'
 import '../styles/stats.css'
@@ -32,7 +35,7 @@ const verdictText: Record<Verdict, { icon: string; label: string }> = {
   early: { icon: '…', label: '아직 판단하기 일러요' },
 }
 
-interface History { sessions: StudySession[]; attempts: Attempt[]; loadedAt: number }
+interface History { sessions: StudySession[]; attempts: Attempt[]; bookmarks: Set<string>; loadedAt: number }
 
 function weekLabel(start: number) {
   const date = new Date(start)
@@ -51,8 +54,8 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
   useEffect(() => {
     let live = true
     function refresh() {
-      studyRepository.listStudyHistory().then(
-        (data) => { if (live) { setHistory({ ...data, loadedAt: Date.now() }); setLoadError(undefined) } },
+      Promise.all([studyRepository.listStudyHistory(), studyRepository.listBookmarks().catch(() => [])]).then(
+        ([data, bookmarks]) => { if (live) { setHistory({ ...data, bookmarks: new Set(bookmarks.map(({ questionId }) => questionId)), loadedAt: Date.now() }); setLoadError(undefined) } },
         (reason: unknown) => { if (live) setLoadError(errorMessage(reason)) },
       )
     }
@@ -99,8 +102,19 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
         const unansweredMax = Math.max(0, total - sessionFacts.length)
         return { session, rate: percent(sessionFacts.reduce((sum, { points }) => sum + points, 0), answeredMax + unansweredMax), total }
       })
+    const latestFiltered = latestPerQuestion(facts)
+    const results = {
+      correct: latestFiltered.filter(({ points, maxPoints }) => points === maxPoints).length,
+      partial: latestFiltered.filter(({ points, maxPoints }) => points > 0 && points < maxPoints).length,
+      wrong: latestFiltered.filter(({ points }) => points === 0).length,
+    }
+    const solvedByNeed = new Map<string, number>()
+    for (const { question } of latestFiltered) solvedByNeed.set(question.clientNeed, (solvedByNeed.get(question.clientNeed) ?? 0) + 1)
     return {
       facts,
+      results,
+      needShare: clientNeeds.map(({ id, label, weight }, index) => ({ key: id, label, value: solvedByNeed.get(id) ?? 0, color: chartColors[index % chartColors.length], note: `시험 ${weight}%` })),
+      recommendations: recommend({ questions: bank.practiceQuestions, facts: all, bookmarkedIds: history.bookmarks, categoryOf, now: history.loadedAt }),
       latest: latestPerQuestion(all),
       summary: summarize(facts, bank.practiceQuestions.length, history.loadedAt),
       stats: groupStats(facts, bank.practiceQuestions, groupers[dimension].of, groupers[dimension].order)
@@ -147,6 +161,9 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
           <p>이 기기에 저장된 풀이 기록으로 계산해요. 다른 사람과 비교하거나 합격을 예측하지 않아요. 득점률은 문항마다 가장 최근 풀이의 부분점수 기준이에요.</p>
         </header>
 
+
+        {view && <Recommendations cards={view.recommendations} busy={start.busy} onStart={(questions) => { void start.start(questions) }} />}
+
         <div className="stats-controls">
           <fieldset>
             <legend>기간</legend>
@@ -183,6 +200,33 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
               <div><span>득점률</span><strong>{view.summary.percent}%</strong><small>{view.summary.earned}/{view.summary.max}점</small></div>
               <div><span>완전 정답</span><strong>{view.summary.fullyCorrect}</strong><small>문항</small></div>
               <div><span>최근 7일</span><strong>{view.summary.activeDays}일</strong><small>총 풀이 {view.summary.attempts}회</small></div>
+            </section>
+
+            <section className="stats-card" aria-labelledby="stats-overview-heading">
+              <h2 id="stats-overview-heading">한눈에 보기</h2>
+              <div className="stats-charts">
+                <ScoreRing value={view.summary.percent} label="득점률" sub={`${view.summary.earned}/${view.summary.max}점`} tone={view.summary.percent >= 75 ? 'good' : view.summary.percent >= 60 ? 'accent' : 'warn'} />
+                <Donut
+                  label="문항별 최근 결과"
+                  center={view.summary.solved}
+                  sub="푼 문항"
+                  slices={[
+                    { key: 'correct', label: '정답', value: view.results.correct, color: resultColors.correct },
+                    { key: 'partial', label: '부분 정답', value: view.results.partial, color: resultColors.partial },
+                    { key: 'wrong', label: '오답', value: view.results.wrong, color: resultColors.wrong },
+                  ]}
+                />
+                <Donut
+                  label="문제은행 진도"
+                  center={`${view.summary.coverage}%`}
+                  sub="진도"
+                  slices={[
+                    { key: 'solved', label: '푼 문항', value: view.summary.solved, color: '#3147a9' },
+                    { key: 'left', label: '안 푼 문항', value: Math.max(0, bank.practiceQuestions.length - view.summary.solved), color: resultColors.unseen },
+                  ]}
+                />
+                <Donut label="출제 영역별 푼 문항 (시험 비중과 비교)" center={view.summary.solved} sub="문항" slices={view.needShare} />
+              </div>
             </section>
 
             <div className="stats-split">
@@ -283,5 +327,36 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       </div>
       <SessionStartDialog start={start} />
     </Screen>
+  )
+}
+
+function Recommendations({ cards, busy, onStart }: { cards: Recommendation[]; busy: boolean; onStart: (questions: Recommendation['questions']) => void }) {
+  if (!cards.length) return null
+  const mixed = mixRecommendations(cards, 10)
+  const [first, ...rest] = cards
+  return (
+    <section className="stats-card stats-recommend" aria-labelledby="stats-recommend-heading">
+      <div className="stats-recommend-head">
+        <h2 id="stats-recommend-heading">다음에 풀 문제 추천</h2>
+        {cards.length > 1 && (
+          <button className="study-button" type="button" disabled={busy || !mixed.length} onClick={() => onStart(mixed)}>
+            추천 {mixed.length}문항 섞어 풀기
+          </button>
+        )}
+      </div>
+      <p className="stats-muted">내 풀이 기록(오답, 약한 영역, 복습 시기, 덜 푼 영역, 난이도)을 보고 골랐어요.</p>
+      <ul className="stats-recommend-list">
+        {[first, ...rest].map((card, index) => (
+          <li key={card.kind} className={index === 0 ? 'stats-recommend-primary' : undefined}>
+            <span className={`stats-chip stats-chip-${card.kind}`}>{card.chip}</span>
+            <strong>{card.title}</strong>
+            <p>{card.reason}</p>
+            <button className={`study-button${index === 0 ? '' : ' study-button-secondary'}`} type="button" disabled={busy} onClick={() => onStart(card.questions)}>
+              바로 시작 <span aria-hidden="true">→</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
   )
 }

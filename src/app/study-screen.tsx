@@ -3,17 +3,21 @@ import { useNavigate } from 'react-router'
 import { StudyShell } from '../features/study-views'
 import type { StudyView } from '../features/study-views'
 
-export function Screen({ view, children }: { view: StudyView; children: ReactNode }) {
+/** `focus` hides the menu during a mock exam so a stray tap cannot leave it; one exit button stays. */
+export function Screen({ view, children, focus = false }: { view: StudyView; children: ReactNode; focus?: boolean }) {
   const navigate = useNavigate()
+  if (focus) {
+    return <StudyShell view={view} onBank={() => navigate('/')} onExit={() => navigate('/mock')}>{children}</StudyShell>
+  }
   return (
     <StudyShell
       view={view}
       onBank={() => navigate('/')}
       onArchive={() => navigate('/archive')}
-      onPdf={() => navigate('/pdf')}
+      onPdf={import.meta.env.DEV ? () => navigate('/pdf') : undefined}
       onMap={() => navigate('/study-map')}
-      onSources={() => navigate('/sources')}
-      onAuthor={() => navigate('/author')}
+      onSources={import.meta.env.DEV ? () => navigate('/sources') : undefined}
+      onAuthor={import.meta.env.DEV ? () => navigate('/author') : undefined}
       onReview={() => navigate('/review?tab=incorrect')}
       onToday={() => navigate('/today')}
       onMock={() => navigate('/mock')}

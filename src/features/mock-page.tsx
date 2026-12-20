@@ -106,24 +106,37 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
               )
             })}
           </div>
+          <h2 className="mock-subheading">진행 방식</h2>
+          <div className="mock-modes" role="radiogroup" aria-label="진행 방식">
+            <label className={`mock-mode${review ? '' : ' selected'}`}>
+              <input type="radio" name={`${formatName}-mode`} checked={!review} onChange={() => setReview(false)} />
+              <strong>실전 모드</strong>
+              <span>NCLEX처럼 한 문항씩 제출, 되돌아가기 없음</span>
+            </label>
+            <label className={`mock-mode${review ? ' selected' : ''}`}>
+              <input type="radio" name={`${formatName}-mode`} checked={review} onChange={() => setReview(true)} />
+              <strong>검토 모드</strong>
+              <span>⚑ 표시 · 이전 문항 이동 · 제출 전 검토</span>
+            </label>
+          </div>
           <label className="mock-check">
             <input type="checkbox" checked={preferUnseen} onChange={(event) => setPreferUnseen(event.currentTarget.checked)} />
             풀어 본 적 없는 문항 먼저
           </label>
-          <label className="mock-check">
-            <input type="checkbox" checked={review} onChange={(event) => setReview(event.currentTarget.checked)} />
-            검토 허용 (문항 표시·이전 문항 이동·제출 전 검토)
-          </label>
-          <p className="archive-source mock-note">실제 NCLEX에는 되돌아가기와 검토가 없어요. 실전처럼 연습하려면 끄고 푸세요.</p>
-          <h3>규칙</h3>
-          <ol className="mock-rules">
-            {(review ? reviewRules : rules).map((rule) => <li key={rule}>{rule}</li>)}
-          </ol>
-          <p className="archive-source">출제 영역은 NCSBN 2026 RN 시험 계획의 Client Needs 비율(범위의 중간값)에, 난이도는 쉬움 25% · 보통 50% · 어려움 25%에 가깝게 맞춰요.</p>
+          <details className="mock-rules-box">
+            <summary>규칙 {(review ? reviewRules : rules).length}가지 보기</summary>
+            <ol className="mock-rules">
+              {(review ? reviewRules : rules).map((rule) => <li key={rule}>{rule}</li>)}
+            </ol>
+            <p className="archive-source">출제 영역은 NCSBN 2026 RN 시험 계획의 Client Needs 비율(범위의 중간값)에, 난이도는 쉬움 25% · 보통 50% · 어려움 25%에 가깝게 맞춰요.</p>
+          </details>
           {(error || (!start.confirmation && start.error)) && <p className="study-status" role="alert">{error ?? start.error}</p>}
-          <button className="study-button mock-start" type="button" onClick={begin} disabled={start.busy || !seen}>
-            {chosen.label} 모의고사 시작 <span aria-hidden="true">→</span>
-          </button>
+          <div className="mock-start-bar">
+            <span>{chosen.label} · {Math.min(chosen.questions, available)}문항 · {chosen.minutes}분 · {review ? '검토 모드' : '실전 모드'}</span>
+            <button className="study-button mock-start" type="button" onClick={begin} disabled={start.busy || !seen}>
+              {chosen.label} 모의고사 시작 <span aria-hidden="true">→</span>
+            </button>
+          </div>
         </section>
 
         <section className="archive-group" aria-labelledby="mock-history-heading">

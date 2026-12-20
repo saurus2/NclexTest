@@ -92,6 +92,7 @@ export function StudyShell({
   onMock,
   onPast,
   onStats,
+  onExit,
   children,
 }: {
   view: StudyView;
@@ -106,20 +107,23 @@ export function StudyShell({
   onMock?: () => void;
   onPast?: () => void;
   onStats?: () => void;
+  /** Mock exam focus mode: only this exit button in the header. */
+  onExit?: () => void;
   children: ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
   const moreMenuId = useId();
   const moreButton = useRef<HTMLButtonElement>(null);
   const moreItems = [
+    { label: '오늘 복습', view: 'today', action: onToday },
+    { label: '오답·북마크', view: 'review', action: onReview },
     { label: '내 학습 분석', view: 'stats', action: onStats },
-    { label: '기출 모음', view: 'past', action: onPast },
     { label: '학습 지도', view: 'map', action: onMap },
+    { label: '기출 모음', view: 'past', action: onPast },
+    // Maintainer tools (local dev server only).
     { label: 'PDF 학습', view: 'pdf', action: onPdf },
     { label: '자료 현황', view: 'sources', action: onSources },
     { label: '새 문항 제작', view: 'author', action: onAuthor },
-    { label: '오늘 복습', view: 'today', action: onToday },
-    { label: '오답·북마크', view: 'review', action: onReview },
   ].filter(({ action }) => action);
   const hasNav = !!onArchive || moreItems.length > 0;
 
@@ -144,10 +148,15 @@ export function StudyShell({
     <div className="study-app">
       <header className="study-header">
         <div className={`study-header-inner${hasNav ? ' study-header-with-nav' : ''}`}>
-          <button className="study-brand" type="button" onClick={() => go(onBank)}>
-            <span className="study-brand-mark" aria-hidden="true">✦</span>
-            간호 문제은행
-          </button>
+          {onExit ? (
+            <span className="study-brand study-brand-static"><span className="study-brand-mark" aria-hidden="true">✦</span>모의고사 진행 중</span>
+          ) : (
+            <button className="study-brand" type="button" onClick={() => go(onBank)}>
+              <span className="study-brand-mark" aria-hidden="true">✦</span>
+              간호 문제은행
+            </button>
+          )}
+          {onExit && <button className="study-header-link study-exit" type="button" onClick={onExit}>나가기 <span className="study-visually-hidden">(시간은 계속 흘러요)</span></button>}
           <div className="study-header-links">
             {hasNav && (
               <nav className="study-menu" aria-label="학습 메뉴">
@@ -457,7 +466,7 @@ export function QuizView({
       {notice && <p className="study-notice" role="status">{notice}</p>}
       {timer}
       {language && onLanguage && <LanguageToggle language={language} onChange={onLanguage} />}
-      <div className="study-progress">
+      <div className={`study-progress${mockMode ? ' study-visually-hidden' : ''}`}>
         <span>풀이 진행</span>
         <span><strong>{position}</strong> / {total}</span>
         <progress aria-label="현재 문항 위치" value={position} max={total} />
@@ -537,7 +546,7 @@ export function QuizView({
             )}
           </div>
           <StudyError message={error} />
-          <div className="study-actions study-quiz-actions">
+          <div className={`study-actions study-quiz-actions${mockMode ? ' study-quiz-actions-sticky' : ''}`}>
             {reviewControls ?? (feedback ? (
               <button className="study-button" type="button" onClick={onNext} disabled={busy}>
                 {position === total ? '결과 보기' : '다음 문제'} <span aria-hidden="true">→</span>
@@ -561,31 +570,86 @@ export interface ReviewEntry {
   id: string;
   question?: BankQuestionSummary;
   unavailableLabel?: string;
+  /** Small labels under the prompt: difficulty, last result, date… */
+  tags?: readonly { text: string; tone?: string }[];
 }
+
+export interface ReviewEntryGroup { key: string; label: string; entries: readonly ReviewEntry[] }
 
 export function ReviewView({
   tab,
   onTab,
   entries,
+  groups,
+  filterBar,
+  totalCount,
   onStart,
   onRemoveBookmark,
+  onCleanMastered,
+  masteredCount = 0,
   busy = false,
   error,
 }: {
   tab: ReviewTab;
   onTab: (tab: ReviewTab) => void;
+  /** Entries after filtering, in display order. */
   entries: readonly ReviewEntry[];
+  /** Optional grouping of the same entries. */
+  groups?: readonly ReviewEntryGroup[];
+  filterBar?: ReactNode;
+  /** Entries before filtering, to tell "no items" from "no matches". */
+  totalCount?: number;
   onStart: (ids: string[]) => void;
   onRemoveBookmark?: (id: string) => void;
+  onCleanMastered?: () => void;
+  masteredCount?: number;
   busy?: boolean;
   error?: string;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   const available = entries.flatMap((entry) => entry.question ? [entry.id] : []);
+  const filtered = totalCount !== undefined && totalCount !== entries.length;
+  const listLabel = tab === 'incorrect' ? '남은 오답 문항' : '북마크 문항';
 
   useEffect(() => {
     heading.current?.focus();
   }, []);
+
+  function renderEntry({ id, question, unavailableLabel, tags }: ReviewEntry) {
+    return (
+      <li key={id} className="study-review-entry">
+        <div>
+          {question ? (
+            <>
+              <div className="study-question-meta"><span>{question.category}</span><span>{questionKindLabels[question.kind]}</span></div>
+              <h2>{question.topic}</h2>
+              <p lang={question.language}>{question.prompt}</p>
+              {tags && tags.length > 0 && (
+                <div className="review-row-tags">{tags.map(({ text, tone }) => <span key={text} className={tone}>{text}</span>)}</div>
+              )}
+            </>
+          ) : (
+            <>
+              <h2>{unavailableLabel ?? '이용할 수 없는 문항'}</h2>
+              <p>현재 문제은행에서 이 문항을 찾을 수 없습니다.</p>
+            </>
+          )}
+        </div>
+        <div className="study-actions">
+          {question && (
+            <button className="study-button study-button-secondary" type="button" onClick={() => onStart([id])} disabled={busy} aria-label={`${question.topic} 다시 풀기`}>
+              다시 풀기
+            </button>
+          )}
+          {tab === 'bookmarked' && onRemoveBookmark && (
+            <button className="study-bookmark" type="button" onClick={() => onRemoveBookmark(id)} disabled={busy} aria-label={`${question?.topic ?? unavailableLabel ?? '이용할 수 없는 문항'} 북마크 제거`}>
+              북마크 제거
+            </button>
+          )}
+        </div>
+      </li>
+    );
+  }
 
   return (
     <section className="study-review" aria-labelledby="study-review-heading">
@@ -597,47 +661,43 @@ export function ReviewView({
         </div>
         {available.length > 0 && (
           <button className="study-button" type="button" onClick={() => onStart(available)} disabled={busy}>
-            {available.length > maxSessionQuestions ? `처음 ${maxSessionQuestions}문항 다시 풀기` : '전체 다시 풀기'} <span aria-hidden="true">→</span>
+            {available.length > maxSessionQuestions
+              ? `처음 ${maxSessionQuestions}문항 다시 풀기`
+              : filtered ? `필터된 ${available.length}문항 다시 풀기` : '전체 다시 풀기'} <span aria-hidden="true">→</span>
           </button>
         )}
       </div>
+      {filterBar}
+      {tab === 'bookmarked' && onCleanMastered && masteredCount > 0 && (
+        <p className="review-mastered">
+          최근 2번 연속 맞힌 북마크가 {masteredCount}개 있어요.
+          <button type="button" className="review-reset" disabled={busy} onClick={onCleanMastered}>극복한 북마크 정리</button>
+        </p>
+      )}
       <StudyError message={error} />
       {entries.length > 0 ? (
-        <ul className="study-review-list" aria-label={tab === 'incorrect' ? '남은 오답 문항' : '북마크 문항'}>
-          {entries.map(({ id, question, unavailableLabel }) => (
-            <li key={id} className="study-review-entry">
-              <div>
-                {question ? (
-                  <>
-                    <div className="study-question-meta"><span>{question.category}</span><span>{questionKindLabels[question.kind]}</span></div>
-                    <h2>{question.topic}</h2>
-                    <p lang={question.language}>{question.prompt}</p>
-                  </>
-                ) : (
-                  <>
-                    <h2>{unavailableLabel ?? '이용할 수 없는 문항'}</h2>
-                    <p>현재 문제은행에서 이 문항을 찾을 수 없습니다.</p>
-                  </>
-                )}
-              </div>
-              <div className="study-actions">
-                {question && (
-                  <button className="study-button study-button-secondary" type="button" onClick={() => onStart([id])} disabled={busy} aria-label={`${question.topic} 다시 풀기`}>
-                    다시 풀기
+        groups && groups.length > 0 && groups[0].label ? (
+          <div className="review-groups">
+            {groups.map((group) => (
+              <details key={group.key} className="review-group" open>
+                <summary><span className="review-group-title"><strong>{group.label}</strong> <span>{group.entries.length}문항</span></span></summary>
+                <div className="review-group-actions">
+                  <button type="button" className="study-button study-button-secondary" disabled={busy} onClick={() => onStart(group.entries.flatMap((entry) => entry.question ? [entry.id] : []))}>
+                    이 묶음 풀기 <span aria-hidden="true">→</span>
                   </button>
-                )}
-                {tab === 'bookmarked' && onRemoveBookmark && (
-                  <button className="study-bookmark" type="button" onClick={() => onRemoveBookmark(id)} disabled={busy} aria-label={`${question?.topic ?? unavailableLabel ?? '이용할 수 없는 문항'} 북마크 제거`}>
-                    북마크 제거
-                  </button>
-                )}
-              </div>
-            </li>
-          ))}
-        </ul>
+                </div>
+                <ul className="study-review-list" aria-label={`${group.label} ${listLabel}`}>{group.entries.map(renderEntry)}</ul>
+              </details>
+            ))}
+          </div>
+        ) : (
+          <ul className="study-review-list" aria-label={listLabel}>{entries.map(renderEntry)}</ul>
+        )
       ) : (
         <p className="study-empty" role="status">
-          {busy ? '복습 목록을 불러오는 중입니다.' : tab === 'incorrect' ? '다시 풀 오답이 없습니다.' : '저장한 북마크가 없습니다.'}
+          {busy ? '복습 목록을 불러오는 중입니다.'
+            : filtered ? '필터에 맞는 문항이 없어요. 필터를 줄여 보세요.'
+            : tab === 'incorrect' ? '다시 풀 오답이 없습니다.' : '저장한 북마크가 없습니다.'}
         </p>
       )}
     </section>
@@ -659,7 +719,10 @@ export function ResultsView({
   partial,
   busy = false,
   error,
+  mockReport = false,
 }: {
+  /** Under a mock report: the score is already shown above, so only the item list and actions remain. */
+  mockReport?: boolean;
   total: number;
   correct: number;
   incorrect: number;
@@ -682,15 +745,17 @@ export function ResultsView({
   const canReattempt = !!onReattempt && !!reattemptIds?.length;
 
   useEffect(() => {
-    heading.current?.focus();
-  }, []);
+    // Under a mock report the report heading takes focus, so the page opens at the top.
+    if (!mockReport) heading.current?.focus();
+  }, [mockReport]);
 
   return (
     <section className="study-results" aria-labelledby="results-heading">
       <div className="study-results-heading">
-        <h1 id="results-heading" ref={heading} tabIndex={-1}>연습 결과</h1>
+        <h1 id="results-heading" ref={heading} tabIndex={-1}>{mockReport ? '문항 확인' : '연습 결과'}</h1>
         <p>전체 {total}문항 중 {graded}문항을 풀었습니다.</p>
       </div>
+{!mockReport && (
       <div className="study-score">
         <div className="study-score-main">
           <span>정답률</span>
@@ -709,6 +774,7 @@ export function ResultsView({
           {ungraded > 0 && <div><dt>미채점</dt><dd>{ungraded}</dd></div>}
         </dl>
       </div>
+      )}
       {items && items.length > 0 && (
         <section className="study-result-items" aria-labelledby="results-items-heading">
           <h2 id="results-items-heading">문항별 결과</h2>

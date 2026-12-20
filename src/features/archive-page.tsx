@@ -202,7 +202,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
                 : archive.source.title}</p>
               {category && <p>{category.label} · {archive.topics.filter(({ categoryId }) => categoryId === category.id).findIndex(({ id }) => id === selectedTopic.id) + 1}번째 카드</p>}
             </section>
-            {!isLocal && <Link className="study-button study-button-secondary" to={`/?topic=${encodeURIComponent(selectedTopic.id)}`}>관련 문제 풀기</Link>}
+            {!isLocal && <Link className="study-button study-button-secondary" to={`/practice?topic=${encodeURIComponent(selectedTopic.id)}`}>관련 문제 풀기</Link>}
           </>
         ) : <h1 ref={heading} tabIndex={-1}>학습 주제를 찾을 수 없습니다.</h1>}
         <BackToTop heading={heading} />

@@ -4,7 +4,10 @@ import type { Attempt } from '../domain/models'
 import { buildTodayReview, todayReviewLimit } from '../domain/today-review'
 import { weakAreaQuestions, weakAreas } from '../domain/weak-areas'
 import type { TodayReviewItem } from '../domain/today-review'
+import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
 import { TodayReviewView } from '../features/today-review'
+import type { TodayReviewEntry } from '../features/today-review'
+import { buildReviewRows, viewRows } from './review-rows'
 import { studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
 import { summarizeQuestion } from './study-bank'
@@ -13,6 +16,7 @@ import { errorMessage, Screen } from './study-screen'
 
 interface ReviewSnapshot {
   attempts: Attempt[]
+  history: Attempt[]
   today: Date
 }
 
@@ -42,10 +46,13 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
 
     function refresh() {
       const request = ++generation
-      studyRepository.getLatestAttempts(bank.practiceQuestions).then(
-        (attempts) => {
+      Promise.all([
+        studyRepository.getLatestAttempts(bank.practiceQuestions),
+        studyRepository.listStudyHistory().then(({ attempts }) => attempts, () => []),
+      ]).then(
+        ([attempts, history]) => {
           if (request !== generation) return
-          setSnapshot({ attempts, today: new Date() })
+          setSnapshot({ attempts, history, today: new Date() })
           setLoadError(undefined)
         },
         (reason: unknown) => {
@@ -73,24 +80,54 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
     }
   }, [bank, loadVersion])
 
-  const { entries, byId } = useMemo(() => {
-    const items = snapshot ? buildTodayReview(bank.practiceQuestions, snapshot.attempts, snapshot.today) : []
+  const [filter, setFilter] = useReviewFilter()
+  const view = useMemo(() => {
+    if (!snapshot) return undefined
+    // Every missed and due question stays on the list as it grows; new questions only top it up to the daily size.
+    const all = buildTodayReview(bank.practiceQuestions, snapshot.attempts, snapshot.today, bank.practiceQuestions.length)
+    const owed = all.filter(({ reason }) => reason.kind !== 'new')
+    const items = [...owed, ...all.filter(({ reason }) => reason.kind === 'new').slice(0, Math.max(0, todayReviewLimit - owed.length))]
     const catalog = new Map(bank.practiceCatalog.map((entry) => [entry.question.id, entry]))
+    const reasonGroup = { incorrect: '1 오답', due: '2 복습 예정', new: '3 새 문항' } as const
+    const sources = items.map(({ question, reason }) => ({ id: question.id, reasonKey: reasonGroup[reason.kind], reasonLabel: reasonGroup[reason.kind].slice(2) }))
+    const built = buildReviewRows(bank, sources, snapshot.history.length ? snapshot.history : snapshot.attempts)
+    const shown = viewRows(built, sources.map(({ id }) => id), filter, snapshot.today.getTime())
+    const byItem = new Map(items.flatMap(({ question, reason }) => {
+      const entry = catalog.get(question.id)
+      const tags = built.entries.get(question.id)?.tags
+      return entry ? [[question.id, { question: summarizeQuestion(bank, entry), kind: reason.kind, reason: reasonLabel(reason), tags }] as const] : []
+    }))
+    const toToday = (ids: readonly string[]) => ids.flatMap((id) => { const entry = byItem.get(id); return entry ? [entry] : [] }) as TodayReviewEntry[]
     return {
+      built,
+      shown,
+      total: items.length,
       byId: new Map(items.map(({ question }) => [question.id, question])),
-      entries: items.flatMap(({ question, reason }) => {
-        const entry = catalog.get(question.id)
-        return entry ? [{ question: summarizeQuestion(bank, entry), kind: reason.kind, reason: reasonLabel(reason) }] : []
-      }),
+      entries: toToday(shown.filtered.map(({ id }) => id)),
+      groups: shown.groups.map(({ key, label, entries }) => ({ key, label, entries: toToday(entries.map(({ id }) => id)) })),
     }
-  }, [bank, snapshot])
+  }, [bank, snapshot, filter])
+  const entries = view?.entries ?? []
+  const byId = view?.byId ?? new Map()
   const weak = useMemo(() => snapshot ? weakAreas(bank.practiceQuestions, snapshot.attempts).slice(0, 3) : [], [bank, snapshot])
 
   return (
     <Screen view="today">
       <TodayReviewView
         entries={entries}
-        limit={todayReviewLimit}
+        groups={view?.groups}
+        totalCount={view?.total}
+        filterBar={view && snapshot && (
+          <ReviewFilterBar
+            rows={view.built.rows}
+            filter={filter}
+            onChange={setFilter}
+            now={snapshot.today.getTime()}
+            categories={bank.practiceCategories}
+            groups={['reason', 'category', 'level', 'need', 'date']}
+            total={view.shown.filtered.length}
+          />
+        )}
         busy={start.busy}
         loading={!snapshot && !loadError}
         error={loadError ?? (start.confirmation ? undefined : start.error)}

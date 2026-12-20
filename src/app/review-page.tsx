@@ -1,19 +1,21 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark } from '../domain/models'
+import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
 import { ReviewView } from '../features/study-views'
 import { StudyStorage } from '../features/study-storage'
 import { studyRepository } from '../storage/studyRepository'
+import { buildReviewRows, viewRows } from './review-rows'
 import { SessionStartDialog, useSessionStart } from './session-start'
-import { summarizeQuestion } from './study-bank'
 import type { StudyBank } from './study-bank'
 import { errorMessage, Notice, Screen } from './study-screen'
 
 export function ReviewPage({ bank }: { bank: StudyBank }) {
   const [params, setParams] = useSearchParams()
   const tab = params.get('tab') === 'bookmarked' ? 'bookmarked' : 'incorrect'
-  const [saved, setSaved] = useState<{ bookmarks: Bookmark[]; attempts: Attempt[] }>()
+  const [filter, setFilter] = useReviewFilter()
+  const [saved, setSaved] = useState<{ bookmarks: Bookmark[]; latest: Attempt[]; history: Attempt[]; now: number }>()
   const [loadVersion, setLoadVersion] = useState(0)
   const [loadError, setLoadError] = useState<string>()
   const [bookmarkError, setBookmarkError] = useState<string>()
@@ -25,22 +27,21 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
     Promise.all([
       studyRepository.listBookmarks(),
       studyRepository.getLatestAttempts(bank.questions),
+      studyRepository.listStudyHistory().then(({ attempts }) => attempts, () => []),
     ]).then(
-      ([bookmarks, attempts]) => { if (current) setSaved({ bookmarks, attempts }) },
+      ([bookmarks, latest, history]) => { if (current) setSaved({ bookmarks, latest, history, now: Date.now() }) },
       (reason: unknown) => { if (current) setLoadError(errorMessage(reason)) },
     )
     return () => { current = false }
   }, [bank, loadVersion])
 
-  async function removeBookmark(id: string) {
+  async function removeBookmarks(ids: readonly string[]) {
     setRemoving(true)
     setBookmarkError(undefined)
     try {
-      await studyRepository.setBookmark(id, false)
-      setSaved((value) => value && {
-        ...value,
-        bookmarks: value.bookmarks.filter((bookmark) => bookmark.questionId !== id),
-      })
+      for (const id of ids) await studyRepository.setBookmark(id, false)
+      const gone = new Set(ids)
+      setSaved((value) => value && { ...value, bookmarks: value.bookmarks.filter(({ questionId }) => !gone.has(questionId)) })
     } catch (reason) {
       setBookmarkError(errorMessage(reason))
     } finally {
@@ -48,27 +49,37 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
     }
   }
 
-  const incorrect = latestIncorrectIds(saved?.attempts ?? [])
-  const entries = tab === 'bookmarked'
-    ? (saved?.bookmarks ?? []).map(({ questionId }) => {
-        const entry = bank.catalog.find(({ question }) => question.id === questionId)
-        return {
-          id: questionId,
-          question: entry && summarizeQuestion(bank, entry),
-          unavailableLabel: '현재 은행에서 제공하지 않는 문항',
-        }
-      })
-    : bank.catalog.filter(({ question }) => incorrect.has(question.id)).map((entry) => ({
-        id: entry.question.id,
-        question: summarizeQuestion(bank, entry),
-      }))
+  const view = useMemo(() => {
+    if (!saved) return undefined
+    const incorrect = latestIncorrectIds(saved.latest)
+    const sources = tab === 'bookmarked'
+      ? [...saved.bookmarks].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).map(({ questionId, createdAt }) => ({ id: questionId, bookmarkedAt: Date.parse(createdAt) || undefined }))
+      : bank.catalog.filter(({ question }) => incorrect.has(question.id)).map(({ question }) => ({ id: question.id }))
+    const built = buildReviewRows(bank, sources, saved.history.length ? saved.history : saved.latest)
+    return { built, ...viewRows(built, sources.map(({ id }) => id), filter, saved.now), total: sources.length }
+  }, [bank, saved, tab, filter])
+
+  const mastered = tab === 'bookmarked' && view ? [...view.built.mastered] : []
 
   return (
     <Screen view="review">
       <ReviewView
         tab={tab}
         onTab={(value) => setParams({ tab: value })}
-        entries={entries}
+        entries={view?.entries ?? []}
+        groups={view?.groups}
+        totalCount={view?.total}
+        filterBar={view && view.total > 0 && (
+          <ReviewFilterBar
+            rows={view.built.rows}
+            filter={filter}
+            onChange={setFilter}
+            now={saved?.now ?? Date.now()}
+            categories={bank.categories}
+            groups={['category', 'date', 'level', 'need', 'result']}
+            total={view.filtered.length}
+          />
+        )}
         busy={(!saved && !loadError) || start.busy || removing}
         error={loadError ?? bookmarkError ?? (start.confirmation ? undefined : start.error)}
         onStart={(ids) => {
@@ -78,7 +89,11 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
             return question ? [question] : []
           }))
         }}
-        onRemoveBookmark={(id) => { void removeBookmark(id) }}
+        onRemoveBookmark={(id) => { void removeBookmarks([id]) }}
+        masteredCount={mastered.length}
+        onCleanMastered={() => {
+          if (window.confirm(`최근 2번 연속 맞힌 북마크 ${mastered.length}개를 북마크에서 뺄까요? 풀이 기록은 그대로 남아요.`)) void removeBookmarks(mastered)
+        }}
       />
       {loadError && (
         <Notice onRetry={() => {

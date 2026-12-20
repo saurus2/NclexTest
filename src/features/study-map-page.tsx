@@ -92,7 +92,7 @@ function ConceptBrowser() {
                     <div className="study-actions">
                       <Link className="study-button study-button-secondary" to={`/archive?scope=public&topic=${encodeURIComponent(concept.id)}`}>개념 정리 열기</Link>
                       {count > 0 && (
-                        <Link className="study-button" to={`/?topic=${encodeURIComponent(concept.id)}`}>관련 문제 {count}문항</Link>
+                        <Link className="study-button" to={`/practice?topic=${encodeURIComponent(concept.id)}`}>관련 문제 풀기{count > 1 ? ` (${count}문항)` : ''}</Link>
                       )}
                     </div>
                   </div>
@@ -129,13 +129,13 @@ export default function StudyMapPage() {
               <li key={title}>
                 <Link
                   className="study-map-group"
-                  to={`/pdf?page=${index + 1}&scope=public`}
+                  to={`/practice?n=20&topic=${topicIds.map(encodeURIComponent).join(',')}`}
                   aria-labelledby={`study-map-group-title-${index}`}
                   aria-describedby={`study-map-group-count-${index}`}
                 >
                   <span>
                     <strong id={`study-map-group-title-${index}`}>{title}</strong>
-                    <span id={`study-map-group-count-${index}`}>{topicIds.length}개 개념</span>
+                    <span id={`study-map-group-count-${index}`}>{topicIds.length}개 개념 · 바로 풀기</span>
                   </span>
                   <span className="study-map-arrow" aria-hidden="true">→</span>
                 </Link>

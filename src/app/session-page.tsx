@@ -5,6 +5,8 @@ import { publishedConcepts } from '../content/published-concepts'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark, MockSettings, PracticeQuestion, StudySession } from '../domain/models'
 import { expireMockSession, formatClock, goToItem, gradeMockAnswers, mockFormats, percentOf, readiness, remainingMs, reviewCounts, scoreBy, toggleFlag } from '../domain/mock'
+import { ScoreRing } from '../features/charts'
+import '../styles/stats.css'
 import { clientNeedLabels, difficultyLabels } from '../domain/question-labels'
 import { weakAreaQuestions } from '../domain/weak-areas'
 import {
@@ -51,7 +53,7 @@ async function readCurrentSession(id: string, questions: readonly PracticeQuesti
   }
 }
 
-function MockTimer({ settings, onExpire }: { settings: MockSettings; onExpire: () => void }) {
+function MockTimer({ settings, onExpire, position, total }: { settings: MockSettings; onExpire: () => void; position?: number; total?: number }) {
   const [now, setNow] = useState(() => Date.now())
   const expire = useRef(onExpire)
   const left = remainingMs(settings, now)
@@ -69,9 +71,10 @@ function MockTimer({ settings, onExpire }: { settings: MockSettings; onExpire: (
   }, [left, now])
   const warning = left === 0 ? '시간이 끝났어요. 고른 답으로 채점해요.' : left <= 60_000 ? '1분 남았어요.' : left <= 5 * 60_000 ? '5분 남았어요.' : ''
   return (
-    <div className={`study-mock-timer${left < 5 * 60_000 ? ' urgent' : ''}`} role="timer" aria-label="남은 시간">
-      <span>모의고사 · {mockFormats[settings.format].label}</span>
-      <strong>{formatClock(left)}</strong>
+    <div className={`study-mock-timer${left < 5 * 60_000 ? ' urgent' : ''}`}>
+      <span className="study-mock-timer-label">{mockFormats[settings.format].label}{position && total ? <> · <b>{position}</b>/{total}</> : null}</span>
+      {position && total ? <span className="study-mock-timer-line" aria-hidden="true"><span style={{ width: `${position / total * 100}%` }} /></span> : null}
+      <strong role="timer" aria-label="남은 시간">{left < 5 * 60_000 && <span aria-hidden="true">⏰ </span>}{formatClock(left)}</strong>
       <span className="study-visually-hidden" aria-live="polite">{warning}</span>
     </div>
   )
@@ -90,11 +93,20 @@ function MockNavigator({ session, onGo, busy }: { session: StudySession; onGo: (
             onClick={() => onGo(item.id)}
             disabled={busy}
           >
-            {index + 1}{item.flagged && <span aria-hidden="true">⚑</span>}
+            <span>{index + 1}</span>
+            <span className="study-mock-cell-icons" aria-hidden="true">{item.draftOptionIds.length ? '✓' : ''}{item.flagged ? '⚑' : ''}</span>
           </button>
         </li>
       ))}
     </ol>
+  )
+}
+
+function NavigatorLegend() {
+  return (
+    <p className="study-mock-legend" aria-hidden="true">
+      <span><i className="answered" />✓ 답함</span><span><i />안 함</span><span><i className="flagged" />⚑ 표시함</span>
+    </p>
   )
 }
 
@@ -107,7 +119,12 @@ function MockReview({ session, busy, onGo, onBack, onSubmit }: {
 }) {
   const counts = reviewCounts(session)
   const heading = useRef<HTMLHeadingElement>(null)
+  const [confirming, setConfirming] = useState(false)
   useEffect(() => { heading.current?.focus() }, [])
+  const open = session.items.filter(({ state }) => state !== 'unavailable')
+  const firstUnanswered = open.find(({ draftOptionIds }) => !draftOptionIds.length)
+  const firstFlagged = open.find(({ flagged }) => flagged)
+  const left = counts.total - counts.answered
   return (
     <section className="study-mock-review" aria-labelledby="mock-review-heading">
       <h1 id="mock-review-heading" ref={heading} tabIndex={-1}>제출 전 검토</h1>
@@ -116,11 +133,23 @@ function MockReview({ session, busy, onGo, onBack, onSubmit }: {
         <div><dt>안 함</dt><dd>{counts.total - counts.answered}</dd></div>
         <div><dt>표시함</dt><dd>{counts.flagged}</dd></div>
       </dl>
-      <p className="study-mock-disclaimer">번호를 누르면 그 문항으로 돌아가요. 답하지 않은 문항은 0점으로 처리돼요. 제출하면 답을 바꿀 수 없어요.</p>
+      {left > 0 && <p className="study-mock-left" role="status"><strong>{left}문항</strong>을 아직 풀지 않았어요. 답하지 않은 문항은 0점이에요.</p>}
+      <div className="study-mock-shortcuts">
+        {firstUnanswered && <button className="study-button study-button-secondary" type="button" disabled={busy} onClick={() => onGo(firstUnanswered.id)}>안 푼 문항으로</button>}
+        {firstFlagged && <button className="study-button study-button-secondary" type="button" disabled={busy} onClick={() => onGo(firstFlagged.id)}>⚑ 표시한 문항으로</button>}
+      </div>
+      <p className="study-mock-disclaimer">번호를 누르면 그 문항으로 돌아가요. 제출하면 답을 바꿀 수 없어요.</p>
+      <NavigatorLegend />
       <MockNavigator session={session} busy={busy} onGo={onGo} />
-      <div className="study-actions">
+      {confirming && left > 0 && (
+        <p className="study-mock-confirm" role="alert">안 푼 {left}문항은 0점 처리돼요. 정말 제출할까요?</p>
+      )}
+      <div className="study-actions study-mock-review-actions">
         <button className="study-button study-button-secondary" type="button" onClick={onBack} disabled={busy}>계속 풀기</button>
-        <button className="study-button" type="button" onClick={onSubmit} disabled={busy}>최종 제출 <span aria-hidden="true">→</span></button>
+        <button className="study-button" type="button" disabled={busy} onClick={() => {
+          if (left > 0 && !confirming) { setConfirming(true); return }
+          onSubmit()
+        }}>{confirming && left > 0 ? '그래도 최종 제출' : '최종 제출'} <span aria-hidden="true">→</span></button>
       </div>
     </section>
   )
@@ -135,6 +164,8 @@ function AutoAdvance({ onAdvance }: { onAdvance: () => void }) {
 
 function MockSummary({ bank, record, onPractice, busy }: { bank: StudyBank; record: StudyRecord; onPractice: (questions: PracticeQuestion[]) => void; busy: boolean }) {
   const { session, attempts } = record
+  const [tab, setTab] = useState<'need' | 'category' | 'level'>('need')
+  const focusedReport = useRef(false)
   if (session.mode !== 'mock' || !session.mock) return null
   const categories = new Map(bank.categories.map(({ id, label }) => [id, label]))
   const topics = new Map(bank.practiceTopics.map((topic) => [topic.id, topic.categoryId]))
@@ -151,6 +182,16 @@ function MockSummary({ bank, record, onPractice, busy }: { bank: StudyBank; reco
     key: String(question.difficulty), label: difficultyLabels[question.difficulty],
   })).sort((left, right) => left.key.localeCompare(right.key))
   const total = byCategory.reduce((sum, group) => ({ earned: sum.earned + group.earned, max: sum.max + group.max }), { earned: 0, max: 0 })
+  const answered = new Map(attempts.filter(({ sessionId }) => sessionId === session.id).map((attempt) => [attempt.itemId, attempt]))
+  const scored = { correct: 0, partial: 0, unanswered: 0 }
+  for (const item of session.items) {
+    if (item.state === 'unavailable') continue
+    const attempt = answered.get(item.id)
+    const points = attempt ? attemptScore(attempt, bank.questions.find(({ id }) => id === attempt.questionId)).points : 0
+    if (!attempt || !attempt.selectedOptionIds.length) scored.unanswered += 1
+    else if (attempt.outcome === 'correct') scored.correct += 1
+    else if (points > 0) scored.partial += 1
+  }
   const percent = percentOf(total)
   const band = readiness(total.max ? total.earned / total.max * 100 : 0)
   const used = Math.min(
@@ -176,13 +217,18 @@ function MockSummary({ bank, record, onPractice, busy }: { bank: StudyBank; reco
 
   return (
     <section className="study-mock-summary" aria-labelledby="mock-summary-heading">
-      <h2 id="mock-summary-heading">모의고사 리포트 · {mockFormats[session.mock.format].label}</h2>
-      <div className={`study-mock-readiness ${band.tone}`}>
-        <strong>{band.label}</strong>
-        <span>부분점수 기준 {percent}% · {total.earned}/{total.max}점 · {formatClock(Math.max(0, used))} 사용</span>
+      <h2 id="mock-summary-heading" tabIndex={-1} ref={(node) => { if (node && !focusedReport.current) { focusedReport.current = true; node.focus() } }}>모의고사 리포트 · {mockFormats[session.mock.format].label}</h2>
+      <div className="study-mock-hero">
+        <ScoreRing value={percent} label="부분점수 득점률" sub={`${total.earned}/${total.max}점`} tone={band.tone === 'ready' ? 'good' : band.tone === 'close' ? 'accent' : 'warn'} />
+        <div className="study-mock-hero-text">
+          <div className={`study-mock-readiness ${band.tone}`}>
+            <strong>{band.label}</strong>
+            <span>{scored.correct}문항 정답 · {scored.partial}문항 부분 정답 · {scored.unanswered}문항 미응답</span>
+            <span>{formatClock(Math.max(0, used))} 사용 / {session.mock.durationMinutes}분</span>
+          </div>
+          <p className="study-mock-disclaimer">준비도는 이 앱이 정한 기준(75% 이상 준비됨, 65–74% 거의 준비됨)이며 합격 예측이 아닙니다. 미응답 문항은 0점으로 계산합니다.</p>
+        </div>
       </div>
-      <p className="study-mock-disclaimer">준비도는 이 앱이 정한 기준(75% 이상 준비됨, 65–74% 거의 준비됨)이며 합격 예측이 아닙니다. 미응답 문항은 0점으로 계산합니다.</p>
-      {table('NCSBN 출제 영역별 득점률 (낮은 순)', byNeed)}
       {weakest.length > 0 && (
         <div className="study-mock-weak">
           <p>가장 약한 영역: <strong>{weakest.map(({ label, earned, max }) => `${label} ${percentOf({ earned, max })}%`).join(', ')}</strong></p>
@@ -195,9 +241,17 @@ function MockSummary({ bank, record, onPractice, busy }: { bank: StudyBank; reco
           }}>약한 영역 집중 연습 <span aria-hidden="true">→</span></button>
         </div>
       )}
-      {table('분야별 득점률 (낮은 순)', byCategory)}
+      <div className="stats-tabs study-mock-tabs" role="radiogroup" aria-label="리포트 기준">
+        {([['need', '출제 영역'], ['category', '분야'], ['level', '난이도']] as const).map(([id, label]) => (
+          <label key={id} className={tab === id ? 'active' : undefined}>
+            <input type="radio" name="mock-report-tab" checked={tab === id} onChange={() => setTab(id)} />{label}
+          </label>
+        ))}
+      </div>
+      {tab === 'need' && table('NCSBN 출제 영역별 득점률 (낮은 순)', byNeed)}
+      {tab === 'category' && table('분야별 득점률 (낮은 순)', byCategory)}
+      {tab === 'level' && table('난이도별 득점률', byDifficulty)}
       <p className="study-mock-more"><a href="#/stats">내 학습 분석</a>에서 지금까지 푼 모든 문제의 영역별 강약을 볼 수 있어요.</p>
-      {table('난이도별 득점률', byDifficulty)}
     </section>
   )
 }
@@ -258,6 +312,7 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
     <Screen view="results">
       <MockSummary bank={bank} record={record} busy={start.busy} onPractice={(questions) => { void start.start(questions) }} />
       <ResultsView
+        mockReport={session.mode === 'mock'}
         total={session.items.length}
         correct={correct}
         incorrect={attempts.length - correct}
@@ -295,6 +350,7 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
   const [bookmarkError, setBookmarkError] = useState<string>()
   const [bookmarkLoadVersion, setBookmarkLoadVersion] = useState(0)
   const [reviewing, setReviewing] = useState(false)
+  const [sheetOpen, setSheetOpen] = useState(false)
   const locked = useRef(false)
   const bookmarkLocked = useRef(false)
 
@@ -459,14 +515,14 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
     if (itemId !== session.currentItemId) void run(() => saveProgress(goToItem(session, itemId)))
   }
   const timer: ReactNode = mock && (
-    <MockTimer settings={mock} onExpire={() => {
+    <MockTimer settings={mock} position={reviewing ? undefined : position + 1} total={reviewing ? undefined : session.items.length} onExpire={() => {
       // Review mode grades whatever has been answered; the linear mode closes unanswered items.
       void run(() => review ? finishReview() : saveProgress(expireMockSession(session)))
     }} />
   )
   if (review && reviewing) {
     return (
-      <Screen view={view}>
+      <Screen view={view} focus={!!mock}>
         {timer}
         <MockReview
           session={session}
@@ -482,6 +538,7 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
   }
   const reviewIndex = session.items.filter(({ state }) => state !== 'unavailable')
   const reviewPosition = reviewIndex.findIndex(({ id }) => id === item.id)
+  const counts = reviewCounts(session)
   const reviewControls: ReactNode = review && (
     <div className="study-mock-controls">
       <button className="study-button study-button-secondary" type="button" disabled={busy || reviewPosition <= 0} onClick={() => goTo(reviewIndex[reviewPosition - 1].id)}>← 이전</button>
@@ -491,16 +548,21 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
       {reviewPosition < reviewIndex.length - 1
         ? <button className="study-button" type="button" disabled={busy || unsaved !== undefined} onClick={() => goTo(reviewIndex[reviewPosition + 1].id)}>다음 →</button>
         : <button className="study-button" type="button" disabled={busy || unsaved !== undefined} onClick={() => setReviewing(true)}>검토하기</button>}
-      <details className="study-mock-jump">
-        <summary>문항 목록 · 답함 {reviewCounts(session).answered}/{reviewCounts(session).total}</summary>
-        <MockNavigator session={session} busy={busy} onGo={goTo} />
-        <button className="study-button study-button-secondary" type="button" disabled={busy || unsaved !== undefined} onClick={() => setReviewing(true)}>제출 전 검토로</button>
-      </details>
+      <button className="study-mock-sheet-toggle" type="button" aria-expanded={sheetOpen} onClick={() => setSheetOpen((value) => !value)}>
+        문항 목록 · 답함 {counts.answered}/{counts.total}{counts.flagged ? ` · ⚑ ${counts.flagged}` : ''} <span aria-hidden="true">{sheetOpen ? '▾' : '▴'}</span>
+      </button>
+      {sheetOpen && (
+        <div className="study-mock-sheet" role="region" aria-label="문항 목록">
+          <NavigatorLegend />
+          <MockNavigator session={session} busy={busy} onGo={(id) => { setSheetOpen(false); goTo(id) }} />
+          <button className="study-button study-button-secondary" type="button" disabled={busy || unsaved !== undefined} onClick={() => { setSheetOpen(false); setReviewing(true) }}>제출 전 검토로</button>
+        </div>
+      )}
     </div>
   )
   if (mock && attempt) {
     return (
-      <Screen view={view}>
+      <Screen view={view} focus={!!mock}>
         {timer}
         <AutoAdvance onAdvance={() => { void run(() => saveProgress(advanceStudySession(session))) }} />
         {error && <p className="study-status" role="alert">{error}</p>}
@@ -509,7 +571,7 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
     )
   }
   return (
-    <Screen view={view}>
+    <Screen view={view} focus={!!mock}>
       <QuizView
         timer={timer}
         mockMode={!!mock}

@@ -25,13 +25,13 @@ const screens = [
   { path: '/', heading: 'NCLEX 연습 문제' },
   { path: '/archive?view=overview', heading: '학습 아카이브' },
   { path: '/archive?topic=copd-assessment', heading: 'COPD 증상 사정' },
-  { path: '/pdf?page=2', heading: '시험 직전 정리' },
-  { path: '/sources', heading: '자료 현황' },
   { path: '/study-map', heading: '학습 지도' },
   { path: '/today', heading: '오늘 복습' },
   { path: '/review?tab=incorrect', heading: '복습' },
   { path: '/review?tab=bookmarked', heading: '복습' },
-  { path: '/author', heading: '새 문항 제작' },
+  { path: '/stats', heading: '내 학습 분석' },
+  { path: '/mock', heading: '모의고사' },
+  { path: '/past-exams', heading: '기출 모음' },
 ]
 
 for (const width of [320, 360, 390]) {
@@ -46,14 +46,6 @@ for (const width of [320, 360, 390]) {
       expect((await more.boundingBox())?.height).toBeGreaterThanOrEqual(44)
       await assertFits(page, width, path)
     }
-
-    await page.getByRole('button', { name: '초안 틀 만들기' }).tap()
-    await page.getByRole('button', { name: '선택지 추가' }).tap()
-    await expect(page.getByLabel('선택지 3', { exact: true })).toBeVisible()
-    await assertFits(page, width, 'author with added option')
-    await page.getByRole('button', { name: '미리보기' }).tap()
-    await expect(page.getByText('문제 본문을 입력하세요.')).toBeVisible()
-    await assertFits(page, width, 'author with validation errors')
 
     await page.goto('./#/')
     await page.getByRole('searchbox', { name: '문제 검색' }).fill(single.query)
@@ -82,7 +74,7 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await page.goto('./#/review?tab=incorrect')
   const menu = page.getByRole('navigation', { name: '학습 메뉴' })
   const more = menu.getByRole('button', { name: '더보기' })
-  await expect(menu.getByRole('button')).toHaveCount(11)
+  await expect(menu.getByRole('button')).toHaveCount(8)
   await expect(more).toBeHidden()
 
   await page.setViewportSize({ width: 768, height: 800 })
@@ -92,6 +84,6 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await assertFits(page, 768, 'tablet menu expanded')
 
   await page.setViewportSize({ width: 1024, height: 800 })
-  await expect(menu.getByRole('button')).toHaveCount(11)
+  await expect(menu.getByRole('button')).toHaveCount(8)
   await assertFits(page, 1024, 'desktop menu restored')
 })

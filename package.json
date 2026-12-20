@@ -7,6 +7,7 @@
     "node": "^22.12.0 || ^24.0.0"
   },
   "scripts": {
+    "encrypt:past": "node scripts/encrypt-past-exams.mjs",
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

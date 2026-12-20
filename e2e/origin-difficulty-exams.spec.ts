@@ -1,3 +1,5 @@
+import { randomBytes, webcrypto } from 'node:crypto'
+import { gzipSync } from 'node:zlib'
 import { expect, test } from '@playwright/test'
 
 import questions from '../src/content/published-questions.json' with { type: 'json' }
@@ -45,7 +47,13 @@ test('runs a timed mock exam without feedback, resumes it and reports after time
   await expect(page).toHaveURL(/\/#\/results\//)
   await expect(page.getByRole('heading', { name: /모의고사 리포트/ })).toBeVisible()
   await expect(page.getByText('합격 예측이 아닙니다', { exact: false })).toBeVisible()
+  await expect(page.getByRole('img', { name: /부분점수 득점률/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '문항 확인', level: 1 })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '연습 결과' })).toHaveCount(0)
+  await expect(page.getByRole('region', { name: 'NCSBN 출제 영역별 득점률 (낮은 순)' })).toBeVisible()
+  await page.locator('.study-mock-tabs label', { hasText: '분야' }).click()
   await expect(page.getByRole('region', { name: '분야별 득점률 (낮은 순)' })).toBeVisible()
+  await page.locator('.study-mock-tabs label', { hasText: '난이도' }).click()
   await expect(page.getByRole('region', { name: '난이도별 득점률' })).toBeVisible()
 
   await page.goto('./#/mock')
@@ -53,16 +61,56 @@ test('runs a timed mock exam without feedback, resumes it and reports after time
   await expect(page.locator('.mock-history li')).toHaveCount(1)
 })
 
-test('keeps the recalled-exam collection out of the public build', async ({ page }) => {
+async function vaultFixture(password: string) {
+  const payload = {
+    version: 1, builtAt: '2026-12-20T00:00:00.000Z',
+    categories: [{ id: 'cat-x', label: '테스트 분야' }],
+    topics: [
+      { id: 't1', categoryId: 'cat-x', title: '가상 주제 하나', englishTitle: 'Fixture One', summary: '요약', occurrences: [{ raw: 'x', date: '2030-01-05' }] },
+      { id: 't2', categoryId: 'cat-x', title: '가상 주제 둘', englishTitle: 'Fixture Two', summary: '', occurrences: [] },
+    ],
+    recalls: [{ id: 'r1', source: '테스트 복기', date: '2030-01-05', place: null, title: '가상 복기 항목', category: '기타' }],
+  }
+  const salt = randomBytes(16)
+  const iv = randomBytes(12)
+  const iterations = 1000
+  const base = await webcrypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey'])
+  const key = await webcrypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt'])
+  const data = new Uint8Array(await webcrypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, gzipSync(JSON.stringify(payload))))
+  return JSON.stringify({ v: 1, iterations, salt: salt.toString('base64'), iv: iv.toString('base64'), data: Buffer.from(data).toString('base64') })
+}
+
+test('locks the past-exam collection behind a password and opens it only in memory', async ({ page }) => {
+  const body = await vaultFixture('fixture-pass-2030')
+  await page.route('**/past-exams.enc.json', (route) => route.fulfill({ contentType: 'application/json', body }))
   await page.goto('./#/past-exams')
-  await expect(page.getByRole('heading', { name: '로컬 전용 화면이에요' })).toBeVisible()
-  await expect(page.locator('main')).not.toContainText(/20\d\d-\d\d-\d\d|20\d\d년 \d+월/)
-  await expect(page.getByRole('link', { name: '모의고사' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /비밀번호로 잠겨 있어요/ })).toBeVisible()
+  await expect(page.locator('main')).not.toContainText('가상 주제')
+
+  await page.locator('#past-password').fill('wrong-password')
+  await page.getByRole('button', { name: '열기' }).click()
+  await expect(page.getByRole('alert')).toContainText('비밀번호가 맞지 않아요')
+
+  await page.locator('#past-password').fill('fixture-pass-2030')
+  await page.getByRole('button', { name: '열기' }).click()
+  await expect(page.getByRole('region', { name: '2030년 1월' })).toBeVisible()
+  await expect(page.getByText('가상 주제 하나')).toBeVisible()
+  await page.getByPlaceholder(/주제·약물·질환 검색/).fill('둘')
+  await expect(page.getByText('가상 주제 하나')).toHaveCount(0)
+  await expect(page.getByText('가상 주제 둘')).toBeVisible()
+  await page.locator('.past-view-tabs label', { hasText: '복기 글' }).click()
+  await page.getByPlaceholder(/주제·약물·질환 검색/).fill('')
+  await expect(page.getByText('가상 복기 항목')).toBeVisible()
+
+  // Nothing is stored: reloading asks again.
+  expect(await page.evaluate(() => JSON.stringify({ ...localStorage }) + JSON.stringify({ ...sessionStorage }))).not.toContain('가상')
+  await page.reload()
+  await expect(page.getByRole('heading', { name: /비밀번호로 잠겨 있어요/ })).toBeVisible()
 })
 
 test('review-mode mock exam flags, moves back and submits everything after a final check', async ({ page }) => {
   await page.goto('./#/mock')
-  await page.getByRole('checkbox', { name: /검토 허용/ }).check()
+  await page.getByRole('radio', { name: /검토 모드/ }).check()
   await page.getByRole('button', { name: /미니 모의고사 시작/ }).click()
   await expect(page).toHaveURL(/\/#\/quiz\//)
   await expect(page.getByRole('button', { name: '답 제출' })).toHaveCount(0)
@@ -76,11 +124,18 @@ test('review-mode mock exam flags, moves back and submits everything after a fin
   await expect(page.locator('.study-progress strong')).toHaveText('1')
   await expect(page.locator('.study-answers input').first()).toBeChecked()
 
-  await page.getByText(/문항 목록 · 답함 1\//).click()
+  await page.getByRole('button', { name: /문항 목록 · 답함 1\// }).click()
   await page.getByRole('button', { name: '제출 전 검토로' }).click()
   await expect(page.getByRole('heading', { name: '제출 전 검토' })).toBeVisible()
   await expect(page.getByRole('button', { name: '1번 답함 표시함' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: '아직 풀지 않았어요' })).toBeVisible()
+  await page.getByRole('button', { name: '안 푼 문항으로' }).click()
+  await expect(page.locator('.study-progress strong')).toHaveText('2')
+  await page.getByRole('button', { name: /문항 목록/ }).click()
+  await page.getByRole('button', { name: '제출 전 검토로' }).click()
   await page.getByRole('button', { name: '최종 제출' }).click()
+  await expect(page.getByRole('alert')).toContainText('0점 처리돼요')
+  await page.getByRole('button', { name: '그래도 최종 제출' }).click()
 
   await expect(page).toHaveURL(/\/#\/results\//)
   await expect(page.getByRole('region', { name: 'NCSBN 출제 영역별 득점률 (낮은 순)' })).toBeVisible()
@@ -100,6 +155,8 @@ test('filters the bank by NCSBN client need area', async ({ page }) => {
 test('study analytics splits volume and score by area and links to practice', async ({ page }) => {
   await page.goto('./#/stats')
   await expect(page.getByRole('heading', { name: '아직 푼 문제가 없어요' })).toBeVisible()
+  const recommend = page.getByRole('region', { name: '다음에 풀 문제 추천' })
+  await expect(recommend).toContainText('8개 출제 영역 고루 10문항')
 
   await page.goto('./')
   await page.getByRole('combobox', { name: '출제 영역' }).selectOption('pharmacological')
@@ -117,6 +174,9 @@ test('study analytics splits volume and score by area and links to practice', as
 
   await page.goto('./#/stats')
   await expect(page.getByRole('region', { name: '요약' })).toContainText('5')
+  await expect(page.getByRole('img', { name: /문항별 최근 결과/ })).toBeVisible()
+  await expect(page.getByRole('img', { name: /출제 영역별 푼 문항/ })).toHaveAttribute('aria-label', /약물·비경구 요법 5/)
+  await expect(recommend.getByRole('listitem').first()).toBeVisible()
   const rows = page.getByRole('list', { name: '출제 영역별 득점률' })
   const pharm = rows.getByRole('listitem').filter({ hasText: '약물·비경구 요법' })
   await expect(pharm).toContainText('푼 문항 5/')
