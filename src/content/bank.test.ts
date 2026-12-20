@@ -70,3 +70,20 @@ describe('english translations', () => {
     expect(() => checkTranslations({ [question.id]: { stem: 's', options: { a: 'x' }, explanation: 'e' } }, [question])).toThrow(/보기 ID/)
   })
 })
+
+describe('question origin and difficulty', () => {
+  it('labels every published question and keeps recalled items out of the public bank', () => {
+    const bank = loadPublishedBank()
+    for (const question of bank.questions) {
+      expect(['generated', 'web']).toContain(question.origin)
+      expect([1, 2, 3]).toContain(question.difficulty)
+    }
+    expect(new Set(bank.questions.map(({ difficulty }) => difficulty))).toEqual(new Set([1, 2, 3]))
+  })
+
+  it('rejects a question without an origin', () => {
+    const invalid = structuredClone(demoBank) as { questions: Record<string, unknown>[] }
+    delete invalid.questions[0].origin
+    expect(() => parseBank(invalid)).toThrow()
+  })
+})

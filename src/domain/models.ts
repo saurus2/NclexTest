@@ -10,11 +10,18 @@ export interface QuestionOption {
   text: string
 }
 
+/** How a question came to exist: written by us without a specific page, written from a cited web page, or recalled from received exam files (local only). */
+export type QuestionOrigin = 'generated' | 'web' | 'recalled'
+/** 1 easy (recall), 2 medium (application), 3 hard (analysis / prioritization). */
+export type QuestionDifficulty = 1 | 2 | 3
+
 interface QuestionDetails {
   id: string
   revision: number
   topicIds: string[]
   lang: 'ko' | 'en'
+  origin: QuestionOrigin
+  difficulty: QuestionDifficulty
   stem: string
   options: QuestionOption[]
   explanation: string
@@ -35,7 +42,18 @@ export interface SessionItem {
   state: 'pending' | 'graded' | 'skipped' | 'unavailable'
 }
 
+export type MockFormat = 'mini' | 'standard' | 'full'
+
+export interface MockSettings {
+  format: MockFormat
+  durationMinutes: number
+  startedAt: string
+}
+
 export interface StudySession {
+  /** Practice sessions leave this out; mock exams hide feedback and run on a timer. */
+  mode?: 'mock'
+  mock?: MockSettings
   id: string
   version: number
   bankVersion: string

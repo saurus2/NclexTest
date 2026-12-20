@@ -23,6 +23,8 @@
         "incentive-spirometer-technique"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "single_select",
       "stem": "간호사가 수술 후 환자에게 유발 폐활량계 사용법을 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
       "options": [
@@ -71,6 +73,8 @@
         "dextrose-5-hyponatremia-risk"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "간호사가 네 환자의 5% 포도당 수액(D5W) 처방을 확인합니다. 투여 전에 처방의에게 먼저 확인해야 하는 환자는 누구인가요?",
       "options": [
@@ -119,6 +123,8 @@
         "indwelling-catheter-cauti-prevention"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "간호사가 유치도뇨관을 가진 환자를 돌봅니다. 도뇨관 관련 요로감염 예방에 맞는 행동을 모두 고르세요.",
       "options": [
@@ -170,6 +176,8 @@
         "feeding-tube-migration-check"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "지속 경관영양 중인 환자의 4시간 사정에서 코 밖으로 나온 비위 영양관 길이가 기록보다 6 cm 늘어난 것을 발견했습니다. 간호사가 할 행동으로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -218,6 +226,8 @@
         "ng-tube-placement-before-first-use"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "삼킴곤란이 있는 환자에게 비위관을 새로 넣고 흉부 방사선 촬영을 했습니다. 인계 때 이전 간호사가 \"바로 쓸 수 있어요\"라고 했지만 판독 결과와 사용 가능 기록은 없습니다. 경구약 투여 전에 간호사가 할 행동은 무엇인가요?",
       "options": [
@@ -266,6 +276,8 @@
         "pressure-injury-stage1-unstageable"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "single_select",
       "stem": "간호사가 장기 입원 환자의 천골 부위에서 상처 바닥 전체가 검은 가피로 덮여 깊이를 볼 수 없는 욕창을 발견했습니다. 이 욕창의 분류로 맞는 것은 무엇인가요?",
       "options": [
@@ -314,6 +326,8 @@
         "end-of-life-noisy-breathing"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "임종이 가까운 환자의 숨소리에서 가래 끓는 소리가 납니다. 가족이 \"숨이 막혀서 괴로워하는 것 같아요\"라며 불안해합니다. 간호사의 가장 적절한 대응은 무엇인가요?",
       "options": [
@@ -362,6 +376,8 @@
         "lumbar-puncture-aftercare"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "요추천자를 받고 퇴원하는 환자에게 교육합니다. 바로 응급 연락해야 하는 증상을 모두 고르세요.",
       "options": [
@@ -413,6 +429,8 @@
         "pulse-oximeter-accuracy"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "손이 차갑고 손톱에 진한 매니큐어를 바른 환자의 산소포화도가 89%로 나왔습니다. 간호사가 측정값을 확인하기 위해 할 행동으로 가장 적절한 것은 무엇인가요?",
       "options": [
@@ -461,6 +479,8 @@
         "reportable-disease-notification"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "외래에서 신고 대상 감염병 진단을 받은 환자가 \"아무에게도 알리지 말아 주세요\"라고 부탁합니다. 간호사의 가장 적절한 대답은 무엇인가요?",
       "options": [
@@ -509,6 +529,8 @@
         "measles-post-exposure-prophylaxis"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "지역 보건 간호사가 이틀 전 홍역 환자와 같은 사무실에 있었던 건강한 30세 남성을 상담합니다. 그는 MMR 백신을 맞은 적이 없고 금기도 없습니다. 간호사가 권할 조치는 무엇인가요?",
       "options": [
@@ -557,6 +579,8 @@
         "hepatitis-a-prevention"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "multiple_select",
       "stem": "간호사가 어린이집 교사들에게 A형간염 예방을 교육합니다. 올바른 내용을 모두 고르세요.",
       "options": [
@@ -609,6 +633,8 @@
         "tick-removal-lyme-prevention"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "multiple_select",
       "stem": "캠핑을 다녀온 가족에게 진드기 제거와 이후 관리를 교육합니다. 올바른 내용을 모두 고르세요.",
       "options": [
@@ -660,6 +686,8 @@
         "hiv-prep-teaching"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "간호사가 PrEP 알약을 처음 처방받은 여성에게 교육했습니다. 추가 교육이 필요한 말은 무엇인가요?",
       "options": [
@@ -708,6 +736,8 @@
         "tdap-every-pregnancy"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "임신 28주인 여성이 \"2년 전 첫째 임신 때 Tdap를 맞았으니 이번엔 안 맞아도 되죠?\"라고 묻습니다. 간호사의 가장 적절한 대답은 무엇인가요?",
       "options": [
@@ -756,6 +786,8 @@
         "food-safety-four-steps"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "간호사가 식중독 예방 교육 후 보호자의 말을 듣습니다. 추가 교육이 필요한 말을 모두 고르세요.",
       "options": [

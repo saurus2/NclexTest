@@ -25,6 +25,8 @@
       "revision": 1,
       "topicIds": ["demo-shapes"],
       "lang": "ko",
+      "origin": "generated",
+      "difficulty": 1,
       "kind": "single_select",
       "stem": "제시된 보기에서 세모를 고르세요.",
       "options": [
@@ -39,6 +41,8 @@
       "revision": 1,
       "topicIds": ["demo-numbers"],
       "lang": "en",
+      "origin": "generated",
+      "difficulty": 1,
       "kind": "multiple_select",
       "stem": "Select all even numbers.",
       "options": [

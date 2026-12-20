@@ -35,6 +35,7 @@ export interface StudyRepository {
     expectedVersion: number,
   ): Promise<SubmitResult>
   getLatestAttempts(questions: readonly QuestionVersion[]): Promise<Attempt[]>
+  listMockSessions(): Promise<{ session: StudySession; attempts: Attempt[] }[]>
   listBookmarks(): Promise<Bookmark[]>
   setBookmark(questionId: string, bookmarked: boolean): Promise<Bookmark | null>
 }
@@ -177,12 +178,13 @@ function canUpdateItemState(
   next: SessionItem,
   currentItemId: string,
   attempt?: Attempt,
+  expiring = false,
 ): boolean {
   if (item.id === attempt?.itemId) return item.state === 'pending' && next.state === 'graded'
   if (item.state === next.state) return true
   return !attempt && item.state === 'pending' && (
     next.state === 'unavailable' ||
-    (next.state === 'skipped' && item.id === currentItemId)
+    (next.state === 'skipped' && (item.id === currentItemId || expiring))
   )
 }
 
@@ -194,6 +196,8 @@ async function writeActiveSession(
 ): Promise<StudySession> {
   const current = await readActiveSession(transaction)
   if (current?.id !== session.id || current.version !== expectedVersion) throw conflict()
+  // A timed-out mock exam closes every unanswered item at once.
+  const expiring = current.mode === 'mock' && session.mode === 'mock' && session.status === 'completed'
   if (
     current.bankVersion !== session.bankVersion ||
     current.createdAt !== session.createdAt ||
@@ -207,7 +211,7 @@ async function writeActiveSession(
         item.questionRevision !== next.questionRevision ||
         item.optionOrder.length !== next.optionOrder.length ||
         item.optionOrder.some((optionId, optionIndex) => optionId !== next.optionOrder[optionIndex]) ||
-        !canUpdateItemState(item, next, current.currentItemId, attempt)
+        !canUpdateItemState(item, next, current.currentItemId, attempt, expiring)
       )
     })
   ) throw conflict()
@@ -322,6 +326,18 @@ export const studyRepository: StudyRepository = {
         [...unique.values()].map((question) => readLatestAttempt(index, question)),
       )
       return latest.filter((attempt) => attempt !== null)
+    })
+  },
+
+  listMockSessions() {
+    return inTransaction(['sessions', 'attempts'], 'readonly', async (transaction) => {
+      const sessions: StudySession[] = await requestResult(transaction.objectStore('sessions').getAll())
+      const index = transaction.objectStore('attempts').index('by-session')
+      const mocks = sessions.filter((session) => session.mode === 'mock' && session.status === 'completed')
+      return Promise.all(mocks.map(async (session) => ({
+        session,
+        attempts: await requestResult(index.getAll(session.id)) as Attempt[],
+      })))
     })
   },
 

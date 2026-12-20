@@ -12,6 +12,8 @@ const questionDetails = z.object({
   revision: z.number().int().positive(),
   topicIds: z.array(text).min(1),
   lang: z.enum(['ko', 'en']),
+  origin: z.enum(['generated', 'web', 'recalled']),
+  difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
   stem: text,
   options: z.array(z.object({ id: text, text })).min(2),
   explanation: text,
@@ -81,9 +83,9 @@ export function loadDemoBank(): QuestionBank {
 }
 
 export function loadPublishedBank(): QuestionBank {
-  return parseBank({
+  const bank = parseBank({
     bankSchemaVersion: 1,
-    bankVersion: 'published-6',
+    bankVersion: 'published-7',
     categories: publishedCategories,
     topics: publishedConcepts.map(({ id, categoryId, title, englishTitle, tag }) => ({
       id,
@@ -93,4 +95,9 @@ export function loadPublishedBank(): QuestionBank {
     })),
     questions: [...publishedQuestions, ...expandedEntries.map(({ question }) => question)],
   })
+  // Recalled exam items stay in the local build only (NCSBN candidate rules).
+  if (bank.questions.some(({ origin }) => origin === 'recalled')) {
+    throw new Error('공개 문제은행에는 기출 문항을 넣을 수 없습니다.')
+  }
+  return bank
 }

@@ -8,6 +8,8 @@ function question(id: string, revision = 1): PracticeQuestion {
     revision,
     topicIds: [],
     lang: 'ko',
+    origin: 'generated',
+    difficulty: 1,
     kind: 'single_select',
     stem: id,
     options: [{ id: 'yes', text: 'Yes' }, { id: 'no', text: 'No' }],

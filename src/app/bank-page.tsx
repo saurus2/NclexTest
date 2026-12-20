@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { searchCatalog } from '../domain/catalog'
 import type { StudySession } from '../domain/models'
+import { origins as allOrigins, parseDifficulty, parseOrigin } from '../domain/question-labels'
 import { maxSessionQuestions } from '../domain/study'
 import { BankView } from '../features/study-views'
 import type { QuestionKind } from '../features/study-views'
@@ -29,6 +30,9 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   const requestedKind = params.get('kind')
   const kind: QuestionKind | '' = requestedKind === 'single_select' || requestedKind === 'multiple_select' ? requestedKind : ''
   const [requestedCount, setRequestedCount] = useState(defaultCount)
+  const difficulty = parseDifficulty(params.get('level')) ?? ''
+  const origin = parseOrigin(params.get('origin')) ?? ''
+  const bankOrigins = allOrigins.filter((value) => bank.practiceQuestions.some((question) => question.origin === value))
   const [language, setLanguage] = useQuestionLanguage()
 
   useEffect(() => {
@@ -64,6 +68,8 @@ export function BankPage({ bank }: { bank: StudyBank }) {
   const matches = searchCatalog(bank.practiceCatalog, search, category)
     .filter(({ question }) => !topic || question.topicIds.includes(topic.id))
     .filter(({ question }) => !kind || question.kind === kind)
+    .filter(({ question }) => !difficulty || question.difficulty === difficulty)
+    .filter(({ question }) => !origin || question.origin === origin)
   const count = Math.min(requestedCount, matches.length, maxSessionQuestions)
   const begin = () => { void start.start(matches.slice(0, count).map(({ question }) => question)) }
   const resume = active && {
@@ -81,12 +87,17 @@ export function BankPage({ bank }: { bank: StudyBank }) {
           search,
           category,
           kind,
+          difficulty,
+          origin,
+          origins: bankOrigins,
           topic: topic?.title.ko,
           categories: bank.practiceCategories,
           count,
           onSearch: (value) => setFilter('q', value),
           onCategory: (value) => setFilter('category', value),
           onKind: (value) => setFilter('kind', value),
+          onDifficulty: (value) => setFilter('level', value ? String(value) : ''),
+          onOrigin: (value) => setFilter('origin', value),
           onClearTopic: () => setFilter('topic', ''),
           onCount: setRequestedCount,
           onReset: () => {

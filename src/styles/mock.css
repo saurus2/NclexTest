@@ -1,0 +1,34 @@
+.mock-resume { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; }
+.mock-resume p { margin: 0; }
+.mock-setup h2, .mock-setup h3 { margin-bottom: .5rem; }
+.mock-setup h3 { margin-top: 1rem; font-size: 1rem; }
+.mock-formats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+.mock-format { position: relative; display: grid; gap: .15rem; border: 2px solid #d5dbe3; border-radius: .7rem; padding: .7rem .6rem; background: #fff; cursor: pointer; text-align: center; }
+.mock-format input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.mock-format.selected { border-color: #1f4f8a; background: #eef4fb; }
+.mock-format:has(input:focus-visible) { outline: 3px solid #1f4f8a; outline-offset: 2px; }
+.mock-format strong { font-size: 1.05rem; }
+.mock-format span { color: #536273; font-size: .82rem; }
+.mock-check { display: flex; align-items: center; gap: .45rem; margin-top: .8rem; font-weight: 600; }
+.mock-rules { margin: 0 0 .7rem; padding-left: 1.2rem; display: grid; gap: .3rem; }
+.mock-start { margin-top: .6rem; width: 100%; }
+.mock-history { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.mock-history a { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; color: inherit; text-decoration: none; }
+.mock-history a span:first-child { flex: 1 1 12rem; }
+.mock-band { border-radius: .4rem; padding: .1rem .45rem; font-size: .8rem; font-weight: 700; }
+.mock-band.ready, .study-mock-readiness.ready { background: #e6f5ee; color: #1b5e45; }
+.mock-band.close, .study-mock-readiness.close { background: #fff6df; color: #73510a; }
+.mock-band.practice, .study-mock-readiness.practice { background: #fdeeee; color: #8b373a; }
+
+.past-summary { margin: .2rem 0 .6rem; }
+.past-notice p { margin: .4rem 0 .8rem; }
+.past-links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; }
+.past-date { margin-bottom: .5rem; }
+.past-date summary { display: flex; justify-content: space-between; gap: .5rem; cursor: pointer; }
+.past-date summary span { color: #536273; font-size: .88rem; }
+.past-topics { display: grid; gap: .7rem; margin: .7rem 0 0; padding: 0; list-style: none; }
+.past-topics li { border-top: 1px solid #e3e8ee; padding-top: .6rem; }
+.past-topics p { margin: .3rem 0; color: #36424f; font-size: .9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.past-topic-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .5rem; }
+.past-topic-head span { color: #536273; font-size: .84rem; overflow-wrap: anywhere; }
+.past-category { border-radius: .35rem; padding: 0 .35rem; background: #eef1f5; }

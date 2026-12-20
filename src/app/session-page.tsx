@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
+import type { ReactNode } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router'
 import { publishedConcepts } from '../content/published-concepts'
 import { latestIncorrectIds } from '../domain/catalog'
-import type { Attempt, Bookmark, PracticeQuestion, StudySession } from '../domain/models'
+import type { Attempt, Bookmark, MockSettings, PracticeQuestion, StudySession } from '../domain/models'
+import { expireMockSession, formatClock, mockFormats, percentOf, readiness, remainingMs, scoreBy } from '../domain/mock'
+import { difficultyLabels } from '../domain/question-labels'
 import {
   advanceStudySession,
   attemptScore,
@@ -45,6 +48,81 @@ async function readCurrentSession(id: string, questions: readonly PracticeQuesti
     if (latest && excludeChangedItems(latest.session, questions) !== latest.session) throw reason
     return latest
   }
+}
+
+function MockTimer({ settings, onExpire }: { settings: MockSettings; onExpire: () => void }) {
+  const [now, setNow] = useState(() => Date.now())
+  const expire = useRef(onExpire)
+  const left = remainingMs(settings, now)
+  useEffect(() => { expire.current = onExpire })
+  useEffect(() => {
+    const timer = window.setInterval(() => setNow(Date.now()), 1000)
+    return () => window.clearInterval(timer)
+  }, [])
+  useEffect(() => { if (left === 0) expire.current() }, [left, now])
+  return (
+    <div className={`study-mock-timer${left < 5 * 60_000 ? ' urgent' : ''}`} role="timer" aria-label="남은 시간">
+      <span>모의고사 · {mockFormats[settings.format].label}</span>
+      <strong>{formatClock(left)}</strong>
+    </div>
+  )
+}
+
+/** Moves past an item that was answered before a reload interrupted the mock exam. */
+function AutoAdvance({ onAdvance }: { onAdvance: () => void }) {
+  const advance = useRef(onAdvance)
+  useEffect(() => { advance.current() }, [])
+  return <p className="study-status" role="status">다음 문항으로 넘어가는 중이에요.</p>
+}
+
+function MockSummary({ bank, record }: { bank: StudyBank; record: StudyRecord }) {
+  const { session, attempts } = record
+  if (session.mode !== 'mock' || !session.mock) return null
+  const categories = new Map(bank.categories.map(({ id, label }) => [id, label]))
+  const topics = new Map(bank.practiceTopics.map((topic) => [topic.id, topic.categoryId]))
+  const byCategory = scoreBy(session, attempts, bank.questions, (question) => {
+    const key = topics.get(question.topicIds[0]) ?? 'other'
+    return { key, label: categories.get(key) ?? '기타' }
+  }).sort((left, right) => percentOf(left) - percentOf(right))
+  const byDifficulty = scoreBy(session, attempts, bank.questions, (question) => ({
+    key: String(question.difficulty), label: difficultyLabels[question.difficulty],
+  })).sort((left, right) => left.key.localeCompare(right.key))
+  const total = byCategory.reduce((sum, group) => ({ earned: sum.earned + group.earned, max: sum.max + group.max }), { earned: 0, max: 0 })
+  const percent = percentOf(total)
+  const band = readiness(percent)
+  const used = Math.min(
+    Date.parse(session.endedAt ?? session.mock.startedAt) - Date.parse(session.mock.startedAt),
+    session.mock.durationMinutes * 60_000,
+  )
+
+  const table = (title: string, groups: typeof byCategory) => (
+    <section className="study-mock-breakdown" aria-label={title}>
+      <h3>{title}</h3>
+      <ul>
+        {groups.map((group) => (
+          <li key={group.key}>
+            <span>{group.label}</span>
+            <span className="study-mock-bar" aria-hidden="true"><span style={{ width: `${percentOf(group)}%` }} /></span>
+            <strong>{percentOf(group)}%</strong>
+            <small>{group.count}문항</small>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+
+  return (
+    <section className="study-mock-summary" aria-labelledby="mock-summary-heading">
+      <h2 id="mock-summary-heading">모의고사 리포트 · {mockFormats[session.mock.format].label}</h2>
+      <div className={`study-mock-readiness ${band.tone}`}>
+        <strong>{band.label}</strong>
+        <span>부분점수 기준 {percent}% · {total.earned}/{total.max}점 · {formatClock(Math.max(0, used))} 사용</span>
+      </div>
+      <p className="study-mock-disclaimer">준비도는 이 앱이 정한 기준(75% 이상 준비됨, 65–74% 거의 준비됨)이며 합격 예측이 아닙니다. 미응답 문항은 0점으로 계산합니다.</p>
+      {table('분야별 득점률 (낮은 순)', byCategory)}
+      {table('난이도별 득점률', byDifficulty)}
+    </section>
+  )
 }
 
 function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord }) {
@@ -101,6 +179,7 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
 
   return (
     <Screen view="results">
+      <MockSummary bank={bank} record={record} />
       <ResultsView
         total={session.items.length}
         correct={correct}
@@ -289,22 +368,38 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
   }
 
   const bookmarked = bookmarks?.some(({ questionId }) => questionId === item.questionId) ?? false
+  const mock = session.mode === 'mock' ? session.mock : undefined
+  const timer: ReactNode = mock && (
+    <MockTimer settings={mock} onExpire={() => { void run(() => saveProgress(expireMockSession(session))) }} />
+  )
+  if (mock && attempt) {
+    return (
+      <Screen view={view}>
+        {timer}
+        <AutoAdvance onAdvance={() => { void run(() => saveProgress(advanceStudySession(session))) }} />
+        {error && <p className="study-status" role="alert">{error}</p>}
+        {retryNotice}
+      </Screen>
+    )
+  }
   return (
     <Screen view={view}>
       <QuizView
+        timer={timer}
+        mockMode={!!mock}
         question={{ ...summarizeQuestion(bank, entry, language), options }}
         language={language}
         onLanguage={setLanguage}
         position={position + 1}
         total={session.items.length}
         selectedIds={attempt?.selectedOptionIds ?? unsaved ?? item.draftOptionIds}
-        feedback={attempt && {
+        feedback={attempt && !mock ? {
           correct: attempt.outcome === 'correct',
           correctOptionIds: correctOptionIds(question),
           rationale: shown.explanation,
           score: scoreSelection(question, attempt.selectedOptionIds),
           concept: conceptsById.get(question.topicIds[0]),
-        }}
+        } : undefined}
         busy={busy}
         error={error ?? bookmarkError}
         notice={notice}
@@ -324,12 +419,18 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
             const saved = await studyRepository.submitAttempt(graded.session, graded.attempt, session.version)
             if (saved.kind === 'existing') {
               setRecord(await readCurrentSession(session.id, bank.questions))
+            } else if (mock) {
+              // Mock exams move straight on: no feedback until the end.
+              const next = await studyRepository.saveSession(advanceStudySession(saved.session), saved.session.version)
+              setRecord({ session: next, attempts: [...attempts, saved.attempt] })
+              setUnsavedDraft(undefined)
+              if (next.status === 'completed') navigate(`/results/${next.id}`)
             } else {
               setRecord({ session: saved.session, attempts: [...attempts, saved.attempt] })
             }
           })
         }}
-        onSkip={() => { void run(() => saveProgress(skipCurrentItem(session, item))) }}
+        onSkip={mock ? undefined : () => { void run(() => saveProgress(skipCurrentItem(session, item))) }}
         onNext={() => { void run(() => saveProgress(advanceStudySession(session))) }}
       />
       {retryNotice}

@@ -34,5 +34,7 @@ export function summarizeQuestion(bank: StudyBank, { question: original, topics 
     kind: question.kind,
     prompt: question.stem,
     language: question.lang,
+    origin: question.origin,
+    difficulty: question.difficulty,
   }
 }

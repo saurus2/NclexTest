@@ -1,13 +1,16 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { Screen } from '../app/study-screen'
 import { useArchive } from '../content/archive'
-import type { PracticeQuestion, QuestionOption } from '../domain/models'
+import type { PracticeQuestion, QuestionDifficulty, QuestionOption } from '../domain/models'
+import { difficulties, difficultyLabels, originLabels, parseDifficulty } from '../domain/question-labels'
 import '../styles/question-author.css'
 
 interface Draft {
   id: string
   kind: PracticeQuestion['kind']
   lang: PracticeQuestion['lang']
+  origin: 'generated' | 'web'
+  difficulty: QuestionDifficulty
   stem: string
   options: QuestionOption[]
   correct: string[]
@@ -38,7 +41,7 @@ function checkDraft(draft: Draft) {
   }
   if (!explanation) errors.push('해설을 입력하세요.')
 
-  const fields = { id: draft.id, revision: 1, lang: draft.lang, stem, options, explanation }
+  const fields = { id: draft.id, revision: 1, lang: draft.lang, origin: draft.origin, difficulty: draft.difficulty, stem, options, explanation }
   const question: DraftQuestion = draft.kind === 'single_select'
     ? { ...fields, kind: draft.kind, correctOptionId: correctOptionIds[0] }
     : { ...fields, kind: draft.kind, correctOptionIds }
@@ -67,6 +70,8 @@ function DraftEditor({ concept }: { concept: ConceptReference | null }) {
     id: `draft-${crypto.randomUUID()}`,
     kind: 'single_select',
     lang: 'ko',
+    origin: 'generated',
+    difficulty: 2,
     stem: '',
     options: [{ id: 'option-1', text: '' }, { id: 'option-2', text: '' }],
     correct: [],
@@ -110,6 +115,21 @@ function DraftEditor({ concept }: { concept: ConceptReference | null }) {
             <select value={draft.lang} onChange={(event) => edit({ lang: event.currentTarget.value === 'en' ? 'en' : 'ko' })}>
               <option value="ko">한국어</option>
               <option value="en">영어</option>
+            </select>
+          </label>
+        </div>
+        <div className="author-row">
+          <label>
+            문항 출처
+            <select value={draft.origin} onChange={(event) => edit({ origin: event.currentTarget.value === 'web' ? 'web' : 'generated' })}>
+              <option value="generated">{originLabels.generated}</option>
+              <option value="web">{originLabels.web}</option>
+            </select>
+          </label>
+          <label>
+            난이도
+            <select value={draft.difficulty} onChange={(event) => edit({ difficulty: parseDifficulty(event.currentTarget.value) ?? 2 })}>
+              {difficulties.map((level) => <option key={level} value={level}>{difficultyLabels[level]}</option>)}
             </select>
           </label>
         </div>

@@ -29,11 +29,11 @@ test('fits the mobile navigation and links the source status to both learning co
   await expect(page.getByRole('heading', { name: '자료 현황', level: 1 })).toBeVisible()
   const menu = page.getByRole('navigation', { name: '학습 메뉴' })
   const more = menu.getByRole('button', { name: '더보기', exact: true })
-  await expect(menu.getByRole('button')).toHaveCount(3)
+  await expect(menu.getByRole('button')).toHaveCount(4)
   await expect(more).toHaveAttribute('aria-expanded', 'false')
   await more.tap()
-  await expect(menu.getByRole('button')).toHaveCount(9)
-  for (const name of ['문제 풀기', '개념 정리', '학습 지도', 'PDF 학습', '자료 현황', '새 문항 제작', '오늘 복습', '오답·북마크']) {
+  await expect(menu.getByRole('button')).toHaveCount(11)
+  for (const name of ['문제 풀기', '개념 정리', '모의고사', '기출 모음', '학습 지도', 'PDF 학습', '자료 현황', '새 문항 제작', '오늘 복습', '오답·북마크']) {
     await expect(menu.getByRole('button', { name, exact: true })).toBeInViewport()
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)

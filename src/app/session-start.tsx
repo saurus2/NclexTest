@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
-import type { PracticeQuestion, StudySession } from '../domain/models'
+import type { MockSettings, PracticeQuestion, StudySession } from '../domain/models'
 import { createStudySession, maxSessionQuestions } from '../domain/study'
 import { StorageError, studyRepository } from '../storage/studyRepository'
 import { errorMessage } from './study-screen'
@@ -8,6 +8,7 @@ import { errorMessage } from './study-screen'
 interface Confirmation {
   active: StudySession
   questions: readonly PracticeQuestion[]
+  mock?: Omit<MockSettings, 'startedAt'>
 }
 
 export function useSessionStart(bankVersion: string) {
@@ -17,18 +18,19 @@ export function useSessionStart(bankVersion: string) {
   const [error, setError] = useState<string>()
   const locked = useRef(false)
 
-  async function start(questions: readonly PracticeQuestion[], replace?: StudySession) {
+  async function start(questions: readonly PracticeQuestion[], replace?: StudySession, mock?: Omit<MockSettings, 'startedAt'>) {
     if (!questions.length || locked.current) return
     locked.current = true
     setBusy(true)
     setError(undefined)
     try {
+      const session = createStudySession(bankVersion, mock ? questions : questions.slice(0, maxSessionQuestions))
       const result = await studyRepository.createSession(
-        createStudySession(bankVersion, questions.slice(0, maxSessionQuestions)),
+        mock ? { ...session, mode: 'mock', mock: { ...mock, startedAt: session.createdAt } } : session,
         replace && { id: replace.id, version: replace.version },
       )
       if (result.kind === 'existing') {
-        setConfirmation({ active: result.session, questions })
+        setConfirmation({ active: result.session, questions, mock })
       } else {
         setConfirmation(undefined)
         navigate(`/quiz/${result.session.id}`)
@@ -82,7 +84,7 @@ export function SessionStartDialog({ start }: { start: ReturnType<typeof useSess
         <button
           type="button"
           disabled={start.busy}
-          onClick={() => { void start.start(confirmation.questions, confirmation.active) }}
+          onClick={() => { void start.start(confirmation.questions, confirmation.active, confirmation.mock) }}
         >종료하고 시작</button>
       </div>
     </dialog>

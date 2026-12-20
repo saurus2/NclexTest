@@ -23,6 +23,8 @@
         "tof-hypercyanotic-spell"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "팔로 4징후로 수술을 기다리는 영아가 심하게 울다가 갑자기 입술과 얼굴이 매우 파래졌습니다. 간호사가 먼저 할 행동은 무엇인가요?",
       "options": [
@@ -71,6 +73,8 @@
         "pyloric-stenosis-dehydration-preop"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "생후 6주 남아가 수유 후 젖을 멀리 뿜듯이 토합니다. 기저귀가 평소보다 덜 젖고 대천문이 움푹 들어가 있으며 처져 있습니다. 유문협착증으로 진단되었습니다. 간호사가 우선 예상할 처치는 무엇인가요?",
       "options": [
@@ -119,6 +123,8 @@
         "hirschsprung-enterocolitis-warning"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "히르슈슈프룽병으로 수술을 기다리는 2세 아이의 부모가 전화로 상담합니다. 다음 중 간호사가 즉시 응급실 방문을 권해야 하는 내용은 무엇인가요?",
       "options": [
@@ -167,6 +173,8 @@
         "cleft-palate-feeding-hearing"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "구개열이 있는 신생아의 부모에게 퇴원 교육을 했습니다. 교육 내용을 바르게 이해한 부모의 말을 모두 고르세요.",
       "options": [
@@ -218,6 +226,8 @@
         "esophageal-atresia-newborn-feeding"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "임신 중 양수가 많았던 산모의 신생아가 첫 수유 중 기침하며 숨쉬기 힘들어하고 젖을 넘기지 못합니다. 간호사가 할 행동으로 가장 알맞은 것은 무엇인가요?",
       "options": [
@@ -266,6 +276,8 @@
         "post-strep-glomerulonephritis-signs"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "2주 전 연쇄상구균 인두염을 앓은 6세 아이가 콜라색 소변으로 입원했습니다. 간호사가 이 아이에게서 예상할 소견을 모두 고르세요.",
       "options": [
@@ -318,6 +330,8 @@
         "duchenne-early-signs"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "4세 남아의 어머니가 “아이가 자주 넘어지고 계단을 힘들어하지만 종아리가 튼튼해서 다리 힘은 좋은 것 같아요”라고 말합니다. 간호사의 가장 알맞은 반응은 무엇인가요?",
       "options": [
@@ -366,6 +380,8 @@
         "scoliosis-brace-wear"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "척추측만증으로 보조기를 처음 맞춘 12세 아이에게 교육했습니다. 아이가 바르게 이해한 말을 모두 고르세요.",
       "options": [
@@ -417,6 +433,8 @@
         "febrile-seizure-parent-first-aid"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "single_select",
       "stem": "열성경련으로 처음 응급실에 왔던 3세 아이의 부모에게 퇴원 교육을 했습니다. 추가 교육이 필요한 부모의 말은 무엇인가요?",
       "options": [
@@ -465,6 +483,8 @@
         "vp-shunt-malfunction-infant"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "single_select",
       "stem": "뇌실복강 션트를 넣은 지 2개월 된 영아를 사정합니다. 다음 중 간호사가 즉시 보고해야 할 소견은 무엇인가요?",
       "options": [
@@ -513,6 +533,8 @@
         "reye-syndrome-aspirin-children"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "single_select",
       "stem": "수두에 걸린 8세 아이의 부모에게 가정 간호를 교육했습니다. 추가 교육이 필요한 부모의 말은 무엇인가요?",
       "options": [
@@ -561,6 +583,8 @@
         "pertussis-infant-apnea"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "백일해가 의심되어 입원한 생후 6주 영아가 기침은 거의 하지 않습니다. 간호사가 가장 우선해서 관찰할 것은 무엇인가요?",
       "options": [
@@ -609,6 +633,8 @@
         "childhood-leukemia-bleeding-precautions"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "급성 림프구성 백혈병으로 항암치료 중인 9세 아이의 혈소판 수치가 낮습니다. 부모 교육 내용으로 옳은 것을 모두 고르세요.",
       "options": [
@@ -660,6 +686,8 @@
         "hemophilia-joint-bleed-care"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
       "kind": "single_select",
       "stem": "중증 혈우병 A가 있는 10세 아이가 축구공에 부딪힌 뒤 무릎이 붓고 아프며 저리다고 합니다. 가정에서 먼저 할 행동으로 가장 알맞은 것은 무엇인가요?",
       "options": [
@@ -708,6 +736,8 @@
         "toddler-cow-milk-iron"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
       "kind": "single_select",
       "stem": "18개월 아이의 부모에게 영양 교육을 했습니다. 추가 교육이 필요한 부모의 말은 무엇인가요?",
       "options": [
@@ -756,6 +786,8 @@
         "childhood-lead-blood-testing"
       ],
       "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
       "kind": "multiple_select",
       "stem": "2세 아이의 건강검진에서 간호사가 납 노출 위험을 사정합니다. 혈중 납 검사를 권해야 하는 경우를 모두 고르세요.",
       "options": [

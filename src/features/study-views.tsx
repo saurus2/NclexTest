@@ -2,10 +2,12 @@ import { useEffect, useId, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 import type { PublishedConcept } from '../content/published-concepts';
+import type { QuestionDifficulty, QuestionOrigin } from '../domain/models';
+import { difficulties, difficultyDescriptions, difficultyLabels, originDescriptions, originLabels } from '../domain/question-labels';
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
-export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map';
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past';
 export type QuestionKind = 'single_select' | 'multiple_select';
 export type ReviewTab = 'incorrect' | 'bookmarked';
 
@@ -16,6 +18,23 @@ export interface BankQuestionSummary {
   kind: QuestionKind;
   prompt: string;
   language?: string;
+  origin?: QuestionOrigin;
+  difficulty?: QuestionDifficulty;
+}
+
+export function QuestionBadges({ origin, difficulty }: { origin?: QuestionOrigin; difficulty?: QuestionDifficulty }) {
+  if (!origin && !difficulty) return null;
+  return (
+    <span className="study-badges">
+      {origin && <span className={`study-badge origin-${origin}`} title={originDescriptions[origin]} aria-label={`출처 ${originLabels[origin]}`}>{originLabels[origin]}</span>}
+      {difficulty && (
+        <span className={`study-badge level-${difficulty}`} title={difficultyDescriptions[difficulty]} aria-label={`난이도 ${difficultyLabels[difficulty]}`}>
+          <span className="study-level-bars" aria-hidden="true">{[1, 2, 3].map((bar) => <i key={bar} className={bar <= difficulty ? 'on' : undefined} />)}</span>
+          {difficultyLabels[difficulty]}
+        </span>
+      )}
+    </span>
+  );
 }
 
 export interface QuizQuestion extends BankQuestionSummary {
@@ -70,6 +89,8 @@ export function StudyShell({
   onAuthor,
   onReview,
   onToday,
+  onMock,
+  onPast,
   children,
 }: {
   view: StudyView;
@@ -81,12 +102,15 @@ export function StudyShell({
   onAuthor?: () => void;
   onReview?: () => void;
   onToday?: () => void;
+  onMock?: () => void;
+  onPast?: () => void;
   children: ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
   const moreMenuId = useId();
   const moreButton = useRef<HTMLButtonElement>(null);
   const moreItems = [
+    { label: '기출 모음', view: 'past', action: onPast },
     { label: '학습 지도', view: 'map', action: onMap },
     { label: 'PDF 학습', view: 'pdf', action: onPdf },
     { label: '자료 현황', view: 'sources', action: onSources },
@@ -132,6 +156,11 @@ export function StudyShell({
                     개념 정리
                   </button>
                 )}
+                {onMock && (
+                  <button className="study-header-link" type="button" onClick={() => go(onMock)} aria-current={view === 'mock' ? 'page' : undefined}>
+                    모의고사
+                  </button>
+                )}
                 {moreItems.length > 0 && (
                   <>
                     <button
@@ -170,12 +199,18 @@ export interface BankFilters {
   search: string;
   category: string;
   kind: QuestionKind | '';
+  difficulty: QuestionDifficulty | '';
+  origin: QuestionOrigin | '';
+  /** Origins present in the bank; the origin filter shows only when there is a choice. */
+  origins: readonly QuestionOrigin[];
   topic?: string;
   categories: readonly { id: string; label: string }[];
   count: number;
   onSearch: (value: string) => void;
   onCategory: (value: string) => void;
   onKind: (value: QuestionKind | '') => void;
+  onDifficulty: (value: QuestionDifficulty | '') => void;
+  onOrigin: (value: QuestionOrigin | '') => void;
   onClearTopic: () => void;
   onCount: (value: number) => void;
   onReset: () => void;
@@ -264,6 +299,28 @@ export function BankView({
               </select>
             </label>
             <label>
+              <span>난이도</span>
+              <select value={filters.difficulty} onChange={(event) => {
+                const value = Number(event.currentTarget.value);
+                filters.onDifficulty(value === 1 || value === 2 || value === 3 ? value : '');
+              }}>
+                <option value="">전체 난이도</option>
+                {difficulties.map((level) => <option key={level} value={level}>{difficultyLabels[level]}</option>)}
+              </select>
+            </label>
+            {filters.origins.length > 1 && (
+              <label>
+                <span>출처</span>
+                <select value={filters.origin} onChange={(event) => {
+                  const value = filters.origins.find((origin) => origin === event.currentTarget.value);
+                  filters.onOrigin(value ?? '');
+                }}>
+                  <option value="">전체 출처</option>
+                  {filters.origins.map((origin) => <option key={origin} value={origin}>{originLabels[origin]}</option>)}
+                </select>
+              </label>
+            )}
+            <label>
               <span>문제 수</span>
               <select value={maxCount ? Math.min(Math.max(filters.count, 1), maxCount) : 0} disabled={!maxCount} onChange={(event) => filters.onCount(Number(event.currentTarget.value))}>
                 {!maxCount && <option value={0}>0</option>}
@@ -285,6 +342,7 @@ export function BankView({
                 <div className="study-question-meta">
                   <span>{question.category}</span>
                   <span>{questionKindLabels[question.kind]}</span>
+                  <QuestionBadges origin={question.origin} difficulty={question.difficulty} />
                 </div>
                 <h3>{question.topic}</h3>
                 <p lang={question.language}>{question.prompt}</p>
@@ -303,7 +361,7 @@ export function BankView({
         ) : (
           <div className="study-empty">
             <p>{busy ? '문제를 불러오는 중입니다.' : filters ? '조건에 맞는 문제가 없습니다.' : '연습할 문제가 없습니다.'}</p>
-            {!busy && filters && (filters.search || filters.category || filters.kind || filters.topic) && (
+            {!busy && filters && (filters.search || filters.category || filters.kind || filters.difficulty || filters.origin || filters.topic) && (
               <button className="study-button study-button-secondary" type="button" onClick={filters.onReset}>필터 초기화</button>
             )}
           </div>
@@ -332,8 +390,12 @@ export function QuizView({
   error,
   language,
   onLanguage,
+  timer,
+  mockMode = false,
 }: {
   question: QuizQuestion;
+  timer?: ReactNode;
+  mockMode?: boolean;
   language?: QuestionLanguageChoice;
   onLanguage?: (language: QuestionLanguageChoice) => void;
   position: number;
@@ -375,6 +437,7 @@ export function QuizView({
   return (
     <div className="study-quiz">
       {notice && <p className="study-notice" role="status">{notice}</p>}
+      {timer}
       {language && onLanguage && <LanguageToggle language={language} onChange={onLanguage} />}
       <div className="study-progress">
         <span>풀이 진행</span>
@@ -386,6 +449,7 @@ export function QuizView({
           <div className="study-question-meta">
             <span>{question.category}</span>
             <span>{questionKindLabels[question.kind]}</span>
+            {!mockMode && <QuestionBadges origin={question.origin} difficulty={question.difficulty} />}
           </div>
           {onToggleBookmark && (
             <button className="study-bookmark" type="button" aria-pressed={bookmarked} onClick={onToggleBookmark} disabled={bookmarkBusy}>
