@@ -3498,5 +3498,315 @@
    "d": "Give a laxative to empty the bowel."
   },
   "explanation": "In suspected appendicitis, sudden relief of pain can mean the appendix has ruptured, not that the client is improving. It can progress to peritonitis, so the nurse reports at once and assesses for peritoneal signs (c). Treating it as improvement can miss an emergency (a), and heat and laxatives can increase inflammation and the risk of perforation (b, d)."
+ },
+ "practice-frostbite-rapid-rewarming": {
+  "stem": "A hiker arrives in the emergency department with white, hard, frozen fingers. There is no risk of refreezing. Which interventions should the nurse perform or prepare? Select all that apply.",
+  "options": {
+   "a": "Rewarm the fingers in 37–39 °C (98.6–102.2 °F) water until the tissue becomes soft.",
+   "b": "Rub the fingers with snow to improve circulation.",
+   "c": "Prepare and give prescribed analgesics generously, because rewarming is expected to be very painful.",
+   "d": "Hold the hand close to a heating pad or heater to thaw it faster."
+  },
+  "explanation": "Rapid rewarming in 37–39 °C water until the tissue is soft and pliable is the standard treatment. Rewarming is very painful, so adequate prescribed analgesia is needed. Rubbing the tissue or using snow causes further injury, and numb tissue placed near a heating pad or heater is at high risk of burns."
+ },
+ "practice-splenectomy-lifelong-infection-risk": {
+  "stem": "A client is preparing for discharge after a splenectomy and asks, \"If I get a mild fever, can I just rest for a few days and see?\" Which teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "Come to the hospital only if the temperature exceeds 39 °C (102.2 °F).",
+   "b": "Contact the provider or go to the emergency department right away for fever or chills even if they seem mild, and keep up with pneumococcal, meningococcal, Hib and influenza vaccines.",
+   "c": "The risk of infection lasts only a few weeks after surgery, so there is no need to worry after that.",
+   "d": "Immunity is normal without a spleen, so vaccines are not needed."
+  },
+  "explanation": "Without a spleen the risk of severe infection with encapsulated bacteria is high, and symptoms that look mild at first can progress quickly to sepsis. Fever or chills therefore need prompt care, and pneumococcal, Hib and meningococcal vaccines plus yearly influenza vaccine are recommended. Waiting for a high temperature, saying the risk is short-lived, or saying vaccines are unnecessary are all wrong."
+ },
+ "practice-hemodialysis-disequilibrium-syndrome": {
+  "stem": "A client starting hemodialysis for the first time develops a headache, nausea and restlessness one hour into treatment, and now appears confused. What should the nurse do first?",
+  "options": {
+   "a": "Increase the blood flow rate to finish dialysis sooner.",
+   "b": "Slow or stop dialysis, assess neurologic status and notify the provider immediately.",
+   "c": "Give a headache medication and continue dialysis unchanged.",
+   "d": "Encourage the client to drink plenty of water."
+  },
+  "explanation": "Headache, nausea and confusion during a first dialysis suggest dialysis disequilibrium syndrome, in which rapid urea removal causes cerebral edema. Dialysis should be slowed or stopped, with neurologic assessment and immediate reporting. Raising the blood flow speeds urea removal and worsens it, and giving an analgesic or extra fluids does not address the cause."
+ },
+ "practice-thoracentesis-post-procedure-monitoring": {
+  "stem": "A client who had a thoracentesis for a malignant pleural effusion is in the recovery area. Which nursing observations or teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "Teach the client to report shortness of breath or persistent chest pain right away because a pneumothorax is possible.",
+   "b": "Explain that coughing for about an hour afterward can be a common reaction as the lung re-expands.",
+   "c": "Explain that fluid leaking from the site for more than 2 days is normal and not a concern.",
+   "d": "Explain that a chest x-ray is not needed if the client has no symptoms."
+  },
+  "explanation": "Shortness of breath or persistent chest pain after the procedure may signal a complication such as pneumothorax and should be reported at once. Coughing for a while is common as the lung re-expands. Leakage from the site for more than 2 days should be reported, and a chest x-ray is generally done afterward to check the lung."
+ },
+ "practice-paracentesis-preparation-and-monitoring": {
+  "stem": "A client with cirrhosis is having a paracentesis, and the nurse is preparing and monitoring the client. Which nursing actions are correct? Select all that apply.",
+  "options": {
+   "a": "Have the client urinate before the procedure so the bladder is empty.",
+   "b": "Let the client take a tub bath right after the procedure so the site heals.",
+   "c": "Monitor vital signs, including blood pressure, for about 1 hour afterward to check for hypotension.",
+   "d": "Explain that a small amount of clear fluid leaking from the site for a day or two is common, while observing the amount and appearance."
+  },
+  "explanation": "Emptying the bladder before the procedure lowers the risk of complications, and vital signs including blood pressure are observed for about an hour afterward because hypotension is a risk. A small amount of clear leakage for a day or two is common, but heavy leakage, bleeding, fever or redness should be reported. Tub baths should be avoided until the site heals because of infection risk."
+ },
+ "practice-superior-vena-cava-syndrome-emergency": {
+  "stem": "A client being treated for small cell lung cancer reports swelling of the face and both arms, and the neck veins look distended. The client is more short of breath when lying down and has a cough. What should the nurse do first?",
+  "options": {
+   "a": "Lay the bed flat and elevate the legs.",
+   "b": "Raise the head of the bed to sit the client upright, monitor oxygen saturation and notify the provider immediately.",
+   "c": "Draw blood and start an IV in a swollen arm.",
+   "d": "Encourage the client to drink more fluids."
+  },
+  "explanation": "Face and arm swelling, distended neck veins and breathlessness that worsens when lying flat in a client with small cell lung cancer suggest superior vena cava syndrome, an emergency that can progress to airway obstruction or cerebral edema. Sitting the client upright helps breathing, and oxygen saturation is monitored while the provider is notified at once. Lying flat or elevating the legs increases venous return and worsens symptoms, and using the swollen arm or increasing fluids is harmful."
+ },
+ "practice-total-laryngectomy-stoma-care": {
+  "stem": "A client is being discharged after a total laryngectomy, and the nurse is teaching stoma care. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "Loosen secretions with a nebulizer or steam, and check inside the stoma with a good light for crusting.",
+   "b": "Cover the stoma completely with waterproof plastic so outside air is always blocked.",
+   "c": "When showering, keep soap and water out of the stoma by directing the spray below chest level.",
+   "d": "In an emergency, mouth-to-mouth breathing is sufficient."
+  },
+  "explanation": "After a total laryngectomy the stoma is the airway, so secretions and crusting must be managed and water must be kept out during showers. Sealing the stoma with plastic would block breathing. Air given by mouth does not reach the lungs, so mouth-to-stoma resuscitation is needed instead of mouth-to-mouth."
+ },
+ "practice-subarachnoid-hemorrhage-vasospasm-nimodipine": {
+  "stem": "A client with subarachnoid hemorrhage who had aneurysm coiling is on hospital day 6 after the bleed and is taking nimodipine. The client was normal a moment ago, but is suddenly confused and cannot lift the left arm. What should the nurse do first?",
+  "options": {
+   "a": "Attribute it to fatigue and hand it off to the next shift.",
+   "b": "Notify the provider or neurosurgery immediately because of possible vasospasm, and perform a neurologic assessment.",
+   "c": "Give an analgesic and reassess in 1 hour.",
+   "d": "If blood pressure is low, stop nimodipine on your own and just document it."
+  },
+  "explanation": "Days 4–14 after the bleed are when vasospasm is most common, and new confusion or arm weakness may signal delayed cerebral ischemia, so it must be reported at once with a neurologic assessment. Handing off or waiting after an analgesic delays treatment. Changes to nimodipine dosing must be discussed with the provider, so the nurse should not stop it independently."
+ },
+ "practice-topiramate-migraine-prevention-teaching": {
+  "stem": "A woman of childbearing age is starting topiramate for migraine prevention. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Drink plenty of water to lower the risk of kidney stones.",
+   "b": "There is a risk of birth defects, so effective contraception is needed, and hormonal contraceptives may be less effective, so discuss the method with the provider.",
+   "c": "Trouble thinking or remembering is just a drug effect, so keep taking it and tolerate it.",
+   "d": "Continue driving as usual even if feeling sleepy or dizzy."
+  },
+  "explanation": "Topiramate carries warnings for kidney stones, cognitive and neuropsychiatric effects and fetal toxicity, so clients should drink plenty of water and use effective contraception, and hormonal methods may be less effective, so the method needs to be discussed. Cognitive symptoms should be reported rather than tolerated, and driving should be avoided when sleepy or dizzy."
+ },
+ "practice-huntington-disease-aspiration-nutrition": {
+  "stem": "A client with Huntington disease coughs frequently while eating and is losing weight. Which plan by the nurse is most appropriate?",
+  "options": {
+   "a": "Let the client eat while lying in bed to reduce fatigue.",
+   "b": "Have the client sit upright and eat slowly, stay upright for 30 minutes after meals, offer frequent small high-calorie meals, and refer to a speech pathologist and dietitian.",
+   "c": "Increase hard snacks such as nuts to prevent weight loss.",
+   "d": "Reduce calories and offer only one or two meals a day."
+  },
+  "explanation": "In Huntington disease, impaired swallowing control raises the risk of choking, so an upright posture, slow eating and staying upright after meals are needed. Because weight loss is common, small frequent high-calorie meals are given with referral to a speech pathologist and dietitian. Eating lying down and hard foods increase choking risk, and cutting calories worsens weight loss."
+ },
+ "practice-pneumocystis-pneumonia-prophylaxis-tmp-smx": {
+  "stem": "A client with HIV has a recent CD4 count of 150 cells/mm³ and is not taking any Pneumocystis pneumonia prophylaxis. Which medication does the nurse expect the provider to prescribe?",
+  "options": {
+   "a": "acyclovir",
+   "b": "trimethoprim-sulfamethoxazole (TMP-SMX)",
+   "c": "isoniazid",
+   "d": "fluconazole"
+  },
+  "explanation": "Clients with HIV and a CD4 count below 200 cells/mm³ need Pneumocystis pneumonia prophylaxis, and TMP-SMX is the standard drug; clients should be taught to report side effects such as rash. Acyclovir treats herpesviruses, isoniazid treats tuberculosis, and fluconazole treats fungal infections such as candidiasis, so none is the usual choice for PCP prophylaxis."
+ },
+ "practice-cataract-surgery-postop-teaching": {
+  "stem": "A client is being discharged after cataract surgery. Which instructions from the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Wear the protective eye shield at night so the eye is not rubbed during sleep.",
+   "b": "If the eye itches, gently rub it with a clean hand to relieve it.",
+   "c": "Avoid heavy lifting and strenuous exercise.",
+   "d": "Call right away if many new floaters appear or a curtain-like shadow covers part of the vision."
+  },
+  "explanation": "The operated eye must not be rubbed or pressed, so a protective shield is worn at night (a) and heavy lifting and strenuous exercise are avoided (c). A sudden increase in floaters, flashes, a curtain-like shadow, or sudden blurring can signal retinal detachment and needs immediate care (d). Rubbing even for itching can disrupt the incision or raise eye pressure (b)."
+ },
+ "practice-amd-amsler-grid-daily-monitoring": {
+  "stem": "A 72-year-old client with dry age-related macular degeneration tells the nurse that while using the Amsler grid at home, the lines in the center look wavy with the right eye. What is the nurse's best advice?",
+  "options": {
+   "a": "Keep checking the grid daily until the next scheduled appointment.",
+   "b": "Focus on the center dot, and the lines will improve soon; do eye exercises.",
+   "c": "This is a new change, so contact the eye specialist right away.",
+   "d": "Reassure the client that dry macular degeneration does not get worse."
+  },
+  "explanation": "New wavy, blurry, or blank areas on the grid can signal conversion from dry to wet AMD and need prompt reporting to the eye specialist (c). Waiting until the next visit can delay treatment (a), eye exercises do not fix such changes (b), and dry AMD can progress to wet, so false reassurance is wrong (d)."
+ },
+ "practice-celiac-disease-gluten-free-diet-teaching": {
+  "stem": "A client newly diagnosed with celiac disease is choosing lunch after diet teaching. Which choice shows that the teaching was understood?",
+  "options": {
+   "a": "I will have barley tea and a rye bread sandwich.",
+   "b": "I will have salad dressing with malt vinegar and wheat pasta.",
+   "c": "I will have a store-bought soup without reading the label.",
+   "d": "I will have rice labeled gluten-free, grilled chicken, and vegetables."
+  },
+  "explanation": "Celiac disease requires avoiding wheat, barley, rye, and their derivatives (including malt and malt vinegar), and processed foods may hide gluten, so labels must be read. Plain rice, chicken, and vegetables are safe (d). Barley tea and rye bread (a), malt vinegar and wheat pasta (b), and an unchecked processed soup (c) can contain gluten."
+ },
+ "practice-mixing-regular-and-nph-insulin-order": {
+  "stem": "A nurse prepares to give 6 units of regular insulin and 14 units of NPH insulin in one syringe. What is the correct sequence?",
+  "options": {
+   "a": "Draw up 14 units of NPH first, then draw up the regular insulin.",
+   "b": "Inject air into both vials, draw up 6 units of regular first, then draw up NPH to a total of 20 units.",
+   "c": "Do not inject air into the regular vial, draw up the NPH first, and then the regular insulin.",
+   "d": "Draw each insulin into separate syringes and mix them together."
+  },
+  "explanation": "To mix, air is injected into both vials, the clear regular insulin is drawn first, then NPH is added to the total of 20 units, and the mixture is injected right away (b). Drawing NPH first risks contaminating the regular vial (a, c), and combining separate syringes is not the proper technique (d)."
+ },
+ "practice-ondansetron-qt-serotonin-constipation": {
+  "stem": "A client taking sertraline for depression with hypokalemia is prescribed IV ondansetron after chemotherapy. What should the nurse check or watch for first?",
+  "options": {
+   "a": "Teach only fall prevention because the drug causes drowsiness.",
+   "b": "Check glucose often because the drug can mask hypoglycemia.",
+   "c": "Check the potassium level and ECG and monitor mental status, because of the risks of QT prolongation and serotonin syndrome.",
+   "d": "Make sure no laxative is ordered because constipation does not occur."
+  },
+  "explanation": "Ondansetron can prolong the QT interval and hypokalemia raises that risk, so electrolytes and ECG should be checked. With sertraline (an SSRI), serotonin syndrome is possible, so mental status and autonomic signs are monitored (c). Drowsiness is not the main concern (a), masking hypoglycemia is a beta-blocker effect (b), and constipation is a common side effect, so bowel activity should be watched (d)."
+ },
+ "practice-propranolol-bronchospasm-hypoglycemia-masking": {
+  "stem": "A client with diabetes who takes insulin is prescribed propranolol for an arrhythmia. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Explain that propranolol is selective, so it causes no lung problems even with asthma.",
+   "b": "Tell the client to report any history of lung disease such as asthma or COPD to the prescriber.",
+   "c": "Check blood glucose more often, because early signs of hypoglycemia such as a fast heart rate may be masked.",
+   "d": "Do not stop the drug suddenly on your own, even if dizzy; talk with the prescriber."
+  },
+  "explanation": "Propranolol is a nonselective beta-blocker, so beta-2 blockade can cause bronchospasm and asthma is a contraindication (a is wrong); lung disease history should be reported (b). Blockade can mask early hypoglycemia signs such as tachycardia, so glucose is checked more often (c). Abrupt cessation can worsen angina or cause myocardial infarction, so changes go through the prescriber (d)."
+ },
+ "practice-arterial-line-care-leveling-zeroing-circulation": {
+  "stem": "A client with a radial arterial line suddenly shows a much lower arterial pressure than before, but the client is stable and alert. The waveform looks rounded. What should the nurse do first?",
+  "options": {
+   "a": "Check the transducer level and zero, and check for kinks, air, clot, and loose connections, then do a fast-flush test.",
+   "b": "Because the client is stable, trust the number and record it.",
+   "c": "Increase the vasopressor dose immediately.",
+   "d": "Remove the arterial line right away."
+  },
+  "explanation": "A stable client with a low reading and a rounded waveform suggests a technical problem such as wrong zero or level or overdamping from air, kinks, clot, or loose connections. Check the system, do a fast-flush, and compare with a noninvasive pressure if needed (a). Recording an unverified value (b), raising a vasopressor (c), or removing the line without cause (d) is inappropriate."
+ },
+ "practice-neonatal-cold-stress-prevention-consequences": {
+  "stem": "A newborn born vaginally is crying. Which actions should the nurse take to reduce heat loss? Select all that apply.",
+  "options": {
+   "a": "Dry the newborn immediately with a dry cloth and remove the wet cloth.",
+   "b": "Turn the delivery room air conditioning high and run a fan.",
+   "c": "Place a hat on the head and have the newborn in skin-to-skin contact with the mother.",
+   "d": "Check the blood glucose if the temperature is unstable."
+  },
+  "explanation": "Newborns lose heat quickly by evaporation, so they are dried right away and wet cloths removed (a); a hat and skin-to-skin contact help keep the temperature (c). Cold stress increases glucose use and can cause hypoglycemia, so glucose is checked (d). Air conditioning and a fan increase convective heat loss (b)."
+ },
+ "practice-sibling-and-toddler-reactions-to-hospitalization": {
+  "stem": "The mother of a 2-year-old hospitalized for 3 days is worried because the child is bedwetting again and having tantrums. She also says her 5-year-old at home is angry that the parents are always at the hospital. What is the nurse's best response?",
+  "options": {
+   "a": "Advise firmly scolding the toddler because the bedwetting is a bad habit.",
+   "b": "Explain that the toddler's regression is a temporary coping response, and suggest explaining the illness to the 5-year-old at an age-appropriate level and arranging one-on-one time.",
+   "c": "Advise not bringing the 5-year-old to the hospital because the older child is not affected.",
+   "d": "Limit parent visits until the toddler quiets down."
+  },
+  "explanation": "Regression such as bedwetting and tantrums is a temporary coping response to hospital stress and should be accepted, not punished; siblings benefit from honest age-appropriate explanations and one-on-one time (b). Scolding raises anxiety (a), excluding the sibling increases loneliness and guilt (c), and limiting parent visits worsens separation anxiety (d)."
+ },
+ "practice-atopic-dermatitis-child-home-care": {
+  "stem": "A nurse is teaching the parents of a 4-year-old with atopic dermatitis about home care. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "Bathe in lukewarm water for a short time, gently pat the skin, and apply a moisturizer.",
+   "b": "Bathe the child in hot water for a long time to relieve the itching.",
+   "c": "Apply the prescribed steroid ointment to the rash areas first, then apply moisturizer on top.",
+   "d": "Keep the nails short and smooth, and use cotton gloves at night to reduce scratching."
+  },
+  "explanation": "The basic routine is a short lukewarm bath, gentle patting, and a moisturizer (a). Prescribed steroid ointment goes on the rash first, with moisturizer applied over it (c), and short nails and night-time cotton gloves reduce skin damage from scratching (d). Hot or long baths dry the skin and worsen the condition (b)."
+ },
+ "practice-pprom-infection-signs-no-digital-exam": {
+  "stem": "A client at 32 weeks of gestation is hospitalized with ruptured membranes and is being managed expectantly. Which findings should the nurse report as possible intra-amniotic infection (chorioamnionitis)? Select all that apply.",
+  "options": {
+   "a": "Temperature of 38.3 C (100.9 F) with chills",
+   "b": "Foul-smelling vaginal discharge",
+   "c": "Fetal heart rate that is too fast for the mother's temperature",
+   "d": "Clear amniotic fluid pooling in the vagina on sterile speculum exam"
+  },
+  "explanation": "Fever, foul-smelling discharge, and fetal tachycardia out of proportion to the mother's temperature are signs of intra-amniotic infection, so a, b, and c are correct. Clear fluid pooling in the vagina (d) is a finding that confirms the membranes have ruptured; it is not a sign of infection. If infection is suspected, delivery should be considered, and digital pelvic exams are avoided unless delivery is imminent because they raise the infection risk."
+ },
+ "practice-placental-separation-signs-third-stage": {
+  "stem": "A few minutes after a vaginal birth, which finding best suggests that the placenta has separated?",
+  "options": {
+   "a": "The cord does not retract when pressure is applied above the pubic bone and it lengthens, blood gushes out, and the fundus rises as a firm, round ball.",
+   "b": "The cord is drawn back into the vagina when pressure is applied above the pubic bone, and the uterus is soft and flat.",
+   "c": "The uterus is soft and boggy with a continuous small trickle of blood.",
+   "d": "The cord moves slightly when the client changes position to hold the baby."
+  },
+  "explanation": "When the placenta has separated, the cord lengthens and does not retract when pressure is applied above the pubic bone, blood gushes out, and the fundus rises as a firm, round ball (a). A cord that is drawn back in means the placenta is still attached (b). A soft, boggy uterus with ongoing bleeding suggests uterine atony rather than separation (c). A cord that merely moves tells nothing about separation (d)."
+ },
+ "practice-spontaneous-abortion-types-cervix-tissue": {
+  "stem": "A client at 9 weeks of gestation comes in with vaginal bleeding and lower abdominal cramping. On speculum exam the cervix is open and no tissue has been passed. What is this called?",
+  "options": {
+   "a": "Threatened abortion",
+   "b": "Inevitable abortion",
+   "c": "Incomplete abortion",
+   "d": "Missed abortion"
+  },
+  "explanation": "An open cervix with no tissue yet passed is an inevitable abortion (b). A threatened abortion has a closed cervix (a). An incomplete abortion has an open cervix with some products of conception partly expelled (c). A missed abortion has fetal death with a closed cervix and often few symptoms (d)."
+ },
+ "practice-fetal-circulation-changes-at-birth": {
+  "stem": "A newborn delivered vaginally cries and the lungs expand. Which circulatory changes occur? Select all that apply.",
+  "options": {
+   "a": "Left atrial pressure rises and right atrial pressure falls, which stimulates the foramen ovale to close.",
+   "b": "Pulmonary artery pressure falls and systemic pressure rises, so less blood is shunted through the ductus arteriosus.",
+   "c": "Pulmonary vascular pressure rises, so more blood bypasses the lungs and flows to the aorta.",
+   "d": "After the cord is clamped, blood flow from the placenta continues unchanged."
+  },
+  "explanation": "After the lungs expand, left atrial pressure rises and right atrial pressure falls, which stimulates the foramen ovale to close (a), and pulmonary pressure falls while systemic pressure rises, so less blood is shunted through the ductus arteriosus (b). Pulmonary vascular pressure falls after birth, so more blood goes to the lungs, which makes c backwards. Clamping the cord ends placental blood flow, so d is wrong."
+ },
+ "practice-hbsag-positive-mother-newborn-prophylaxis": {
+  "stem": "A mother who is hepatitis B surface antigen (HBsAg) positive gives birth to a 3.2 kg term infant. Which plan should the nursery nurse prepare right after birth?",
+  "options": {
+   "a": "Give the first hepatitis B vaccine dose at discharge.",
+   "b": "Give HBIG and hepatitis B vaccine within 12 hours of birth at different injection sites.",
+   "c": "Give only HBIG within 12 hours and start the vaccine at 1 month.",
+   "d": "Give the vaccine within 12 hours and give HBIG at 9 months of age."
+  },
+  "explanation": "Infants of HBsAg-positive mothers receive HBIG and hepatitis B vaccine within 12 hours of birth at different sites (b). Waiting until discharge misses the prevention window (a). Giving HBIG alone and delaying the vaccine is incorrect (c), and HBIG is given with the vaccine right after birth, not at 9 months (d). At 9 to 12 months the infant is tested for HBsAg and anti-HBs."
+ },
+ "practice-non-breastfeeding-breast-engorgement-care": {
+  "stem": "On postpartum day 3, a client who has chosen not to breastfeed reports hard, painful breasts on both sides. Which teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "Pump the breasts completely until they feel comfortable.",
+   "b": "Massage the breasts vigorously under warm water.",
+   "c": "Wear a well-fitting supportive bra and apply cold packs, and avoid expressing milk or vigorous massage.",
+   "d": "Do not wear a bra because it can cause mastitis."
+  },
+  "explanation": "A supportive bra and cold packs ease discomfort, and emptying or vigorously stimulating the breasts signals the body to make more milk and worsens engorgement, so those are avoided (c). Pumping completely (a) and vigorous massage (b) increase milk production. The idea that a supportive bra causes mastitis is a myth (d)."
+ },
+ "practice-opioid-withdrawal-vs-overdose-signs": {
+  "stem": "A client hospitalized with opioid use disorder has been yawning repeatedly and has a runny nose and tearing some time after the last use. Which findings are consistent with opioid withdrawal? Select all that apply.",
+  "options": {
+   "a": "Dilated pupils",
+   "b": "Runny nose and tearing",
+   "c": "Goosebumps (piloerection)",
+   "d": "Constricted pupils and a slow respiratory rate of 6 breaths per minute"
+  },
+  "explanation": "Dilated pupils, a runny nose and tearing, and goosebumps are characteristic of opioid withdrawal (a, b, c). Constricted pupils with slow respirations point to overdose, not withdrawal, and call for airway support and naloxone right away (d). The core treatment for withdrawal is maintenance therapy with buprenorphine or methadone."
+ },
+ "practice-antipsychotic-akathisia-eps-report": {
+  "stem": "A client started on haloperidol two days ago keeps pacing the unit and says, \"I feel itchy inside and cannot sit still.\" What should the nurse do first?",
+  "options": {
+   "a": "Give an extra dose of the prescribed haloperidol for the agitation.",
+   "b": "Encourage the client to sit down and stay quiet.",
+   "c": "Reassure the client that this is anxiety and keep observing.",
+   "d": "Suspect akathisia, document the symptoms, and report to the prescriber so the medication can be adjusted."
+  },
+  "explanation": "Pacing with an inner urge to move suggests akathisia from the antipsychotic, so the nurse reports it to the prescriber, who can reduce or change the drug or add a treatment (d). More antipsychotic can worsen it (a). Telling the client to sit still does not help because the client cannot control the symptom (b), and calling it anxiety and waiting delays treatment (c)."
+ },
+ "practice-float-nurse-assignment-competency": {
+  "stem": "A nurse from a medical-surgical unit with no critical care experience is floated to a high-acuity unit. The nurse says they can do assessments, oral medications, and admissions. Which client should the charge nurse assign to the float nurse?",
+  "options": {
+   "a": "A client on the day of cardiac surgery who is on a ventilator",
+   "b": "A stable client on day 2 of pneumonia taking oral antibiotics",
+   "c": "A client on a heparin infusion that is being titrated",
+   "d": "An unstable client with new chest pain awaiting further testing"
+  },
+  "explanation": "The best assignment matches the float nurse's competencies (assessments, oral medications) and involves a stable client (b). A client on the day of cardiac surgery on a ventilator (a), a client whose infusion is being titrated (c), and an unstable client with new chest pain (d) need skills the float nurse has not been trained for or close monitoring, so unit nurses should care for them."
+ },
+ "practice-negligence-malpractice-defamation-elements": {
+  "stem": "A nurse manager is explaining malpractice during staff education. Which example includes all of the elements of malpractice?",
+  "options": {
+   "a": "A nurse gave ten times the ordered dose of insulin without verifying the order, and the client was admitted to the ICU with severe hypoglycemia.",
+   "b": "A nurse skipped a pre-administration check, but the client was not harmed.",
+   "c": "A nurse posted an unfounded message on social media saying a coworker diverts drugs.",
+   "d": "A nurse followed hospital policy, and the client developed a known, expected complication."
+  },
+  "explanation": "Option a has a duty (caring for the client), a breach (giving ten times the dose without verification), causation, and harm (severe hypoglycemia and ICU admission), which makes it malpractice. Without harm there is no negligence (b). Posting an unfounded statement that damages a coworker's reputation is defamation (libel), not malpractice (c). Following policy with a known, expected complication involves no breach of duty (d)."
  }
 }

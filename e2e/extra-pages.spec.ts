@@ -107,7 +107,7 @@ test('opens reviewed study groups and archive categories from the study map', as
   await expect(page.getByText(new RegExp(`공개 개념 ${practiceCount}개`))).toBeVisible()
   const groups = page.getByRole('region', { name: '공개 개념으로 복습하기' })
   const categories = page.getByRole('region', { name: '분야별 공개 개념' })
-  await expect(groups.getByRole('link')).toHaveCount(23)
+  await expect(groups.getByRole('link')).toHaveCount(24)
   await expect(categories.getByRole('link')).toHaveCount(8)
   await categories.getByRole('link', { name: /기본간호/ }).tap()
   await expect(page.getByRole('combobox', { name: '분야', exact: true })).toHaveValue('cat-fund')
