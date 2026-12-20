@@ -5,7 +5,7 @@ import type { PublishedConcept } from '../content/published-concepts';
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
-export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'requests';
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map';
 export type QuestionKind = 'single_select' | 'multiple_select';
 export type ReviewTab = 'incorrect' | 'bookmarked';
 
@@ -70,7 +70,6 @@ export function StudyShell({
   onAuthor,
   onReview,
   onToday,
-  onRequests,
   children,
 }: {
   view: StudyView;
@@ -82,7 +81,6 @@ export function StudyShell({
   onAuthor?: () => void;
   onReview?: () => void;
   onToday?: () => void;
-  onRequests?: () => void;
   children: ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
@@ -95,7 +93,6 @@ export function StudyShell({
     { label: '새 문항 제작', view: 'author', action: onAuthor },
     { label: '오늘 복습', view: 'today', action: onToday },
     { label: '오답·북마크', view: 'review', action: onReview },
-    { label: '요청', view: 'requests', action: onRequests },
   ].filter(({ action }) => action);
   const hasNav = !!onArchive || moreItems.length > 0;
 

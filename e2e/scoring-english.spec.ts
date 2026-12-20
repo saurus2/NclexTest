@@ -59,27 +59,3 @@ test('questions can be answered in English and the choice is remembered', async 
   await page.getByRole('button', { name: '한국어' }).click()
   await expect(page.getByText(multiple.stem)).toHaveAttribute('lang', 'ko')
 })
-
-test('the request board shows open ☐ requests and resolved ✅ replies', async ({ page }) => {
-  await page.goto('./#/requests')
-  const done = page.getByRole('list', { name: '처리된 요청' })
-  await expect(done.getByText('영어로 문제풀게 해주세요')).toBeVisible()
-  await expect(done.getByLabel('처리됨').first()).toHaveText('✅')
-
-  const input = page.getByLabel('요청 내용')
-  await input.fill('점수 추이를 그래프로 보여 주세요')
-  await page.getByRole('button', { name: '요청 남기기' }).click()
-  const open = page.getByRole('list', { name: '열린 요청' })
-  await expect(open.getByText('점수 추이를 그래프로 보여 주세요')).toBeVisible()
-  await expect(open.getByLabel('열린 요청')).toHaveText('☐')
-  await page.reload()
-  await expect(open.getByText('점수 추이를 그래프로 보여 주세요')).toBeVisible()
-
-  await input.fill('☐ 영어로 문제풀게 해주세요')
-  await page.getByRole('button', { name: '요청 남기기' }).click()
-  await expect(page.getByText('이미 처리된 요청이에요')).toBeVisible()
-  await expect(open.getByRole('listitem')).toHaveCount(1)
-
-  await open.getByRole('button', { name: /요청 삭제$/ }).click()
-  await expect(page.getByText('열린 요청이 없습니다.')).toBeVisible()
-})

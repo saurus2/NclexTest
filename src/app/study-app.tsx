@@ -11,7 +11,6 @@ const ArchivePage = lazy(() => import('../features/archive-page'))
 const PdfStudyPage = lazy(() => import('../features/pdf-study-page'))
 const SourcesPage = lazy(() => import('../features/sources-page'))
 const StudyMapPage = lazy(() => import('../features/study-map-page'))
-const RequestsPage = lazy(() => import('../features/requests-page'))
 const QuestionAuthorPage = lazy(() => import('../features/question-author-page'))
 const MasterStudyPage = import.meta.env.DEV ? lazy(() => import('../features/master-study-page')) : null
 
@@ -55,7 +54,6 @@ export function StudyApp() {
         <Route path="/master-source" element={<Suspense fallback={<Screen view="sources"><Notice>로컬 문항 자료를 불러오는 중이에요.</Notice></Screen>}><MasterStudyPage /></Suspense>} />
       )}
       <Route path="/author" element={<Suspense fallback={<Screen view="author"><Notice>문항 제작을 불러오는 중이에요.</Notice></Screen>}><QuestionAuthorPage /></Suspense>} />
-      <Route path="/requests" element={<Suspense fallback={<Screen view="requests"><Notice>요청 게시판을 불러오는 중이에요.</Notice></Screen>}><RequestsPage /></Suspense>} />
       <Route path="/quiz/:sessionId" element={<SessionRoute bank={bank} view="quiz" />} />
       <Route path="/results/:sessionId" element={<SessionRoute bank={bank} view="results" />} />
       <Route path="/review" element={<ReviewPage bank={bank} />} />

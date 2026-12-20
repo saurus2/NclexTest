@@ -82,7 +82,7 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await page.goto('./#/review?tab=incorrect')
   const menu = page.getByRole('navigation', { name: '학습 메뉴' })
   const more = menu.getByRole('button', { name: '더보기' })
-  await expect(menu.getByRole('button')).toHaveCount(9)
+  await expect(menu.getByRole('button')).toHaveCount(8)
   await expect(more).toBeHidden()
 
   await page.setViewportSize({ width: 768, height: 800 })
@@ -92,6 +92,6 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await assertFits(page, 768, 'tablet menu expanded')
 
   await page.setViewportSize({ width: 1024, height: 800 })
-  await expect(menu.getByRole('button')).toHaveCount(9)
+  await expect(menu.getByRole('button')).toHaveCount(8)
   await assertFits(page, 1024, 'desktop menu restored')
 })
