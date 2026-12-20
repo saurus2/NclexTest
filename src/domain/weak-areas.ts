@@ -1,34 +1,26 @@
 import type { Attempt, ClientNeed, PracticeQuestion } from './models'
 import { clientNeedLabels } from './question-labels'
-import { attemptScore } from './study'
+import { groupStats, latestPerQuestion, toFacts } from './analytics'
 
 export interface AreaScore { need: ClientNeed; label: string; earned: number; max: number; count: number; percent: number }
 
-/** Client Needs areas ranked weakest first from the given attempts (latest attempt per question is enough). */
+/** Client Needs areas ranked weakest first; each question counts once (its latest attempt). */
 export function weakAreas(
   questions: readonly PracticeQuestion[],
   attempts: readonly Attempt[],
-  minAttempts = 3,
+  minQuestions = 3,
 ): AreaScore[] {
-  const byQuestion = new Map(questions.map((question) => [`${question.id}@${question.revision}`, question]))
-  const areas = new Map<ClientNeed, AreaScore>()
-  for (const attempt of attempts) {
-    const question = byQuestion.get(`${attempt.questionId}@${attempt.questionRevision}`)
-    if (!question) continue
-    const { points, maxPoints } = attemptScore(attempt, question)
-    const area = areas.get(question.clientNeed) ?? { need: question.clientNeed, label: clientNeedLabels[question.clientNeed], earned: 0, max: 0, count: 0, percent: 0 }
-    areas.set(question.clientNeed, { ...area, earned: area.earned + points, max: area.max + maxPoints, count: area.count + 1 })
-  }
-  return [...areas.values()]
-    .map((area) => ({ ...area, percent: area.max ? Math.round(area.earned / area.max * 100) : 0 }))
-    .filter(({ count }) => count >= minAttempts)
+  const stats = groupStats(latestPerQuestion(toFacts(questions, attempts, new Set())), questions, ({ clientNeed }) => ({ key: clientNeed, label: clientNeedLabels[clientNeed] }))
+  return stats
+    .filter(({ solved }) => solved >= minQuestions)
+    .map(({ key, label, earned, max, solved, percent }) => ({ need: key as ClientNeed, label, earned, max, count: solved, percent }))
     .sort((left, right) => left.percent - right.percent || right.count - left.count)
 }
 
-/** Practice set for weak areas: questions missed last time first, then unseen ones, then the rest. */
-export function weakAreaQuestions(
+/** Practice set for any slice of the bank: questions missed last time first, then unseen ones, then the rest. */
+export function practiceFor(
   questions: readonly PracticeQuestion[],
-  needs: readonly ClientNeed[],
+  include: (question: PracticeQuestion) => boolean,
   latestAttempts: readonly Attempt[],
   limit: number,
 ): PracticeQuestion[] {
@@ -39,9 +31,19 @@ export function weakAreaQuestions(
     return attempt ? 2 : 1
   }
   return questions
-    .filter(({ clientNeed }) => needs.includes(clientNeed))
+    .filter(include)
     .map((question, index) => ({ question, index }))
     .sort((left, right) => rank(left.question) - rank(right.question) || left.index - right.index)
     .slice(0, limit)
     .map(({ question }) => question)
+}
+
+/** Practice set for weak Client Needs areas. */
+export function weakAreaQuestions(
+  questions: readonly PracticeQuestion[],
+  needs: readonly ClientNeed[],
+  latestAttempts: readonly Attempt[],
+  limit: number,
+): PracticeQuestion[] {
+  return practiceFor(questions, ({ clientNeed }) => needs.includes(clientNeed), latestAttempts, limit)
 }

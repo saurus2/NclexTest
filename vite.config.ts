@@ -156,6 +156,7 @@ function localStudySources(): Plugin {
       const files = [
         { url: '/__nclex_local_archive.json', type: 'application/json; charset=utf-8', file: '.nclex-local-archive.json' },
         { url: '/__nclex_pdf_study.json', type: 'application/json; charset=utf-8', file: '.nclex-local-pdf-study.json' },
+        { url: '/__nclex_local_recalls.json', type: 'application/json; charset=utf-8', file: '.nclex-local-recalls.json' },
         { url: '/__nclex_pdf_study.pdf', type: 'application/pdf', file: originalPdf },
       ] as const
 

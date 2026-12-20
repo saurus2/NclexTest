@@ -18,6 +18,7 @@ export function Screen({ view, children }: { view: StudyView; children: ReactNod
       onToday={() => navigate('/today')}
       onMock={() => navigate('/mock')}
       onPast={() => navigate('/past-exams')}
+      onStats={() => navigate('/stats')}
     >
       {children}
     </StudyShell>

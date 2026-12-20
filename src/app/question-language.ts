@@ -25,10 +25,11 @@ function subscribe(listener: () => void) {
 export function setQuestionLanguage(language: QuestionLanguage) {
   try {
     localStorage.setItem(storageKey, language)
+    fallback = undefined
   } catch {
     // Storage may be blocked; the choice then lasts only until reload.
+    fallback = language
   }
-  fallback = language
   listeners.forEach((listener) => listener())
 }
 

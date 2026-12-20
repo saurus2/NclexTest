@@ -1,0 +1,897 @@
+[
+ {
+  "concept": {
+   "id": "valvular-heart-disease-echocardiography",
+   "categoryId": "cat-med",
+   "title": "판막 질환 진단: 심초음파",
+   "englishTitle": "Echocardiography in valvular heart disease",
+   "tag": "심혈관 진단",
+   "summary": "심초음파는 판막 질환을 평가하는 표준 검사이며 보통 가장 먼저 시행합니다. 판막 협착과 역류, 심장 크기, 박출률을 비침습적으로 확인합니다.",
+   "notes": [
+    "심초음파는 초음파로 심장의 크기와 모양, 심장 근육의 수축력, 벽 움직임, 판막 기능을 보여 줍니다. 판막이 좁아졌는지(협착), 피가 거꾸로 새는지(역류), 판막에 이상 조직이 붙어 있는지를 볼 수 있고, 판막 간 압력 차이와 판막 면적으로 중증도를 가늠합니다.",
+    "좌심실 박출률도 함께 재며 정상은 대체로 50% 이상입니다. 심전도, 운동 부하 검사, 흉부 X선, 심장 CT, 심장 MRI, 심장 카테터 검사는 필요할 때 보완적으로 시행합니다. 간호사는 심초음파가 방사선과 침습이 없는 검사임을 설명하고 환자의 불안을 줄입니다."
+   ],
+   "reference": {
+    "label": "미국심장협회(AHA) · 심장 판막 질환의 정확한 진단",
+    "url": "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/getting-an-accurate-heart-valve-diagnosis"
+   }
+  },
+  "question": {
+   "id": "practice-valvular-heart-disease-echocardiography",
+   "revision": 1,
+   "topicIds": [
+    "valvular-heart-disease-echocardiography"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 1,
+   "clientNeed": "risk-reduction",
+   "kind": "single_select",
+   "stem": "수축기 심잡음이 들려 심장 판막 질환이 의심되는 환자가 외래를 방문했습니다. 판막 구조와 기능, 협착이나 역류 여부를 평가하기 위해 일반적으로 가장 먼저 시행하는 검사는 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "심장 카테터 검사"
+    },
+    {
+     "id": "b",
+     "text": "심초음파"
+    },
+    {
+     "id": "c",
+     "text": "혈청 전해질 검사"
+    },
+    {
+     "id": "d",
+     "text": "흉부 CT 조영 검사"
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "심초음파는 판막 질환 평가의 표준 검사로 보통 처음 시행하며, 판막 기능, 협착과 역류, 판막 간 압력 차이, 판막 면적, 박출률을 비침습적으로 보여 줍니다. 심장 카테터 검사와 CT, MRI는 필요할 때 추가하는 검사이고 처음부터 시행하지 않습니다. 혈청 전해질 검사는 판막 구조를 평가하지 못합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "nilutamide-patient-teaching",
+   "categoryId": "cat-pharm",
+   "title": "닐루타마이드 복용 교육",
+   "englishTitle": "Nilutamide patient teaching",
+   "tag": "항안드로겐",
+   "summary": "닐루타마이드는 전립선암에 쓰는 항안드로겐입니다. 간질성 폐렴, 어두운 곳 적응 지연, 알코올 불내성, 간 손상을 교육하고 간 효소를 추적합니다.",
+   "notes": [
+    "간질성 폐렴은 대부분 치료 첫 3개월 안에 생기며 운동 시 호흡곤란, 기침, 흉통, 열이 나타납니다. 투약 전 흉부 X선을 찍고, 새로 생기거나 심해진 호흡곤란은 바로 알리게 하며, 증상이 생기면 약을 중단하고 원인을 확인합니다. 환자의 13~57%에서 밝은 곳에서 어두운 곳으로 갈 때 적응이 몇 초에서 몇 분 늦어지므로 야간 운전과 터널 운전을 조심시킵니다.",
+    "일부 환자는 술을 마시면 얼굴 홍조, 불쾌감, 저혈압이 생기므로 이런 반응이 있으면 음주를 피합니다. 드물지만 중증 간 손상이 처음 3~4개월에 생길 수 있어 투약 전과 처음 4개월 동안 정기적으로 transaminase를 확인하고, 황달이나 ALT가 정상 상한의 2배를 넘으면 중단합니다. 와파린 같은 비타민 K 길항제, phenytoin, theophylline은 축적될 수 있습니다."
+   ],
+   "reference": {
+    "label": "DailyMed · Nilutamide 정제 라벨",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5740b8f-fbb3-4023-9133-9e359a9ab980"
+   }
+  },
+  "question": {
+   "id": "practice-nilutamide-patient-teaching",
+   "revision": 1,
+   "topicIds": [
+    "nilutamide-patient-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "전립선암으로 nilutamide를 처방받은 환자에게 간호사가 교육합니다. 알맞은 내용을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "새로 생기거나 심해진 숨참이나 기침이 있으면 바로 알려야 한다."
+    },
+    {
+     "id": "b",
+     "text": "밝은 곳에서 어두운 곳으로 갈 때 눈이 적응하는 데 시간이 걸릴 수 있으므로 야간 운전과 터널 운전에 주의한다."
+    },
+    {
+     "id": "c",
+     "text": "간 손상 가능성 때문에 치료 전과 처음 몇 달 동안 간 효소 검사를 정기적으로 받는다."
+    },
+    {
+     "id": "d",
+     "text": "술을 마셔서 얼굴이 붉어지고 어지러우면 소량의 술로 증상을 달래도 된다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "Nilutamide는 간질성 폐렴(호흡곤란, 기침), 어두운 곳 적응 지연, 간 손상을 일으킬 수 있어서 증상 보고, 야간 운전 주의, 정기적인 간 효소 검사를 교육합니다. 알코올 불내성(홍조, 불쾌감, 저혈압)이 있는 환자는 술을 피해야 하므로 d는 틀립니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "high-calcium-food-choices",
+   "categoryId": "cat-fund",
+   "title": "칼슘이 풍부한 식품 선택",
+   "englishTitle": "Choosing high-calcium foods",
+   "tag": "영양",
+   "summary": "우유와 치즈 같은 유제품, 뼈째 먹는 생선, 칼슘 강화 두유, 케일은 좋은 칼슘 공급원입니다. 시금치는 칼슘이 많아도 체내에서 다 소화되지 않아 믿을 만한 공급원이 아닙니다.",
+   "notes": [
+    "영국 NHS는 성인(19세 이상)에게 하루 700 mg의 칼슘을 권하며, 균형 잡힌 식사로 채울 수 있다고 설명합니다. 칼슘 공급원은 우유, 치즈 등 유제품, 케일과 오크라 같은 녹색 잎채소, 칼슘이 강화된 두유, 강화 밀가루로 만든 빵, 사딘처럼 뼈째 먹는 생선입니다.",
+    "시금치는 칼슘 함량이 높지만 몸이 다 소화하지 못해 좋은 공급원이 아닙니다. 칼슘이 부족하면 어린이는 구루병, 성인은 골연화증과 골다공증 위험이 커집니다. 하루 1,500 mg을 넘기면 복통과 설사가 생길 수 있으므로 보충제로 이 양을 넘기지 않게 안내합니다. 유당불내증이 있으면 강화 두유 같은 대체 식품을 권합니다."
+   ],
+   "reference": {
+    "label": "NHS · 칼슘",
+    "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+   }
+  },
+  "question": {
+   "id": "practice-high-calcium-food-choices",
+   "revision": 1,
+   "topicIds": [
+    "high-calcium-food-choices"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "multiple_select",
+   "stem": "골다공증 예방을 위해 칼슘 섭취를 늘리려는 유당불내증 환자에게 간호사가 식사 교육을 합니다. 칼슘 공급원으로 알맞은 식품을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "칼슘이 강화된 두유"
+    },
+    {
+     "id": "b",
+     "text": "뼈째 먹는 통조림 사딘"
+    },
+    {
+     "id": "c",
+     "text": "케일"
+    },
+    {
+     "id": "d",
+     "text": "시금치만으로 하루 칼슘을 채우기"
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "칼슘이 강화된 두유, 뼈째 먹는 생선, 케일은 유당불내증이 있어도 먹을 수 있는 칼슘 공급원입니다. 시금치는 칼슘 함량이 높아도 몸이 다 소화하지 못해 믿을 만한 공급원이 아닙니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "trigeminal-neuralgia-triggers-carbamazepine",
+   "categoryId": "cat-med",
+   "title": "삼차신경통의 유발 요인과 약물",
+   "englishTitle": "Trigeminal neuralgia triggers and carbamazepine",
+   "tag": "신경계",
+   "summary": "삼차신경통은 얼굴의 작은 부위를 약하게 자극해도 발작적인 통증이 생깁니다. 1차 약물은 carbamazepine이며, 간호사는 유발 요인을 피하도록 교육합니다.",
+   "notes": [
+    "통증은 말하기, 씹기, 가벼운 접촉, 얼굴을 스치는 바람 같은 작은 자극으로 유발되며 이런 자극이 통증을 만드는 작은 부위를 방아쇠 구역(trigger zone)이라고 합니다. 환자는 통증이 두려워 먹기, 세수, 양치를 피하다가 영양 불량과 위생 불량이 생길 수 있어 간호사는 이를 사정해야 합니다.",
+    "Carbamazepine이 초기 약물로 선택되며 약 75%가 약물로 초기에 증상이 조절됩니다. 졸림, 어지러움, 발진, 간 손상, 운동실조 같은 부작용을 관찰합니다. 약물이 듣지 않거나 부작용을 견디기 어려우면 보조 약물과 수술 평가를 위한 의뢰를 고려합니다."
+   ],
+   "reference": {
+    "label": "AAFP · 삼차신경통 신속 근거 검토",
+    "url": "https://www.aafp.org/pubs/afp/issues/2025/0500/trigeminal-neuralgia.html"
+   }
+  },
+  "question": {
+   "id": "practice-trigeminal-neuralgia-triggers-carbamazepine",
+   "revision": 1,
+   "topicIds": [
+    "trigeminal-neuralgia-triggers-carbamazepine"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "삼차신경통으로 carbamazepine을 복용 중인 환자가 씹거나 찬바람을 맞으면 얼굴에 날카로운 통증이 생겨 식사와 세수를 피하고 있습니다. 간호사의 계획으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "방아쇠 구역을 세게 문질러 통증에 익숙해지게 한다."
+    },
+    {
+     "id": "b",
+     "text": "통증이 없는 날에는 carbamazepine을 건너뛰게 한다."
+    },
+    {
+     "id": "c",
+     "text": "carbamazepine 복용을 유지하고 유발 요인을 파악해 피하게 하며 영양 섭취와 구강 위생을 사정한다."
+    },
+    {
+     "id": "d",
+     "text": "통증이 두려워 먹지 않아도 괜찮다고 안심시킨다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "삼차신경통의 통증은 말하기, 씹기, 가벼운 접촉, 바람 같은 작은 자극이 방아쇠 구역에 닿을 때 유발되며, carbamazepine이 초기 약물입니다. 처방대로 약을 복용하고 유발 요인을 피하며, 통증 때문에 식사와 위생을 피하지 않는지 사정하는 것이 적절합니다. 방아쇠 구역을 문지르면 통증이 유발되고, 약을 임의로 건너뛰면 증상 조절이 어려워지며, 먹지 않으면 영양 불량이 생길 수 있습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "signs-of-pregnancy-probable-vs-positive",
+   "categoryId": "cat-mat",
+   "title": "임신의 징후: 가능성 징후와 확진 징후",
+   "englishTitle": "Probable versus positive signs of pregnancy",
+   "tag": "산전 간호",
+   "summary": "Chadwick, Goodell, Hegar 징후는 검진에서 보이지만 임신이 아니어도 나타날 수 있는 비특이적 징후입니다. 태아 심박동이나 초음파로 태아가 보여야 임신이 확실합니다.",
+   "notes": [
+    "Chadwick 징후는 혈류 증가로 질, 외음부, 자궁경부가 푸르스름해지는 것으로 보통 임신 6~8주에 나타나며 빠르면 4주에도 보입니다. Goodell 징후는 자궁경부가 부드러워지는 것, Hegar 징후는 자궁경부 협부가 부드러워지는 것으로 모두 의료인만 확인할 수 있습니다. 자궁경부 자궁내막증, 자궁선근증, 가임신 같은 다른 상태에서도 비슷하게 보일 수 있습니다.",
+    "임신이 확실해지는 것은 태아 심박동을 듣거나 초음파로 태아를 볼 때입니다. 간호 교재에서는 소변이나 혈청 hCG 검사 양성을 가능성 징후로 분류하며, 가능성 징후는 가임신약, 난소 낭종, 임신성 영양막 질환에서도 위양성일 수 있습니다. 간호사는 환자에게 징후만으로 임신을 확정하지 않는다고 설명합니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · Chadwick 징후",
+    "url": "https://my.clevelandclinic.org/health/symptoms/chadwick-sign"
+   }
+  },
+  "question": {
+   "id": "practice-signs-of-pregnancy-probable-vs-positive",
+   "revision": 1,
+   "topicIds": [
+    "signs-of-pregnancy-probable-vs-positive"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "multiple_select",
+   "stem": "산전 진찰에서 자궁경부가 푸르스름하고 부드러우며 자궁경부 협부가 말랑합니다. 이 소견만으로는 임신을 확정할 수 없다고 설명할 때, 임신을 단정하지 못하는 소견을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "자궁경부와 질이 푸르스름해짐(Chadwick 징후)"
+    },
+    {
+     "id": "b",
+     "text": "자궁경부가 부드러워짐(Goodell 징후)"
+    },
+    {
+     "id": "c",
+     "text": "자궁경부 협부가 말랑해짐(Hegar 징후)"
+    },
+    {
+     "id": "d",
+     "text": "초음파로 태아가 보임"
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "Chadwick, Goodell, Hegar 징후는 임신 때문에 생길 수 있지만 자궁내막증이나 자궁선근증 같은 다른 원인으로도 보일 수 있는 비특이적 징후라서 단독으로는 임신을 확정하지 못합니다. 초음파에서 태아가 보이거나 태아 심박동이 들리면 임신이 확실합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "phenobarbital-nursing-considerations",
+   "categoryId": "cat-pharm",
+   "title": "페노바르비탈 간호",
+   "englishTitle": "Phenobarbital nursing considerations",
+   "tag": "항경련제",
+   "summary": "페노바르비탈은 호흡 억제를 일으킬 수 있고 간 효소를 유도해 경구 피임약과 와파린의 효과를 떨어뜨립니다. 장기 복용 후 갑자기 끊으면 경련과 섬망이 생길 수 있습니다.",
+   "notes": [
+    "바르비투르산염은 용량에 비례해 호흡을 억제하며, 알코올과 오피오이드 같은 중추신경 억제제와 함께 쓰면 효과가 더해집니다. 부작용으로 졸림, 혼란, 호흡 억제, 무호흡이 있고 소아와 노인에서는 역설적 흥분이 나타날 수 있습니다. 진정 목적의 치료 혈청 농도는 약 5~40 mcg/mL로 제시되며, 항경련제 목표 농도는 검사실 기준을 따릅니다.",
+    "간 효소를 유도해 경구 피임약의 에스트라디올 효과를 줄여 임신한 사례가 있으므로 다른 피임법을 안내합니다. 와파린은 대사가 빨라져 반응이 줄므로 프로트롬빈 시간을 확인하며 용량을 조절합니다. 장기 복용 후 갑자기 끊으면 8~12시간 뒤 경미한 금단 증상이, 16시간 안에 경련과 섬망이 생길 수 있어 서서히 줄여야 합니다."
+   ],
+   "reference": {
+    "label": "DailyMed · Phenobarbital 정제 라벨",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1750cd18-13e5-4ee5-8b45-4e56ea4d5ba6"
+   }
+  },
+  "question": {
+   "id": "practice-phenobarbital-nursing-considerations",
+   "revision": 1,
+   "topicIds": [
+    "phenobarbital-nursing-considerations"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "간질로 phenobarbital을 장기 복용하는 여성이 경구 피임약을 사용하고 있고 와파린도 복용합니다. 간호사의 교육으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "phenobarbital은 피임약 효과를 높이므로 피임약을 줄여도 된다."
+    },
+    {
+     "id": "b",
+     "text": "경련이 없으면 phenobarbital을 갑자기 중단해도 된다."
+    },
+    {
+     "id": "c",
+     "text": "phenobarbital이 간 효소를 유도해 피임약과 와파린의 효과를 떨어뜨릴 수 있으므로 다른 피임법을 상의하고 프로트롬빈 시간을 확인한다."
+    },
+    {
+     "id": "d",
+     "text": "졸리면 술을 한 잔 마셔 각성시킨다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "Phenobarbital은 간 효소를 유도해 에스트라디올 대사를 빠르게 하여 경구 피임약 효과를 줄이고, 와파린 대사도 빠르게 해 반응을 줄입니다. 그래서 다른 피임법을 안내하고 프로트롬빈 시간을 확인하며 용량을 조절합니다. 장기 복용 후 갑자기 중단하면 경련과 섬망이 생길 수 있고, 알코올은 호흡 억제를 포함한 중추신경 억제를 더합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "maternal-serum-afp-screening",
+   "categoryId": "cat-mat",
+   "title": "산모 혈청 AFP 선별검사",
+   "englishTitle": "Maternal serum AFP screening",
+   "tag": "산전 검사",
+   "summary": "산모 혈청 AFP는 임신 2기에 시행하는 선별검사이며, 높으면 열린 척추갈림증, 무뇌증, 복벽 결손 같은 태아 기형을 의심합니다. 확진 검사가 아니라서 초음파와 양수검사로 이어집니다.",
+   "notes": [
+    "산모 AFP는 임신 2기에 측정하며 16~18주 사이에 가장 정확하고 대략 15~20주에 시행할 수 있습니다. 보통 중앙값의 2.0~2.5배(MoM) 이상을 기준으로 하면 열린 척추갈림증의 약 80%, 무뇌증의 약 95%를 찾지만 위양성이 2~5%이고, 닫힌 척추갈림증은 대개 찾지 못합니다.",
+    "높게 나오면 초음파로 재태 주수, 다태 임신, 태아 사망, 기형을 확인합니다. 이것으로 설명되지 않으면 정밀 초음파나 양수검사로 양수 AFP와 acetylcholinesterase를 측정합니다. AFP 단독 검사는 다운증후군 선별검사가 아니며 다운증후군은 삼중이나 사중 표지자 검사로 위험을 평가합니다. 간호사는 선별검사 결과가 진단이 아님을 설명하고 불안을 살핍니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 비침습 산전 태아 선별검사",
+    "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/prenatal-genetic-counseling-and-evaluation/noninvasive-prenatal-fetal-screening-tests"
+   }
+  },
+  "question": {
+   "id": "practice-maternal-serum-afp-screening",
+   "revision": 1,
+   "topicIds": [
+    "maternal-serum-afp-screening"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "임신 17주 산모의 산모 혈청 AFP가 높게 나왔다는 결과를 듣고 불안해합니다. 간호사의 설명으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "AFP가 높으면 태아에게 척추갈림증이 있다는 것이 확진된 것입니다."
+    },
+    {
+     "id": "b",
+     "text": "AFP는 선별검사이므로 높은 결과는 태아 기형 가능성을 뜻하며, 먼저 초음파로 재태 주수와 태아 상태를 확인하고 필요하면 양수검사를 합니다."
+    },
+    {
+     "id": "c",
+     "text": "AFP 단독 검사로 다운증후군 여부를 알 수 있습니다."
+    },
+    {
+     "id": "d",
+     "text": "AFP는 분만 직전에만 의미가 있는 검사입니다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "산모 AFP는 선별검사로 높으면 열린 척추갈림증 같은 태아 기형 가능성을 시사하지만 확진은 아닙니다. 다음 단계는 초음파로 재태 주수 오류, 다태 임신, 태아 사망, 기형을 확인하는 것이고, 필요하면 양수 AFP와 acetylcholinesterase를 측정합니다. AFP 단독 검사는 다운증후군을 선별하지 못하며, 이 검사는 임신 2기(약 15~20주)에 시행합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "type2-diabetes-fiber-carbohydrate-quality",
+   "categoryId": "cat-fund",
+   "title": "제2형 당뇨 식이: 식이섬유",
+   "englishTitle": "Fiber and carbohydrate quality in type 2 diabetes",
+   "tag": "당뇨 영양",
+   "summary": "당뇨 환자는 1,000 kcal당 최소 14 g의 식이섬유를 먹도록 권고하며, 하루 약 25 g 안팎이 됩니다. 채소, 콩류, 과일, 통곡물에서 얻는 것이 좋습니다.",
+   "notes": [
+    "미국당뇨병학회 합의 보고서는 식이섬유를 1,000 kcal당 최소 14 g 섭취하도록 권합니다. 예를 들어 1,800 kcal 식사라면 약 25 g입니다. 식이섬유는 보충제보다 채소, 콩류, 과일, 통곡물 같은 식품에서 얻는 것이 좋고, 곡물은 절반 이상을 통곡물로 먹습니다.",
+    "탄수화물은 식이섬유, 비타민, 무기질이 풍부하고 첨가당, 지방, 나트륨이 적은 식품을 고릅니다. 정제 곡물과 첨가당을 줄이고 가당 음료는 물로 바꿉니다. 하루 50 g이 넘는 아주 높은 섭취는 가스, 복부 팽만, 설사를 일으킬 수 있어 서서히 늘립니다."
+   ],
+   "reference": {
+    "label": "PMC · 당뇨와 당뇨 전단계 성인의 영양 치료 합의 보고서",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7011201/"
+   }
+  },
+  "question": {
+   "id": "practice-type2-diabetes-fiber-carbohydrate-quality",
+   "revision": 1,
+   "topicIds": [
+    "type2-diabetes-fiber-carbohydrate-quality"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "basic-care",
+   "kind": "single_select",
+   "stem": "하루 1,800 kcal 식사를 하는 제2형 당뇨 여성이 식이섬유 섭취 계획을 세웁니다. 권고(최소 1,000 kcal당 14 g)에 맞는 식사 계획은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "하루 식이섬유 약 25 g 이상을 목표로 잡곡밥, 콩류, 채소, 통곡물 위주로 먹는다."
+    },
+    {
+     "id": "b",
+     "text": "하루 식이섬유 약 10 g을 목표로 흰 빵과 흰쌀밥 위주로 먹는다."
+    },
+    {
+     "id": "c",
+     "text": "식이섬유 보충제 한 가지로만 목표량을 채운다."
+    },
+    {
+     "id": "d",
+     "text": "식이섬유가 혈당을 올리므로 가능한 한 줄인다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "권고량은 1,000 kcal당 최소 14 g이므로 1,800 kcal에서는 약 25 g입니다. 보충제보다 채소, 콩류, 과일, 통곡물 같은 식품으로 채우는 것이 좋습니다. 흰 빵과 흰쌀밥 같은 정제 곡물은 식이섬유가 적고, 식이섬유를 줄이는 것은 권고와 반대입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "bph-medications-to-avoid",
+   "categoryId": "cat-pharm",
+   "title": "BPH 환자가 피해야 할 약물",
+   "englishTitle": "Medications to avoid in benign prostatic hyperplasia",
+   "tag": "비뇨 약리",
+   "summary": "항콜린제, 1세대 항히스타민제(diphenhydramine), 충혈 제거제(pseudoephedrine)는 소변 배출을 방해해 요저류를 일으킬 수 있어 양성 전립선 비대증(BPH) 환자에게 주의합니다.",
+   "notes": [
+    "미국가정의학회지(AAFP)는 하부 요로 증상을 악화시킬 수 있는 약물로 항콜린제(tolterodine), 항히스타민제(diphenhydramine), 교감신경 작용제(pseudoephedrine), 삼환계 항우울제(amitriptyline), 기관지 확장제(albuterol), 이뇨제, 아편계 진통제를 듭니다. 항콜린제는 특히 노인 남성에서 급성 요저류와 인지 변화 위험이 있습니다.",
+    "간호사는 복용 약을 검토해 이런 약을 파악하고 처방자에게 알립니다. 감기약과 알레르기약은 종종 이런 성분을 포함하므로 구입 전에 상담하게 합니다. BPH의 1차 약물은 알파 차단제(tamsulosin 등)와 PDE-5 억제제(tadalafil)이며, 저녁 수분과 카페인, 알코올을 줄이도록 교육합니다."
+   ],
+   "reference": {
+    "label": "AAFP · 양성 전립선 비대증 신속 근거 검토",
+    "url": "https://www.aafp.org/pubs/afp/issues/2023/0600/benign-prostatic-hyperplasia.html"
+   }
+  },
+  "question": {
+   "id": "practice-bph-medications-to-avoid",
+   "revision": 1,
+   "topicIds": [
+    "bph-medications-to-avoid"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "BPH로 tamsulosin을 복용하는 68세 남성이 감기에 걸려 약국에서 일반의약품을 사려 합니다. 소변을 보기 어렵게 만들 수 있어 피하도록 교육해야 할 약물을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "diphenhydramine이 들어 있는 감기약"
+    },
+    {
+     "id": "b",
+     "text": "pseudoephedrine이 들어 있는 충혈 제거제"
+    },
+    {
+     "id": "c",
+     "text": "tolterodine 같은 항콜린제"
+    },
+    {
+     "id": "d",
+     "text": "tamsulosin"
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "Diphenhydramine(1세대 항히스타민제), pseudoephedrine(교감신경 작용제), tolterodine(항콜린제)은 소변 배출을 방해해 요저류나 하부 요로 증상을 악화시킬 수 있어서 BPH 환자에게 주의합니다. Tamsulosin은 BPH의 1차 약물인 알파 차단제이므로 계속 복용합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "accidental-hypothermia-gentle-rewarming",
+   "categoryId": "cat-med",
+   "title": "저체온증 환자의 부드러운 취급과 재가온",
+   "englishTitle": "Accidental hypothermia: gentle handling and rewarming",
+   "tag": "저체온증",
+   "summary": "저체온증 환자는 거칠게 다루면 심실세동 같은 치명적 부정맥이 생길 수 있습니다. 젖은 옷을 벗기고 보온한 뒤, 심부체온을 측정하며 중증도에 맞게 재가온합니다.",
+   "notes": [
+    "저체온 환자는 이송과 체위 변경 때 부드럽게 다루고 수평으로 눕혀 둡니다. 거친 움직임은 심실세동 같은 부정맥을 유발할 수 있고, 저혈압·산증·afterdrop(차가운 말초 혈액이 심부로 돌아오며 심부체온이 더 떨어지는 현상)도 줄이려면 수평 자세가 좋습니다. 젖은 옷은 벗기고 몸을 단열해 열 손실을 막습니다.",
+    "진단과 추적은 식도나 고실 주변 탐침 같은 심부체온 측정으로 합니다. 직장·방광 온도는 재가온 중 실제 심부체온보다 늦게 변합니다. 32℃ 미만이거나 순환이 불안정하면 능동적 재가온이 필요하며, 몸통(흉부)을 우선 데우고 사지를 먼저 데우면 재가온 허탈이 생길 수 있어 주의합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 저체온증",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/hypothermia"
+   }
+  },
+  "question": {
+   "id": "practice-accidental-hypothermia-gentle-rewarming",
+   "revision": 1,
+   "topicIds": [
+    "accidental-hypothermia-gentle-rewarming"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "야외에서 발견된 노숙 환자가 젖은 옷을 입은 채 응급실에 도착했습니다. 의식이 흐리고 심한 서맥이 있으며 심부체온은 29℃입니다. 간호사가 시행할 조치를 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "젖은 옷을 벗기고 담요 등으로 몸을 감싸 열 손실을 막는다."
+    },
+    {
+     "id": "b",
+     "text": "이동과 체위 변경을 최대한 부드럽게 하고 수평으로 눕혀 둔다."
+    },
+    {
+     "id": "c",
+     "text": "혈액순환을 돕기 위해 팔다리를 세게 문지른다."
+    },
+    {
+     "id": "d",
+     "text": "심부체온을 측정하는 탐침으로 체온 변화를 계속 확인한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "d"
+   ],
+   "explanation": "29℃의 저체온증은 심장이 매우 자극에 민감한 상태입니다. 젖은 옷 제거와 보온, 부드러운 취급(심실세동 예방), 심부체온 연속 측정이 기본 조치입니다. 팔다리를 세게 문지르거나 사지를 먼저 데우면 차가운 말초혈액이 심부로 돌아오며 afterdrop과 재가온 허탈, 부정맥 위험이 커져서 몸통 위주로 재가온해야 합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "right-heart-failure-treatment-response",
+   "categoryId": "cat-med",
+   "title": "우심부전 치료 후 호전 지표",
+   "englishTitle": "Indicators of improvement in right-sided heart failure",
+   "tag": "심부전",
+   "summary": "우심부전은 전신 정맥 울혈로 하지 부종, 목정맥 팽창, 간비대, 복수가 생깁니다. 이뇨제 치료가 효과적이면 체중과 울혈 징후가 줄어듭니다.",
+   "notes": [
+    "우심부전의 대표 징후는 발목에서 시작해 퍼지는 함요부종, 목정맥압 상승, 압통이 있을 수 있는 간비대, 복수입니다. 증상으로는 피로, 복부 팽만, 우상복부 불편감, 조기 포만감이 있습니다.",
+    "치료는 원인 교정과 함께 loop 이뇨제로 울혈을 줄이는 것입니다. 이뇨제는 과다 수분을 배출시켜 부종과 체중 증가를 줄이므로, 간호사는 매일 같은 조건에서 체중을 재고 부종, 목정맥 팽창, 복부 둘레를 비교해 반응을 평가합니다. 전부하가 조금만 줄어도 저혈압이 생길 수 있어 혈압도 함께 확인합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 우심부전과 폐성심",
+    "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/right-heart-failure-and-cor-pulmonale"
+   }
+  },
+  "question": {
+   "id": "practice-right-heart-failure-treatment-response",
+   "revision": 1,
+   "topicIds": [
+    "right-heart-failure-treatment-response"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "우심부전으로 입원한 환자가 loop 이뇨제 치료를 3일째 받고 있습니다. 치료가 효과적임을 나타내는 소견을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "입원 시보다 체중이 감소했다."
+    },
+    {
+     "id": "b",
+     "text": "목정맥 팽창이 줄었다."
+    },
+    {
+     "id": "c",
+     "text": "복부 둘레가 늘었다."
+    },
+    {
+     "id": "d",
+     "text": "발목의 함요부종이 줄었다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "d"
+   ],
+   "explanation": "이뇨제가 울혈을 해소하면 체중, 목정맥 팽창, 말초 부종이 줄어듭니다. 복부 둘레 증가(복수 증가)와 간비대·압통 악화는 전신 정맥 울혈이 더 나빠졌다는 뜻이므로 호전 지표가 아닙니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "ventilator-high-pressure-alarm-first-action",
+   "categoryId": "cat-med",
+   "title": "인공호흡기 고압 알람 대응",
+   "englishTitle": "Responding to a ventilator high-pressure alarm",
+   "tag": "인공호흡기",
+   "summary": "고압 알람은 기도 저항이 커지거나 폐 순응도가 떨어질 때 울리고, 저압 알람은 연결 분리나 누출을 뜻합니다. 알람이 울리면 기계보다 환자를 먼저 평가합니다.",
+   "notes": [
+    "고압 알람의 원인은 분비물이나 점액전, 기관지경련, 기관내관의 꼬임이나 깨묾, 회로 속 물, 환자의 기침과 호흡기와의 부조화가 있고, 폐 순응도 저하(폐부종, 기흉, ARDS 등)도 원인입니다. 환자를 평가하고, 분비물이 있으면 흡인하며, 회로의 꼬임과 물을 확인합니다.",
+    "저압 알람은 회로 분리, 커프 누출, 가스 공급이나 전원 문제를 뜻하므로 모든 연결부와 커프를 확인합니다. 원인을 빨리 찾지 못하거나 환자가 불안정하면 호흡기에서 분리하고 수동 소생백으로 환기하며 도움을 요청합니다. 알람을 환자 확인 없이 끄거나 한계치를 올려서는 안 됩니다."
+   ],
+   "reference": {
+    "label": "Respiratory Therapy Zone · 인공호흡기 알람",
+    "url": "https://www.respiratorytherapyzone.com/ventilator-alarms/"
+   }
+  },
+  "question": {
+   "id": "practice-ventilator-high-pressure-alarm-first-action",
+   "revision": 1,
+   "topicIds": [
+    "ventilator-high-pressure-alarm-first-action"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "risk-reduction",
+   "kind": "single_select",
+   "stem": "기관내삽관 후 인공호흡기를 적용 중인 환자에게서 고압 알람이 울립니다. 환자는 기침을 하고 있고 기관 쪽에서 가래 끓는 소리가 들립니다. 간호사가 먼저 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "알람을 끄고 압력 한계치를 높여 설정한다."
+    },
+    {
+     "id": "b",
+     "text": "환자의 호흡기 연결을 분리하고 1회 호흡량을 늘린다."
+    },
+    {
+     "id": "c",
+     "text": "환자를 평가하고 가래가 있으면 흡인하면서 회로의 꼬임과 고인 물을 확인한다."
+    },
+    {
+     "id": "d",
+     "text": "저압 알람과 같은 원인일 것이므로 모든 연결부가 빠졌는지만 확인한다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "고압 알람은 기도 저항 증가(분비물, 기관지경련, 관 꼬임이나 깨묾, 회로 속 물, 기침)나 폐 순응도 저하에서 생깁니다. 먼저 환자를 평가하고 흡인과 회로 확인으로 원인을 해결합니다. 알람을 끄거나 한계치를 올리면 원인이 그대로 남아 폐 손상 위험이 있고, 연결 분리·누출을 찾는 것은 저압 알람의 대응입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "lyme-disease-tick-removal-prevention",
+   "categoryId": "cat-comm",
+   "title": "라임병 진드기 제거와 예방 교육",
+   "englishTitle": "Lyme disease: tick removal and prevention teaching",
+   "tag": "감염 예방",
+   "summary": "라임병은 흑다리진드기에 물려 Borrelia균이 전파되어 생깁니다. 진드기는 핀셋으로 피부에 가깝게 잡아 천천히 빼고, 이후 발진과 증상을 관찰합니다.",
+   "notes": [
+    "진드기는 끝이 가는 핀셋이나 제거 도구로 피부에 최대한 가깝게 잡고 천천히 위로 당겨 빼며, 몸통을 쥐어짜거나 으깨지 않습니다. CDC는 24시간 안에 진드기를 제거하면 감염을 줄이는 데 도움이 된다고 안내합니다. 예방은 DEET 기피제 사용, 긴 소매와 바지를 양말 속에 넣기, 밝은 색 옷, 야외 활동 후 몸·옷·반려동물 진드기 확인입니다.",
+    "초기에는 물린 부위 둘레에 둥글게 퍼지는 홍반(erythema migrans)이 대개 1~4주 안에 나타납니다. 중심이 밝거나 어두운 과녁 모양일 수 있고 대개 가렵거나 뜨겁지 않으며, 피부색이 어두우면 보기 어려울 수 있습니다. 성인 EM 치료는 doxycycline 100 mg 하루 2회를 10~14일 복용하는 것이 CDC가 안내하는 방법 중 하나입니다."
+   ],
+   "reference": {
+    "label": "NHS · 라임병",
+    "url": "https://www.nhs.uk/conditions/lyme-disease/"
+   }
+  },
+  "question": {
+   "id": "practice-lyme-disease-tick-removal-prevention",
+   "revision": 1,
+   "topicIds": [
+    "lyme-disease-tick-removal-prevention"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 1,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "숲길 산책 후 팔에서 진드기를 발견한 환자가 제거 방법을 묻습니다. 간호사의 안내로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "바셀린이나 매니큐어를 발라 진드기가 스스로 떨어지게 한다."
+    },
+    {
+     "id": "b",
+     "text": "손톱으로 진드기 몸통을 눌러 짜서 빼낸다."
+    },
+    {
+     "id": "c",
+     "text": "끝이 가는 핀셋으로 피부에 최대한 가깝게 잡고 쥐어짜지 않으며 천천히 위로 당겨 뺀다."
+    },
+    {
+     "id": "d",
+     "text": "증상이 없으면 이후에 발진이 생기는지 관찰할 필요가 없다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "진드기는 피부에 가깝게 잡고 쥐어짜지 않으면서 천천히 위로 당겨 빼는 것이 안전합니다. 바셀린이나 매니큐어는 제거를 지연시키고, 몸통을 누르면 진드기 내용물이 환자에게 들어갈 수 있습니다. 라임병 홍반은 물린 지 대개 1~4주 안에 나타나므로 제거 후에도 발진과 열 같은 증상을 관찰하도록 교육해야 합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "alzheimer-family-anticipatory-grief-response",
+   "categoryId": "cat-psych",
+   "title": "알츠하이머 환자 가족의 예기 애도",
+   "englishTitle": "Anticipatory grief and ambiguous loss in Alzheimer families",
+   "tag": "애도·가족",
+   "summary": "치매는 사람은 곁에 있지만 심리적으로는 사라지는 '모호한 상실'입니다. 가족이 면회를 피할 때는 비난하지 않고 상실감을 인정하며 감정을 탐색합니다.",
+   "notes": [
+    "예기 애도는 예상되는 상실에 대해 상실 전부터 시작되는 능동적인 심리 과정입니다. 알츠하이머 가족은 환자가 신체적으로는 있지만 심리적으로는 사라지는 모호한 상실을 겪어, 슬픔과 분노, 죄책감이 섞이고 애도가 길어질 수 있습니다. 환자를 만나는 것이 고통스러워 방문을 피하기도 합니다.",
+    "간호사는 비난하지 않고 가족의 감정을 인정하며 이야기할 기회를 줍니다. 돌봄 부담과 우울 증상을 선별하고, 지지 모임과 상담, 휴식 지원을 연결하며, 병의 진행 중 계속 정보와 정서적 지지를 제공합니다."
+   ],
+   "reference": {
+    "label": "PMC · 알츠하이머 간병인의 예기 애도",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8392352/"
+   }
+  },
+  "question": {
+   "id": "practice-alzheimer-family-anticipatory-grief-response",
+   "revision": 1,
+   "topicIds": [
+    "alzheimer-family-anticipatory-grief-response"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "psychosocial",
+   "kind": "single_select",
+   "stem": "알츠하이머병으로 요양병원에 입원한 환자의 성인 자녀가 3개월 만에 처음 방문했습니다. 자녀는 \"어머니가 저를 못 알아보시는 걸 보는 게 너무 힘들어서 못 왔어요\"라며 눈물을 보입니다. 간호사의 가장 치료적인 반응은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"가족이라면 자주 찾아오셔야 어머니께 도움이 됩니다.\""
+    },
+    {
+     "id": "b",
+     "text": "\"어차피 어머니가 알아보지 못하시니 자주 안 오셔도 괜찮습니다.\""
+    },
+    {
+     "id": "c",
+     "text": "\"방문 요일을 정해 드릴 테니 꼭 지켜 주세요.\""
+    },
+    {
+     "id": "d",
+     "text": "\"어머니가 변해 가는 모습을 보는 것이 정말 힘드셨겠어요. 그동안의 마음을 조금 더 이야기해 주시겠어요?\""
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "치매 가족은 사람은 있지만 예전의 모습이 사라지는 모호한 상실로 예기 애도를 겪으며, 이는 방문 회피로 나타날 수 있습니다. 감정을 인정하고 이야기를 이끄는 개방형 반응이 치료적입니다. 죄책감을 주는 말, 방문이 불필요하다는 말, 일방적인 일정 지시는 감정을 무시하거나 부담을 늘립니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "charge-nurse-response-overwhelmed-new-nurse",
+   "categoryId": "cat-mgmt",
+   "title": "업무 과중을 호소하는 신규 간호사에 대한 차지 간호사 대응",
+   "englishTitle": "Charge nurse response to an overwhelmed new nurse",
+   "tag": "리더십",
+   "summary": "신규 간호사가 업무가 감당되지 않는다고 하면 차지 간호사는 환자 상태와 업무량을 평가해 우선순위를 정하고, 필요하면 재배정이나 위임으로 도와 안전을 지킵니다.",
+   "notes": [
+    "차지 간호사는 환자의 급성도, 직원의 기술과 경험, 업무의 복잡성을 고려해 배정합니다. 신규 간호사는 위임과 도움 요청에 미숙한 경우가 많아 교육과 지지가 필요합니다.",
+    "위임할 때는 환자의 안정성, 사정 필요성, 추가 판단 필요 여부를 따져야 하며, 임상적 판단과 추론이 필요한 업무는 위임할 수 없습니다. 도움 요청을 격려하고 지원 자원을 연결하되, 환자 안전이 위협되지 않도록 즉시 개입합니다."
+   ],
+   "reference": {
+    "label": "AACN · 위임의 이해와 중요성",
+    "url": "https://www.aacn.org/blog/understanding-delegation-and-why-it-matters"
+   }
+  },
+  "question": {
+   "id": "practice-charge-nurse-response-overwhelmed-new-nurse",
+   "revision": 1,
+   "topicIds": [
+    "charge-nurse-response-overwhelmed-new-nurse"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "management",
+   "kind": "single_select",
+   "stem": "신규 간호사가 차지 간호사에게 \"배정받은 환자가 너무 많아서 감당이 안 됩니다\"라고 말합니다. 차지 간호사의 가장 적절한 반응은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"누구나 처음에는 힘들어요. 조금만 지나면 적응될 거예요.\""
+    },
+    {
+     "id": "b",
+     "text": "\"스스로 시간 관리를 익히도록 오늘은 혼자 해 보고 퇴근 전에 다시 확인할게요.\""
+    },
+    {
+     "id": "c",
+     "text": "\"업무가 많다는 사실을 간호부장에게 바로 보고하겠습니다.\""
+    },
+    {
+     "id": "d",
+     "text": "\"환자 상태와 해야 할 일을 같이 살펴보고 우선순위를 정한 뒤, 필요한 업무는 재배정하거나 위임하고 제가 도울게요.\""
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "차지 간호사는 우선 업무량과 환자 상태를 사정하고 우선순위를 함께 정하며, 필요하면 배정을 조정하거나 위임해 지원해야 합니다. 안심시키는 말만 하거나 방치하면 환자 안전 위험이 해결되지 않고, 상급자에게 바로 보고하는 것은 현장에서 해결할 수 있는 문제를 건너뛰는 대응입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "west-nile-virus-teaching-older-adult",
+   "categoryId": "cat-comm",
+   "title": "웨스트나일 바이러스 감염 교육",
+   "englishTitle": "West Nile virus teaching",
+   "tag": "감염 예방",
+   "summary": "웨스트나일 바이러스는 모기가 전파하며 대부분 무증상입니다. 나이가 많을수록 중증 신경계 질환 위험이 커지고, 예방 백신이나 특이 치료제가 없어 모기 물림 예방이 핵심입니다.",
+   "notes": [
+    "감염 후 대부분은 증상이 없고, 증상은 물린 지 2~6일 뒤 시작됩니다. 연령이 높을수록, 만성 질환이 있거나 면역이 약할수록 중증 위험이 커져 뇌염·수막염 같은 중증 신경계 질환이 생길 수 있습니다. 감염된 새를 문 모기가 전파하며 수혈과 장기이식으로도 전파될 수 있습니다.",
+    "승인된 백신과 치료제가 없어 치료는 수액, 진통제, 간호 같은 보조 요법입니다. 예방은 EPA 등록 기피제(DEET, picaridin 등), 헐렁한 긴 소매와 긴 바지, 일주일에 한 번 고인 물이 있는 용기 비우기입니다."
+   ],
+   "reference": {
+    "label": "CDC · 웨스트나일 바이러스",
+    "url": "https://www.cdc.gov/west-nile-virus/about/index.html"
+   }
+  },
+  "question": {
+   "id": "practice-west-nile-virus-teaching-older-adult",
+   "revision": 1,
+   "topicIds": [
+    "west-nile-virus-teaching-older-adult"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "multiple_select",
+   "stem": "72세 환자가 모기가 많은 지역으로 이사한 뒤 웨스트나일 바이러스에 대해 묻습니다. 간호사가 설명할 내용을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "감염된 사람의 대부분은 증상이 없다."
+    },
+    {
+     "id": "b",
+     "text": "고령은 중증 위험을 높이므로 심한 두통, 고열, 목 경직, 혼동이 생기면 즉시 진료를 받는다."
+    },
+    {
+     "id": "c",
+     "text": "예방접종을 받으면 감염을 막을 수 있다."
+    },
+    {
+     "id": "d",
+     "text": "EPA 등록 기피제를 쓰고 긴 소매·긴 바지를 입으며 고인 물을 주기적으로 비운다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "d"
+   ],
+   "explanation": "웨스트나일 바이러스 감염자의 대부분은 무증상이며, 나이가 많을수록 중증 신경계 질환 위험이 커집니다. 증상이 있으면 즉시 진료가 필요합니다. 사람용 백신과 특이 치료제는 없으며 치료는 보조 요법이므로 c는 틀리고, 예방은 모기 물림 예방과 서식지 제거입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "prioritize-new-stroke-over-chronic-copd",
+   "categoryId": "cat-mgmt",
+   "title": "5명 환자 배정 시 우선순위",
+   "englishTitle": "Prioritizing a five-client assignment: new stroke signs first",
+   "tag": "우선순위",
+   "summary": "새로 생긴 급성 증상은 안정된 만성 상태보다 먼저 봅니다. 갑작스러운 뇌졸중 징후는 치료 가능 시간이 제한되어 즉시 평가하고 응급 대응을 시작해야 합니다.",
+   "notes": [
+    "뇌졸중 경고 징후는 갑작스러운 얼굴 처짐, 팔 힘 빠짐, 말 어눌함, 시야 변화, 균형 소실 등이며 발견 즉시 응급 대응이 필요합니다. 가장 효과적인 치료는 증상 발생 후 일정 시간 안에 인식되고 진단될 때만 가능하므로, 증상이 시작된 시각을 확인해 기록해야 합니다.",
+    "우선순위는 ABC와 안정성을 기준으로, 새롭고 급성이며 불안정한 문제를 안정된 만성 문제보다 먼저 다룹니다. 기저 SpO2가 낮게 유지되는 안정된 COPD 환자, 활력징후가 안정적인 수술 후 환자, 퇴원 교육 대기 환자는 그 다음에 봅니다."
+   ],
+   "reference": {
+    "label": "CDC · 뇌졸중 징후와 증상",
+    "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+   }
+  },
+  "question": {
+   "id": "practice-prioritize-new-stroke-over-chronic-copd",
+   "revision": 1,
+   "topicIds": [
+    "prioritize-new-stroke-over-chronic-copd"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "management",
+   "kind": "single_select",
+   "stem": "간호사가 5명의 환자를 맡고 있습니다. 가장 먼저 사정해야 할 환자는 누구인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "기저 SpO2가 89%이고 평소와 같은 기침이 있는 COPD 환자"
+    },
+    {
+     "id": "b",
+     "text": "수술 후 2일째이며 활력징후가 안정적이고 통증 조절이 잘 되는 환자"
+    },
+    {
+     "id": "c",
+     "text": "30분 전부터 갑자기 오른쪽 얼굴이 처지고 말이 어눌해진 환자"
+    },
+    {
+     "id": "d",
+     "text": "내일 퇴원 예정이며 약물 교육을 기다리는 환자"
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "새로 생긴 급성 신경학적 변화(얼굴 처짐, 말 어눌함)는 뇌졸중을 시사하며 치료 가능 시간이 제한되므로 가장 먼저 평가하고 응급 대응(발생 시각 확인, 의사 호출)을 시작합니다. 기저 SpO2 89%의 안정된 COPD, 안정적인 수술 후 환자, 퇴원 교육은 급성·불안정 문제가 아니므로 그다음에 봅니다."
+  }
+ }
+]

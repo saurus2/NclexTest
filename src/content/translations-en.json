@@ -2688,5 +2688,175 @@
    "d": "Wrap a tight bandage around the wound and recheck in one day."
   },
   "explanation": "When a surgical wound opens, cover it with a clean dressing and get help from the health care team immediately. A dehisced wound usually needs to be re-sutured under anesthesia, so only documenting it or rechecking a day later delays treatment. Coughing strains the suture line and increases the risk of dehiscence."
+ },
+ "practice-valvular-heart-disease-echocardiography": {
+  "stem": "An outpatient has a systolic murmur and suspected valvular heart disease. Which test is generally performed first to evaluate valve structure and function and look for stenosis or regurgitation?",
+  "options": {
+   "a": "Cardiac catheterization",
+   "b": "Echocardiography",
+   "c": "Serum electrolyte panel",
+   "d": "Contrast-enhanced chest CT"
+  },
+  "explanation": "Echocardiography is the standard test for evaluating valve disease and is usually done first. It noninvasively shows valve function, stenosis and regurgitation, the pressure gradient across the valve, valve area, and ejection fraction. Cardiac catheterization, CT, and MRI are added when needed and are not first-line. Serum electrolytes cannot assess valve structure."
+ },
+ "practice-nilutamide-patient-teaching": {
+  "stem": "A client with prostate cancer is prescribed nilutamide. Select all appropriate teaching points. Select all that apply.",
+  "options": {
+   "a": "Report any new or worsening shortness of breath or cough right away.",
+   "b": "The eyes may be slow to adapt when moving from light to dark, so use caution driving at night and through tunnels.",
+   "c": "Because of the risk of liver injury, have liver enzymes checked regularly before and during the first months of treatment.",
+   "d": "If drinking alcohol causes flushing and dizziness, a small amount of alcohol can relieve the symptoms."
+  },
+  "explanation": "Nilutamide can cause interstitial pneumonitis (dyspnea, cough), delayed dark adaptation, and liver injury, so teach symptom reporting, caution with night driving, and regular liver enzyme checks. Clients with alcohol intolerance (flushing, malaise, hypotension) should avoid alcohol, so d is wrong."
+ },
+ "practice-high-calcium-food-choices": {
+  "stem": "A client with lactose intolerance wants to increase calcium intake to help prevent osteoporosis. Select all appropriate calcium sources. Select all that apply.",
+  "options": {
+   "a": "Calcium-fortified soy drink",
+   "b": "Canned sardines eaten with the bones",
+   "c": "Kale",
+   "d": "Relying on spinach alone to meet daily calcium needs"
+  },
+  "explanation": "Calcium-fortified soy drink, fish eaten with the bones, and kale are calcium sources that a client with lactose intolerance can eat. Spinach is high in calcium, but the body cannot absorb all of it, so it is not a reliable source."
+ },
+ "practice-trigeminal-neuralgia-triggers-carbamazepine": {
+  "stem": "A client with trigeminal neuralgia taking carbamazepine has sharp facial pain when chewing or exposed to cold wind and is avoiding eating and washing the face. Which nursing plan is most appropriate?",
+  "options": {
+   "a": "Rub the trigger zone firmly so the client gets used to the pain.",
+   "b": "Tell the client to skip carbamazepine on pain-free days.",
+   "c": "Continue carbamazepine, help identify and avoid triggers, and assess nutrition and oral hygiene.",
+   "d": "Reassure the client that not eating because of the fear of pain is fine."
+  },
+  "explanation": "Pain in trigeminal neuralgia is triggered by minor stimuli at a trigger zone such as talking, chewing, light touch, or a breeze, and carbamazepine is the initial drug. Taking the drug as prescribed, avoiding triggers, and assessing whether pain is causing the client to avoid eating and hygiene is appropriate. Rubbing the trigger zone provokes pain, skipping doses makes symptom control harder, and not eating risks poor nutrition."
+ },
+ "practice-signs-of-pregnancy-probable-vs-positive": {
+  "stem": "At a prenatal exam the cervix looks bluish and soft and the cervical isthmus feels soft. When explaining that these findings alone cannot confirm pregnancy, select all findings that do not establish pregnancy by themselves. Select all that apply.",
+  "options": {
+   "a": "Bluish discoloration of the cervix and vagina (Chadwick sign)",
+   "b": "Softening of the cervix (Goodell sign)",
+   "c": "Softening of the cervical isthmus (Hegar sign)",
+   "d": "Fetus visualized on ultrasound"
+  },
+  "explanation": "Chadwick, Goodell, and Hegar signs can be caused by pregnancy but also by other conditions such as endometriosis or adenomyosis, so they are nonspecific and cannot confirm pregnancy alone. A fetus seen on ultrasound or a fetal heartbeat confirms pregnancy."
+ },
+ "practice-phenobarbital-nursing-considerations": {
+  "stem": "A woman takes phenobarbital long term for epilepsy, uses oral contraceptives, and also takes warfarin. Which nursing teaching is most appropriate?",
+  "options": {
+   "a": "Phenobarbital increases contraceptive effect, so the contraceptive dose can be reduced.",
+   "b": "Phenobarbital can be stopped abruptly if there are no seizures.",
+   "c": "Phenobarbital induces liver enzymes and can reduce the effect of oral contraceptives and warfarin, so discuss another contraceptive method and monitor prothrombin time.",
+   "d": "If drowsy, drink a glass of alcohol to stay alert."
+  },
+  "explanation": "Phenobarbital induces liver enzymes, speeding estradiol metabolism and reducing the effect of oral contraceptives, and speeding warfarin metabolism and reducing its response. Teach an alternate contraceptive method and monitor prothrombin time to adjust the dose. Abrupt cessation after long-term use can cause seizures and delirium, and alcohol adds to CNS and respiratory depression."
+ },
+ "practice-maternal-serum-afp-screening": {
+  "stem": "A client at 17 weeks' gestation is anxious after learning her maternal serum AFP is elevated. Which nursing explanation is most appropriate?",
+  "options": {
+   "a": "A high AFP confirms the fetus has spina bifida.",
+   "b": "AFP is a screening test; a high result suggests a possible fetal malformation, so an ultrasound is done first to check gestational age and fetal status, and amniocentesis if needed.",
+   "c": "AFP alone can tell whether the fetus has Down syndrome.",
+   "d": "AFP is only meaningful just before delivery."
+  },
+  "explanation": "Maternal AFP is a screening test; a high value suggests a possible malformation such as open spina bifida but does not confirm it. The next step is ultrasound to check for dating errors, multiple pregnancy, fetal death, or malformations, followed if needed by amniotic fluid AFP and acetylcholinesterase. AFP alone does not screen for Down syndrome, and the test is done in the second trimester (about 15 to 20 weeks)."
+ },
+ "practice-type2-diabetes-fiber-carbohydrate-quality": {
+  "stem": "A woman with type 2 diabetes eating 1,800 kcal a day plans her fiber intake. Which plan meets the recommendation of at least 14 g per 1,000 kcal?",
+  "options": {
+   "a": "Aim for about 25 g or more of fiber daily, mainly from multigrain rice, legumes, vegetables, and whole grains.",
+   "b": "Aim for about 10 g of fiber daily, mainly from white bread and white rice.",
+   "c": "Meet the target with a single fiber supplement only.",
+   "d": "Reduce fiber as much as possible because it raises blood glucose."
+  },
+  "explanation": "The recommendation is at least 14 g per 1,000 kcal, so about 25 g at 1,800 kcal. Fiber is best obtained from foods such as vegetables, legumes, fruit, and whole grains rather than supplements. White bread and white rice are low in fiber, and reducing fiber is the opposite of the recommendation."
+ },
+ "practice-bph-medications-to-avoid": {
+  "stem": "A 68-year-old man with BPH who takes tamsulosin has a cold and wants to buy over-the-counter medicines. Select all drugs he should be taught to avoid because they can make urination difficult. Select all that apply.",
+  "options": {
+   "a": "A cold medicine containing diphenhydramine",
+   "b": "A decongestant containing pseudoephedrine",
+   "c": "An anticholinergic such as tolterodine",
+   "d": "Tamsulosin"
+  },
+  "explanation": "Diphenhydramine (a first-generation antihistamine), pseudoephedrine (a sympathomimetic), and tolterodine (an anticholinergic) can impair urine outflow and cause urinary retention or worsen lower urinary tract symptoms, so BPH clients should be cautious. Tamsulosin is an alpha blocker, a first-line BPH drug, and should be continued."
+ },
+ "practice-accidental-hypothermia-gentle-rewarming": {
+  "stem": "A homeless client is found outdoors in wet clothing and brought to the ED. The client is drowsy, has marked bradycardia, and a core temperature of 29°C. Select all actions the nurse should take. Select all that apply.",
+  "options": {
+   "a": "Remove the wet clothing and wrap the client in blankets to prevent further heat loss.",
+   "b": "Move and reposition the client as gently as possible and keep the client horizontal.",
+   "c": "Rub the arms and legs vigorously to improve circulation.",
+   "d": "Continuously monitor temperature with a core temperature probe."
+  },
+  "explanation": "At 29°C the heart is highly irritable. Removing wet clothing and insulating, handling the client gently (to prevent ventricular fibrillation), and continuous core temperature monitoring are basic care. Vigorous rubbing or rewarming the limbs first returns cold peripheral blood to the core, raising the risk of afterdrop, rewarming collapse, and arrhythmias; rewarming should focus on the trunk."
+ },
+ "practice-right-heart-failure-treatment-response": {
+  "stem": "A client hospitalized with right-sided heart failure has received loop diuretic therapy for 3 days. Select all findings indicating the treatment is effective. Select all that apply.",
+  "options": {
+   "a": "Weight is lower than on admission.",
+   "b": "Jugular venous distention has decreased.",
+   "c": "Abdominal girth has increased.",
+   "d": "Pitting edema at the ankles has decreased."
+  },
+  "explanation": "When diuretics relieve congestion, weight, jugular venous distention, and peripheral edema decrease. Increased abdominal girth (more ascites) and worsening hepatomegaly or tenderness indicate worsening systemic venous congestion, not improvement."
+ },
+ "practice-ventilator-high-pressure-alarm-first-action": {
+  "stem": "A client who is intubated and on a mechanical ventilator triggers a high-pressure alarm. The client is coughing and gurgling sounds are heard from the airway. What should the nurse do first?",
+  "options": {
+   "a": "Silence the alarm and raise the pressure limit setting.",
+   "b": "Disconnect the client from the ventilator and increase the tidal volume.",
+   "c": "Assess the client, suction if secretions are present, and check the circuit for kinks and condensation.",
+   "d": "Assume the cause is the same as a low-pressure alarm and only check whether any connection has come apart."
+  },
+  "explanation": "High-pressure alarms result from increased airway resistance (secretions, bronchospasm, a kinked or bitten tube, water in the circuit, coughing) or decreased lung compliance. Assess the client first, then fix the cause with suctioning and circuit checks. Silencing the alarm or raising the limit leaves the cause in place and risks lung injury; looking for disconnection or leaks is the response to a low-pressure alarm."
+ },
+ "practice-lyme-disease-tick-removal-prevention": {
+  "stem": "After a walk in the woods, a client finds a tick on their arm and asks how to remove it. Which teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "Apply petroleum jelly or nail polish so the tick detaches by itself.",
+   "b": "Press the tick's body with a fingernail to squeeze it out.",
+   "c": "Use fine-tipped tweezers to grasp the tick as close to the skin as possible and pull slowly upward without squeezing it.",
+   "d": "If there are no symptoms, there is no need to watch for a rash afterward."
+  },
+  "explanation": "Grasping the tick close to the skin and pulling slowly upward without squeezing is the safe method. Petroleum jelly or nail polish delays removal, and pressing the body can push tick contents into the client. The erythema migrans rash of Lyme disease usually appears within 1–4 weeks of the bite, so clients should watch for a rash and fever after removal."
+ },
+ "practice-alzheimer-family-anticipatory-grief-response": {
+  "stem": "The adult child of a client with Alzheimer disease in a long-term care facility visits for the first time in 3 months and says, \"It was too hard to see Mom not recognize me, so I stayed away,\" while crying. Which response by the nurse is most therapeutic?",
+  "options": {
+   "a": "\"If you are family, you should visit often so it helps your mother.\"",
+   "b": "\"Since your mother won't recognize you anyway, it's fine not to visit often.\"",
+   "c": "\"I'll set visiting days for you, so please be sure to keep them.\"",
+   "d": "\"It must have been really hard to watch your mother change. Would you tell me more about how you have been feeling?\""
+  },
+  "explanation": "Families of people with dementia experience anticipatory grief from an ambiguous loss, where the person is present but the former person is gone, and this may show up as avoiding visits. An open-ended response that acknowledges feelings and invites the family member to talk is therapeutic. Guilt-inducing remarks, saying visits are unnecessary, or imposing a schedule dismiss the feelings or add burden."
+ },
+ "practice-charge-nurse-response-overwhelmed-new-nurse": {
+  "stem": "A newly hired nurse tells the charge nurse, \"I have too many clients and I can't handle them.\" What is the charge nurse's best response?",
+  "options": {
+   "a": "\"Everyone struggles at first. You'll adjust soon.\"",
+   "b": "\"To learn time management, try it on your own today and I'll check in before you leave.\"",
+   "c": "\"I'll report right away to the nurse director that the workload is too heavy.\"",
+   "d": "\"Let's review the clients and tasks together, set priorities, and I'll reassign or delegate tasks as needed and help you.\""
+  },
+  "explanation": "The charge nurse should first assess the workload and client conditions, set priorities together, and adjust the assignment or delegate tasks as needed. Simple reassurance or leaving the nurse alone does not remove the safety risk, and escalating directly to the director skips a problem that can be solved on the unit."
+ },
+ "practice-west-nile-virus-teaching-older-adult": {
+  "stem": "A 72-year-old client who recently moved to an area with many mosquitoes asks about West Nile virus. Select all information the nurse should provide. Select all that apply.",
+  "options": {
+   "a": "Most infected people have no symptoms.",
+   "b": "Older age increases the risk of severe disease, so seek care promptly for severe headache, high fever, stiff neck, or confusion.",
+   "c": "Vaccination can prevent infection.",
+   "d": "Use an EPA-registered repellent, wear long sleeves and long pants, and regularly empty standing water."
+  },
+  "explanation": "Most people infected with West Nile virus have no symptoms, and risk of severe neurologic disease rises with age, so symptoms need prompt evaluation. There is no human vaccine or specific treatment (care is supportive), so c is wrong; prevention relies on avoiding mosquito bites and removing breeding sites."
+ },
+ "practice-prioritize-new-stroke-over-chronic-copd": {
+  "stem": "A nurse is assigned five clients. Which client should the nurse assess first?",
+  "options": {
+   "a": "A client with COPD whose baseline SpO2 is 89% and who has the usual cough",
+   "b": "A client on postoperative day 2 with stable vital signs and well-controlled pain",
+   "c": "A client who began having right facial droop and slurred speech 30 minutes ago",
+   "d": "A client scheduled for discharge tomorrow who is waiting for medication teaching"
+  },
+  "explanation": "New acute neurologic changes (facial droop, slurred speech) suggest stroke, and the treatment window is limited, so this client is assessed first and emergency response begins (confirm onset time, call the provider). The stable COPD client at baseline SpO2, the stable postoperative client, and discharge teaching are not acute or unstable problems and come next."
  }
 }

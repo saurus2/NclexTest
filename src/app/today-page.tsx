@@ -109,7 +109,7 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
       {weak.length > 0 && snapshot && (
         <section className="study-weak-areas" aria-labelledby="weak-areas-heading">
           <h2 id="weak-areas-heading">취약 영역</h2>
-          <p>최근 풀이 기준으로 득점률이 낮은 NCSBN 출제 영역이에요. 틀린 문제부터 모아 연습해요.</p>
+          <p>최근 풀이 기준으로 득점률이 낮은 NCSBN 출제 영역이에요. 틀린 문제부터 모아 연습해요. <a href="#/stats">내 학습 분석에서 자세히 보기</a></p>
           <ul>
             {weak.map((area) => (
               <li key={area.need}>

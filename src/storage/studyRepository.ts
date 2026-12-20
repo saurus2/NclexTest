@@ -36,6 +36,8 @@ export interface StudyRepository {
   ): Promise<SubmitResult>
   getLatestAttempts(questions: readonly QuestionVersion[]): Promise<Attempt[]>
   listMockSessions(): Promise<{ session: StudySession; attempts: Attempt[] }[]>
+  /** Every saved attempt and session, for analytics and the backup file. */
+  listStudyHistory(): Promise<{ sessions: StudySession[]; attempts: Attempt[] }>
   finishMockSession(session: StudySession, attempts: readonly Attempt[], expectedVersion: number): Promise<StudySession>
   listBookmarks(): Promise<Bookmark[]>
   setBookmark(questionId: string, bookmarked: boolean): Promise<Bookmark | null>
@@ -309,7 +311,7 @@ export const studyRepository: StudyRepository = {
         revision: attempt.questionRevision,
       })
       // Keep attempts for each revision in commit order when timestamps overlap.
-      const savedAttempt = latest && latest.submittedAt >= attempt.submittedAt
+      const savedAttempt = latest && Number.isFinite(Date.parse(latest.submittedAt)) && latest.submittedAt >= attempt.submittedAt
         ? { ...attempt, submittedAt: new Date(Date.parse(latest.submittedAt) + 1).toISOString() }
         : attempt
       await requestResult(attempts.add(savedAttempt))
@@ -358,7 +360,7 @@ export const studyRepository: StudyRepository = {
       const store = transaction.objectStore('attempts')
       for (const attempt of attempts) {
         const latest = await readLatestAttempt(store.index(attemptRevisionIndex), { id: attempt.questionId, revision: attempt.questionRevision })
-        const saved = latest && latest.submittedAt >= attempt.submittedAt
+        const saved = latest && Number.isFinite(Date.parse(latest.submittedAt)) && latest.submittedAt >= attempt.submittedAt
           ? { ...attempt, submittedAt: new Date(Date.parse(latest.submittedAt) + 1).toISOString() }
           : attempt
         await requestResult(store.add(saved))
@@ -377,6 +379,13 @@ export const studyRepository: StudyRepository = {
         attempts: await requestResult(index.getAll(session.id)) as Attempt[],
       })))
     })
+  },
+
+  listStudyHistory() {
+    return inTransaction(['sessions', 'attempts'], 'readonly', async (transaction) => ({
+      sessions: await requestResult(transaction.objectStore('sessions').getAll()) as StudySession[],
+      attempts: await requestResult(transaction.objectStore('attempts').getAll()) as Attempt[],
+    }))
   },
 
   listBookmarks() {

@@ -96,3 +96,37 @@ test('filters the bank by NCSBN client need area', async ({ page }) => {
   await expect(page).toHaveURL(/need=pharmacological/)
   await expect(page.getByRole('status').filter({ hasText: '문항' })).toHaveText(`${pharmCount}문항`)
 })
+
+test('study analytics splits volume and score by area and links to practice', async ({ page }) => {
+  await page.goto('./#/stats')
+  await expect(page.getByRole('heading', { name: '아직 푼 문제가 없어요' })).toBeVisible()
+
+  await page.goto('./')
+  await page.getByRole('combobox', { name: '출제 영역' }).selectOption('pharmacological')
+  await page.getByRole('combobox', { name: '문제 수' }).selectOption('5')
+  await page.getByRole('button', { name: '연습 시작' }).click()
+  await expect(page).toHaveURL(/\/#\/quiz\//)
+  for (let index = 0; index < 5; index++) {
+    await expect(page.locator('.study-progress strong')).toHaveText(String(index + 1))
+    await page.locator('.study-option input').first().check()
+    await expect(page.getByRole('button', { name: '답 제출' })).toBeEnabled()
+    await page.getByRole('button', { name: '답 제출' }).click()
+    await page.getByRole('button', { name: index < 4 ? '다음 문제' : '결과 보기' }).click()
+  }
+  await expect(page).toHaveURL(/\/#\/results\//)
+
+  await page.goto('./#/stats')
+  await expect(page.getByRole('region', { name: '요약' })).toContainText('5')
+  const rows = page.getByRole('list', { name: '출제 영역별 득점률' })
+  const pharm = rows.getByRole('listitem').filter({ hasText: '약물·비경구 요법' })
+  await expect(pharm).toContainText('푼 문항 5/')
+  await expect(pharm.locator('.stats-verdict')).not.toContainText('아직 판단하기 일러요')
+  await page.locator('.stats-tabs label', { hasText: '난이도' }).click()
+  await expect(page.getByRole('radio', { name: '난이도' })).toBeChecked()
+  await expect(page.getByRole('list', { name: '난이도별 득점률' }).getByRole('listitem')).toHaveCount(3)
+  await page.getByRole('radio', { name: '최근 7일' }).check()
+  await expect(page.getByRole('region', { name: '요약' })).toContainText('5')
+  await page.locator('.stats-tabs label', { hasText: '출제 영역' }).click()
+  await pharm.getByRole('button', { name: '연습' }).click()
+  await expect(page).toHaveURL(/\/#\/quiz\//)
+})

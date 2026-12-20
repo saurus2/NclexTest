@@ -14,7 +14,7 @@ export interface ExamMonthGroup<T> { month: string | null; dates: ExamDateGroup<
 export function groupByExamDate<T extends DatedTopic>(topics: readonly T[]): ExamMonthGroup<T>[] {
   const byDate = new Map<string | null, T[]>()
   for (const topic of topics) {
-    const dates = new Set(topic.occurrences.map(({ date }) => date))
+    const dates = new Set(topic.occurrences.length ? topic.occurrences.map(({ date }) => date) : [null])
     for (const date of dates) {
       const list = byDate.get(date) ?? []
       if (!list.includes(topic)) list.push(topic)

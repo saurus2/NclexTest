@@ -70,12 +70,25 @@ export function buildMockQuestions(
     return preferUnseen ? [...mixed.filter(({ id }) => !seen.has(id)), ...mixed.filter(({ id }) => seen.has(id))] : mixed
   }
 
+  // Aim for the difficulty mix across the whole exam: each area leans toward the levels still short.
+  const target = allocate(count, ([1, 2, 3] as const).map((level) => ({ key: level, weight: difficultyMix[level], cap: count })))
+  const taken = new Map<QuestionDifficulty, number>([[1, 0], [2, 0], [3, 0]])
   const picked: PracticeQuestion[] = []
-  for (const [need, list] of byNeed) {
+  const needsInOrder = [...byNeed.keys()].sort((left, right) => (perNeed.get(left) ?? 0) - (perNeed.get(right) ?? 0))
+  for (const need of needsInOrder) {
+    const list = byNeed.get(need) ?? []
     const want = perNeed.get(need) ?? 0
     const levels = ([1, 2, 3] as const).map((level) => ordered(list.filter(({ difficulty }) => difficulty === level)))
-    const plan = allocate(want, ([1, 2, 3] as const).map((level, index) => ({ key: level, weight: difficultyMix[level], cap: levels[index].length })))
-    picked.push(...([1, 2, 3] as const).flatMap((level, index) => levels[index].slice(0, plan.get(level) ?? 0)))
+    const short = ([1, 2, 3] as const).map((level) => Math.max(0, (target.get(level) ?? 0) - (taken.get(level) ?? 0)))
+    const anyShort = short.some((value) => value > 0)
+    const plan = allocate(want, ([1, 2, 3] as const).map((level, index) => ({
+      key: level, weight: anyShort ? short[index] : difficultyMix[level], cap: levels[index].length,
+    })))
+    for (const [index, level] of ([1, 2, 3] as const).entries()) {
+      const chosen = levels[index].slice(0, plan.get(level) ?? 0)
+      taken.set(level, (taken.get(level) ?? 0) + chosen.length)
+      picked.push(...chosen)
+    }
   }
   return shuffle(picked, random)
 }
@@ -110,7 +123,7 @@ export function expireMockSession(session: StudySession, endedAt = new Date().to
 
 export type Readiness = { label: string; tone: 'ready' | 'close' | 'practice' }
 
-/** Self-set bands on partial-credit percent; not a pass prediction. */
+/** Self-set bands on the exact (unrounded) partial-credit percent; not a pass prediction. */
 export function readiness(percent: number): Readiness {
   if (percent >= 75) return { label: '준비됨', tone: 'ready' }
   if (percent >= 65) return { label: '거의 준비됨', tone: 'close' }
@@ -130,7 +143,9 @@ export function scoreBy(
   const groups = new Map<string, ScoreGroup>()
   for (const item of session.items) {
     if (item.state === 'unavailable') continue
+    // A revised question still counts toward an old report; stored points keep its original score.
     const question = questions.find(({ id, revision }) => id === item.questionId && revision === item.questionRevision)
+      ?? questions.find(({ id }) => id === item.questionId)
     if (!question) continue
     const attempt = byItem.get(item.id)
     const full = question.kind === 'single_select' ? 1 : question.correctOptionIds.length

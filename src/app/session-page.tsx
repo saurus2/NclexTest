@@ -60,11 +60,19 @@ function MockTimer({ settings, onExpire }: { settings: MockSettings; onExpire: (
     const timer = window.setInterval(() => setNow(Date.now()), 1000)
     return () => window.clearInterval(timer)
   }, [])
-  useEffect(() => { if (left === 0) expire.current() }, [left, now])
+  const fired = useRef(0)
+  // Fire once when time runs out; retry only if the first try has not finished the exam after a while.
+  useEffect(() => {
+    if (left > 0 || now - fired.current < 5000) return
+    fired.current = now
+    expire.current()
+  }, [left, now])
+  const warning = left === 0 ? '시간이 끝났어요. 고른 답으로 채점해요.' : left <= 60_000 ? '1분 남았어요.' : left <= 5 * 60_000 ? '5분 남았어요.' : ''
   return (
     <div className={`study-mock-timer${left < 5 * 60_000 ? ' urgent' : ''}`} role="timer" aria-label="남은 시간">
       <span>모의고사 · {mockFormats[settings.format].label}</span>
       <strong>{formatClock(left)}</strong>
+      <span className="study-visually-hidden" aria-live="polite">{warning}</span>
     </div>
   )
 }
@@ -144,7 +152,7 @@ function MockSummary({ bank, record, onPractice, busy }: { bank: StudyBank; reco
   })).sort((left, right) => left.key.localeCompare(right.key))
   const total = byCategory.reduce((sum, group) => ({ earned: sum.earned + group.earned, max: sum.max + group.max }), { earned: 0, max: 0 })
   const percent = percentOf(total)
-  const band = readiness(percent)
+  const band = readiness(total.max ? total.earned / total.max * 100 : 0)
   const used = Math.min(
     Date.parse(session.endedAt ?? session.mock.startedAt) - Date.parse(session.mock.startedAt),
     session.mock.durationMinutes * 60_000,
@@ -188,6 +196,7 @@ function MockSummary({ bank, record, onPractice, busy }: { bank: StudyBank; reco
         </div>
       )}
       {table('분야별 득점률 (낮은 순)', byCategory)}
+      <p className="study-mock-more"><a href="#/stats">내 학습 분석</a>에서 지금까지 푼 모든 문제의 영역별 강약을 볼 수 있어요.</p>
       {table('난이도별 득점률', byDifficulty)}
     </section>
   )

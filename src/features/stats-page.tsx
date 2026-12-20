@@ -1,0 +1,287 @@
+import { useEffect, useMemo, useState } from 'react'
+import { Link, useNavigate } from 'react-router'
+import { SessionStartDialog, useSessionStart } from '../app/session-start'
+import type { StudyBank } from '../app/study-bank'
+import { errorMessage, Screen } from '../app/study-screen'
+import { filterFacts, groupStats, latestPerQuestion, percent, rankAreas, summarize, toFacts, weeklyTrend } from '../domain/analytics'
+import type { FactMode, GroupStat, Verdict } from '../domain/analytics'
+import { minSolvedForVerdict } from '../domain/analytics'
+import { mockFormats } from '../domain/mock'
+import type { Attempt, PracticeQuestion, StudySession } from '../domain/models'
+import { clientNeedLabels, clientNeeds, difficultyLabels, originLabels } from '../domain/question-labels'
+import { practiceFor } from '../domain/weak-areas'
+import { studyRepository } from '../storage/studyRepository'
+import type { QuestionKind } from './study-views'
+import '../styles/stats.css'
+
+type Dimension = 'need' | 'category' | 'level' | 'kind' | 'origin'
+type Period = 'all' | '30' | '7'
+
+const kindLabels: Record<QuestionKind, string> = { single_select: '단일 선택', multiple_select: '복수 선택 (SATA)' }
+const dimensions: { id: Dimension; label: string }[] = [
+  { id: 'need', label: '출제 영역' },
+  { id: 'category', label: '분야' },
+  { id: 'level', label: '난이도' },
+  { id: 'kind', label: '문항 유형' },
+  { id: 'origin', label: '출처' },
+]
+const verdictText: Record<Verdict, { icon: string; label: string }> = {
+  strong: { icon: '★', label: '잘 잡힌 영역' },
+  weak: { icon: '▲', label: '더 다져볼 영역' },
+  steady: { icon: '●', label: '보통' },
+  early: { icon: '…', label: '아직 판단하기 일러요' },
+}
+
+interface History { sessions: StudySession[]; attempts: Attempt[]; loadedAt: number }
+
+function weekLabel(start: number) {
+  const date = new Date(start)
+  return `${date.getMonth() + 1}/${date.getDate()}주`
+}
+
+export default function StatsPage({ bank }: { bank: StudyBank }) {
+  const navigate = useNavigate()
+  const start = useSessionStart(bank.bankVersion)
+  const [history, setHistory] = useState<History>()
+  const [loadError, setLoadError] = useState<string>()
+  const [dimension, setDimension] = useState<Dimension>('need')
+  const [period, setPeriod] = useState<Period>('all')
+  const [mode, setMode] = useState<FactMode>('all')
+
+  useEffect(() => {
+    let live = true
+    function refresh() {
+      studyRepository.listStudyHistory().then(
+        (data) => { if (live) { setHistory({ ...data, loadedAt: Date.now() }); setLoadError(undefined) } },
+        (reason: unknown) => { if (live) setLoadError(errorMessage(reason)) },
+      )
+    }
+    refresh()
+    window.addEventListener('focus', refresh)
+    return () => { live = false; window.removeEventListener('focus', refresh) }
+  }, [])
+
+  const categoryOf = useMemo(() => {
+    const topics = new Map(bank.practiceTopics.map((topic) => [topic.id, topic.categoryId]))
+    const labels = new Map(bank.practiceCategories.map(({ id, label }) => [id, label]))
+    return (question: PracticeQuestion) => {
+      const key = topics.get(question.topicIds[0]) ?? 'other'
+      return { key, label: labels.get(key) ?? '기타' }
+    }
+  }, [bank])
+
+  const view = useMemo(() => {
+    if (!history) return undefined
+    const mockIds = new Set(history.sessions.filter((session) => session.mode === 'mock').map(({ id }) => id))
+    const all = toFacts(bank.practiceQuestions, history.attempts, mockIds)
+    const since = period === 'all' ? undefined : history.loadedAt - Number(period) * 86_400_000
+    const facts = filterFacts(all, { mode, since })
+    const groupers: Record<Dimension, { of: (question: PracticeQuestion) => { key: string; label: string }; order?: string[] }> = {
+      need: { of: ({ clientNeed }) => ({ key: clientNeed, label: clientNeedLabels[clientNeed] }), order: clientNeeds.map(({ id }) => id) },
+      category: { of: categoryOf, order: bank.practiceCategories.map(({ id }) => id) },
+      level: { of: ({ difficulty }) => ({ key: String(difficulty), label: difficultyLabels[difficulty] }), order: ['1', '2', '3'] },
+      kind: { of: ({ kind }) => ({ key: kind, label: kindLabels[kind] }), order: ['single_select', 'multiple_select'] },
+      origin: { of: ({ origin }) => ({ key: origin, label: originLabels[origin] }), order: ['web', 'generated', 'recalled'] },
+    }
+    const byNeed = groupStats(facts, bank.practiceQuestions, groupers.need.of, groupers.need.order)
+    const byCategory = groupStats(facts, bank.practiceQuestions, groupers.category.of, groupers.category.order)
+    const needRank = rankAreas(byNeed)
+    const categoryRank = rankAreas(byCategory)
+    const tagged = (list: GroupStat[], dim: Dimension) => list.map((stat) => ({ stat, dim }))
+    const mocks = history.sessions
+      .filter((session) => session.mode === 'mock' && session.status === 'completed')
+      .sort((left, right) => right.createdAt.localeCompare(left.createdAt))
+      .slice(0, 3)
+      .map((session) => {
+        const sessionFacts = all.filter(({ attempt }) => attempt.sessionId === session.id)
+        const total = session.items.filter(({ state }) => state !== 'unavailable').length
+        const answeredMax = sessionFacts.reduce((sum, { maxPoints }) => sum + maxPoints, 0)
+        const unansweredMax = Math.max(0, total - sessionFacts.length)
+        return { session, rate: percent(sessionFacts.reduce((sum, { points }) => sum + points, 0), answeredMax + unansweredMax), total }
+      })
+    return {
+      facts,
+      latest: latestPerQuestion(all),
+      summary: summarize(facts, bank.practiceQuestions.length, history.loadedAt),
+      stats: groupStats(facts, bank.practiceQuestions, groupers[dimension].of, groupers[dimension].order)
+        .filter(({ bankCount, solved }) => bankCount > 0 || solved > 0),
+      grouper: groupers[dimension].of,
+      weak: [...tagged(needRank.weak, 'need'), ...tagged(categoryRank.weak, 'category')].sort((l, r) => l.stat.percent - r.stat.percent).slice(0, 3),
+      strong: [...tagged(needRank.strong, 'need'), ...tagged(categoryRank.strong, 'category')].sort((l, r) => r.stat.percent - l.stat.percent).slice(0, 3),
+      trend: weeklyTrend(facts, history.loadedAt),
+      mocks,
+      groupers,
+    }
+  }, [bank, history, period, mode, dimension, categoryOf])
+
+  function practice(dim: Dimension, key: string) {
+    if (!view) return
+    const of = view.groupers[dim].of
+    void start.start(practiceFor(bank.practiceQuestions, (question) => of(question).key === key, view.latest.map(({ attempt }) => attempt), 10))
+  }
+
+  function bankLink(dim: Dimension, key: string) {
+    const param = { need: 'need', category: 'category', level: 'level', kind: 'kind', origin: 'origin' }[dim]
+    return `/?${param}=${encodeURIComponent(key)}`
+  }
+
+  function exportBackup() {
+    void Promise.all([studyRepository.listStudyHistory(), studyRepository.listBookmarks()]).then(([data, bookmarks]) => {
+      const blob = new Blob([JSON.stringify({ app: 'nclex-test-study', exportedAt: new Date().toISOString(), bankVersion: bank.bankVersion, ...data, bookmarks }, null, 1)], { type: 'application/json' })
+      const url = URL.createObjectURL(blob)
+      const link = document.createElement('a')
+      link.href = url
+      link.download = `nclex-study-backup-${new Date().toISOString().slice(0, 10)}.json`
+      link.click()
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000)
+    }, (reason: unknown) => setLoadError(errorMessage(reason)))
+  }
+
+  const maxWeek = Math.max(1, ...(view?.trend.map(({ attempts }) => attempts) ?? [1]))
+
+  return (
+    <Screen view="stats">
+      <div className="stats-page">
+        <header className="stats-hero">
+          <h1>내 학습 분석</h1>
+          <p>이 기기에 저장된 풀이 기록으로 계산해요. 다른 사람과 비교하거나 합격을 예측하지 않아요. 득점률은 문항마다 가장 최근 풀이의 부분점수 기준이에요.</p>
+        </header>
+
+        <div className="stats-controls">
+          <fieldset>
+            <legend>기간</legend>
+            {([['all', '전체'], ['30', '최근 30일'], ['7', '최근 7일']] as const).map(([value, label]) => (
+              <label key={value}><input type="radio" name="stats-period" checked={period === value} onChange={() => setPeriod(value)} />{label}</label>
+            ))}
+          </fieldset>
+          <fieldset>
+            <legend>풀이 종류</legend>
+            {([['all', '전체'], ['practice', '연습'], ['mock', '모의고사']] as const).map(([value, label]) => (
+              <label key={value}><input type="radio" name="stats-mode" checked={mode === value} onChange={() => setMode(value)} />{label}</label>
+            ))}
+          </fieldset>
+        </div>
+
+        {!history && !loadError && <p className="study-status" role="status">풀이 기록을 불러오는 중이에요.</p>}
+        {loadError && <p className="study-status" role="alert">{loadError}</p>}
+
+        {view && view.facts.length === 0 && (
+          <section className="stats-card stats-empty" aria-labelledby="stats-empty-heading">
+            <h2 id="stats-empty-heading">{history?.attempts.length ? '이 조건에 맞는 풀이가 없어요' : '아직 푼 문제가 없어요'}</h2>
+            <p>문제를 풀면 분야별로 몇 문항을 풀었는지, 득점률이 얼마인지, 어디가 강하고 약한지 여기에 정리돼요. 영역마다 {minSolvedForVerdict}문항 이상 풀면 강약을 알려 드려요.</p>
+            <div className="stats-actions">
+              <button className="study-button" type="button" onClick={() => navigate('/')}>문제 풀러 가기</button>
+              <button className="study-button study-button-secondary" type="button" onClick={() => navigate('/mock')}>모의고사 보기</button>
+            </div>
+          </section>
+        )}
+
+        {view && view.facts.length > 0 && (
+          <>
+            <section className="stats-summary" aria-label="요약">
+              <div><span>푼 문항</span><strong>{view.summary.solved}</strong><small>전체 {bank.practiceQuestions.length}문항 중 {view.summary.coverage}%</small></div>
+              <div><span>득점률</span><strong>{view.summary.percent}%</strong><small>{view.summary.earned}/{view.summary.max}점</small></div>
+              <div><span>완전 정답</span><strong>{view.summary.fullyCorrect}</strong><small>문항</small></div>
+              <div><span>최근 7일</span><strong>{view.summary.activeDays}일</strong><small>총 풀이 {view.summary.attempts}회</small></div>
+            </section>
+
+            <div className="stats-split">
+              <section className="stats-card" aria-labelledby="stats-weak-heading">
+                <h2 id="stats-weak-heading"><span aria-hidden="true">▲</span> 더 다져볼 영역</h2>
+                {view.weak.length === 0
+                  ? <p className="stats-muted">아직 눈에 띄게 약한 영역이 없어요. 영역마다 {minSolvedForVerdict}문항 이상 풀면 판단해요.</p>
+                  : (
+                    <ul className="stats-areas">
+                      {view.weak.map(({ stat, dim }) => (
+                        <li key={`${dim}-${stat.key}`}>
+                          <span><strong>{stat.label}</strong> {stat.percent}% · {stat.solved}문항</span>
+                          <button className="study-button" type="button" disabled={start.busy} onClick={() => practice(dim, stat.key)}>10문항 연습</button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+              </section>
+              <section className="stats-card" aria-labelledby="stats-strong-heading">
+                <h2 id="stats-strong-heading"><span aria-hidden="true">★</span> 잘 잡힌 영역</h2>
+                {view.strong.length === 0
+                  ? <p className="stats-muted">득점률 75% 이상인 영역이 생기면 여기에 보여요.</p>
+                  : (
+                    <ul className="stats-areas">
+                      {view.strong.map(({ stat, dim }) => (
+                        <li key={`${dim}-${stat.key}`}><span><strong>{stat.label}</strong> {stat.percent}% · {stat.solved}문항</span></li>
+                      ))}
+                    </ul>
+                  )}
+              </section>
+            </div>
+
+            <section className="stats-card" aria-labelledby="stats-breakdown-heading">
+              <h2 id="stats-breakdown-heading">기준별 풀이량과 득점률</h2>
+              <div className="stats-tabs" role="radiogroup" aria-label="보기 기준">
+                {dimensions.map(({ id, label }) => (
+                  <label key={id} className={dimension === id ? 'active' : undefined}>
+                    <input type="radio" name="stats-dimension" checked={dimension === id} onChange={() => setDimension(id)} />{label}
+                  </label>
+                ))}
+              </div>
+              <ul className="stats-rows" aria-label={`${dimensions.find(({ id }) => id === dimension)?.label}별 득점률`}>
+                {view.stats.map((stat) => (
+                  <li key={stat.key} className={`verdict-${stat.verdict}`}>
+                    <div className="stats-row-head">
+                      <strong>{stat.label}</strong>
+                      <span className="stats-verdict"><span aria-hidden="true">{verdictText[stat.verdict].icon}</span> {verdictText[stat.verdict].label}</span>
+                    </div>
+                    <div className="stats-bar" role="img" aria-label={`득점률 ${stat.solved ? `${stat.percent}%` : '기록 없음'}`}>
+                      <span style={{ width: `${stat.solved ? Math.max(2, stat.percent) : 0}%` }} />
+                    </div>
+                    <div className="stats-row-foot">
+                      <span>{stat.solved ? `${stat.percent}%` : '—'} · 푼 문항 {stat.solved}/{stat.bankCount} · 풀이 {stat.attempts}회</span>
+                      <span className="stats-row-links">
+                        <button type="button" className="stats-link" disabled={start.busy || stat.bankCount === 0} onClick={() => practice(dimension, stat.key)}>연습</button>
+                        <Link to={bankLink(dimension, stat.key)}>문제 보기</Link>
+                      </span>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            <section className="stats-card" aria-labelledby="stats-trend-heading">
+              <h2 id="stats-trend-heading">주간 추이 (최근 8주)</h2>
+              <ol className="stats-trend">
+                {view.trend.map((week) => (
+                  <li key={week.start}>
+                    <span className="stats-trend-label">{weekLabel(week.start)}</span>
+                    <span className="stats-trend-bar" aria-hidden="true"><span style={{ width: `${week.attempts / maxWeek * 100}%` }} /></span>
+                    <span className="stats-trend-value">{week.attempts ? `${week.attempts}회 · ${week.percent}%` : '풀이 없음'}</span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+
+            {view.mocks.length > 0 && (
+              <section className="stats-card" aria-labelledby="stats-mock-heading">
+                <h2 id="stats-mock-heading">최근 모의고사</h2>
+                <ul className="stats-areas">
+                  {view.mocks.map(({ session, rate, total }) => (
+                    <li key={session.id}>
+                      <span><strong>{session.mock ? mockFormats[session.mock.format].label : '모의고사'}</strong> {new Date(session.createdAt).toLocaleDateString('ko-KR')} · {total}문항 · {rate}%</span>
+                      <Link to={`/results/${session.id}`}>리포트</Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </>
+        )}
+
+        <section className="stats-card" aria-labelledby="stats-backup-heading">
+          <h2 id="stats-backup-heading">기록 백업</h2>
+          <p className="stats-muted">기록은 이 브라우저에만 저장돼요. 브라우저 데이터를 지우면 사라지니 가끔 파일로 내려받아 두세요.</p>
+          <button className="study-button study-button-secondary" type="button" onClick={exportBackup}>기록 내보내기 (JSON)</button>
+        </section>
+      </div>
+      <SessionStartDialog start={start} />
+    </Screen>
+  )
+}

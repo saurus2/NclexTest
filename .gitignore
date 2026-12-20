@@ -16,3 +16,5 @@
 /.nclex-local-archive.json
 /.nclex-local-pdf-study.json
 /KakaoTalk_Photo_*.jpeg
+/.nclex-local-recalls.json
+/local-recalls/

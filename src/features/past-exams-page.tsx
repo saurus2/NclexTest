@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { Screen } from '../app/study-screen'
 import { useArchive } from '../content/archive'
@@ -8,6 +9,61 @@ import '../styles/mock.css'
 function dayLabel(date: string | null) {
   if (!date) return '날짜 미확인'
   return new Intl.DateTimeFormat('ko-KR', { month: 'long', day: 'numeric', weekday: 'short', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`))
+}
+
+interface RecallItem { id: string; source: string; date: string | null; place: string | null; title: string; category: string }
+
+/** Recall posts and recall PDFs, built locally by scripts/build_local_recalls.py; only the loopback dev server serves them. */
+function useLocalRecalls(enabled: boolean) {
+  const [items, setItems] = useState<RecallItem[]>([])
+  useEffect(() => {
+    if (!import.meta.env.DEV || !enabled) return
+    let live = true
+    fetch(import.meta.env.DEV ? '/__nclex_local_recalls.json' : '', { cache: 'no-store' })
+      .then((response) => response.ok ? response.json() as Promise<{ items: RecallItem[] }> : { items: [] })
+      .then((data) => { if (live) setItems(Array.isArray(data.items) ? data.items : []) }, () => undefined)
+    return () => { live = false }
+  }, [enabled])
+  return items
+}
+
+function recallDateLabel(date: string | null) {
+  if (!date) return '날짜 미확인'
+  if (/^\d{4}-\d{2}$/.test(date)) return `${Number(date.slice(5))}월 (날짜 없이 월만 표시된 복기)`
+  return dayLabel(date)
+}
+
+function RecallSection({ items }: { items: RecallItem[] }) {
+  if (!items.length) return null
+  const groups = new Map<string, RecallItem[]>()
+  for (const item of items) {
+    const key = `${item.date ?? ''}|${item.source}`
+    groups.set(key, [...(groups.get(key) ?? []), item])
+  }
+  const ordered = [...groups.entries()].sort(([left], [right]) => right.localeCompare(left))
+  return (
+    <section className="archive-group" aria-label="복기 글·복기 자료">
+      <div className="archive-group-heading"><h2>복기 글·복기 자료</h2><span>{items.length}개 항목</span></div>
+      {ordered.map(([key, list], index) => (
+        <details key={key} className="archive-panel past-date" open={index === 0}>
+          <summary><strong>{recallDateLabel(list[0].date)}</strong><span>{list[0].source} · {list.length}개</span></summary>
+          <ul className="past-topics">
+            {list.map((item) => (
+              <li key={item.id}>
+                <div className="past-topic-head">
+                  <strong>{item.title}</strong>
+                  <span className="past-category">{item.category}</span>
+                </div>
+                <div className="past-links">
+                  <Link to={`/?q=${encodeURIComponent(item.title.replace(/^Q\d+\s*/, '').slice(0, 30))}`}>관련 문제 찾기</Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </section>
+  )
 }
 
 function PublicNotice() {
@@ -25,6 +81,7 @@ function PublicNotice() {
 
 export default function PastExamsPage() {
   const { archive, isLocal, loading, error } = useArchive()
+  const recalls = useLocalRecalls(isLocal)
   const months = archive && isLocal ? groupByExamDate(archive.topics) : []
   const categories = new Map(archive?.categories.map(({ id, label }) => [id, label]))
   const datedCount = months.flatMap(({ dates }) => dates).filter(({ date }) => date).length
@@ -42,6 +99,7 @@ export default function PastExamsPage() {
         {isLocal && (
           <>
             <p className="archive-source past-summary">시험일 {datedCount}개 · 주제 {archive?.topics.length ?? 0}개. 내용은 이 기기에서만 보이고 공개 빌드에는 들어가지 않아요.</p>
+            <RecallSection items={recalls} />
             {months.map(({ month, dates, topicCount }) => (
               <section key={month ?? 'unknown'} className="archive-group" aria-label={monthLabel(month)}>
                 <div className="archive-group-heading"><h2>{monthLabel(month)}</h2><span>{topicCount}개 주제</span></div>

@@ -32,8 +32,8 @@ test('fits the mobile navigation and links the source status to both learning co
   await expect(menu.getByRole('button')).toHaveCount(4)
   await expect(more).toHaveAttribute('aria-expanded', 'false')
   await more.tap()
-  await expect(menu.getByRole('button')).toHaveCount(11)
-  for (const name of ['문제 풀기', '개념 정리', '모의고사', '기출 모음', '학습 지도', 'PDF 학습', '자료 현황', '새 문항 제작', '오늘 복습', '오답·북마크']) {
+  await expect(menu.getByRole('button')).toHaveCount(12)
+  for (const name of ['문제 풀기', '개념 정리', '모의고사', '내 학습 분석', '기출 모음', '학습 지도', 'PDF 학습', '자료 현황', '새 문항 제작', '오늘 복습', '오답·북마크']) {
     await expect(menu.getByRole('button', { name, exact: true })).toBeInViewport()
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
@@ -107,7 +107,7 @@ test('opens reviewed study groups and archive categories from the study map', as
   await expect(page.getByText(new RegExp(`공개 개념 ${practiceCount}개`))).toBeVisible()
   const groups = page.getByRole('region', { name: '공개 개념으로 복습하기' })
   const categories = page.getByRole('region', { name: '분야별 공개 개념' })
-  await expect(groups.getByRole('link')).toHaveCount(21)
+  await expect(groups.getByRole('link')).toHaveCount(22)
   await expect(categories.getByRole('link')).toHaveCount(8)
   await categories.getByRole('link', { name: /기본간호/ }).tap()
   await expect(page.getByRole('combobox', { name: '분야', exact: true })).toHaveValue('cat-fund')

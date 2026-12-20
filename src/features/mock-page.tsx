@@ -55,7 +55,13 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
         setHistory(mocks.sort((left, right) => right.session.createdAt.localeCompare(left.session.createdAt)))
         setSeen(new Set(latest.map(({ questionId }) => questionId)))
       },
-      (reason: unknown) => { if (current) setError(errorMessage(reason)) },
+      (reason: unknown) => {
+        if (!current) return
+        setError(errorMessage(reason))
+        // Still allow starting: without history every question just counts as unseen.
+        setSeen((value) => value ?? new Set())
+        setHistory((value) => value ?? [])
+      },
     )
     return () => { current = false }
   }, [bank])
@@ -80,7 +86,9 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
         {activeMock?.mock && (
           <section className="archive-panel mock-resume" aria-label="진행 중인 모의고사">
             <p><strong>진행 중인 모의고사</strong> · {mockFormats[activeMock.mock.format].label} · 남은 시간 {formatClock(remainingMs(activeMock.mock))}</p>
-            <button className="study-button" type="button" onClick={() => start.resume(activeMock)}>이어 풀기 <span aria-hidden="true">→</span></button>
+            <button className="study-button" type="button" onClick={() => start.resume(activeMock)}>
+              {remainingMs(activeMock.mock) === 0 ? '시간 종료 · 채점하고 리포트 보기' : '이어 풀기'} <span aria-hidden="true">→</span>
+            </button>
           </section>
         )}
 
@@ -124,8 +132,9 @@ export default function MockPage({ bank }: { bank: StudyBank }) {
             <ul className="mock-history">
               {history.map(({ session, attempts }) => {
                 const groups = scoreBy(session, attempts, bank.questions, () => ({ key: 'all', label: '전체' }))
-                const percent = percentOf(groups[0] ?? { earned: 0, max: 0 })
-                const band = readiness(percent)
+                const total = groups[0] ?? { earned: 0, max: 0 }
+                const percent = percentOf(total)
+                const band = readiness(total.max ? total.earned / total.max * 100 : 0)
                 return (
                   <li key={session.id} className="archive-panel">
                     <Link to={`/results/${session.id}`}>

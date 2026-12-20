@@ -7,7 +7,7 @@ import { clientNeeds, difficulties, difficultyDescriptions, difficultyLabels, or
 import { maxSessionQuestions } from '../domain/study';
 import '../styles/study.css';
 
-export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past';
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past' | 'stats';
 export type QuestionKind = 'single_select' | 'multiple_select';
 export type ReviewTab = 'incorrect' | 'bookmarked';
 
@@ -91,6 +91,7 @@ export function StudyShell({
   onToday,
   onMock,
   onPast,
+  onStats,
   children,
 }: {
   view: StudyView;
@@ -104,12 +105,14 @@ export function StudyShell({
   onToday?: () => void;
   onMock?: () => void;
   onPast?: () => void;
+  onStats?: () => void;
   children: ReactNode;
 }) {
   const [expanded, setExpanded] = useState(false);
   const moreMenuId = useId();
   const moreButton = useRef<HTMLButtonElement>(null);
   const moreItems = [
+    { label: '내 학습 분석', view: 'stats', action: onStats },
     { label: '기출 모음', view: 'past', action: onPast },
     { label: '학습 지도', view: 'map', action: onMap },
     { label: 'PDF 학습', view: 'pdf', action: onPdf },

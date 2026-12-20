@@ -444,3 +444,4 @@ body { margin: 0; }
 .study-weak-areas p { margin: 0 0 .6rem; color: #536273; font-size: .9rem; }
 .study-weak-areas ul { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
 .study-weak-areas li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem; }
+.study-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
