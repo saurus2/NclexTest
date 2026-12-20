@@ -17,6 +17,7 @@ import ocrFundComm from './expansion-ocr-fund-comm.json'
 import sourcedAdultFund from './expansion-sourced-adult-fund.json'
 import sourcedFamilyPsych from './expansion-sourced-family-psych.json'
 import recallTopics from './expansion-recall-topics.json'
+import studyGaps from './expansion-study-gaps.json'
 
 const collections = [
   { title: '성인·약리·정신간호 추가 연습', entries: adult },
@@ -38,6 +39,7 @@ const collections = [
   { title: '성인·기본간호 추가', entries: sourcedAdultFund },
   { title: '모성·아동·정신 추가', entries: sourcedFamilyPsych },
   { title: '임상 주제 보강', entries: recallTopics },
+  { title: '약리·계통 핵심 보강', entries: studyGaps },
 ]
 
 export const expandedEntries = collections.flatMap(({ entries }) => entries)

@@ -2858,5 +2858,645 @@
    "d": "A client scheduled for discharge tomorrow who is waiting for medication teaching"
   },
   "explanation": "New acute neurologic changes (facial droop, slurred speech) suggest stroke, and the treatment window is limited, so this client is assessed first and emergency response begins (confirm onset time, call the provider). The stable COPD client at baseline SpO2, the stable postoperative client, and discharge teaching are not acute or unstable problems and come next."
+ },
+ "practice-alteplase-ischemic-stroke-bleeding-precautions": {
+  "stem": "A client with acute ischemic stroke has just finished an intravenous alteplase infusion. Which actions should be included in the nursing plan for the next 24 hours? Select all that apply.",
+  "options": {
+   "a": "Measure blood pressure frequently and keep it below 180/105 mm Hg as ordered.",
+   "b": "Watch for worsening headache, decreased consciousness, vomiting and signs of bleeding, and report them immediately.",
+   "c": "Start an intravenous heparin infusion right away to prevent recurrence.",
+   "d": "Puncture the radial artery to obtain arterial blood gases."
+  },
+  "explanation": "After alteplase there is a risk of intracranial hemorrhage, so blood pressure is kept below 180/105 mm Hg for at least 24 hours and the client is closely observed for bleeding and neurologic decline (a, b). Anticoagulants and antiplatelets are not used for 24 hours after treatment, so starting heparin is inappropriate (c). Unnecessary invasive procedures such as arterial puncture also raise bleeding risk and are avoided (d)."
+ },
+ "practice-metformin-iodinated-contrast-hold": {
+  "stem": "A client with type 2 diabetes who takes metformin and has chronic kidney disease (eGFR 25 mL/min/1.73 m²) is scheduled for a CT scan with iodinated contrast tomorrow. What is the nurse's most appropriate action?",
+  "options": {
+   "a": "Let the client take it as usual and resume it immediately after the scan.",
+   "b": "Confirm with the prescriber whether to hold metformin around the contrast and restart it only after kidney function is reassessed.",
+   "c": "Tell the client to stop metformin permanently because it directly causes contrast nephropathy.",
+   "d": "Restrict fluids before the scan so the contrast is more concentrated."
+  },
+  "explanation": "In a client with a low eGFR, contrast-related acute kidney injury lets metformin accumulate and raises the risk of lactic acidosis, so the nurse confirms holding it with the prescriber and restarts only after kidney function is judged satisfactory (b). Continuing as usual is unsafe (a). Metformin itself does not cause contrast nephropathy, so permanent discontinuation is unfounded (c), and fluid restriction increases the risk of kidney injury (d)."
+ },
+ "practice-sulfonylurea-sglt2-adverse-effects-teaching": {
+  "stem": "A 75-year-old client with type 2 diabetes is starting glimepiride and empagliflozin together. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Skipping meals can cause hypoglycemia, so eat regularly and take sugar right away if symptoms occur.",
+   "b": "Report genital itching or discharge, which may be a fungal infection.",
+   "c": "Report nausea, vomiting or abdominal pain right away, because ketoacidosis can occur even when blood glucose is not high.",
+   "d": "If blood glucose is normal, ketoacidosis cannot occur, so nausea and abdominal pain can be ignored."
+  },
+  "explanation": "Sulfonylureas have a long duration of action and carry a high hypoglycemia risk in older adults, so regular meals and hypoglycemia treatment are taught (a). SGLT2 inhibitors commonly cause genital fungal infections (b), and they can cause ketoacidosis at low glucose levels, so nausea, vomiting and abdominal pain must be reported promptly (c). Ketoacidosis can occur even with normal glucose, so d is wrong."
+ },
+ "practice-acetaminophen-overdose-acetylcysteine": {
+  "stem": "A 20-year-old client arrives having swallowed nearly a whole bottle of acetaminophen 5 hours ago. Apart from nausea, the client has no symptoms. What should the nurse prepare for first?",
+  "options": {
+   "a": "Observe until symptoms of liver toxicity appear.",
+   "b": "Prepare for a serum acetaminophen level with AST, ALT and INR, and anticipate acetylcysteine administration.",
+   "c": "Give naloxone first in case of respiratory depression.",
+   "d": "Encourage fluids because there is only nausea, and discharge the client."
+  },
+  "explanation": "Acetaminophen poisoning can look mild early while liver toxicity develops over 24 to 96 hours. A level is drawn at least 4 hours after ingestion with liver enzymes and INR, and the antidote acetylcysteine is most effective when started within 8 hours, so the nurse prepares for it (b). Waiting for symptoms can miss the treatment window (a). Naloxone reverses opioids, not acetaminophen (c). Discharging a client with only nausea would miss hepatotoxicity (d)."
+ },
+ "practice-opioid-sedation-assessment-before-dose": {
+  "stem": "A postoperative client reports pain of 7/10 and asks for PRN intravenous morphine. The client keeps falling asleep during conversation, and the respiratory rate is 12 breaths/min. What is the nurse's most appropriate action?",
+  "options": {
+   "a": "Give the morphine immediately as prescribed.",
+   "b": "Hold the dose, observe sedation and breathing closely, and ask the prescriber about a lower dose or a non-opioid analgesic.",
+   "c": "Give the morphine because the client is able to talk, and reassess sedation in 30 minutes.",
+   "d": "Give intravenous naloxone immediately."
+  },
+  "explanation": "Falling asleep during conversation is an unacceptable sedation level and a warning that respiratory depression may follow. The nurse holds the dose, observes closely and asks the prescriber about a lower dose or a non-opioid drug (b). Giving the dose raises the risk of respiratory depression (a, c). Naloxone is considered, per orders, when sedation is more severe and the client is barely arousable (d)."
+ },
+ "practice-flumazenil-benzodiazepine-overdose-seizure-risk": {
+  "stem": "A client who has taken lorazepam for years arrives with an overdose and is drowsy with slow breathing. The prescriber orders flumazenil. What should the nurse do first?",
+  "options": {
+   "a": "Give it rapidly by intravenous push because it is the antidote.",
+   "b": "Tell the prescriber about the long-term use and the risk of withdrawal and seizures, confirm the order, and prepare airway and breathing support and seizure precautions.",
+   "c": "Ask to switch to naloxone instead.",
+   "d": "Explain that long-term users have no withdrawal risk, so the dose can be increased."
+  },
+  "explanation": "In a long-term benzodiazepine user, flumazenil can precipitate withdrawal and seizures, so the nurse informs the prescriber of the history to confirm the order and prepares airway and breathing support and seizure precautions (b). Rapid administration is unsafe (a), and naloxone is an opioid antagonist that does not reverse benzodiazepines (c). Long-term users are at risk of withdrawal, so d is wrong."
+ },
+ "practice-nsaid-adverse-effects-client-teaching": {
+  "stem": "A client with chronic kidney disease asks whether it is acceptable to buy ibuprofen for knee pain. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "NSAIDs should not be used with kidney disease, so check with a healthcare provider or pharmacist before taking them.",
+   "b": "If an NSAID is taken, take it with or after food.",
+   "c": "Report black tarry stools, vomiting blood or abdominal pain right away.",
+   "d": "If the pain is severe, add naproxen or aspirin to increase the effect."
+  },
+  "explanation": "NSAIDs can injure the kidneys and should not be used in kidney disease, so the client should check with a provider first (a). If one is taken, food lowers stomach irritation (b), and black tarry stools or vomiting blood signal gastrointestinal bleeding that must be reported (c). Combining NSAIDs or aspirin raises bleeding and kidney risk and is not allowed (d)."
+ },
+ "practice-salicylate-toxicity-signs-chronic-older-adults": {
+  "stem": "An 80-year-old client who has taken high-dose aspirin for arthritis for a long time arrives with tinnitus, rapid deep breathing, confusion and a low-grade fever. What is the nurse's most appropriate judgment?",
+  "options": {
+   "a": "These are typical pneumonia symptoms, so prepare only for antibiotics.",
+   "b": "Salicylate toxicity is suspected, so prepare for a serum salicylate level and arterial blood gases.",
+   "c": "This is anxiety, so give a sedative first.",
+   "d": "Give a respiratory depressant to slow the rapid breathing."
+  },
+  "explanation": "Tinnitus and hyperventilation are hallmark signs of salicylate toxicity, and chronic toxicity in older adults can resemble sepsis or pneumonia with confusion and fever. With a history of high-dose aspirin, a salicylate level and arterial blood gases are needed (b). Calling it pneumonia alone can miss the diagnosis (a), and sedatives or respiratory depressants impair respiratory compensation and can worsen acidosis (c, d)."
+ },
+ "practice-isoniazid-pyridoxine-hepatotoxicity-teaching": {
+  "stem": "A client with diabetes is starting isoniazid for tuberculosis. Which teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "Pyridoxine may be prescribed because of the risk of neuropathy such as numbness in the hands and feet, and the client should report loss of appetite, vomiting, dark urine or jaundice right away.",
+   "b": "The client may stop taking it on their own once symptoms improve.",
+   "c": "Yellow eyes are part of the drug taking effect, so the client should keep taking it.",
+   "d": "If a dose is missed because of vomiting, take a double dose next time."
+  },
+  "explanation": "Diabetes is a risk factor for isoniazid neuropathy, so pyridoxine is given with it, and loss of appetite, vomiting, dark urine and jaundice are warning signs of hepatotoxicity that must be reported at once (a). Stopping on one's own when symptoms improve risks treatment failure and resistance (b), and ignoring jaundice allows liver injury to worsen (c). Doubling a dose raises the risk of toxicity (d)."
+ },
+ "practice-metronidazole-alcohol-avoidance": {
+  "stem": "A client prescribed oral metronidazole tablets for vaginitis asks whether it is acceptable to drink alcohol at a gathering. Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "A small amount of wine is fine.",
+   "b": "Alcohol only needs to be avoided while taking the medicine.",
+   "c": "Avoid alcohol while taking it and for 2 days after the last dose, because combining them can cause nausea, vomiting and a pounding heartbeat.",
+   "d": "Beer is fine as long as there is no headache."
+  },
+  "explanation": "Metronidazole interacts with alcohol and can cause nausea, vomiting, abdominal pain, flushing, a pounding heartbeat and headache, so alcohol is avoided during treatment and for 2 days after the last dose (c). Even small amounts of wine or beer can trigger a reaction (a, d), and avoiding alcohol only during the course leaves a reaction possible while the drug is still in the body (b)."
+ },
+ "practice-fluoroquinolone-tendon-photosensitivity-doxycycline": {
+  "stem": "A client prescribed levofloxacin for a urinary tract infection needs teaching. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Stop exercising and report pain or swelling in the tendon above the heel (Achilles tendon).",
+   "b": "Reduce ultraviolet exposure and wear protective clothing, because severe sunburn can occur.",
+   "c": "Tell the provider about any muscle weakness history, especially myasthenia gravis, because symptoms may worsen.",
+   "d": "If a tendon hurts, exercise more than usual to loosen the muscles."
+  },
+  "explanation": "Fluoroquinolones can cause Achilles tendinopathy and rupture even after short courses, so pain or swelling means stopping exercise and reporting it (a). They cause photosensitivity with exaggerated sunburn, so UV exposure is reduced (b), and muscle weakness can worsen in myasthenia gravis, so the provider must know beforehand (c). Exercising more on a painful tendon raises the risk of rupture (d)."
+ },
+ "practice-penicillin-allergy-cephalosporin-cross-reactivity-nursing": {
+  "stem": "A client who previously went to the emergency department with difficulty breathing and hives after taking amoxicillin has been prescribed intravenous ceftriaxone. What is the nurse's most appropriate action before giving it?",
+  "options": {
+   "a": "Give it as ordered because third-generation cephalosporins have no cross-reactivity.",
+   "b": "Refuse the order because every cephalosporin is absolutely contraindicated, and delay it indefinitely without telling the prescriber.",
+   "c": "Clarify the type and timing of the reaction, inform the prescriber, and give the drug only after the prescriber decides whether it is safe.",
+   "d": "Explain that an allergy band is unnecessary and give the drug."
+  },
+  "explanation": "Cross-reactivity is low with third-generation cephalosporins (under 1%) but not zero. Difficulty breathing and hives suggest a possible IgE-mediated or anaphylactic reaction, so the nurse clarifies the reaction type and timing, informs the prescriber and gives the drug only after that decision (c). Assuming no cross-reactivity is unsafe (a). Not every cephalosporin is absolutely contraindicated, and delaying without informing the prescriber postpones treatment (b). Allergy identification is needed for safety (d)."
+ },
+ "practice-valproate-hepatotoxicity-pancreatitis-teratogenicity": {
+  "stem": "A woman of childbearing age takes valproate for epilepsy. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Report yellowing of the whites of the eyes or skin, or dark urine, right away.",
+   "b": "Report severe nausea, vomiting or abdominal pain right away, because it may be pancreatitis.",
+   "c": "If planning a pregnancy or suspecting one, do not stop the medicine on your own and talk to the healthcare provider urgently.",
+   "d": "It carries no risk in pregnancy, so contraception is not needed."
+  },
+  "explanation": "Jaundice and dark urine signal liver toxicity (a), and severe nausea, vomiting and abdominal pain may signal pancreatitis, so both are reported at once (b). Valproate can cause birth defects and learning and behavior problems in the child, but stopping on one's own can worsen seizures, so the client talks to the provider first (c). Saying there is no pregnancy risk is wrong, and contraception and a pregnancy prevention programme are needed (d)."
+ },
+ "practice-arb-losartan-safety-teaching": {
+  "stem": "A 38-year-old female client taking losartan for hypertension tells the nurse, \"I use a potassium-based salt substitute now, and I plan to get pregnant next year.\" Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "Discuss the pregnancy plan with the provider ahead of time so the medication can be changed to another antihypertensive.",
+   "b": "A dry cough is common with ARBs, so stop the drug right away if a cough develops.",
+   "c": "Potassium chloride salt substitutes can cause hyperkalemia, so check with the provider before using them.",
+   "d": "Once blood pressure is normal, double the dose without kidney function tests."
+  },
+  "explanation": "ARBs can cause fetal harm such as birth defects and kidney failure in pregnancy, so a client planning pregnancy should change to another drug (a). ARBs can raise potassium, so potassium chloride salt substitutes should not be used without the provider's advice, and potassium and kidney function are checked regularly (c). Dry cough is typical of ACE inhibitors, and ARBs are often used instead when cough occurs (b is wrong). Doubling the dose on one's own risks hypotension and worse kidney function (d is wrong)."
+ },
+ "practice-calcium-channel-blocker-diltiazem-teaching": {
+  "stem": "A client taking diltiazem for hypertension says, \"I feel dizzy and weak, my ankles are swollen, and I am short of breath.\" What is the nurse's best action?",
+  "options": {
+   "a": "Suggest more dietary fiber because constipation may be the cause, and wait until the next visit.",
+   "b": "Tell the client to take two doses at once to control the symptoms.",
+   "c": "Tell the client these are common side effects and to continue the drug without any action.",
+   "d": "Check pulse and blood pressure and report to the prescriber right away, because bradycardia, hypotension, or worsening heart failure is possible."
+  },
+  "explanation": "Diltiazem slows the heart rate and lowers blood pressure, so dizziness and weakness may signal bradycardia or hypotension, and ankle swelling with dyspnea may signal worsening heart failure. Checking vital signs and reporting right away is correct (d). Waiting with fiber (a), doubling the dose (b), or taking no action (c) would miss or worsen a dangerous problem."
+ },
+ "practice-long-term-corticosteroid-teaching": {
+  "stem": "A client has taken prednisone for several months for rheumatoid arthritis. Which statements by the client show understanding? Select all that apply.",
+  "options": {
+   "a": "\"My blood sugar may rise, so I will report diabetes symptoms.\"",
+   "b": "\"Infection may be hidden even without a fever, so I will call right away about unusual symptoms.\"",
+   "c": "\"My symptoms are better, so it is fine to stop the drug suddenly.\"",
+   "d": "\"My bones may weaken, so I will discuss calcium, vitamin D, and bone density testing.\""
+  },
+  "explanation": "Long-term steroids can raise blood glucose (a), can mask signs of infection (b), and can reduce bone density (d), so these statements are appropriate. After long-term use, stopping suddenly can cause adrenal insufficiency and a flare of the disease, so the drug must be tapered as directed by the prescriber (c is wrong)."
+ },
+ "practice-ssri-initiation-teaching": {
+  "stem": "A 19-year-old college student prescribed an SSRI for depression says on day 5, \"It is not working at all. Maybe I should just stop.\" What is the nurse's best response?",
+  "options": {
+   "a": "\"If you feel no effect, you can stop it today.\"",
+   "b": "\"If it is not working, try doubling the dose yourself.\"",
+   "c": "\"It usually starts to work after 1 to 2 weeks and can take longer to work fully. Do not stop on your own; talk with your prescriber, and tell us right away if you have thoughts of self-harm or suicide.\"",
+   "d": "\"If it has no effect within a few days, it is the wrong drug, so stop it.\""
+  },
+  "explanation": "SSRIs usually begin to work after 1 to 2 weeks and may take up to 8 weeks to work fully, stopping suddenly can cause withdrawal symptoms, and young people can have suicidal thoughts early in treatment, so these must be reported immediately (c). Stopping abruptly (a, d) or doubling the dose alone (b) is inappropriate."
+ },
+ "practice-tricyclic-antidepressant-overdose-ecg": {
+  "stem": "A client who overdosed on amitriptyline arrives in the emergency department. The client is drowsy, and the ECG shows a QRS of 150 ms. What should the nurse prepare first?",
+  "options": {
+   "a": "Discuss how to take the medication and prepare to discharge the client without observation.",
+   "b": "Prepare for continuous ECG monitoring and IV sodium bicarbonate.",
+   "c": "Prepare a calcium channel blocker to narrow the QRS.",
+   "d": "Because the client is only drowsy, plan to reassess in 4 hours."
+  },
+  "explanation": "TCAs block cardiac sodium channels, widening the QRS and raising the risk of arrhythmia and seizures, so continuous ECG monitoring and IV sodium bicarbonate are the priority (b). Discharge (a) and delayed reassessment (d) are unsafe, and a calcium channel blocker (c) could worsen conduction problems and hypotension."
+ },
+ "practice-gout-allopurinol-colchicine-teaching": {
+  "stem": "A client newly diagnosed with gout is prescribed allopurinol and colchicine. Which teaching statements are correct? Select all that apply.",
+  "options": {
+   "a": "Allopurinol lowers uric acid over the long term and does not treat acute attacks; flares can occur when starting it.",
+   "b": "If an attack occurs while taking allopurinol, double the dose.",
+   "c": "If a rash appears, stop allopurinol and tell the provider right away.",
+   "d": "Limit purine-rich foods such as organ meats, red meat, and shellfish, limit alcohol, and drink plenty of fluids."
+  },
+  "explanation": "Allopurinol is a long-term uric-acid-lowering drug, and flares can occur when starting it (a). A rash can signal a serious skin reaction, so the drug is stopped and reported (c), and limiting purine-rich foods and alcohol while increasing fluids helps (d). Doubling the dose during an attack on one's own (b) is inappropriate."
+ },
+ "practice-anaphylaxis-im-epinephrine-first": {
+  "stem": "A client develops hives, lip swelling, wheezing, and low blood pressure after eating peanuts and is in the emergency department. What should the nurse do first?",
+  "options": {
+   "a": "As prescribed, give intramuscular epinephrine in the mid-outer thigh.",
+   "b": "Give IV diphenhydramine first and watch the response for 5 minutes.",
+   "c": "Give methylprednisolone first and prepare epinephrine only if breathing worsens.",
+   "d": "Give inhaled albuterol and give epinephrine only if symptoms remain."
+  },
+  "explanation": "In anaphylaxis with multi-system symptoms, intramuscular epinephrine in the mid-anterolateral thigh is the first treatment (a). Antihistamines (b), steroids (c), and inhaled beta agonists (d) are adjuncts and must not delay epinephrine."
+ },
+ "practice-albuterol-rescue-inhaler-teaching": {
+  "stem": "A client with asthma who uses an albuterol inhaler asks, \"My hands shake when I use it. Is that okay? I need it several times a day lately.\" What is the nurse's best answer?",
+  "options": {
+   "a": "\"Shaking is dangerous, so stop this drug right away.\"",
+   "b": "\"Frequent use is fine, so keep using it and mention it at your next routine visit.\"",
+   "c": "\"Hand tremor is a common side effect, but needing it more often than usual means your asthma is getting worse, so call the prescriber right away. Tell us immediately about a fast heartbeat or chest pain.\"",
+   "d": "\"To reduce the shaking, take several puffs in a row each time.\""
+  },
+  "explanation": "Tremor with albuterol is common and usually needs no treatment, but needing it more often than usual signals worsening asthma control and should be reported promptly, as should a fast heartbeat or chest pain (c). Stopping (a), waiting (b), or taking repeated puffs (d) is inappropriate."
+ },
+ "practice-theophylline-toxicity-smoking-cessation": {
+  "stem": "A client with chronic lung disease taking stable-dose extended-release theophylline stopped smoking last week and today says, \"I feel nauseated and my heart is pounding.\" What is the nurse's best action?",
+  "options": {
+   "a": "Treat it as withdrawal from quitting and increase the client's nicotine replacement.",
+   "b": "Double the dose because nausea is common and the drug will improve breathing.",
+   "c": "Have the client increase caffeine until the symptoms go away.",
+   "d": "Hold the next dose and report to the prescriber to check a serum level, because reduced clearance after quitting may have caused toxicity."
+  },
+  "explanation": "After a client quits smoking, theophylline clearance falls and serum levels rise; nausea and a rapid heartbeat are signs of toxicity. Holding the dose, reporting, and checking a level is correct (d). Treating this as simple withdrawal (a), increasing the dose (b), or increasing caffeine (c) could worsen toxicity."
+ },
+ "practice-ppi-long-term-use-teaching": {
+  "stem": "A client who has taken omeprazole for 2 years for reflux esophagitis says, \"I have been very tired and dizzy lately.\" Which long-term PPI risk is most relevant?",
+  "options": {
+   "a": "Hyperkalemia",
+   "b": "Vitamin B12 deficiency",
+   "c": "Hyperthyroidism",
+   "d": "Hypernatremia"
+  },
+  "explanation": "With long-term PPI use, reduced stomach acid lowers vitamin B12 absorption, which can cause fatigue, dizziness, and muscle weakness (b). Hyperkalemia (a), hyperthyroidism (c), and hypernatremia (d) are not typical long-term PPI risks."
+ },
+ "practice-isotretinoin-pregnancy-prevention-teaching": {
+  "stem": "A 22-year-old female client is starting isotretinoin for severe acne. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "Use two forms of birth control together from 1 month before treatment through 1 month after the last dose.",
+   "b": "Report feeling depressed or anxious or having thoughts of self-harm right away.",
+   "c": "One birth control method used correctly is enough, so pregnancy tests are not needed.",
+   "d": "Do not donate blood during treatment or for 1 month afterward."
+  },
+  "explanation": "Isotretinoin causes serious birth defects, so two forms of birth control are used from 1 month before treatment through 1 month after the last dose (a). Mood changes and suicidal thoughts must be reported right away (b), and blood is not donated, to protect pregnant recipients (d). Relying on one method with no pregnancy testing (c) is wrong."
+ },
+ "practice-terbutaline-tocolysis-maternal-effects": {
+  "stem": "A client in preterm labor receiving terbutaline has a pulse that rose from 90 to 140 beats per minute within an hour and reports chest tightness. What should the nurse do first?",
+  "options": {
+   "a": "Continue the infusion and recheck in 4 hours.",
+   "b": "Restrict oral fluids and have the client rest.",
+   "c": "Hold or stop the infusion per protocol, notify the prescriber immediately, and assess vital signs, lung sounds, and ECG.",
+   "d": "Tachycardia is expected, so increase the dose to stop labor for certain."
+  },
+  "explanation": "Terbutaline can cause serious maternal effects such as tachycardia, arrhythmia, myocardial ischemia, and pulmonary edema. Marked tachycardia with chest discomfort needs immediate reporting and assessment of vital signs, lung sounds, and ECG (c). Waiting (a), only restricting fluids (b), or increasing the dose (d) is unsafe."
+ },
+ "practice-warfarin-pregnancy-lmwh-postpartum-vte": {
+  "stem": "A 30-year-old woman who has taken warfarin for deep vein thrombosis learns she is 6 weeks pregnant and comes in. Which teaching by the nurse is best?",
+  "options": {
+   "a": "Warfarin is the safest anticoagulant in pregnancy, so continue it.",
+   "b": "Stop warfarin suddenly today so the baby is not affected.",
+   "c": "Anticoagulation is unnecessary in early pregnancy, so stop all anticoagulants.",
+   "d": "Warfarin can cause birth defects, so do not change it on your own; talk with the prescriber right away about switching to low-molecular-weight heparin."
+  },
+  "explanation": "Warfarin can cause birth defects in weeks 6 to 12, and heparins, which do not cross the placenta, such as LMWH, are generally used in pregnancy; the client should talk with the prescriber right away and not stop on her own (d). Continuing warfarin (a), stopping abruptly (b), or stopping all anticoagulants (c) raises fetal or clot risk."
+ },
+ "practice-abg-acid-base-interpretation": {
+  "stem": "A client with chronic obstructive pulmonary disease becomes very drowsy and comes to the emergency department. Arterial blood gases show pH 7.28, PaCO2 58 mm Hg, HCO3 25 mEq/L. Which interpretation is best?",
+  "options": {
+   "a": "Metabolic acidosis with no respiratory compensation",
+   "b": "Respiratory acidosis with little renal compensation so far",
+   "c": "Respiratory alkalosis, partially compensated",
+   "d": "Metabolic alkalosis, fully compensated"
+  },
+  "explanation": "The pH is below 7.35, so the client is acidemic, and the primary abnormality driving it is the raised PaCO2 (58 mm Hg), which makes this respiratory acidosis. HCO3 is nearly normal (25), so the kidneys have barely compensated yet, suggesting an acute change in ventilation that needs prompt correction. Option a is wrong because HCO3 is not low, c is wrong because the pH is low rather than alkalotic, and d does not fit a high PaCO2 with an acidic pH."
+ },
+ "practice-ventricular-fibrillation-pulseless-response": {
+  "stem": "A nurse watching the cardiac monitor sees a ventricular fibrillation waveform and runs to the room. The client is unresponsive, is not breathing, and has no carotid pulse. What should the nurse do first?",
+  "options": {
+   "a": "Call for help and a defibrillator, then start chest compressions right away.",
+   "b": "Check whether a lidocaine order is available.",
+   "c": "Take a blood pressure and record a 12-lead ECG.",
+   "d": "Turn the client onto the left side, apply an oxygen mask, and watch."
+  },
+  "explanation": "Ventricular fibrillation in an unresponsive, non-breathing client without a pulse is cardiac arrest, so the nurse calls for help and a defibrillator and starts chest compressions, continuing until the defibrillator arrives. Survival falls with each minute of delay in defibrillation. Checking for drug orders, measuring blood pressure and ECG, or watching all delay compressions and shock."
+ },
+ "practice-hypokalemia-signs-digoxin-risk": {
+  "stem": "A client taking furosemide has a serum potassium of 2.8 mEq/L. Which findings are expected? Select all that apply.",
+  "options": {
+   "a": "Muscle weakness",
+   "b": "Tall peaked T waves on the ECG",
+   "c": "Prominent U waves on the ECG",
+   "d": "Polyuria with thirst"
+  },
+  "explanation": "Hypokalemia causes muscle weakness (paralysis when severe) and polyuria with thirst from impaired concentrating ability, and on the ECG the T wave shrinks while the U wave enlarges. Tall peaked T waves are a sign of hyperkalemia, so b is wrong. In clients taking digoxin, even mild hypokalemia raises the risk of conduction problems."
+ },
+ "practice-myxedema-coma-cautious-care": {
+  "stem": "A client with a history of hypothyroidism arrives at the emergency department with decreased consciousness, a temperature of 31 °C and slow breathing. Myxedema coma is diagnosed and IV levothyroxine is prescribed. Which nursing actions are appropriate? Select all that apply.",
+  "options": {
+   "a": "Rewarm gradually with blankets and confirm core temperature with a low-reading thermometer.",
+   "b": "Raise the temperature rapidly with a heat lamp.",
+   "c": "Monitor breathing and oxygen saturation closely and use sedatives only with great caution.",
+   "d": "Give a prescribed sedative first if the client seems anxious."
+  },
+  "explanation": "In myxedema coma severe hypothermia can be missed with an ordinary thermometer, so a low-reading thermometer is needed, and rapid rewarming can cause hypotension and arrhythmias, so rewarming is gradual. These clients clear drugs slowly and already have depressed breathing, so respiration and oxygenation are monitored and CNS-depressing drugs such as sedatives are used with great caution. Option b is rapid rewarming and d can worsen respiratory depression."
+ },
+ "practice-methimazole-agranulocytosis-warning": {
+  "stem": "A nurse is teaching a client with Graves disease who has just started methimazole. Which client statement shows understanding?",
+  "options": {
+   "a": "\"If I get a fever or sore throat, I will stop the medicine and call right away.\"",
+   "b": "\"Once I feel better, I will stop the medicine without telling my provider.\"",
+   "c": "\"If I get a fever, I will take a fever reducer and mention it at my next clinic visit.\"",
+   "d": "\"Weight gain from this medicine is normal, so I will not worry.\""
+  },
+  "explanation": "Agranulocytosis is a rare effect of methimazole that raises infection risk, and fever and sore throat are the most common signs, so the client should stop the drug and contact the provider right away. Stopping on one's own or treating the fever and waiting could let a serious infection go unnoticed. Option d is an unrelated misconception that has nothing to do with side-effect reporting."
+ },
+ "practice-dumping-syndrome-diet-teaching": {
+  "stem": "A nurse is giving diet teaching to a client with dumping syndrome after gastric surgery. Which instructions are appropriate? Select all that apply.",
+  "options": {
+   "a": "Eat about six small meals a day instead of three large ones.",
+   "b": "Drink plenty of water along with meals.",
+   "c": "Lie down and rest for about 30 minutes after eating.",
+   "d": "Choose complex carbohydrates such as whole grains and vegetables instead of candy and sugary drinks."
+  },
+  "explanation": "For dumping syndrome, clients eat small, frequent meals, rest lying down for about 30 minutes after eating, and choose complex carbohydrates over simple sugars. Fluids should wait until at least 30 minutes after the meal, so drinking plenty with meals (b) is wrong because liquid can speed food into the small intestine and worsen symptoms."
+ },
+ "practice-crohn-vs-ulcerative-colitis-features": {
+  "stem": "A client admitted with chronic diarrhea, abdominal pain and weight loss is diagnosed with Crohn disease. Which features apply to Crohn disease compared with ulcerative colitis? Select all that apply.",
+  "options": {
+   "a": "Lesions skip areas, leaving normal bowel between diseased segments.",
+   "b": "Inflammation starts in the rectum and spreads continuously upward.",
+   "c": "Fistulas may form between bowel loops or around the anus.",
+   "d": "Malabsorption may cause vitamin D and B12 deficiency."
+  },
+  "explanation": "Crohn disease is marked by skip lesions, transmural inflammation, and fistulas and abscesses, and malabsorption can lead to vitamin D and B12 deficiency. Starting in the rectum and spreading continuously is a feature of ulcerative colitis, so b is wrong. Ulcerative colitis typically has bloody diarrhea and does not cause fistulas."
+ },
+ "practice-sickle-cell-crisis-acute-chest-warning": {
+  "stem": "A client with sickle cell disease is hospitalized for limb pain. Today the client has a new temperature of 38.9 °C and chest pain, and oxygen saturation is 89%. What should the nurse do first?",
+  "options": {
+   "a": "Give the analgesic only and reassess pain in 1 hour.",
+   "b": "Apply oxygen and immediately report possible acute chest syndrome to the provider.",
+   "c": "Prepare a transfusion because this is an uncomplicated pain crisis.",
+   "d": "Let the client rest in bed for the fever and hand it off to the next shift."
+  },
+  "explanation": "New fever, chest pain and hypoxemia in a client with sickle cell disease suggest acute chest syndrome, a common and rapidly worsening cause of death. Because the client is hypoxic, give oxygen and report right away so chest imaging, antibiotics and other treatment can start. Only reassessing pain or handing off delays care, and transfusion does not help an uncomplicated painful crisis."
+ },
+ "practice-femoral-cath-site-bleeding-response": {
+  "stem": "A client who had cardiac catheterization through the femoral artery has blood seeping through the groin dressing. What should the nurse do first?",
+  "options": {
+   "a": "Leave the dressing in place and recheck in 30 minutes.",
+   "b": "Have the client lie down, apply direct pressure to the insertion site, and call for help.",
+   "c": "Bend the leg into a comfortable position.",
+   "d": "Walk the client to improve blood flow."
+  },
+  "explanation": "When bleeding appears at the groin insertion site, the client lies down and the nurse applies direct pressure to the site, calling for help if it continues. Ignoring it risks hematoma or major bleeding, and bending the leg or walking will worsen the bleeding."
+ },
+ "practice-bronchoscopy-npo-until-gag-returns": {
+  "stem": "A client who has just had a bronchoscopy says, \"I am thirsty and want some water.\" The throat is still numb and the cough is weak. What is the nurse's best response?",
+  "options": {
+   "a": "\"You may take a single slow sip.\"",
+   "b": "\"Please do not eat or drink until your gag reflex returns. I will tell you when it does.\"",
+   "c": "\"A small piece of ice is fine.\"",
+   "d": "\"If you cough hard, you can drink right away.\""
+  },
+  "explanation": "The throat is anesthetized during the test, so the client stays NPO until the gag reflex returns to prevent aspiration. Even a sip or ice is unsafe without a swallowing reflex, and a hard cough does not prove the reflex is back. After it returns, start with small amounts, and report fever, coughing up blood, chest pain, or trouble breathing."
+ },
+ "practice-raised-icp-cushing-reflex-response": {
+  "stem": "A client with an intracranial hemorrhage now has blood pressure 188/74 mm Hg, pulse 48/min, and irregular breathing. The head of the bed is flat and the head is turned to the right. What is the nurse's best action?",
+  "options": {
+   "a": "Raise the head of the bed to 30 degrees, keep the head midline, and notify the provider immediately.",
+   "b": "Keep the client flat and ask only for an antihypertensive.",
+   "c": "Suction the airway frequently because the breathing is irregular.",
+   "d": "Recheck vital signs in 30 minutes and report if they change."
+  },
+  "explanation": "High systolic pressure with a widened pulse pressure, bradycardia and irregular breathing is the Cushing reflex, an emergency sign of sharply raised intracranial pressure. Raising the head of the bed to 30 degrees and keeping the head midline aids venous drainage, and the nurse reports immediately. Requesting only an antihypertensive misses the cause (cerebral perfusion must be maintained), suctioning can raise intracranial pressure, and waiting 30 minutes is a dangerous delay."
+ },
+ "practice-ckd-complications-diet-teaching": {
+  "stem": "A client with chronic kidney disease and high serum potassium and phosphorus receives diet teaching. Which client statement shows understanding?",
+  "options": {
+   "a": "\"To avoid salt, I will use a salt substitute.\"",
+   "b": "\"I will drain canned fruit and throw out the liquid.\"",
+   "c": "\"I will take my phosphate binder on an empty stomach, apart from meals.\"",
+   "d": "\"To protect my kidneys, I will stop eating protein completely.\""
+  },
+  "explanation": "Draining canned fruit and discarding the liquid lowers potassium intake. Salt substitutes often contain potassium chloride and risk hyperkalemia, and phosphate binders must be taken with meals so they bind phosphorus in the food. Too little protein can cause malnutrition, so the client should balance protein with a dietitian."
+ },
+ "practice-acute-cholecystitis-murphy-sign-care": {
+  "stem": "A client is hospitalized with right upper quadrant pain and vomiting after a fatty meal. When the nurse palpates the right upper abdomen, the client stops breathing in because of pain during deep inspiration. If acute cholecystitis is diagnosed, which initial treatment should the nurse expect?",
+  "options": {
+   "a": "NPO status, IV fluids and analgesics, with early cholecystectomy planned.",
+   "b": "A high-fat meal to empty the gallbladder.",
+   "c": "Oral antibiotics only and discharge to outpatient care.",
+   "d": "Abdominal massage to move the gallstone along."
+  },
+  "explanation": "Halting inspiration during right upper quadrant palpation is a positive Murphy sign, consistent with acute cholecystitis. Treatment includes admission with nothing by mouth, IV fluids and analgesics, antibiotics as needed, and early cholecystectomy. A fatty meal makes the gallbladder contract and worsens pain, and outpatient oral antibiotics or abdominal massage do not relieve the obstruction and are unsafe."
+ },
+ "practice-wernicke-thiamine-before-glucose": {
+  "stem": "A 62-year-old client with a long history of alcohol use disorder arrives in the emergency department with confusion, a wide-based unsteady gait, and horizontal nystagmus. The blood glucose is 58 mg/dL. What should the nurse prepare first?",
+  "options": {
+   "a": "Give 50% dextrose IV first and give thiamine after the client is stable.",
+   "b": "Give IV thiamine first, then be ready to give glucose as needed.",
+   "c": "Give lorazepam and observe until the client regains consciousness.",
+   "d": "Obtain an order for an oral B-complex vitamin to take with meals."
+  },
+  "explanation": "Confusion, gait ataxia, and eye movement abnormalities are typical of Wernicke encephalopathy. Giving glucose before thiamine in a thiamine-deficient client can trigger or worsen the condition, so parenteral thiamine is given first when consciousness is reduced (b). Giving glucose first (a) is unsafe. Lorazepam does not treat the cause and may further depress consciousness (c). Oral vitamins cannot supply the dose and speed needed in the acute phase (d)."
+ },
+ "practice-disulfiram-hidden-alcohol-teaching": {
+  "stem": "The nurse is teaching a client who has just been prescribed disulfiram. Select all correct teaching points. Select all that apply.",
+  "options": {
+   "a": "Medicines that contain alcohol, such as cough syrups and tonics, can also cause a reaction, so ingredients should be checked.",
+   "b": "Cooking sauces and vinegars contain almost no alcohol, so they are safe to eat.",
+   "c": "The client can still react to alcohol for up to 14 days after stopping the drug.",
+   "d": "Alcohol in aftershave lotions and back-rub products should also be avoided."
+  },
+  "explanation": "The disulfiram label warns against hidden alcohol in sauces, vinegars, and cough syrups, as well as tonics and lotions (a, d). A reaction can occur for up to 14 days after the last dose (c). Sauces and vinegars are classic examples of hidden alcohol, so calling them safe is wrong (b)."
+ },
+ "practice-alcohol-use-disorder-family-enabling": {
+  "stem": "The wife of a client with alcohol use disorder tells the nurse, \"He says he has no problem. I think he will stop if I call his work to say he is sick and throw away his bottles.\" What is the nurse's most therapeutic response?",
+  "options": {
+   "a": "\"You need to monitor him more closely so he cannot drink.\"",
+   "b": "\"He denies it because his willpower is weak, so confront him directly.\"",
+   "c": "\"I can see you are trying to help. But covering for him can keep the problem going. Shall we look at how to set limits and at the family support group Al-Anon?\"",
+   "d": "\"Family involvement makes things worse, so it is best that you stay out of it completely.\""
+  },
+  "explanation": "The wife's actions come from love but are enabling behaviors that shield him from consequences. Acknowledging her intent, explaining that covering for him can sustain the problem, and offering boundary setting and a support group such as Al-Anon is most therapeutic (c). Monitoring (a) increases control and conflict, and blaming willpower and confronting (b) strengthens denial. Excluding the family (d) removes support and education."
+ },
+ "practice-acute-mania-milieu-nutrition-limits": {
+  "stem": "A client admitted with acute mania paces the hallway constantly, cannot sit during meals, and has recently lost weight. Select all appropriate nursing interventions. Select all that apply.",
+  "options": {
+   "a": "Assign a quiet, low-stimulation room and avoid group and competitive activities.",
+   "b": "Offer high-calorie, high-protein foods and drinks that can be eaten while walking, often.",
+   "c": "Involve the client in competitive group games to burn off energy.",
+   "d": "State limits briefly and calmly once, and have all staff apply them the same way."
+  },
+  "explanation": "In mania, reduce stimulation (a), offer high-calorie, high-protein foods frequently that a moving client can eat (b), and state limits simply and apply them consistently (d). Competitive group games can raise agitation and aggression, so they are inappropriate (c)."
+ },
+ "practice-involuntary-admission-client-rights": {
+  "stem": "A client who was involuntarily admitted asks, \"Now that I am admitted, I have no rights left and cannot refuse medication, right?\" Select all appropriate explanations by the nurse. Select all that apply.",
+  "options": {
+   "a": "You have the right to the help of an attorney.",
+   "b": "You can refuse medication unless it is an emergency or a court orders it.",
+   "c": "Being admitted involuntarily automatically gives the hospital all treatment decision-making authority.",
+   "d": "Even if you think the admission is unjustified, there is no way to challenge it."
+  },
+  "explanation": "A client who is involuntarily admitted keeps the right to an attorney (a) and can refuse medication unless there is an emergency or a court order (b). Admission alone does not hand all treatment decisions to the hospital (c), and there are proceedings in which the client can challenge the admission with counsel (d)."
+ },
+ "practice-sexual-assault-survivor-care": {
+  "stem": "A client who was sexually assaulted one hour ago arrives crying in the emergency department and says, \"I feel so dirty. I want to shower.\" What is the nurse's most appropriate response?",
+  "options": {
+   "a": "Contact the police immediately regardless of the client's consent and have a statement taken.",
+   "b": "Delay all examination and evidence collection for several days until the client calms down.",
+   "c": "Ask in detail why the client did not resist, to clarify what happened.",
+   "d": "Acknowledge the wish to shower, explain why washing and changing clothes should wait to preserve evidence, and ask for consent at each step of the examination."
+  },
+  "explanation": "Empathizing, explaining why washing and changing clothes should wait to preserve evidence, and obtaining consent at every step while providing privacy and support is trauma-informed care (d). Police are notified only if the client consents (a). Evidence weakens over time, so waiting days is inappropriate (b). Asking why the client did not resist can feel like blame and retraumatize (c)."
+ },
+ "practice-fetal-heart-rate-deceleration-types": {
+  "stem": "The nurse reviews the fetal heart rate tracing of a client in labor. Select all correct statements. Select all that apply.",
+  "options": {
+   "a": "Early decelerations, which dip with the contraction and return, are related to fetal head compression and are common and expected.",
+   "b": "Abrupt variable decelerations are related to umbilical cord compression, so a change in maternal position is tried.",
+   "c": "Late decelerations that drop after the contraction relate to reduced placental blood flow, so fetal hypoxia is suspected and corrective actions are taken.",
+   "d": "Late decelerations that drop after the contraction are caused by fetal head compression, so observation alone is enough."
+  },
+  "explanation": "Early decelerations are a common finding related to head compression (a). Variable decelerations are linked to cord compression, and measures such as repositioning are tried (b). Late decelerations suggest reduced placental blood flow and possible fetal hypoxia, so correction is needed (c). Attributing late decelerations to head compression and only observing is dangerous (d)."
+ },
+ "practice-labor-phases-active-pushing-guidance": {
+  "stem": "A nulliparous client is 6 cm dilated with regular, strong contractions. She says, \"I want to push.\" What is the nurse's most appropriate action?",
+  "options": {
+   "a": "Let the client push immediately as she wishes.",
+   "b": "Send the client home because this is the latent phase, until labor becomes stronger.",
+   "c": "Coach breathing techniques so she avoids pushing until the cervix is fully dilated, and keep assessing dilation and fetal descent.",
+   "d": "Place the client in a birthing position and direct pushing because the second stage has begun."
+  },
+  "explanation": "Six centimeters is the active phase, and pushing before full dilation can exhaust the client and tear the cervix. Coach breathing and keep assessing dilation and descent (c). Allowing immediate pushing or treating this as the second stage is inappropriate (a, d), and sending an active-phase client home as if in latent labor is wrong (b)."
+ },
+ "practice-caput-vs-cephalohematoma": {
+  "stem": "A 2-day-old newborn has a firm swelling over the right parietal bone that stops at the bone's edge and does not cross the suture line. What is the nurse's most appropriate assessment and teaching?",
+  "options": {
+   "a": "It is a cephalohematoma, a subperiosteal bleed that resolves over weeks. Bilirubin may rise, so observe for jaundice.",
+   "b": "It is caput succedaneum, a subcutaneous swelling that crosses suture lines, so jaundice monitoring is not needed.",
+   "c": "It is a cephalohematoma, so the collected blood must be drained with a needle immediately.",
+   "d": "It is definite evidence of intracranial bleeding, so explain severe brain injury to the parents."
+  },
+  "explanation": "A swelling confined to one bone that does not cross sutures is a cephalohematoma, a subperiosteal hemorrhage. It resolves over weeks, and breakdown of the blood can cause hyperbilirubinemia and anemia, so observe for jaundice (a). Caput succedaneum crosses suture lines (b). A cephalohematoma usually needs no treatment and is not drained with a needle (c), and it does not mean intracranial bleeding (d)."
+ },
+ "practice-newborn-circumcision-aftercare": {
+  "stem": "The mother of a newborn who had a circumcision receives discharge teaching. A yellow crust has formed around the head of the penis. Which teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "The yellow crust is a sign of infection, so wipe it all off with an alcohol swab.",
+   "b": "Apply petroleum jelly after each cleaning for the first 4 days, and the yellow crust is harmless. Call right away for bleeding of more than a few drops or no urine for more than 8 hours.",
+   "c": "Soak the baby in a tub for a long time every day so the crust falls off sooner.",
+   "d": "Even if the baby has not urinated for more than 8 hours, wait about a day and see."
+  },
+  "explanation": "A yellow crust after circumcision is a harmless, normal healing finding and should not be removed. Apply petroleum jelly for the first 4 days, and call right away for bleeding of more than a few drops or no urine for more than 8 hours (b). Alcohol irritates the area (a), and tub baths are avoided for 7 days (c). Inability to urinate is an urgent sign (d)."
+ },
+ "practice-pap-test-preparation-intervals": {
+  "stem": "A 28-year-old woman has scheduled a routine Pap test. Which pre-test teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "Douche right before the test so you arrive clean.",
+   "b": "Menstrual blood makes the test most accurate, so schedule it on a day of your period.",
+   "c": "Use a contraceptive jelly the evening before to protect the tissue.",
+   "d": "For 48 hours before the test, avoid intercourse, douching, tampons, and vaginal creams, and if possible have the test when you are not menstruating."
+  },
+  "explanation": "For 48 hours before a Pap test, avoid intercourse, douching, tampons, and vaginal creams or jellies, and avoid menstruation if possible (d). Douching washes cells away (a), and menstrual blood obscures the sample (b). Vaginal jellies and contraceptive products should also be avoided for 48 hours (c)."
+ },
+ "practice-piaget-stages-pediatric-teaching": {
+  "stem": "A 5-year-old child is having surgery tomorrow, and the nurse plans preoperative teaching. Which method best fits this child's stage of cognitive development?",
+  "options": {
+   "a": "Use doll role-play and show real equipment directly, explaining in short, concrete words.",
+   "b": "Logically explain hypothetical situations such as \"what would happen if the anesthesia did not work.\"",
+   "c": "Have the caregiver hold the child and provide only sensory stimulation without verbal explanation.",
+   "d": "Show a diagram of the surgery and give a long logical explanation of cause and effect step by step."
+  },
+  "explanation": "A 5-year-old is in the preoperational stage, using pretend play and symbolic thinking from their own viewpoint. Doll role-play, demonstrating real equipment, and short concrete explanations fit (a). Hypothetical reasoning belongs to the formal operational stage (b), and sensory-only approaches suit sensorimotor infants (c). Long logical diagram-based explanations suit older children (d)."
+ },
+ "practice-normal-aging-vs-red-flags": {
+  "stem": "A nurse assesses a 78-year-old resident of a long-term care facility. Which finding should be reported to the provider immediately?",
+  "options": {
+   "a": "The resident reports difficulty hearing high-pitched sounds.",
+   "b": "The skin is thinner and drier than before.",
+   "c": "The resident feels the urge to urinate but cannot, and the lower abdomen is distended.",
+   "d": "The resident goes to the bathroom more often during the day because the bladder holds less."
+  },
+  "explanation": "An urge to urinate with inability to void and a distended lower abdomen suggests urinary retention, which needs immediate medical evaluation (c). Reduced high-frequency hearing (a), thinner dry skin (b), and more frequent urination from lower bladder capacity (d) are normal aging changes."
+ },
+ "practice-alpha-blocker-first-dose-orthostatic-hypotension": {
+  "stem": "A 68-year-old man with benign prostatic hyperplasia has been prescribed doxazosin 1 mg for the first time and asks how to take it. Which teaching points by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Tell him he may feel dizzy or faint after the first dose, so he should take the first dose at bedtime.",
+   "b": "If he feels dizzy, have him get up and walk around so the symptoms pass.",
+   "c": "Tell him to rise slowly after lying down and to avoid driving for 24 hours after the first dose or a dose increase.",
+   "d": "If he feels dizzy, let him stop the drug on his own and restart the same dose a few days later."
+  },
+  "explanation": "Alpha-blockers such as doxazosin can cause orthostatic hypotension and syncope within a few hours of the first dose or a dose increase. That is why the first dose is taken at bedtime (a) and why the client changes position slowly and avoids driving for 24 hours (c). Getting up and walking while dizzy raises the risk of fainting and falls; he should sit or lie down instead (b). Stopping on his own and restarting at the same dose can bring back first-dose hypotension, and therapy interrupted for days should restart at the initial dose under the prescriber's direction (d)."
+ },
+ "practice-rivaroxaban-teaching-after-joint-replacement": {
+  "stem": "A client being discharged after total knee replacement has been prescribed rivaroxaban. Which teaching by the nurse is most appropriate?",
+  "options": {
+   "a": "If a dose is missed, take a double dose at the next scheduled time to make up for it.",
+   "b": "Easy bruising or bleeding gums are normal effects of this drug and need no attention.",
+   "c": "Report bleeding signs such as bleeding gums or blood in the urine or stool, and never double the next dose to make up for a missed one.",
+   "d": "Have a weekly INR drawn and adjust the dose according to the result."
+  },
+  "explanation": "Bleeding is the key adverse effect of rivaroxaban, so clients should report signs such as bleeding gums, nosebleeds, or blood in the urine or stool. A missed dose is taken as soon as it is remembered unless the next dose is near, in which case it is skipped; doses are never doubled (c). Doubling raises bleeding risk (a), and treating bleeding signs as normal can hide dangerous bleeding (b). INR monitoring is used for warfarin; rivaroxaban doses are not adjusted by routine INR testing (d)."
+ },
+ "practice-baclofen-sedation-abrupt-withdrawal": {
+  "stem": "A client with a spinal cord injury who has taken baclofen for several months says they are too sleepy during the day and want to quit the drug. What is the nurse's most appropriate teaching?",
+  "options": {
+   "a": "Stopping on their own is fine if the sleepiness is severe; wait until it goes away.",
+   "b": "Stopping suddenly can cause hallucinations and seizures, so talk with the prescriber about tapering the dose, and avoid driving and alcohol meanwhile.",
+   "c": "The sleepiness is temporary, so try raising the dose on their own and drinking coffee in the morning.",
+   "d": "Use alcohol instead of the drug to relax the muscles."
+  },
+  "explanation": "Abrupt withdrawal of baclofen can cause hallucinations and seizures, so even when sleepiness is bothersome the dose should be reduced slowly with the prescriber. Until then the client avoids driving, hazardous machinery, and alcohol (b). Stopping alone risks withdrawal (a), raising the dose on their own can worsen sedation (c), and alcohol adds to the CNS depression (d)."
+ },
+ "practice-laminectomy-postoperative-nursing-care": {
+  "stem": "A client is on the unit on the first day after lumbar laminectomy. Which nursing interventions should the nurse provide? Select all that apply.",
+  "options": {
+   "a": "Use log-rolling when changing position so the spine is not twisted.",
+   "b": "Check strength, sensation, and movement of both legs at regular intervals and report any new weakness immediately.",
+   "c": "Report clear drainage on the dressing or a headache that worsens when sitting up as possible cerebrospinal fluid leak.",
+   "d": "If the client cannot void, simply wait without assessment until they urinate on their own."
+  },
+  "explanation": "After laminectomy the nurse uses log-rolling to keep the spine aligned (a) and checks leg strength, sensation, and movement regularly so that new weakness is reported at once (b). Clear drainage or a headache that worsens upright suggests a cerebrospinal fluid leak (c). Inability to void or a distended bladder may reflect nerve compression or retention and must be assessed and reported, not just watched (d)."
+ },
+ "practice-crutch-fitting-and-gaits": {
+  "stem": "A client with a left ankle fracture who must not bear weight is learning to walk with crutches. Which statement shows the client understands correctly?",
+  "options": {
+   "a": "I will keep the tops of the crutches tight against my armpits and rest my weight on them.",
+   "b": "Going up stairs, I will lift my injured leg first and then my good leg.",
+   "c": "When walking, I will step forward with my good leg first and then bring the crutches and injured leg after it.",
+   "d": "The crutch tops should sit two to three finger widths below my armpits, I bear weight on my hands, and I move both crutches and the injured leg forward together."
+  },
+  "explanation": "Crutch tops sit two to three finger widths below the axilla and weight is carried by the hands and arms. For a leg that cannot bear weight the 3-point gait is used: both crutches and the injured leg go forward together, then the good leg follows (d). Bearing weight on the armpits can damage the nerves (a), going up stairs the good leg leads (\"up with the good\") (b), and moving the good leg first does not match the 3-point sequence (c)."
+ },
+ "practice-hemiparesis-transfer-and-positioning": {
+  "stem": "A nurse is moving a client with left hemiparesis from a stroke from the bed to a wheelchair. Which action is most appropriate?",
+  "options": {
+   "a": "Place the wheelchair close on the client's right (strong) side with the brakes locked, have the client push up with the right arm, and support the left arm.",
+   "b": "Place the wheelchair on the client's left (weak) side and pull the left arm to bring the client to standing.",
+   "c": "Pull up under both of the client's armpits to transfer as quickly as possible.",
+   "d": "Leave the wheelchair brakes unlocked so the client can slide naturally into the seat."
+  },
+  "explanation": "For a client with hemiparesis the wheelchair is placed on the strong side with the brakes locked, the client pushes up with the strong arm, and the weak arm is supported but never pulled (a). Moving toward the weak side or pulling the paralyzed arm risks shoulder injury (b), pulling under the armpits risks shoulder damage and falls (c), and unlocked brakes allow the chair to move and cause a fall (d)."
+ },
+ "practice-intramuscular-injection-site-selection": {
+  "stem": "A nurse is giving an intramuscular vaccine to a 4-month-old infant. Which injection site is most appropriate?",
+  "options": {
+   "a": "Dorsogluteal",
+   "b": "Deltoid",
+   "c": "Vastus lateralis",
+   "d": "Biceps brachii"
+  },
+  "explanation": "In infants younger than about 18 months the vastus lateralis is the best-developed muscle and the preferred IM site (c). The dorsogluteal site lies close to the sciatic nerve and large vessels and is not preferred (a). The deltoid lacks enough mass in infants and becomes preferred in older children (b), and the biceps is not an IM injection site (d)."
+ },
+ "practice-hospital-fire-response-race-pass": {
+  "stem": "A nurse finds a wastebasket on fire in the hallway outside a client's room. Which actions are consistent with RACE and PASS? Select all that apply.",
+  "options": {
+   "a": "Move the clients nearest the fire to safety first.",
+   "b": "Activate the fire alarm and call the facility's emergency number.",
+   "c": "Close nearby room doors to keep smoke and fire from spreading, without locking them.",
+   "d": "When using an extinguisher, aim at the top of the flames and spray from top to bottom."
+  },
+  "explanation": "Under RACE the nurse rescues endangered clients first (a), sounds the alarm and reports the fire (b), and closes doors without locking them to contain the fire (c). Extinguishing is attempted only when it is safe and the nurse is trained. With PASS the nozzle is aimed at the base of the fire and swept side to side, not at the top of the flames, so d is incorrect."
+ },
+ "practice-mri-safety-screening": {
+  "stem": "A client scheduled for an MRI says a pacemaker was implanted a few years ago and is currently receiving oxygen from a portable steel tank. What is the nurse's most appropriate action?",
+  "options": {
+   "a": "Secure the oxygen tank to the bed and take it into the scanner room.",
+   "b": "Tell the radiology team about the pacemaker so it can be evaluated before the scan, and keep the steel oxygen tank out of the scanner room.",
+   "c": "Proceed with the usual procedure because a pacemaker is too small to be affected.",
+   "d": "Ask only about claustrophobia and check for metal after the scan."
+  },
+  "explanation": "MRI uses a strong magnetic field, so pacemakers, metal implants, and magnetic equipment must be identified before the scan and assessed by the radiology team. A steel oxygen tank can be pulled toward the magnet and stays out of the scanner room (b). Taking the tank in (a), assuming the pacemaker is unaffected (c), or delaying the metal screen until after the scan (d) all put the client and equipment at risk."
+ },
+ "practice-internal-radiation-brachytherapy-safety": {
+  "stem": "A nurse changing the linens of a client receiving temporary internal radiation therapy for cervical cancer finds an object that appears to be a radioactive source on the sheet. What should the nurse do first?",
+  "options": {
+   "a": "Put on gloves, pick it up by hand, and place it back inside the client.",
+   "b": "Throw it in the regular medical waste container and report it to the next shift.",
+   "c": "Move the client to another room and leave the source on the bed.",
+   "d": "Without touching it, pick it up with long-handled forceps, place it in a lead container, and notify the radiation safety officer and the provider immediately."
+  },
+  "explanation": "A dislodged source is never handled with bare hands. Using the long-handled forceps kept near the room to place it in a lead container fits the time, distance, and shielding principles, and the radiation safety officer and provider are notified at once (d). Picking it up by hand exposes the nurse's hands (a), throwing it in regular waste spreads the radiation hazard (b), and leaving it on the bed exposes other people (c)."
+ },
+ "practice-incident-report-principles": {
+  "stem": "A night nurse finds a client on the floor beside the bed and has ensured the client's safety and notified the provider. Which actions regarding the incident report and the chart are appropriate? Select all that apply.",
+  "options": {
+   "a": "Write only the objective facts that were observed in the report, without guesses or opinions.",
+   "b": "Complete the report as soon as possible after the client is safe and treated.",
+   "c": "Document in the chart what happened, the assessment, the interventions, and the provider notification, objectively.",
+   "d": "Write \"incident report completed\" in the chart and file a copy of the report with the client's record."
+  },
+  "explanation": "An incident report is a nonpunitive safety tool: it contains only objective facts (a) and is completed as soon as possible once the client is safe and treated (b). The chart records the event itself, the assessment, interventions, and provider notification (c). The report is not part of the medical record, so the chart does not mention that a report was filed and no copy is placed in the record (d)."
+ },
+ "practice-appendicitis-perforation-warning-signs": {
+  "stem": "A client admitted with right lower quadrant pain and suspected appendicitis suddenly says, \"The pain is almost gone.\" What is the nurse's most appropriate action?",
+  "options": {
+   "a": "Reduce the analgesic and keep watching because this is a sign of improvement.",
+   "b": "Apply a warm compress to the abdomen to relieve the remaining discomfort.",
+   "c": "Report to the provider immediately for possible perforation and assess for signs of peritonitis such as a rigid abdomen, fever, and tachycardia.",
+   "d": "Give a laxative to empty the bowel."
+  },
+  "explanation": "In suspected appendicitis, sudden relief of pain can mean the appendix has ruptured, not that the client is improving. It can progress to peritonitis, so the nurse reports at once and assesses for peritoneal signs (c). Treating it as improvement can miss an emergency (a), and heat and laxatives can increase inflammation and the risk of perforation (b, d)."
  }
 }

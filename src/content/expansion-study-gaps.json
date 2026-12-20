@@ -1,0 +1,3345 @@
+[
+ {
+  "concept": {
+   "id": "alteplase-ischemic-stroke-bleeding-precautions",
+   "categoryId": "cat-pharm",
+   "title": "Alteplase 투여 후 출혈 예방과 혈압 관리",
+   "englishTitle": "Bleeding precautions and BP control after alteplase",
+   "tag": "뇌졸중 약물",
+   "summary": "Alteplase(tPA)는 증상 발생 후 제한된 시간 안에 허혈성 뇌졸중에 쓰는 혈전용해제로, 뇌출혈 위험이 있습니다. 투여 후 24시간 동안 혈압을 180/105 mmHg 미만으로 유지하고 항응고제·항혈소판제와 침습적 처치를 피합니다.",
+   "notes": [
+    "투여 전에는 CT로 뇌출혈을 배제하고 수축기 185 mmHg, 이완기 105 mmHg 미만으로 혈압을 조절해야 합니다. 투여 후에도 nicardipine, labetalol, clevidipine 같은 정맥 약물로 혈압을 180/105 mmHg 미만으로 24시간 이상 유지하며, 활력징후와 신경학적 상태를 자주 확인합니다.",
+    "tPA를 투여한 뒤 24시간 동안은 항응고제와 항혈소판제를 쓰지 않습니다. 비압박성 혈관의 동맥 천자나 불필요한 침습적 처치는 출혈 위험을 높이므로 피하고, 두통 악화, 의식 저하, 구토, 혈압 상승, 잇몸·소변·대변 출혈이 보이면 즉시 보고합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 허혈성 뇌졸중",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/ischemic-stroke"
+   }
+  },
+  "question": {
+   "id": "practice-alteplase-ischemic-stroke-bleeding-precautions",
+   "revision": 1,
+   "topicIds": [
+    "alteplase-ischemic-stroke-bleeding-precautions"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "risk-reduction",
+   "kind": "multiple_select",
+   "stem": "급성 허혈성 뇌졸중 환자가 alteplase 정맥 투여를 마쳤습니다. 이후 24시간 동안 간호 계획에 포함해야 하는 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "지시에 따라 혈압을 자주 측정하고 180/105 mmHg 미만으로 유지되도록 한다."
+    },
+    {
+     "id": "b",
+     "text": "두통 악화, 의식 저하, 구토와 출혈 징후를 관찰하고 즉시 보고한다."
+    },
+    {
+     "id": "c",
+     "text": "재발 예방을 위해 즉시 heparin 정맥 주입을 시작한다."
+    },
+    {
+     "id": "d",
+     "text": "동맥혈 가스 검사를 위해 요골동맥을 천자한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b"
+   ],
+   "explanation": "Alteplase 투여 후에는 뇌출혈 위험 때문에 혈압을 180/105 mmHg 미만으로 24시간 이상 유지하고 출혈과 신경학적 악화를 면밀히 관찰합니다(a, b). 투여 후 24시간 동안은 항응고제와 항혈소판제를 쓰지 않으므로 heparin을 시작하는 것은 부적절합니다(c). 동맥 천자 같은 불필요한 침습적 처치도 출혈 위험을 높이므로 피합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "metformin-iodinated-contrast-hold",
+   "categoryId": "cat-pharm",
+   "title": "Metformin과 조영제: 투여 보류와 재개",
+   "englishTitle": "Holding metformin around iodinated contrast",
+   "tag": "당뇨 약물",
+   "summary": "Metformin 자체가 조영제 신병증을 일으키지는 않지만, 조영제로 급성 신손상이 생기면 젖산산증 위험이 커집니다. 신기능이 나쁜 환자는 보류하고 신기능을 확인한 뒤에 재개합니다.",
+   "notes": [
+    "요오드 조영제를 쓰는 검사에서 eGFR이 30 mL/min/1.73 m² 미만인 만성 신장병 환자, 급성 신손상 환자, 동맥 카테터 시술로 신장 색전 위험이 있는 환자는 조영제 투여 후 48시간 동안 metformin을 보류합니다. 보류하는 이유는 신기능이 떨어지면 metformin이 배설되지 못해 젖산산증이 생길 수 있기 때문입니다.",
+    "재개는 신기능을 다시 평가해 만족스러운 것을 확인한 뒤에 합니다. 간호사는 검사 전 크레아티닌과 eGFR, 복용 약물을 확인해 보류 여부를 처방자에게 확인하고, 검사 후에도 소변량과 신기능 검사 결과를 추적하며 근육통, 과호흡, 복통 같은 젖산산증 징후를 관찰합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 방사선 조영제와 조영제 반응",
+    "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions"
+   }
+  },
+  "question": {
+   "id": "practice-metformin-iodinated-contrast-hold",
+   "revision": 1,
+   "topicIds": [
+    "metformin-iodinated-contrast-hold"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "제2형 당뇨병으로 metformin을 복용하는 만성 신장병 환자(eGFR 25 mL/min/1.73 m²)가 내일 요오드 조영제를 쓰는 CT를 받습니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "평소처럼 복용하게 하고 검사 직후에도 바로 다시 복용하게 한다."
+    },
+    {
+     "id": "b",
+     "text": "조영제 투여 전후 metformin 보류 여부를 처방자에게 확인하고, 신기능을 재평가한 뒤에 재개하도록 한다."
+    },
+    {
+     "id": "c",
+     "text": "metformin이 조영제 신병증을 직접 일으키므로 영구 중단하도록 설명한다."
+    },
+    {
+     "id": "d",
+     "text": "검사 전 수분 섭취를 제한해 조영제 농도를 높인다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "eGFR이 낮은 환자는 조영제로 급성 신손상이 생기면 metformin이 축적되어 젖산산증 위험이 커집니다. 따라서 처방자에게 보류 여부를 확인하고, 신기능이 만족스러운 것을 확인한 뒤 재개합니다(b). 그대로 복용하면 위험합니다(a). Metformin 자체가 조영제 신병증을 일으키는 것은 아니므로 영구 중단은 근거가 없고(c), 수분 제한은 신손상 위험을 높입니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "sulfonylurea-sglt2-adverse-effects-teaching",
+   "categoryId": "cat-pharm",
+   "title": "Sulfonylurea·SGLT2 억제제 부작용 교육",
+   "englishTitle": "Teaching about sulfonylurea and SGLT2 inhibitor adverse effects",
+   "tag": "당뇨 약물",
+   "summary": "Sulfonylurea는 작용 시간이 길어 특히 노인에서 심한 저혈당이 올 수 있습니다. SGLT2 억제제는 생식기 진균 감염과 기립성 증상을 일으키고, 혈당이 많이 높지 않아도 케톤산증이 생길 수 있습니다.",
+   "notes": [
+    "Glimepiride, glipizide, glyburide 같은 sulfonylurea는 모두 저혈당을 일으킬 수 있고, 작용 시간이 긴 약은 약을 끊은 뒤에도 저혈당이 지속될 수 있습니다. 65세 초과, 불규칙한 식사나 운동, 신장·간 기능 저하가 위험 요인이므로 식사를 거르지 않게 하고 저혈당 증상과 대처법을 교육합니다.",
+    "SGLT2 억제제(empagliflozin, dapagliflozin 등)에서 가장 흔한 부작용은 생식기·요로 감염으로, 특히 진균 감염이 많습니다. 기립성 증상이 생길 수 있고, 혈당이 낮은 상태에서도 케톤산증이 생길 수 있어 진단이 늦어지기 쉽습니다. 구역, 구토, 복통, 심한 피로가 있으면 혈당이 정상 범위여도 보고하도록 교육합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 당뇨병 치료 약물",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/medications-for-diabetes-mellitus-treatment"
+   }
+  },
+  "question": {
+   "id": "practice-sulfonylurea-sglt2-adverse-effects-teaching",
+   "revision": 1,
+   "topicIds": [
+    "sulfonylurea-sglt2-adverse-effects-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "75세 제2형 당뇨병 환자가 glimepiride와 empagliflozin을 함께 시작합니다. 간호사가 해야 할 교육으로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "식사를 거르면 저혈당이 올 수 있으므로 식사를 규칙적으로 하고, 증상이 있으면 즉시 당분을 섭취한다."
+    },
+    {
+     "id": "b",
+     "text": "생식기 가려움이나 분비물이 생기면 진균 감염일 수 있으므로 알린다."
+    },
+    {
+     "id": "c",
+     "text": "구역, 구토, 복통이 있으면 혈당이 높지 않아도 케톤산증일 수 있으므로 즉시 알린다."
+    },
+    {
+     "id": "d",
+     "text": "혈당이 정상이면 케톤산증은 생길 수 없으므로 구역과 복통은 무시해도 된다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "Sulfonylurea는 작용 시간이 길어 노인에서 저혈당 위험이 크므로 규칙적인 식사와 저혈당 대처법을 교육합니다(a). SGLT2 억제제는 생식기 진균 감염을 흔히 일으키며(b), 혈당이 낮은 상태에서도 케톤산증이 생길 수 있어 구역, 구토, 복통은 즉시 보고해야 합니다(c). 혈당이 정상이어도 케톤산증이 가능하므로 d는 틀립니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "acetaminophen-overdose-acetylcysteine",
+   "categoryId": "cat-pharm",
+   "title": "Acetaminophen 과다복용과 acetylcysteine",
+   "englishTitle": "Acetaminophen overdose and acetylcysteine",
+   "tag": "중독 간호",
+   "summary": "Acetaminophen 과다복용은 초기에 증상이 없거나 가벼워도 24~96시간에 걸쳐 간독성이 진행합니다. 복용 4시간 이후 혈중 농도와 간 효소를 확인하고 acetylcysteine을 가능한 한 빨리 시작합니다.",
+   "notes": [
+    "급성 과다복용은 24시간 안에 약 150 mg/kg(성인 7.5~10 g) 이상일 때 독성이 생길 수 있습니다. 0~24시간에는 식욕부진, 구역, 구토 정도이고, 24~72시간에 우상복부 통증과 AST·ALT 상승이 나타나며, 72~96시간에 간부전이 정점에 이릅니다.",
+    "해독제인 N-acetylcysteine은 섭취 후 8시간 안에 시작할 때 가장 효과적이므로 증상이 없어도 기다리지 않습니다. 단회 급성 복용에서는 4시간 이후의 혈중 농도를 Rumack-Matthew 노모그램에 대입하고, AST, ALT, 빌리루빈, INR을 추적합니다. 간호사는 복용 시각과 양을 정확히 확인하고, 독성 가능성이 있으면 중독정보센터와 의료진에게 즉시 알립니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · Acetaminophen 중독",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/acetaminophen-poisoning"
+   }
+  },
+  "question": {
+   "id": "practice-acetaminophen-overdose-acetylcysteine",
+   "revision": 1,
+   "topicIds": [
+    "acetaminophen-overdose-acetylcysteine"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "20세 환자가 5시간 전 acetaminophen을 한 병 가까이 삼켰다며 내원했습니다. 지금은 구역 외에 다른 증상이 없습니다. 간호사가 가장 적절하게 준비할 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "증상이 없으므로 간독성 증상이 나타날 때까지 관찰한다."
+    },
+    {
+     "id": "b",
+     "text": "혈중 acetaminophen 농도와 AST, ALT, INR 검사를 준비하고 acetylcysteine 투여에 대비한다."
+    },
+    {
+     "id": "c",
+     "text": "호흡 억제를 대비해 naloxone을 먼저 투여한다."
+    },
+    {
+     "id": "d",
+     "text": "구역만 있으므로 수액을 권하고 귀가시킨다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "Acetaminophen 중독은 초기에 증상이 가벼워도 간독성이 24~96시간에 걸쳐 진행합니다. 복용 4시간 이후 혈중 농도와 간 효소, INR을 확인하고, 해독제 acetylcysteine은 8시간 안에 시작할 때 가장 효과적이므로 미리 준비합니다(b). 증상을 기다리면 치료 시기를 놓칠 수 있습니다(a). Naloxone은 오피오이드 해독제입니다(c). 구역만 있다고 귀가시키면 간독성을 놓칩니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "opioid-sedation-assessment-before-dose",
+   "categoryId": "cat-pharm",
+   "title": "오피오이드 투여 전 진정·호흡 평가",
+   "englishTitle": "Assessing sedation and breathing before an opioid dose",
+   "tag": "통증 간호",
+   "summary": "오피오이드를 투여하기 전에는 진정 수준과 호흡 상태를 평가해 다음 용량이 안전한지 판단합니다. 진정이 호흡 억제보다 먼저 나타나므로 졸림이 심해지면 투여를 보류하고 보고합니다.",
+   "notes": [
+    "진정 평가 도구(예: Pasero Opioid-induced Sedation Scale, POSS)에서 S, 1, 2는 허용 가능합니다. 3점(자주 졸고 대화 도중 잠에 빠짐)은 허용되지 않으며, 호흡과 진정을 면밀히 관찰하고 처방자에게 용량을 25~50% 줄이거나 비오피오이드 약물을 쓰도록 알립니다. 4점이면 오피오이드를 중단하고 지시에 따라 naloxone을 고려하며 처방자에게 알립니다.",
+    "진정은 약물의 최고 효과 시점 이후에 나타나고 호흡 억제는 통증 완화보다 늦게 나타날 수 있으므로, 이전 용량이 효과를 내기 전에 추가 용량을 주면(dose stacking) 치명적일 수 있습니다. 고위험 환자는 연속 산소포화도와 호기말 이산화탄소 감시를 고려합니다."
+   ],
+   "reference": {
+    "label": "AHRQ PSNet · 오피오이드 중복 투여 환자안전 사례",
+    "url": "https://psnet.ahrq.gov/web-mm/patient-safety-events-involving-opioid-dose-stacking"
+   }
+  },
+  "question": {
+   "id": "practice-opioid-sedation-assessment-before-dose",
+   "revision": 1,
+   "topicIds": [
+    "opioid-sedation-assessment-before-dose"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "수술 후 환자가 통증 7/10을 호소하며 PRN morphine 정맥 투여를 요청합니다. 환자는 대화 도중 자꾸 잠들고, 호흡수는 12회/분입니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "처방대로 즉시 morphine을 투여한다."
+    },
+    {
+     "id": "b",
+     "text": "투여를 보류하고 진정과 호흡을 면밀히 관찰하며, 처방자에게 용량 감량이나 비오피오이드 약물을 문의한다."
+    },
+    {
+     "id": "c",
+     "text": "환자가 깨어 말하고 있으므로 투여한 뒤 30분 뒤에 진정 수준을 재평가한다."
+    },
+    {
+     "id": "d",
+     "text": "즉시 naloxone을 정맥 투여한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "대화 도중 자꾸 잠드는 상태는 진정 수준이 허용되지 않는 단계로, 호흡 억제가 뒤따를 수 있는 경고입니다. 투여를 보류하고 면밀히 관찰하면서 처방자에게 용량 감량이나 비오피오이드 약물을 문의합니다(b). 그대로 투여하면 호흡 억제 위험이 커지고(a, c), naloxone은 진정이 더 심해 반응이 거의 없을 때 처방에 따라 고려합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "flumazenil-benzodiazepine-overdose-seizure-risk",
+   "categoryId": "cat-pharm",
+   "title": "Flumazenil과 장기 복용자의 발작 위험",
+   "englishTitle": "Flumazenil and seizure risk in long-term benzodiazepine users",
+   "tag": "중독 간호",
+   "summary": "Flumazenil은 benzodiazepine 수용체 길항제로 진정과 호흡 억제를 되돌릴 수 있지만, 발작을 유발할 수 있습니다. 장기 복용자에서는 금단 증상과 발작 위험 때문에 금기입니다.",
+   "notes": [
+    "대부분의 benzodiazepine 과다복용은 기도와 호흡, 순환 감시 같은 보조 요법만으로 회복하므로 flumazenil의 임상적 유용성은 분명하지 않습니다. 장기간 benzodiazepine을 복용한 환자, 발작 질환자, 경련 양상이 있는 환자, 삼환계 항우울제처럼 경련을 유발하는 약물을 함께 과다복용한 환자, 부정맥 환자에서는 금기입니다.",
+    "과다복용 상황에서는 이러한 금기 여부를 모르는 경우가 많으므로, 병력이 분명한 시술 중 호흡 억제에 가장 적합합니다. 간호사는 약물 복용력을 확인하고, 투여 시 발작에 대비해 기도 확보와 흡인 예방, 산소와 흡인기 준비, 지속적인 호흡·의식 감시를 합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 항불안제와 진정제",
+    "url": "https://www.msdmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/anxiolytics-and-sedatives"
+   }
+  },
+  "question": {
+   "id": "practice-flumazenil-benzodiazepine-overdose-seizure-risk",
+   "revision": 1,
+   "topicIds": [
+    "flumazenil-benzodiazepine-overdose-seizure-risk"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "수년간 lorazepam을 복용해 온 환자가 과다복용으로 졸리고 호흡이 느립니다. 처방자가 flumazenil을 지시했습니다. 간호사가 가장 먼저 해야 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "해독제이므로 즉시 빠르게 정맥 투여한다."
+    },
+    {
+     "id": "b",
+     "text": "장기 복용력 때문에 금단과 발작 위험이 있음을 처방자에게 알려 확인하고, 기도·호흡 보조와 발작 대비를 준비한다."
+    },
+    {
+     "id": "c",
+     "text": "Naloxone으로 바꾸어 투여해 달라고 요청한다."
+    },
+    {
+     "id": "d",
+     "text": "장기 복용자는 금단 위험이 없으므로 용량을 늘려도 된다고 설명한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "장기간 benzodiazepine을 복용한 환자에게 flumazenil을 투여하면 금단 증상과 발작이 유발될 수 있습니다. 간호사는 복용력을 처방자에게 알려 확인하고, 기도와 호흡 보조 및 발작 대비를 준비합니다(b). 즉시 빠르게 투여하는 것은 위험하고(a), naloxone은 오피오이드 길항제라 benzodiazepine에 효과가 없습니다(c). 장기 복용자도 금단 위험이 있으므로 d는 틀립니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "nsaid-adverse-effects-client-teaching",
+   "categoryId": "cat-pharm",
+   "title": "NSAIDs 부작용과 복용 교육",
+   "englishTitle": "NSAID adverse effects and client teaching",
+   "tag": "진통제",
+   "summary": "NSAIDs는 위장관 출혈·궤양, 신손상, 심혈관 위험을 높입니다. 식후에 복용하고 신장·심장 질환자는 사용 전 의료진과 상의하며, 검은 변이나 토혈은 즉시 보고합니다.",
+   "notes": [
+    "Ibuprofen 같은 NSAIDs는 음식과 함께 또는 식후에 복용하는 것이 좋습니다. 위출혈은 드물지만 심각한 부작용이며 고용량이나 장기 복용에서 위험이 커지고, 복통, 구토물에 피가 섞임, 검고 타르 같은 변, 창백함, 호흡곤란이 경고 신호입니다. 위궤양 병력자는 사용하지 않으며, naproxen이나 aspirin 같은 다른 NSAID와 함께 복용하지 않습니다.",
+    "신장 질환자는 NSAIDs를 사용하지 않아야 하고, 심장·간 질환자도 사용 전 의료진이나 약사와 상의해야 합니다. 신장 문제의 징후는 호흡곤란, 혈뇨, 발목·손발의 부종입니다. 간호사는 만성 신장병, 심부전, 항응고제 복용 여부를 확인해 안전한 대체 진통제를 처방자와 논의합니다."
+   ],
+   "reference": {
+    "label": "NHS · 성인용 ibuprofen",
+    "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+   }
+  },
+  "question": {
+   "id": "practice-nsaid-adverse-effects-client-teaching",
+   "revision": 1,
+   "topicIds": [
+    "nsaid-adverse-effects-client-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "multiple_select",
+   "stem": "만성 신장병이 있는 환자가 무릎 통증으로 ibuprofen을 사 먹어도 되는지 묻습니다. 간호사가 교육할 내용으로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "NSAIDs는 신장 질환이 있으면 사용하지 않아야 하므로 복용 전에 의료진이나 약사와 상의한다."
+    },
+    {
+     "id": "b",
+     "text": "복용해야 한다면 음식과 함께 또는 식후에 복용한다."
+    },
+    {
+     "id": "c",
+     "text": "검은 타르 같은 변, 토혈, 복통이 생기면 즉시 보고한다."
+    },
+    {
+     "id": "d",
+     "text": "통증이 심하면 naproxen이나 aspirin을 함께 복용해 효과를 높인다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "NSAIDs는 신손상 위험이 있어 신장 질환자는 사용하지 않아야 하므로 먼저 의료진과 상의합니다(a). 복용하는 경우에는 음식과 함께 복용해 위장 자극을 줄이고(b), 검은 변이나 토혈은 위장관 출혈의 징후라 즉시 보고합니다(c). 다른 NSAID나 aspirin과의 병용은 출혈과 신손상 위험을 높이므로 금지합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "salicylate-toxicity-signs-chronic-older-adults",
+   "categoryId": "cat-pharm",
+   "title": "Salicylate 독성의 징후와 노인의 만성 중독",
+   "englishTitle": "Signs of salicylate toxicity, including chronic toxicity in older adults",
+   "tag": "중독 간호",
+   "summary": "Aspirin 과다 시 이명, 과호흡, 구역·구토가 먼저 나타나고 이후 대사성 산증이 우세해집니다. 노인의 만성 중독은 혼돈, 열, 저산소증 등 패혈증이나 폐렴과 비슷하게 나타납니다.",
+   "notes": [
+    "급성 과다복용의 초기 징후는 구역, 구토, 이명, 과호흡입니다. Salicylate는 호흡 중추를 자극해 초기에는 호흡성 알칼리증을, 이후에는 대사성 산증을 일으키며, 뒤로 갈수록 과활동, 열, 혼돈, 경련으로 진행할 수 있습니다. 진단은 혈중 salicylate 농도, 동맥혈 가스, 전해질, 요 pH로 확인합니다.",
+    "만성 중독은 흔하지만 놓치기 쉽고 급성보다 더 심각한 경우가 많습니다. 특히 노인에서 미묘한 혼돈, 발열, 저산소증, 비심인성 폐부종, 탈수로 나타나 패혈증이나 폐렴처럼 보일 수 있습니다. 치료는 활성탄, 수액과 전해질 교정 후 중탄산염을 이용한 요 알칼리화이며, 호흡 억제제는 가능한 한 피하고 심한 경우 혈액투석을 합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · Aspirin 및 기타 salicylate 중독",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/aspirin-and-other-salicylate-poisoning"
+   }
+  },
+  "question": {
+   "id": "practice-salicylate-toxicity-signs-chronic-older-adults",
+   "revision": 1,
+   "topicIds": [
+    "salicylate-toxicity-signs-chronic-older-adults"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "관절염으로 고용량 aspirin을 장기간 복용하는 80세 환자가 이명, 빠르고 깊은 호흡, 혼돈, 미열로 내원했습니다. 간호사의 가장 적절한 판단은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "폐렴의 전형적인 증상이므로 항생제 투여만 준비한다."
+    },
+    {
+     "id": "b",
+     "text": "Salicylate 독성이 의심되므로 혈중 salicylate 농도와 동맥혈 가스 검사를 준비한다."
+    },
+    {
+     "id": "c",
+     "text": "불안 증상이므로 진정제를 먼저 투여한다."
+    },
+    {
+     "id": "d",
+     "text": "빠른 호흡을 줄이기 위해 호흡 억제제를 투여한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "이명과 과호흡은 salicylate 독성의 대표 징후이고, 노인의 만성 중독은 혼돈, 열 등 패혈증이나 폐렴처럼 보일 수 있습니다. 고용량 aspirin 복용력이 있으므로 salicylate 농도와 동맥혈 가스를 확인합니다(b). 폐렴으로만 판단하면 놓칠 수 있고(a), 진정제나 호흡 억제제는 호흡 보상을 방해해 산증을 악화시킬 수 있어 피합니다(c, d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "isoniazid-pyridoxine-hepatotoxicity-teaching",
+   "categoryId": "cat-pharm",
+   "title": "Isoniazid: pyridoxine과 간독성 징후 교육",
+   "englishTitle": "Isoniazid: pyridoxine and hepatotoxicity teaching",
+   "tag": "결핵 약물",
+   "summary": "Isoniazid는 말초신경병증 위험이 있는 환자에게 pyridoxine(비타민 B6)을 함께 줍니다. 식욕부진, 구역·구토, 진한 소변, 황달 같은 간염 징후가 있으면 복용을 멈추고 즉시 보고합니다.",
+   "notes": [
+    "당뇨병, 알코올 중독, 영양실조, 만성 신부전이 있으면 신경병증 위험이 높아 isoniazid와 함께 pyridoxine을 하루 25~50 mg 줍니다. 이미 말초신경병증이 있는 환자에게는 100 mg/일로 늘리도록 권고합니다. 손발의 지속적인 저림, 통증, 따끔거림은 복용 중단 후 진료가 필요한 증상입니다.",
+    "원인 모를 식욕부진, 구역·구토, 진한 소변, 황달이 있으면 복용을 중단하고 즉시 진료를 받게 하며, 지속적인 피로·허약, 열, 복통도 보고하도록 합니다. 치료 중에는 최소 월 1회 순응도, 결핵 증상, 이상 반응을 평가하고, 복용을 빠뜨리면 가능한 빨리 대처합니다. 고위험 환자에게는 직접 관찰 치료를 고려합니다."
+   ],
+   "reference": {
+    "label": "CDC · 결핵 질환의 치료",
+    "url": "https://www.cdc.gov/tb/hcp/treatment/tuberculosis-disease.html"
+   }
+  },
+  "question": {
+   "id": "practice-isoniazid-pyridoxine-hepatotoxicity-teaching",
+   "revision": 1,
+   "topicIds": [
+    "isoniazid-pyridoxine-hepatotoxicity-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "당뇨병이 있는 환자가 결핵 치료로 isoniazid를 시작합니다. 간호사의 교육으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "손발 저림 같은 신경병증 위험이 있어 pyridoxine이 함께 처방될 수 있으며, 식욕부진, 구토, 진한 소변, 황달이 있으면 즉시 알린다."
+    },
+    {
+     "id": "b",
+     "text": "증상이 좋아지면 스스로 복용을 중단해도 된다."
+    },
+    {
+     "id": "c",
+     "text": "눈이 노랗게 보여도 약이 효과를 내는 과정이므로 계속 복용한다."
+    },
+    {
+     "id": "d",
+     "text": "구토가 있어 약을 못 먹었다면 다음에 두 배를 복용한다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "당뇨병은 isoniazid 신경병증의 위험 요인이라 pyridoxine을 함께 주며, 식욕부진, 구토, 진한 소변, 황달은 간독성의 경고 신호라 즉시 보고해야 합니다(a). 증상이 호전되어도 임의로 중단하면 치료 실패와 내성 위험이 있고(b), 황달을 무시하면 간손상이 악화됩니다(c). 임의로 두 배를 복용하는 것은 독성 위험을 높입니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "metronidazole-alcohol-avoidance",
+   "categoryId": "cat-pharm",
+   "title": "Metronidazole 복용 중 음주 금지",
+   "englishTitle": "Avoiding alcohol with metronidazole",
+   "tag": "항생제",
+   "summary": "Metronidazole를 복용하는 동안과 마지막 복용 후 2일 동안은 술을 피해야 합니다. 병용하면 구역·구토, 복통, 안면 홍조, 두근거림, 두통이 생길 수 있습니다.",
+   "notes": [
+    "Metronidazole은 정제, 액체, 좌약 모두 알코올과 상호작용해 구역과 구토, 복통, 열감과 안면 홍조, 빠르고 강한 심장 박동, 두통을 일으킬 수 있습니다. 약이 몸에서 빠져나갈 시간이 필요하므로 마지막 복용 후 2일 동안도 금주해야 하고, 알코올이 든 액상 약이나 보충제도 확인합니다.",
+    "흔한 부작용으로 금속 맛이나 설태가 있을 수 있으며, 물을 충분히 마시고 평소 먹던 담백한 음식을 먹도록 합니다. 구역은 식사나 간식 후에 복용하면 줄일 수 있습니다. 눈이나 피부가 노래지거나 심한 복통, 시야 흐림, 혼돈이 생기면 복용을 중단하고 진료를 받게 합니다."
+   ],
+   "reference": {
+    "label": "NHS · Metronidazole에 대한 자주 묻는 질문",
+    "url": "https://www.nhs.uk/medicines/metronidazole/common-questions-about-metronidazole/"
+   }
+  },
+  "question": {
+   "id": "practice-metronidazole-alcohol-avoidance",
+   "revision": 1,
+   "topicIds": [
+    "metronidazole-alcohol-avoidance"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 1,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "질염 치료로 metronidazole 경구 정제를 처방받은 환자가 모임에서 술을 마셔도 되는지 묻습니다. 간호사의 답변으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "적은 양의 와인은 괜찮습니다."
+    },
+    {
+     "id": "b",
+     "text": "약을 복용하는 동안에만 술을 피하면 됩니다."
+    },
+    {
+     "id": "c",
+     "text": "복용 중과 마지막 복용 후 2일 동안 술을 피해야 하며, 병용하면 구역, 구토, 두근거림이 생길 수 있습니다."
+    },
+    {
+     "id": "d",
+     "text": "두통이 없다면 맥주는 마셔도 됩니다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "Metronidazole은 알코올과 상호작용해 구역, 구토, 복통, 안면 홍조, 두근거림, 두통을 일으킬 수 있어 복용 중은 물론 마지막 복용 후 2일 동안도 금주해야 합니다(c). 소량의 와인이나 맥주도 반응을 일으킬 수 있고(a, d), 복용 기간에만 금주하면 약이 남아 있는 동안 반응이 생길 수 있습니다(b)."
+  }
+ },
+ {
+  "concept": {
+   "id": "fluoroquinolone-tendon-photosensitivity-doxycycline",
+   "categoryId": "cat-pharm",
+   "title": "Fluoroquinolone: 건 손상과 광과민성 교육",
+   "englishTitle": "Fluoroquinolone tendon injury and photosensitivity teaching",
+   "tag": "항생제",
+   "summary": "Fluoroquinolone은 짧게 복용해도 아킬레스건 같은 건염과 파열을 일으킬 수 있고 광과민성이 있습니다. Doxycycline도 광과민성이 있으며, 식도 자극을 막기 위해 물과 함께 선 자세로 복용하고 어린 아동과 임신 중에는 피합니다.",
+   "notes": [
+    "Fluoroquinolone(levofloxacin, ciprofloxacin 등)은 단기간 복용에도 아킬레스건을 포함한 건병증과 파열을 일으킬 수 있어 건 부위의 통증이나 부종이 생기면 운동을 멈추고 보고하게 합니다. 햇빛 과민 반응(과도한 일광화상)이 있어 자외선 노출을 줄이고, 근력 약화가 악화될 수 있어 중증근무력증 환자에게는 피합니다. QT 연장, 경련 같은 중추신경 부작용도 있습니다.",
+    "Doxycycline도 피부가 햇빛에 민감해질 수 있으며, 알약을 통째로 물 한 컵과 함께 앉거나 선 자세로 삼키고 이후 30분 이상 눕지 않도록 해 식도 자극을 줄입니다. 치아 발달에 영향을 주므로 어린 아동과 임신 중에는 보통 사용하지 않으며, 제산제나 철분·아연 제제와의 상호작용에 주의합니다(NHS 안내)."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · Fluoroquinolone",
+    "url": "https://www.msdmanuals.com/professional/infectious-diseases/bacteria-and-antibacterial-drugs/fluoroquinolones"
+   }
+  },
+  "question": {
+   "id": "practice-fluoroquinolone-tendon-photosensitivity-doxycycline",
+   "revision": 1,
+   "topicIds": [
+    "fluoroquinolone-tendon-photosensitivity-doxycycline"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "요로감염으로 levofloxacin을 처방받은 환자에게 간호사가 해야 할 교육으로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "발뒤꿈치 위쪽 힘줄(아킬레스건)에 통증이나 부종이 생기면 운동을 멈추고 알린다."
+    },
+    {
+     "id": "b",
+     "text": "햇빛에 심하게 탈 수 있으므로 자외선 노출을 줄이고 보호 의복을 착용한다."
+    },
+    {
+     "id": "c",
+     "text": "근육 약화 병력, 특히 중증근무력증이 있으면 증상이 악화될 수 있으므로 의료진에게 알린다."
+    },
+    {
+     "id": "d",
+     "text": "힘줄이 아프면 근육을 풀기 위해 평소보다 더 운동한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "Fluoroquinolone은 짧게 써도 아킬레스건염과 파열을 일으킬 수 있어 통증이나 부종이 있으면 운동을 멈추고 보고해야 합니다(a). 광과민성으로 일광화상이 심해질 수 있어 자외선 노출을 줄이고(b), 중증근무력증 환자는 근력 약화가 악화될 수 있어 사전에 알립니다(c). 힘줄이 아플 때 더 운동하면 파열 위험이 커집니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "penicillin-allergy-cephalosporin-cross-reactivity-nursing",
+   "categoryId": "cat-pharm",
+   "title": "페니실린 알레르기 환자의 cephalosporin 처방 확인",
+   "englishTitle": "Checking cephalosporin orders in clients with penicillin allergy",
+   "tag": "알레르기",
+   "summary": "페니실린 알레르기 표시가 있어도 cephalosporin과의 교차반응은 낮고, 3세대 약물은 특히 1% 미만입니다. 다만 아나필락시스 같은 IgE형 반응의 병력이 있으면 처방자에게 알리고 투여 전에 확인합니다.",
+   "notes": [
+    "IgE 매개 페니실린 알레르기에서 cephalosporin과의 교차반응은 3세대(ceftriaxone, cefixime)가 1% 미만이고 1·2세대는 1~8%입니다. 페니실린 알레르기 표시를 가진 사람에서 cephalosporin 아나필락시스는 약 5만 2천 명당 1명으로 드뭅니다. 그러나 최근의 아나필락시스 같은 고위험 병력이 있으면 외래에서의 β-락탐 투여 대상에서 제외되며, 알레르기 전문의 평가가 필요할 수 있습니다.",
+    "구역이나 두통처럼 비특이적 증상 하나뿐인 저위험 병력은 3세대 cephalosporin을 추가 검사 없이 쓸 수 있습니다. 간호사는 알레르기 반응의 종류(두드러기, 호흡곤란, 저혈압 등), 시기, 치료 여부를 구체적으로 확인해 기록하고, 처방자에게 정보를 전달해 투여 전에 판단을 받습니다."
+   ],
+   "reference": {
+    "label": "CDC · 페니실린 알레르기 병력이 있는 사람의 관리",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/penicillin-allergy.htm"
+   }
+  },
+  "question": {
+   "id": "practice-penicillin-allergy-cephalosporin-cross-reactivity-nursing",
+   "revision": 1,
+   "topicIds": [
+    "penicillin-allergy-cephalosporin-cross-reactivity-nursing"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "amoxicillin 복용 후 호흡곤란과 두드러기로 응급실을 방문했던 병력이 있는 환자에게 ceftriaxone 정맥 투여가 처방되었습니다. 간호사가 투여 전에 해야 할 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3세대 cephalosporin은 교차반응이 없으므로 그대로 투여한다."
+    },
+    {
+     "id": "b",
+     "text": "모든 cephalosporin은 절대 금기이므로 처방자에게 알리지 않고 투여를 무기한 미룬다."
+    },
+    {
+     "id": "c",
+     "text": "알레르기 반응의 종류와 시기를 확인해 처방자에게 알리고, 투여 가부를 판단받은 뒤에 투여한다."
+    },
+    {
+     "id": "d",
+     "text": "알레르기 팔찌가 필요 없다고 설명하고 투여한다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "교차반응은 3세대 cephalosporin에서 1% 미만으로 낮지만 없는 것은 아닙니다. 호흡곤란과 두드러기가 있었다면 아나필락시스 같은 IgE형 반응일 수 있으므로, 반응의 종류와 시기를 확인해 처방자에게 알리고 판단을 받은 뒤 투여합니다(c). 교차반응이 없다고 단정하면 위험하고(a), 모든 cephalosporin이 절대 금기인 것도 아니며 처방자에게 알리지 않고 미루는 것은 치료를 지연시킵니다(b). 알레르기 정보 표시는 안전을 위해 필요합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "valproate-hepatotoxicity-pancreatitis-teratogenicity",
+   "categoryId": "cat-pharm",
+   "title": "Valproate의 간독성, 췌장염, 최기형성",
+   "englishTitle": "Valproate hepatotoxicity, pancreatitis and teratogenicity",
+   "tag": "항경련제",
+   "summary": "Valproate는 간독성, 췌장염, 임신 중 선천성 기형과 학습·행동 문제를 일으킬 수 있습니다. 황달, 심한 구토·복통은 즉시 보고하고, 가임기 여성은 임신 계획을 의료진과 상의해야 합니다.",
+   "notes": [
+    "간 문제의 징후는 눈 흰자위와 피부가 노래지는 황달과 진한 소변이고, 심한 구역·구토·복통은 급성 췌장염의 신호일 수 있어 즉시 진료가 필요합니다. 비정상적인 멍이나 출혈, 떨림이나 이상한 안구 움직임도 보고하며, 장기 복용 시 골밀도 저하가 올 수 있습니다.",
+    "임신 중 valproate는 선천성 기형과 아이의 학습·행동 문제를 일으킬 수 있어 권장되지 않으며, 가임기라면 임신 예방 프로그램에 등록합니다. 간질이나 양극성 장애에서는 임의로 중단하면 증상이 악화될 수 있으므로 반드시 의료진과 먼저 상의합니다. 가임기 환자에게는 levetiracetam을 먼저 쓰기도 하는데, 이 약은 초조, 짜증, 공격성 같은 기분·행동 변화가 흔한 부작용이며 우울이나 자해 생각이 있었다면 처방 전에 알려야 합니다."
+   ],
+   "reference": {
+    "label": "NHS · Sodium valproate의 부작용",
+    "url": "https://www.nhs.uk/medicines/sodium-valproate/side-effects-of-sodium-valproate/"
+   }
+  },
+  "question": {
+   "id": "practice-valproate-hepatotoxicity-pancreatitis-teratogenicity",
+   "revision": 1,
+   "topicIds": [
+    "valproate-hepatotoxicity-pancreatitis-teratogenicity"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "risk-reduction",
+   "kind": "multiple_select",
+   "stem": "가임기 여성이 간질 치료를 위해 valproate를 복용합니다. 간호사가 교육할 내용으로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "눈 흰자위나 피부가 노래지거나 소변이 진해지면 즉시 알린다."
+    },
+    {
+     "id": "b",
+     "text": "심한 구역, 구토, 복통이 있으면 췌장염일 수 있으므로 즉시 알린다."
+    },
+    {
+     "id": "c",
+     "text": "임신을 계획하거나 임신이 의심되면 임의로 약을 중단하지 말고 즉시 의료진과 상의한다."
+    },
+    {
+     "id": "d",
+     "text": "임신 중에도 위험이 없으므로 피임은 필요하지 않다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "황달과 진한 소변은 간독성의 징후이고(a), 심한 구역·구토·복통은 췌장염의 신호이므로 즉시 보고합니다(b). Valproate는 선천성 기형과 아이의 학습·행동 문제를 일으킬 수 있고, 임의로 중단하면 발작이 악화될 수 있으므로 임신 계획이나 의심 시 의료진과 먼저 상의합니다(c). 임신 중 위험이 없다는 말은 틀리며 피임과 예방 프로그램이 필요합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "arb-losartan-safety-teaching",
+   "categoryId": "cat-pharm",
+   "title": "ARB(로사르탄) 복용 교육",
+   "englishTitle": "ARB (losartan) safety teaching",
+   "tag": "고혈압 약물",
+   "summary": "ARB는 안지오텐신 수용체를 막아 혈압을 낮추며, 임신 중에는 쓰지 않고 고칼륨혈증과 신기능을 감시합니다. ACE 억제제보다 마른기침이 적어 기침 때문에 바꿀 때 쓰입니다.",
+   "notes": [
+    "ARB와 ACE 억제제는 임신 중 사용하면 기형, 신부전, 저혈압, 사산 위험을 높일 수 있어 임신했거나 임신을 계획하는 여성은 다른 약으로 바꿔야 합니다. 임신 사실을 알게 되면 즉시 의료진에게 알리도록 교육합니다.",
+    "ARB는 칼륨을 올릴 수 있어 칼륨 보충제, 칼륨 보존 이뇨제, 염화칼륨 대체 소금을 임의로 쓰지 않게 하고, 신기능과 칼륨 수치를 정기 혈액검사로 확인합니다. ACE 억제제는 마른기침이 흔하지만 ARB는 작용 방식이 달라 기침 때문에 ARB로 바꾸는 경우가 많습니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · 안지오텐신 II 수용체 차단제(ARB)",
+    "url": "https://my.clevelandclinic.org/health/drugs/23327-angiotensin-ii-receptor-blockers"
+   }
+  },
+  "question": {
+   "id": "practice-arb-losartan-safety-teaching",
+   "revision": 1,
+   "topicIds": [
+    "arb-losartan-safety-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "고혈압으로 로사르탄을 복용 중인 38세 여성 클라이언트가 병원 방문 때 \"요즘 소금 대신 칼륨 소금 대체제를 쓰고 있고, 내년에 임신을 계획하고 있어요\"라고 말합니다. 간호사가 해야 할 교육으로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "임신을 계획하면 의료진과 미리 상의해 다른 항고혈압제로 바꾸도록 안내한다."
+    },
+    {
+     "id": "b",
+     "text": "ARB는 마른기침이 흔하므로 기침이 생기면 약을 바로 끊게 한다."
+    },
+    {
+     "id": "c",
+     "text": "염화칼륨 소금 대체제는 고칼륨혈증 위험이 있어 사용 전에 의료진과 상의하게 한다."
+    },
+    {
+     "id": "d",
+     "text": "혈압이 정상으로 떨어지면 신기능 검사 없이 복용량을 두 배로 늘리게 한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c"
+   ],
+   "explanation": "ARB는 임신 중 기형과 신부전 등 태아 위험이 있어 임신을 계획하면 다른 약으로 바꿔야 합니다(a). ARB는 칼륨을 높일 수 있어 염화칼륨 소금 대체제는 의료진과 상의 없이 쓰지 않게 하고 정기적으로 칼륨과 신기능을 확인합니다(c). 마른기침은 ACE 억제제에서 흔하고 ARB는 오히려 기침 때문에 대체하는 약이므로(b) 틀리며, 임의로 복용량을 늘리는 것은 저혈압과 신기능 악화 위험이 있어 틀립니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "calcium-channel-blocker-diltiazem-teaching",
+   "categoryId": "cat-pharm",
+   "title": "칼슘 통로 차단제(딜티아젬) 복용 교육",
+   "englishTitle": "Calcium channel blocker (diltiazem) teaching",
+   "tag": "심혈관 약물",
+   "summary": "딜티아젬은 혈관을 넓히고 심박수를 늦춥니다. 복용 전 혈압과 맥박을 확인하고 서맥, 저혈압, 발목 부종, 변비를 교육합니다.",
+   "notes": [
+    "딜티아젬 같은 칼슘 통로 차단제는 혈압을 낮추고 심박수를 늦추므로, 투여 전 혈압과 맥박을 확인하고 맥박이 너무 느리거나 혈압이 낮으면 투여를 보류하고 처방자에게 보고합니다. 어지럼, 실신 느낌, 심한 피로, 호흡곤란은 서맥이나 저혈압 신호일 수 있어 바로 알리게 합니다.",
+    "변비는 흔한 부작용이며 지속되면 보고합니다. 발목, 발, 손의 부종은 심부전 악화 신호일 수 있어 호흡곤란이나 급격한 체중 증가가 함께 있으면 빨리 의료진에게 연락하도록 교육합니다. 심장 질환이나 부정맥, 저혈압 병력은 복용 전에 알려야 합니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · 딜티아젬 정제",
+    "url": "https://my.clevelandclinic.org/health/drugs/20193-diltiazem-tablets"
+   }
+  },
+  "question": {
+   "id": "practice-calcium-channel-blocker-diltiazem-teaching",
+   "revision": 1,
+   "topicIds": [
+    "calcium-channel-blocker-diltiazem-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "고혈압으로 딜티아젬을 복용하는 클라이언트가 \"어지럽고 기운이 없으며 발목이 붓고 숨이 차요\"라고 말합니다. 간호사가 해야 할 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "변비 때문일 수 있으니 섬유질 섭취를 늘리게 하고 다음 진료까지 지켜보게 한다."
+    },
+    {
+     "id": "b",
+     "text": "약을 한꺼번에 두 번 복용해 증상을 조절하게 한다."
+    },
+    {
+     "id": "c",
+     "text": "증상이 흔한 부작용이므로 별다른 조치 없이 복용을 계속하게 한다."
+    },
+    {
+     "id": "d",
+     "text": "맥박과 혈압을 측정하고, 서맥·저혈압이나 심부전 악화 가능성이 있으므로 즉시 처방자에게 보고한다."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "딜티아젬은 심박수를 늦추고 혈압을 낮추므로 어지럼과 피로는 서맥이나 저혈압 신호일 수 있고, 발목 부종과 호흡곤란은 심부전 악화 신호일 수 있습니다. 활력징후를 확인하고 즉시 보고하는 것이 적절합니다(d). 섬유질로 지켜보기(a), 이중 복용(b), 조치 없이 계속하기(c)는 위험한 증상을 놓치거나 악화시킵니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "long-term-corticosteroid-teaching",
+   "categoryId": "cat-pharm",
+   "title": "장기 스테로이드 복용 교육",
+   "englishTitle": "Teaching about long-term corticosteroids",
+   "tag": "부신피질 호르몬",
+   "summary": "장기 스테로이드는 고혈당, 감염, 골다공증, 부신 억제를 일으킬 수 있습니다. 갑자기 끊으면 위험하므로 의료진 지시에 따라 서서히 줄입니다.",
+   "notes": [
+    "전신 스테로이드는 용량이 높고 오래 쓸수록 혈당 상승, 감염 위험, 골밀도 감소와 골절 위험이 커집니다. 스테로이드는 발열 같은 감염 징후를 가릴 수 있어 작은 징후도 보고하게 하며, 당뇨가 있으면 혈당을 더 자주 확인합니다. 칼슘과 비타민 D 보충, 골밀도 평가도 고려합니다.",
+    "오래 복용하면 부신 기능이 억제되어 갑자기 끊을 때 부신 기능 저하와 증상 악화가 올 수 있습니다. 따라서 임의로 중단하지 않고 처방자의 계획에 따라 서서히 줄이며, 아프거나 수술을 받을 때는 추가 용량이 필요할 수 있어 스테로이드 복용 사실을 알리도록 교육합니다."
+   ],
+   "reference": {
+    "label": "PMC · 전신 스테로이드 합병증의 감시와 관리",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3765115/"
+   }
+  },
+  "question": {
+   "id": "practice-long-term-corticosteroid-teaching",
+   "revision": 1,
+   "topicIds": [
+    "long-term-corticosteroid-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "류마티스 관절염으로 프레드니손을 몇 달째 복용 중인 클라이언트를 간호사가 교육합니다. 클라이언트의 이해를 확인하는 말로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"혈당이 오를 수 있어서 당뇨 증상이 있으면 알려야겠어요.\""
+    },
+    {
+     "id": "b",
+     "text": "\"열이 안 나도 감염이 숨어 있을 수 있어서 이상한 증상이 있으면 바로 연락할게요.\""
+    },
+    {
+     "id": "c",
+     "text": "\"증상이 좋아졌으니 약을 갑자기 끊어도 괜찮아요.\""
+    },
+    {
+     "id": "d",
+     "text": "\"뼈가 약해질 수 있어서 칼슘과 비타민 D, 골밀도 검사에 대해 상의할게요.\""
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "d"
+   ],
+   "explanation": "장기 스테로이드는 혈당 상승(a), 감염 징후를 가리는 효과(b), 골밀도 감소(d)를 일으킬 수 있어 이에 맞는 교육이 적절합니다. 장기 복용 후 갑자기 끊으면 부신 기능 저하와 증상 악화가 올 수 있으므로 반드시 처방자 지시에 따라 서서히 줄여야 하며, c는 틀립니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "ssri-initiation-teaching",
+   "categoryId": "cat-psych",
+   "title": "SSRI 시작 시 교육",
+   "englishTitle": "Teaching when starting an SSRI",
+   "tag": "항우울제",
+   "summary": "SSRI는 효과가 나타나기까지 1~2주, 충분한 효과까지 최대 8주가 걸릴 수 있습니다. 시작 초기에 자살 사고가 생길 수 있어 젊은 층을 특히 관찰하고, 갑자기 끊지 않도록 교육합니다.",
+   "notes": [
+    "항우울제는 보통 1~2주 후 효과가 시작되고 최대 8주까지 걸려 충분히 효과가 나므로, 좋아지지 않는다고 바로 중단하지 않도록 안내합니다. 호전된 뒤에도 보통 최소 6개월은 복용을 유지합니다.",
+    "복용 초기에는 드물게 자살 사고나 자해 충동이 생길 수 있고 24세 이하나 과거에 그런 생각이 있었던 사람에서 위험이 큽니다. 이런 생각이 들면 즉시 알리게 합니다. 갑자기 끊으면 두통, 어지럼, 발한, 수면 문제, 짜증, 감각 이상 같은 금단 증상이 올 수 있어 수주에서 수개월에 걸쳐 서서히 줄입니다."
+   ],
+   "reference": {
+    "label": "NHS · SSRI 항우울제",
+    "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/"
+   }
+  },
+  "question": {
+   "id": "practice-ssri-initiation-teaching",
+   "revision": 1,
+   "topicIds": [
+    "ssri-initiation-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "19세 대학생이 우울증으로 SSRI를 처방받고 시작 5일째 \"아직 아무 효과가 없어요. 그냥 끊을까 해요\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"효과가 없는 것 같으면 오늘부터 바로 끊으셔도 됩니다.\""
+    },
+    {
+     "id": "b",
+     "text": "\"효과가 없다면 용량을 스스로 두 배로 늘려 보세요.\""
+    },
+    {
+     "id": "c",
+     "text": "\"효과는 보통 1~2주 후 시작되고 충분히 나타나기까지 더 걸릴 수 있어요. 끊지 말고 처방자와 상의하시고, 자해나 자살 생각이 들면 바로 알려 주세요.\""
+    },
+    {
+     "id": "d",
+     "text": "\"이 약은 며칠 안에 효과가 없으면 맞지 않는 약이니 중단하세요.\""
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "SSRI는 효과가 1~2주 후 시작되고 충분한 효과까지 최대 8주가 걸리며, 갑자기 끊으면 금단 증상이 생길 수 있습니다. 또 젊은 층은 초기에 자살 사고 위험이 있으므로 즉시 알리게 해야 합니다(c). 갑자기 중단(a, d)이나 임의 증량(b)은 부적절합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "tricyclic-antidepressant-overdose-ecg",
+   "categoryId": "cat-psych",
+   "title": "삼환계 항우울제 과다복용과 QRS",
+   "englishTitle": "Tricyclic antidepressant overdose and QRS widening",
+   "tag": "독성/응급",
+   "summary": "삼환계 항우울제(TCA) 과다복용은 심장 나트륨 통로 차단으로 QRS가 넓어지고 부정맥과 경련이 생길 수 있습니다. 지속적인 심전도 감시와 중탄산나트륨 투여가 핵심입니다.",
+   "notes": [
+    "TCA 과다복용은 중추신경 억제, 경련, 저혈압, 부정맥을 일으킬 수 있으며 심전도 이상은 도착 시 또는 2~6시간 안에 나타날 수 있습니다. QRS가 100 ms를 넘으면 치명적 결과와 연관되고 QTc 연장도 위험 신호이므로 지속적인 심전도 감시가 필요합니다.",
+    "처치는 기도, 호흡, 순환 확인으로 시작하고, 심전도상 의미 있는 독성이 있으면 정맥 중탄산나트륨을 투여합니다. 경련에는 벤조디아제핀을 쓰고 저혈압에는 수액을 줍니다. 우울증 클라이언트에게 TCA를 처방할 때는 과다복용 위험 때문에 한 번에 소량만 지급하는 것을 고려합니다."
+   ],
+   "reference": {
+    "label": "PMC · 심한 삼환계 항우울제 독성의 신속 진단과 치료",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4612524/"
+   }
+  },
+  "question": {
+   "id": "practice-tricyclic-antidepressant-overdose-ecg",
+   "revision": 1,
+   "topicIds": [
+    "tricyclic-antidepressant-overdose-ecg"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "아미트립틸린을 과다복용한 클라이언트가 응급실에 도착했습니다. 의식은 졸린 상태이고 심전도에서 QRS가 150 ms로 넓어져 있습니다. 간호사가 가장 우선 준비할 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "퇴원 후 복용 방법을 설명하고 관찰 없이 귀가시킬 준비를 한다."
+    },
+    {
+     "id": "b",
+     "text": "지속적인 심전도 감시와 함께 정맥 중탄산나트륨 투여를 준비한다."
+    },
+    {
+     "id": "c",
+     "text": "QRS 확장을 줄이기 위해 칼슘 통로 차단제를 준비한다."
+    },
+    {
+     "id": "d",
+     "text": "의식이 졸린 정도이므로 4시간 뒤 재평가한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "TCA는 심장 나트륨 통로를 막아 QRS를 넓히고 부정맥과 경련 위험을 높이므로, QRS가 넓어진 클라이언트에게는 지속적 심전도 감시와 정맥 중탄산나트륨이 우선입니다(b). 귀가(a)와 지연 재평가(d)는 위험하고, 칼슘 통로 차단제(c)는 심전도 전도 장애와 저혈압을 악화시킬 수 있어 부적절합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "gout-allopurinol-colchicine-teaching",
+   "categoryId": "cat-pharm",
+   "title": "통풍 약물: 알로푸리놀과 콜히친",
+   "englishTitle": "Gout drugs: allopurinol and colchicine",
+   "tag": "통풍",
+   "summary": "알로푸리놀은 요산 생성을 줄이는 장기 약으로 급성 발작 치료제가 아닙니다. 급성 발작에는 콜히친이나 NSAID를 쓰고, 콜히친은 설사 같은 위장 독성에 주의합니다.",
+   "notes": [
+    "알로푸리놀은 요산 생성을 막아 장기적으로 요산을 낮추는 약이며 급성 발작을 치료하지 않습니다. 시작하면 오히려 발작이 늘 수 있어 저용량 콜히친이나 NSAID를 함께 쓰고, 발진이 생기면 약을 멈추고 즉시 보고하며 수분을 충분히 마시게 합니다.",
+    "콜히친은 통풍 발작 초기에 쓰며 설사, 오심, 복통은 독성의 신호일 수 있습니다. 근육통, 근력 약화, 짙은 붉은색이나 갈색 소변은 즉시 보고하게 합니다. 푸린이 많은 음식(내장, 붉은 고기, 조개류)과 술, 특히 맥주를 줄이고 수분을 충분히 섭취하도록 교육합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 통풍",
+    "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-pseudogout/gout"
+   }
+  },
+  "question": {
+   "id": "practice-gout-allopurinol-colchicine-teaching",
+   "revision": 1,
+   "topicIds": [
+    "gout-allopurinol-colchicine-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "통풍 진단 후 알로푸리놀을 새로 처방받고 콜히친도 함께 받은 클라이언트를 간호사가 교육합니다. 옳은 교육을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "알로푸리놀은 급성 발작을 치료하는 약이 아니라 요산을 장기적으로 낮추는 약이며, 시작 초기에는 발작이 생길 수 있다."
+    },
+    {
+     "id": "b",
+     "text": "알로푸리놀을 복용하는 동안 발작이 오면 용량을 두 배로 늘린다."
+    },
+    {
+     "id": "c",
+     "text": "발진이 나타나면 알로푸리놀을 중단하고 즉시 의료진에게 알린다."
+    },
+    {
+     "id": "d",
+     "text": "내장, 붉은 고기, 조개류 같은 푸린이 많은 음식과 술을 줄이고 수분을 충분히 마신다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c",
+    "d"
+   ],
+   "explanation": "알로푸리놀은 요산 생성을 줄이는 장기 약이며 시작 초기에 발작이 올 수 있습니다(a). 발진은 심각한 피부 반응의 신호일 수 있어 중단하고 보고해야 하며(c), 푸린 음식과 술을 줄이고 수분을 늘리는 것이 도움이 됩니다(d). 발작 때 임의로 증량하는 것(b)은 부적절합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "anaphylaxis-im-epinephrine-first",
+   "categoryId": "cat-med",
+   "title": "아나필락시스: 근육주사 에피네프린 우선",
+   "englishTitle": "Anaphylaxis: IM epinephrine first",
+   "tag": "알레르기 응급",
+   "summary": "아나필락시스에서는 에피네프린 근육주사가 가장 먼저이며 대퇴 중간 외측에 놓습니다. 항히스타민제와 스테로이드는 보조이며 에피네프린을 늦추면 안 됩니다.",
+   "notes": [
+    "아나필락시스 치료의 일차 약물은 에피네프린이며 가능한 한 빨리 대퇴 중간 외측에 근육주사하고, 반응이 없으면 5~15분마다 반복합니다. 클라이언트는 눕히되 호흡곤란이 있으면 앉은 자세를 허용하고, 구토 시에는 머리를 약간 돌려 기도를 확보합니다. 지침에 따라 다리 거상의 이점은 논란이 있습니다.",
+    "H1 항히스타민제와 스테로이드는 피부 증상 등에 쓰는 2차 약물로 에피네프린을 대신하지 못하며, 기관지경련에는 흡입 단기작용 베타 작용제를 보조로 씁니다. 이후 임상 상태와 활력징후, 산소포화도를 계속 관찰합니다."
+   ],
+   "reference": {
+    "label": "PMC · 아나필락시스 응급 관리 임상 지침(2020)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8996305/"
+   }
+  },
+  "question": {
+   "id": "practice-anaphylaxis-im-epinephrine-first",
+   "revision": 1,
+   "topicIds": [
+    "anaphylaxis-im-epinephrine-first"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "땅콩을 먹은 뒤 두드러기, 입술 부종, 쌕쌕거림, 혈압 저하가 나타난 클라이언트가 응급실에 있습니다. 간호사가 가장 먼저 할 일은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "처방에 따라 대퇴 중간 외측에 에피네프린을 근육주사한다."
+    },
+    {
+     "id": "b",
+     "text": "디펜히드라민 정맥주사를 먼저 놓고 5분간 반응을 본다."
+    },
+    {
+     "id": "c",
+     "text": "메틸프레드니솔론을 먼저 투여하고 호흡이 나빠지면 에피네프린을 준비한다."
+    },
+    {
+     "id": "d",
+     "text": "알부테롤 흡입 후 증상이 남으면 에피네프린을 투여한다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "여러 계통에 증상이 있는 아나필락시스는 에피네프린 근육주사가 첫 처치이며 대퇴 중간 외측에 놓습니다(a). 항히스타민제(b), 스테로이드(c), 흡입 베타 작용제(d)는 보조 약물이며 에피네프린 투여를 지연시키면 안 됩니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "albuterol-rescue-inhaler-teaching",
+   "categoryId": "cat-pharm",
+   "title": "알부테롤 속효성 흡입기 교육",
+   "englishTitle": "Teaching about albuterol rescue inhaler",
+   "tag": "천식 약물",
+   "summary": "알부테롤은 증상 완화용 속효성 기관지확장제입니다. 떨림은 흔하고 괜찮지만 빠르거나 불규칙한 심박은 보고하며, 평소보다 자주 필요하면 연락합니다.",
+   "notes": [
+    "알부테롤 흡입기는 천식 증상을 빨리 완화하고 운동 유발 기관지수축을 예방하는 구조(rescue) 흡입기입니다. 처방된 횟수보다 더 자주 쓰지 않고, 평소보다 더 자주 필요하면 천식 조절이 나빠진 신호이므로 바로 연락하게 합니다.",
+    "떨림은 흔하고 보통 치료가 필요 없지만 계속되면 보고합니다. 빠르거나 불규칙한 심박, 어지럼, 가슴 통증은 의료진에게 즉시 알려야 하며, 사용 후 쌕쌕거림이나 호흡곤란이 오히려 심해지면 도움을 요청합니다. 심장 질환, 고혈압, 당뇨, 갑상선 질환이 있는지 알려야 합니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · 알부테롤 정량 흡입기",
+    "url": "https://my.clevelandclinic.org/health/drugs/18713-albuterol-metered-dose-inhaler-mdi"
+   }
+  },
+  "question": {
+   "id": "practice-albuterol-rescue-inhaler-teaching",
+   "revision": 1,
+   "topicIds": [
+    "albuterol-rescue-inhaler-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 1,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "알부테롤 흡입기를 쓰는 천식 클라이언트가 \"사용하면 손이 떨리는데 괜찮나요? 요즘 하루에도 여러 번 써야 해요\"라고 묻습니다. 간호사의 가장 적절한 답은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"떨림은 위험하니 이 약은 바로 끊으세요.\""
+    },
+    {
+     "id": "b",
+     "text": "\"자주 쓰는 것은 괜찮으니 계속 쓰시고 다음 정기 진료에 말씀하세요.\""
+    },
+    {
+     "id": "c",
+     "text": "\"손 떨림은 흔한 부작용이지만, 평소보다 자주 필요하다면 천식이 나빠진 신호이니 처방자에게 바로 연락하세요. 빠른 심박이나 가슴 통증이 있으면 즉시 알리세요.\""
+    },
+    {
+     "id": "d",
+     "text": "\"떨림을 줄이려면 흡입기를 한 번에 여러 번 연속으로 쓰세요.\""
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "알부테롤의 떨림은 흔하고 보통 치료가 필요 없지만, 평소보다 자주 필요하면 천식 조절 악화 신호이므로 바로 연락해야 합니다. 빠른 심박이나 가슴 통증도 즉시 보고합니다(c). 중단(a), 기다림(b), 연속 사용(d)은 부적절합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "theophylline-toxicity-smoking-cessation",
+   "categoryId": "cat-pharm",
+   "title": "테오필린 독성과 금연",
+   "englishTitle": "Theophylline toxicity and smoking cessation",
+   "tag": "호흡기 약물",
+   "summary": "테오필린은 치료 범위가 좁아 혈중 농도 감시가 필요합니다. 흡연은 청소율을 높이고 금연하면 농도가 올라 독성이 생길 수 있습니다.",
+   "notes": [
+    "테오필린의 목표 최고 농도는 대체로 10~15 mcg/mL이며 20 mcg/mL를 넘으면 구토, 부정맥, 경련 같은 중증 이상반응이 늘어납니다. 오심, 구토, 지속적인 두통, 불면, 빠른 심박은 독성 신호라 즉시 보고하고 농도를 확인합니다.",
+    "흡연은 테오필린 청소율을 높여 젊은 성인에서 약 50%, 고령에서 약 80% 높이고, 금연하면 1주 안에 청소율이 약 40% 감소해 농도가 올라갑니다. 따라서 금연하거나 흡연 상태가 바뀌면, 또는 시메티딘, 시프로플록사신, 에리스로마이신 같은 약을 추가할 때 농도를 다시 확인해야 합니다."
+   ],
+   "reference": {
+    "label": "DailyMed · 테오필린 서방정 라벨",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac490ebf-24e1-47c4-a932-ad4dcafe7aad&audience=consumer"
+   }
+  },
+  "question": {
+   "id": "practice-theophylline-toxicity-smoking-cessation",
+   "revision": 1,
+   "topicIds": [
+    "theophylline-toxicity-smoking-cessation"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "서방형 테오필린을 안정적인 용량으로 복용하던 만성 폐질환 클라이언트가 지난주 금연을 시작했고, 오늘 \"속이 메스껍고 가슴이 두근거려요\"라고 말합니다. 간호사가 해야 할 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "금연 때문에 생긴 금단 증상이므로 니코틴 보조제를 늘리게 한다."
+    },
+    {
+     "id": "b",
+     "text": "오심이 흔한 증상이므로 복용량을 두 배로 올려 호흡을 개선한다."
+    },
+    {
+     "id": "c",
+     "text": "증상이 사라질 때까지 카페인을 늘리게 한다."
+    },
+    {
+     "id": "d",
+     "text": "금연으로 테오필린 청소율이 줄어 독성이 생겼을 가능성이 있어, 다음 용량을 보류하고 처방자에게 보고해 혈중 농도를 확인한다."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "금연하면 흡연으로 높아졌던 테오필린 청소율이 줄어 혈중 농도가 오르고, 오심과 빠른 심박은 독성 신호입니다. 약을 보류하고 처방자에게 보고하며 농도를 확인하는 것이 맞습니다(d). 단순 금단으로 보기(a), 증량(b), 카페인 증가(c)는 독성을 악화시킬 수 있습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "ppi-long-term-use-teaching",
+   "categoryId": "cat-pharm",
+   "title": "PPI 장기 복용 교육",
+   "englishTitle": "Teaching about long-term PPI use",
+   "tag": "위장관 약물",
+   "summary": "프로톤 펌프 억제제는 장기 복용 시 비타민 B12 결핍과 골절 위험이 커질 수 있어 필요한 가장 짧은 기간, 가장 낮은 용량을 씁니다.",
+   "notes": [
+    "오메프라졸 같은 PPI는 매일 정해진 시간에 복용하며 하루 한 번이면 보통 아침에 복용합니다. 1년 이상 쓰면 심각한 이상반응 위험이 높아집니다.",
+    "장기 사용 시 비타민 B12 결핍(피로, 어지럼, 근육 떨림이나 약화)과 골절 위험 증가가 알려져 있고, 저마그네슘혈증과 C. difficile 감염 위험도 보고됩니다. 필요한 가장 낮은 용량으로 가장 짧게 쓰고 정기적으로 계속 필요한지 재평가하며, 임의로 갑자기 끊지 않게 합니다."
+   ],
+   "reference": {
+    "label": "NHS · 오메프라졸",
+    "url": "https://www.nhs.uk/medicines/omeprazole/"
+   }
+  },
+  "question": {
+   "id": "practice-ppi-long-term-use-teaching",
+   "revision": 1,
+   "topicIds": [
+    "ppi-long-term-use-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "역류성 식도염으로 오메프라졸을 2년째 복용 중인 클라이언트가 \"요즘 많이 피곤하고 어지러워요\"라고 말합니다. 이 클라이언트에게 가장 관련 있는 PPI 장기 복용 위험은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "고칼륨혈증"
+    },
+    {
+     "id": "b",
+     "text": "비타민 B12 결핍"
+    },
+    {
+     "id": "c",
+     "text": "갑상선 기능 항진증"
+    },
+    {
+     "id": "d",
+     "text": "고나트륨혈증"
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "PPI를 오래 복용하면 위산 감소로 비타민 B12 흡수가 줄어 피로, 어지럼, 근육 약화가 나타날 수 있습니다(b). 고칼륨혈증(a), 갑상선 기능 항진증(c), 고나트륨혈증(d)은 PPI의 대표적인 장기 복용 위험이 아닙니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "isotretinoin-pregnancy-prevention-teaching",
+   "categoryId": "cat-pharm",
+   "title": "이소트레티노인 임신 예방 교육",
+   "englishTitle": "Isotretinoin pregnancy prevention teaching",
+   "tag": "기형 유발 약물",
+   "summary": "이소트레티노인은 심각한 기형을 일으켜 임신 가능성이 있으면 피임 2가지와 임신 검사를 요구합니다. 기분 변화와 자살 사고도 보고해야 합니다.",
+   "notes": [
+    "이소트레티노인은 임신 중이나 마지막 복용 뒤 1개월 안에 임신하면 심각한 기형을 일으킬 수 있습니다. 시작 전 임신 검사를 하고, 시작 1개월 전부터 치료 중, 종료 후 1개월까지 두 가지 피임법을 함께 쓰도록 하며 치료 중에는 정기적으로 임신 검사를 합니다.",
+    "복용 중 불안, 짜증, 기분 악화, 우울, 자해나 자살 생각이 생기면 즉시 알려야 하고, 치료 전에 정신건강 병력을 알리도록 합니다. 치료 중과 종료 후 1개월 동안은 수혈 수혜자 보호를 위해 헌혈하지 않으며 모유 수유도 하지 않습니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · 이소트레티노인 캡슐",
+    "url": "https://my.clevelandclinic.org/health/drugs/19186-isotretinoin-capsules"
+   }
+  },
+  "question": {
+   "id": "practice-isotretinoin-pregnancy-prevention-teaching",
+   "revision": 1,
+   "topicIds": [
+    "isotretinoin-pregnancy-prevention-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "risk-reduction",
+   "kind": "multiple_select",
+   "stem": "심한 여드름으로 이소트레티노인을 시작하는 22세 여성 클라이언트를 간호사가 교육합니다. 옳은 교육 내용을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "치료 시작 1개월 전부터 치료 중, 마지막 복용 후 1개월까지 두 가지 피임법을 함께 사용한다."
+    },
+    {
+     "id": "b",
+     "text": "우울하거나 불안하거나 자해 생각이 들면 바로 의료진에게 알린다."
+    },
+    {
+     "id": "c",
+     "text": "한 가지 피임법을 정확히 쓰면 충분하므로 임신 검사는 필요 없다."
+    },
+    {
+     "id": "d",
+     "text": "치료 중과 종료 후 1개월 동안은 헌혈을 하지 않는다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "d"
+   ],
+   "explanation": "이소트레티노인은 기형 위험이 크므로 두 가지 피임법을 시작 1개월 전부터 종료 1개월 후까지 사용합니다(a). 기분 변화와 자살 사고는 즉시 보고해야 하며(b), 수혈받는 임신부 보호를 위해 헌혈하지 않습니다(d). 임신 검사 없이 한 가지 피임법만 쓰는 것(c)은 틀립니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "terbutaline-tocolysis-maternal-effects",
+   "categoryId": "cat-mat",
+   "title": "테르부탈린 자궁수축 억제 시 모체 감시",
+   "englishTitle": "Maternal monitoring during terbutaline tocolysis",
+   "tag": "조산 간호",
+   "summary": "테르부탈린은 모체의 심박수 증가, 일시적 고혈당, 저칼륨혈증, 부정맥을 일으킬 수 있습니다. 장기(48~72시간 초과) 자궁수축 억제에는 쓰지 않습니다.",
+   "notes": [
+    "테르부탈린 주사 라벨에는 임신부에서 사망을 포함한 심각한 이상반응이 보고되었다고 경고하며, 48~72시간을 넘는 장기 자궁수축 억제나 외래 유지 요법에 쓰지 말라고 합니다. 모체의 이상반응은 심박수 증가, 일시적 고혈당, 저칼륨혈증, 부정맥, 폐부종, 심근 허혈입니다.",
+    "투여 중에는 모체 심박수, 혈압, 호흡, 폐 소리, 수액 균형, 혈당과 칼륨을 감시하고 가슴 통증이나 호흡곤란, 심한 빈맥은 즉시 보고합니다. 태아 심박수 증가와 신생아 저혈당도 일어날 수 있어 태아 감시를 계속합니다. 심장 질환이 있으면 주의합니다."
+   ],
+   "reference": {
+    "label": "DailyMed · 테르부탈린 황산염 주사 라벨",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0f4d3249-e022-40b6-b93d-f605e8522207"
+   }
+  },
+  "question": {
+   "id": "practice-terbutaline-tocolysis-maternal-effects",
+   "revision": 1,
+   "topicIds": [
+    "terbutaline-tocolysis-maternal-effects"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "조산 진통으로 테르부탈린을 투여 중인 산모의 맥박이 1시간 만에 90회에서 140회로 올랐고 가슴이 답답하다고 합니다. 간호사가 가장 먼저 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "계속 투여하고 4시간 뒤 다시 측정한다."
+    },
+    {
+     "id": "b",
+     "text": "수분 섭취를 제한하고 안정을 취하게 한다."
+    },
+    {
+     "id": "c",
+     "text": "주입을 멈추거나 유지하고 즉시 처방자에게 보고하며, 활력징후와 폐 소리, 심전도 감시를 시행한다."
+    },
+    {
+     "id": "d",
+     "text": "빈맥은 예상되는 반응이므로 용량을 늘려 진통을 확실히 멈춘다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "테르부탈린은 심박수 증가, 부정맥, 심근 허혈, 폐부종 같은 심각한 모체 이상반응을 일으킬 수 있습니다. 심한 빈맥과 흉부 불편감은 즉시 보고하고 활력징후, 폐 소리, 심전도를 평가해야 합니다(c). 지연 재측정(a), 수분 제한만 하는 것(b), 증량(d)은 위험합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "warfarin-pregnancy-lmwh-postpartum-vte",
+   "categoryId": "cat-mat",
+   "title": "임신 중 와파린과 저분자량 헤파린",
+   "englishTitle": "Warfarin versus LMWH in pregnancy",
+   "tag": "임신 합병증",
+   "summary": "와파린은 태반을 통과해 기형을 일으킬 수 있어 임신 중에는 보통 저분자량 헤파린(LMWH)으로 바꿉니다. 산후 6주는 정맥혈전 위험이 가장 높습니다.",
+   "notes": [
+    "와파린은 기형 유발 위험이 있어 임신 6~12주 노출 시 태아 와파린 증후군(코 저형성, 골격 이상)이 생길 수 있고, 장기 복용 중이던 여성은 임신 중 LMWH로 바꾸는 것이 일반적입니다. 헤파린 계열은 태반을 통과하지 않아 임신 중 선호됩니다. 임신을 알았거나 계획하면 즉시 의료진에게 알리고 임의로 중단하지 않게 합니다.",
+    "산후 정맥혈전증 위험은 첫 6주, 특히 첫 3주에 가장 높고, 제왕절개와 산후 출혈, 자간전증이 위험 요인입니다. 임신 관련 심부정맥혈전의 가장 흔한 증상은 한쪽 다리의 통증과 부종이며, 흉통이나 호흡곤란은 폐색전 가능성이 있어 즉시 보고합니다. 경막외 마취 전에는 LMWH를 최소 24시간 전에 중단합니다."
+   ],
+   "reference": {
+    "label": "PMC · 임신 중 정맥혈전색전증",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12716920/"
+   }
+  },
+  "question": {
+   "id": "practice-warfarin-pregnancy-lmwh-postpartum-vte",
+   "revision": 1,
+   "topicIds": [
+    "warfarin-pregnancy-lmwh-postpartum-vte"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "심부정맥혈전으로 와파린을 복용해 온 30세 여성이 임신 6주임을 알게 되어 방문했습니다. 간호사의 교육으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "와파린은 임신 중 가장 안전한 항응고제이므로 계속 복용하게 한다."
+    },
+    {
+     "id": "b",
+     "text": "태아에 영향이 없도록 와파린을 오늘부터 갑자기 끊게 한다."
+    },
+    {
+     "id": "c",
+     "text": "임신 초기에는 항응고제가 필요 없으므로 모든 항응고제를 중단한다."
+    },
+    {
+     "id": "d",
+     "text": "와파린은 기형을 일으킬 수 있으므로 임의로 바꾸지 말고 즉시 처방자와 상의해 저분자량 헤파린 등으로 전환하도록 안내한다."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "와파린은 임신 6~12주에 태아 기형 위험이 있어 임신 중에는 태반을 통과하지 않는 LMWH 같은 헤파린 계열로 바꾸는 것이 일반적입니다. 임의 중단 없이 즉시 처방자와 상의하게 하는 것이 옳습니다(d). 계속 복용(a), 임의 중단(b), 모든 항응고제 중단(c)은 태아 위험이나 혈전 위험을 높입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "abg-acid-base-interpretation",
+   "categoryId": "cat-med",
+   "title": "동맥혈가스 검사 읽는 법",
+   "englishTitle": "Interpreting arterial blood gases",
+   "tag": "산염기 균형",
+   "summary": "pH로 산증인지 알칼리증인지 먼저 정하고, PaCO2가 이상이면 호흡성, HCO3가 이상이면 대사성으로 봅니다. 보상은 pH를 정상 쪽으로 옮기지만 완전히 정상으로 돌리거나 넘어서지 않습니다.",
+   "notes": [
+    "pH가 7.35보다 낮으면 산혈증, 7.45보다 높으면 알칼리혈증입니다. 일차 이상이 PaCO2(40 mm Hg 초과면 호흡성 산증, 38 mm Hg 미만이면 호흡성 알칼리증)에 있으면 호흡성이고, HCO3(24 mEq/L 미만이면 대사성 산증, 28 mEq/L 초과면 대사성 알칼리증)에 있으면 대사성입니다.",
+    "일차 호흡성 장애에는 신장이, 일차 대사성 장애에는 폐가 보상합니다. 신장 보상은 시간이 걸려 급성기에는 HCO3 변화가 작고, 만성이 되면 더 커집니다. 보상은 pH를 정상 쪽으로 옮길 뿐 정상을 넘지 않으므로, 예상 보상과 다르면 두 번째 장애를 의심하고 임상 상황과 함께 해석합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 산-염기 장애",
+    "url": "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"
+   }
+  },
+  "question": {
+   "id": "practice-abg-acid-base-interpretation",
+   "revision": 1,
+   "topicIds": [
+    "abg-acid-base-interpretation"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "만성 폐쇄성 폐질환 환자가 갑자기 졸음이 심해져 응급실에 왔습니다. 동맥혈가스 결과는 pH 7.28, PaCO2 58 mm Hg, HCO3 25 mEq/L입니다. 이 결과를 가장 잘 해석한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "대사성 산증, 폐 보상 없음"
+    },
+    {
+     "id": "b",
+     "text": "호흡성 산증, 아직 신장 보상이 거의 없음"
+    },
+    {
+     "id": "c",
+     "text": "호흡성 알칼리증, 부분 보상"
+    },
+    {
+     "id": "d",
+     "text": "대사성 알칼리증, 완전 보상"
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "pH가 7.35보다 낮아 산혈증이고, 이 값을 만드는 일차 이상은 PaCO2 상승(58 mm Hg)이라 호흡성 산증입니다. HCO3가 거의 정상(25)이므로 신장 보상은 아직 거의 일어나지 않았고, 환기 저하를 빨리 해결해야 하는 급성 변화로 볼 수 있습니다. a는 HCO3가 낮지 않아 틀렸고, c는 pH가 낮아 알칼리증이 아니며, d는 PaCO2가 높고 pH가 알칼리 쪽이 아니어서 맞지 않습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "ventricular-fibrillation-pulseless-response",
+   "categoryId": "cat-med",
+   "title": "심실세동 대응: 맥박 없으면 CPR과 제세동",
+   "englishTitle": "Ventricular fibrillation: CPR and defibrillation",
+   "tag": "응급 부정맥",
+   "summary": "심실세동에서는 심실이 떨기만 해서 혈액이 박출되지 않아 환자가 몇 초 안에 의식을 잃습니다. 응답이 없고 호흡이 없으면 가슴압박을 시작하고 가능한 한 빨리 제세동합니다.",
+   "notes": [
+    "심실빈맥은 심실이 매우 빠르지만 박동 순서는 유지되고, 심실세동은 박동 순서가 흐트러져 심실이 떨기만 합니다. 둘 다 생명을 위협하며 심정지로 이어질 수 있고, 맥박이 없는 심실빈맥과 심실세동은 제세동 대상 리듬으로 같은 방식으로 처치합니다. 맥박이 있는 심실빈맥은 환자 상태(의식, 혈압, 흉통, 호흡곤란)를 먼저 평가해 처치를 정합니다.",
+    "심실세동에서는 제세동이 늦어질수록 생존율이 떨어지므로, 제세동기가 오기 전까지 질 좋은 가슴압박을 계속하고 제세동 직후에는 다시 압박을 시작해 약 2분 뒤 리듬과 맥박을 확인합니다. 심실세동이나 맥박 없는 심실빈맥이 아닌 환자에게 제세동하면 오히려 심실세동과 심정지를 유발할 수 있어 리듬 확인이 필요합니다."
+   ],
+   "reference": {
+    "label": "클리블랜드 클리닉 · 심실세동",
+    "url": "https://my.clevelandclinic.org/health/diseases/21878-ventricular-fibrillation"
+   }
+  },
+  "question": {
+   "id": "practice-ventricular-fibrillation-pulseless-response",
+   "revision": 1,
+   "topicIds": [
+    "ventricular-fibrillation-pulseless-response"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "심장 모니터를 보던 간호사가 심실세동 파형을 발견하고 병실로 달려갔습니다. 환자는 반응이 없고 숨을 쉬지 않으며 경동맥 맥박이 만져지지 않습니다. 간호사가 먼저 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "도움과 제세동기를 요청한 뒤 즉시 가슴압박을 시작한다."
+    },
+    {
+     "id": "b",
+     "text": "리도카인을 투여할 수 있는지 처방을 확인한다."
+    },
+    {
+     "id": "c",
+     "text": "혈압을 측정하고 12유도 심전도를 기록한다."
+    },
+    {
+     "id": "d",
+     "text": "환자를 왼쪽으로 눕히고 산소마스크를 씌운 뒤 경과를 지켜본다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "반응이 없고 호흡이 없으며 맥박이 없는 심실세동은 심정지이므로 즉시 도움과 제세동기를 요청하고 가슴압박을 시작해 제세동기가 도착할 때까지 이어갑니다. 제세동이 늦어질수록 생존율이 떨어집니다. 약물 처방을 먼저 확인하거나 혈압과 심전도를 재거나 경과를 지켜보는 것은 모두 압박과 제세동을 지연시킵니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "hypokalemia-signs-digoxin-risk",
+   "categoryId": "cat-med",
+   "title": "저칼륨혈증의 증상과 디곡신 위험",
+   "englishTitle": "Hypokalemia signs and digoxin risk",
+   "tag": "전해질",
+   "summary": "저칼륨혈증은 근력 약화와 근육 경련, 다뇨를 일으키고 심전도에서 U파가 커집니다. 디곡신을 쓰는 환자는 가벼운 저칼륨혈증에서도 전도 이상이 생길 수 있습니다.",
+   "notes": [
+    "혈청 칼륨 3.0~3.4 mEq/L는 대개 증상이 없고 경련이나 근섬유다발수축, 농축 능력 저하로 인한 다뇨와 갈증이 있을 수 있습니다. 2.5~3.0 mEq/L에서는 근력 약화가 생기고 마비와 호흡부전으로 진행할 수 있으며, 2.5 미만이면 심전도 변화나 마비성 장폐색 같은 심한 증상이 나타납니다. 심전도에서는 T파가 작아지고 U파가 커지며 심한 경우 부정맥과 심실세동까지 생길 수 있습니다.",
+    "디곡신 복용 환자는 가벼운 저칼륨혈증에서도 전도 이상이 생길 수 있어 입원 환자에서는 정맥 보충을 더 고려합니다. 경구 보충은 위장 자극을 줄이려고 나누어 주고, 정맥 투여는 말초정맥에서 농도 40 mEq/L 이하, 일상적 속도 10 mEq/hr 이하로 하며 포도당 용액은 피합니다. 저마그네슘혈증이 있으면 함께 교정해야 칼륨 소실이 계속되지 않습니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 저칼륨혈증",
+    "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"
+   }
+  },
+  "question": {
+   "id": "practice-hypokalemia-signs-digoxin-risk",
+   "revision": 1,
+   "topicIds": [
+    "hypokalemia-signs-digoxin-risk"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 1,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "푸로세미드를 복용하는 환자의 혈청 칼륨이 2.8 mEq/L입니다. 이 환자에게서 예상되는 소견을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "근력 약화"
+    },
+    {
+     "id": "b",
+     "text": "심전도에서 뾰족한 T파"
+    },
+    {
+     "id": "c",
+     "text": "심전도에서 U파 증가"
+    },
+    {
+     "id": "d",
+     "text": "다뇨와 갈증"
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c",
+    "d"
+   ],
+   "explanation": "저칼륨혈증은 근력 약화(심하면 마비)와 농축 능력 저하에 의한 다뇨·갈증을 일으키고, 심전도에서는 T파가 작아지고 U파가 커집니다. 뾰족한 T파는 고칼륨혈증의 소견이라 b는 틀립니다. 디곡신을 쓰는 환자라면 가벼운 저칼륨혈증에서도 전도 이상 위험이 커 더 주의해야 합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "myxedema-coma-cautious-care",
+   "categoryId": "cat-med",
+   "title": "점액부종 혼수의 간호",
+   "englishTitle": "Nursing care in myxedema coma",
+   "tag": "갑상선 응급",
+   "summary": "점액부종 혼수는 갑상선기능저하증이 심해져 저체온, 호흡 억제, 의식 저하가 오는 응급입니다. 약물 배설이 느려 진정제에 민감하고 재가온은 천천히 합니다.",
+   "notes": [
+    "오래된 갑상선기능저하증 환자에게 감염, 외상, 추위 노출, 중추신경 억제 약물이 겹치면 생길 수 있으며 극심한 저체온(24~32.2℃), 반사 소실, 경련, 이산화탄소 저류를 동반한 호흡 억제가 나타납니다. 심한 저체온은 일반 체온계로는 놓칠 수 있어 저온용 체온계가 필요합니다. 약물이 천천히 배설되므로 모든 약물을 조심해서 주어야 하고, 진정제 같은 중추신경 억제 약물은 증상을 악화시킬 수 있습니다.",
+    "치료는 레보티록신 정맥 투여(300~500 mcg 부하 후 매일 75~100 mcg)와 부신 기능 저하를 배제하지 못하므로 글루코코르티코이드 투여입니다. 급격한 재가온은 저혈압이나 부정맥을 일으킬 수 있어 천천히 하고, 동맥혈 산소분압과 환기, 수분 균형, 심부 체온을 감시하며 필요하면 기계환기를 합니다. 이 환자들은 수분 배설도 정상이 아니어서 수액 투여에 주의합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 갑상선기능저하증",
+    "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hypothyroidism"
+   }
+  },
+  "question": {
+   "id": "practice-myxedema-coma-cautious-care",
+   "revision": 1,
+   "topicIds": [
+    "myxedema-coma-cautious-care"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "갑상선기능저하증 병력이 있는 환자가 의식이 저하된 채 응급실에 왔고 체온 31℃, 호흡 수가 느리며 점액부종 혼수로 진단되어 레보티록신 정맥 투여가 처방되었습니다. 간호사가 해야 할 적절한 행동을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "담요 등으로 천천히 재가온하고 저온용 체온계로 심부 체온을 확인한다."
+    },
+    {
+     "id": "b",
+     "text": "열 램프로 빠르게 체온을 올린다."
+    },
+    {
+     "id": "c",
+     "text": "호흡 상태와 산소포화도를 면밀히 감시하고 진정제 투여는 신중히 한다."
+    },
+    {
+     "id": "d",
+     "text": "환자가 불안해하면 처방된 진정제를 먼저 투여한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c"
+   ],
+   "explanation": "점액부종 혼수에서는 심한 저체온이 일반 체온계로는 놓칠 수 있어 저온용 체온계가 필요하고, 급격한 재가온은 저혈압과 부정맥을 일으킬 수 있어 천천히 합니다. 환자는 약물을 천천히 배설하고 이미 호흡이 억제되어 있으므로 호흡과 산소화를 감시하며 진정제 같은 중추신경 억제 약물은 매우 신중해야 합니다. b는 급격한 재가온이라 위험하고, d는 호흡 억제를 악화시킬 수 있습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "methimazole-agranulocytosis-warning",
+   "categoryId": "cat-pharm",
+   "title": "메티마졸과 무과립구증 경고 증상",
+   "englishTitle": "Methimazole and agranulocytosis warning signs",
+   "tag": "항갑상선제",
+   "summary": "메티마졸은 그레이브스병 치료의 1차 약물이지만 드물게 무과립구증을 일으킬 수 있습니다. 발열이나 인후통이 생기면 약을 멈추고 바로 연락하도록 교육합니다.",
+   "notes": [
+    "항갑상선제는 약 0.1%에서 가역적 무과립구증을 일으키며, 메티마졸은 하루 20 mg 미만에서 더 드뭅니다. 백혈구가 크게 줄면 감염 위험이 높아지고 가장 흔한 신호는 발열과 인후통이라, 이 증상이 생기면 약을 중단하고 즉시 의료진에게 연락해야 합니다. 이 경우 다른 항갑상선제로 바꾸지 않고 방사성 요오드나 수술을 고려합니다.",
+    "프로필티오우라실은 중증 간부전 위험 때문에 임신 첫 3개월이나 갑상선 위기 같은 특수한 경우에만 권고됩니다. 방사성 요오드는 태반을 통과해 태아 갑상선기능저하증을 일으킬 수 있고 모유로도 나오므로 임신과 수유 중에는 쓰지 않으며, 치료 1년 뒤 약 25~50%가 갑상선기능저하증이 되어 대부분 평생 갑상선호르몬 보충이 필요합니다."
+   ],
+   "reference": {
+    "label": "미국갑상선학회 · 메티마졸 부작용",
+    "url": "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-2-issue-4/vol-2-issue-4-p-5-6"
+   }
+  },
+  "question": {
+   "id": "practice-methimazole-agranulocytosis-warning",
+   "revision": 1,
+   "topicIds": [
+    "methimazole-agranulocytosis-warning"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "그레이브스병으로 메티마졸을 시작한 환자에게 간호사가 복약 교육을 합니다. 환자가 이해했다고 볼 수 있는 말은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"열이 나거나 목이 아프면 약을 멈추고 바로 병원에 연락하겠습니다.\""
+    },
+    {
+     "id": "b",
+     "text": "\"증상이 나아지면 의사에게 말하지 않고 약을 끊겠습니다.\""
+    },
+    {
+     "id": "c",
+     "text": "\"열이 나면 해열제를 먹고 다음 외래 때 말씀드리겠습니다.\""
+    },
+    {
+     "id": "d",
+     "text": "\"약 때문에 체중이 느는 것은 정상이라서 걱정하지 않겠습니다.\""
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "메티마졸의 드문 부작용인 무과립구증은 감염 위험을 높이며 발열과 인후통이 가장 흔한 신호이므로, 이 증상이 생기면 약을 멈추고 즉시 의료진에게 연락해야 합니다. 임의로 약을 끊거나 해열제만 먹고 기다리면 중증 감염을 놓칠 수 있습니다. d는 부작용 보고 교육과 무관한 잘못된 믿음입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "dumping-syndrome-diet-teaching",
+   "categoryId": "cat-med",
+   "title": "덤핑증후군의 식이 관리",
+   "englishTitle": "Dietary management of dumping syndrome",
+   "tag": "위절제 후 관리",
+   "summary": "위절제 후 음식이 너무 빨리 소장으로 내려가면 덤핑증후군이 생깁니다. 소량씩 자주 먹고, 식사 중에는 수분을 줄이며, 단순당을 피하는 것이 기본 교육입니다.",
+   "notes": [
+    "위를 절제하거나 수술한 뒤 음식이 빨리 소장으로 쏟아져 들어가면 식후 불편감과 혈관운동 증상이 나타날 수 있습니다. 하루 세 끼 대신 여섯 번 정도로 나누어 적게 먹고, 식사 후 최소 30분이 지난 뒤 수분을 마시도록 교육합니다.",
+    "단백질, 섬유질, 지방 섭취를 늘리고 사탕, 과자, 단 음료 같은 단순당 대신 통곡물, 과일, 채소 같은 복합 탄수화물을 선택하며 우유와 유제품은 피합니다. 식후 약 30분 누워 있으면 증상 완화에 도움이 되고, 펙틴이나 구아검 같은 증점제를 음식에 넣는 방법도 있습니다."
+   ],
+   "reference": {
+    "label": "NIDDK · 덤핑증후군 식이",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome/eating-diet-nutrition"
+   }
+  },
+  "question": {
+   "id": "practice-dumping-syndrome-diet-teaching",
+   "revision": 1,
+   "topicIds": [
+    "dumping-syndrome-diet-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "basic-care",
+   "kind": "multiple_select",
+   "stem": "위절제술 후 덤핑증후군이 있는 환자에게 식이 교육을 합니다. 적절한 지침을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "하루 세 끼 대신 소량씩 여섯 번 정도 나누어 먹는다."
+    },
+    {
+     "id": "b",
+     "text": "식사 중에 물을 충분히 함께 마신다."
+    },
+    {
+     "id": "c",
+     "text": "식후 약 30분 누워서 쉰다."
+    },
+    {
+     "id": "d",
+     "text": "사탕이나 단 음료 대신 통곡물과 채소 같은 복합 탄수화물을 고른다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c",
+    "d"
+   ],
+   "explanation": "덤핑증후군에서는 소량씩 자주 먹고, 식후 약 30분 누워 쉬며, 단순당 대신 복합 탄수화물을 선택하도록 교육합니다. 수분은 식후 최소 30분이 지난 뒤 마셔야 하므로 식사 중에 물을 많이 마시라는 b는 틀립니다. 액체가 음식을 더 빨리 소장으로 내려보내 증상을 악화시킬 수 있기 때문입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "crohn-vs-ulcerative-colitis-features",
+   "categoryId": "cat-med",
+   "title": "크론병과 궤양성 대장염의 특징 비교",
+   "englishTitle": "Crohn disease vs ulcerative colitis",
+   "tag": "염증성 장질환",
+   "summary": "크론병은 장 전층을 침범하고 분절성(건너뜀) 병변과 누공이 특징이며, 궤양성 대장염은 직장에서 시작해 연속적으로 퍼지고 혈변이 흔합니다.",
+   "notes": [
+    "크론병은 소화관 어디든 침범하지만 대개 회장을 포함하고, 정상 장과 뚜렷이 구분되는 병변(건너뜀 병변)이 있으며 장벽 전층이 염증을 일으킵니다. 누공과 농양, 협착이 생길 수 있고 항문 주위 누공도 흔합니다. 육안적 직장 출혈은 대장에만 국한될 때를 제외하면 드뭅니다.",
+    "만성 흡수 장애로 비타민 D와 B12 결핍이 생길 수 있어 정기적으로 확인하고, 협착이 있거나 대장 염증이 활동성일 때는 식이 섬유를 피합니다. 궤양성 대장염은 직장에서 시작해 연속적으로 위로 퍼지며 혈변이 전형적이고 누공이나 농양은 생기지 않습니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 크론병",
+    "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/crohn-disease"
+   }
+  },
+  "question": {
+   "id": "practice-crohn-vs-ulcerative-colitis-features",
+   "revision": 1,
+   "topicIds": [
+    "crohn-vs-ulcerative-colitis-features"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "만성 설사, 복통, 체중 감소로 입원한 환자가 크론병으로 진단되었습니다. 궤양성 대장염과 비교했을 때 크론병에 해당하는 특징을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "정상 장 사이에 병변이 건너뛰며 나타난다."
+    },
+    {
+     "id": "b",
+     "text": "직장에서 시작해 연속적으로 퍼진다."
+    },
+    {
+     "id": "c",
+     "text": "장 사이나 항문 주위에 누공이 생길 수 있다."
+    },
+    {
+     "id": "d",
+     "text": "흡수 장애로 비타민 D와 B12 결핍이 생길 수 있다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c",
+    "d"
+   ],
+   "explanation": "크론병은 분절성(건너뜀) 병변, 장벽 전층 염증, 누공과 농양이 특징이고 흡수 장애로 비타민 D와 B12가 부족해질 수 있습니다. 직장에서 시작해 연속적으로 퍼지는 것은 궤양성 대장염의 특징이라 b는 틀립니다. 궤양성 대장염에서는 혈변이 흔하고 누공은 생기지 않습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "sickle-cell-crisis-acute-chest-warning",
+   "categoryId": "cat-med",
+   "title": "겸상적혈구 위기와 급성 흉부 증후군",
+   "englishTitle": "Sickle cell crisis and acute chest syndrome",
+   "tag": "혈액 질환",
+   "summary": "겸상적혈구병의 혈관폐쇄 위기는 충분한 진통제(대개 오피오이드)로 조절하고, 산소는 저산소증일 때만 줍니다. 열, 흉통, 저산소증이 새로 생기면 급성 흉부 증후군을 의심합니다.",
+   "notes": [
+    "혈관폐쇄 위기는 발열, 바이러스 감염, 국소 외상이 유발할 수 있고 탈수도 겸상화를 도와 위기를 일으킬 수 있습니다. 치료는 오피오이드 같은 진통제를 충분히 쓰고 정상 혈관 내 용적을 유지하며 산소는 저산소증이 있을 때만 줍니다. 합병증 없는 통증 위기에는 수혈이 도움이 되지 않습니다.",
+    "급성 흉부 증후군은 갑작스러운 발열, 흉통, 폐 침윤으로 나타나며 저산소증이 빠르게 진행해 호흡곤란이 생길 수 있고 흔한 사망 원인입니다. 흉부 방사선과 맥박산소측정이 필요하고 즉시 광범위 항생제를 시작하며 중증이면 수혈을 고려합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 겸상적혈구병",
+    "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease"
+   }
+  },
+  "question": {
+   "id": "practice-sickle-cell-crisis-acute-chest-warning",
+   "revision": 1,
+   "topicIds": [
+    "sickle-cell-crisis-acute-chest-warning"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "겸상적혈구병 환자가 팔다리 통증으로 입원해 있습니다. 오늘 새로 38.9℃의 열과 흉통이 생겼고 산소포화도가 89%입니다. 간호사가 먼저 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "진통제만 투여하고 1시간 뒤 통증을 다시 평가한다."
+    },
+    {
+     "id": "b",
+     "text": "산소를 투여하고 급성 흉부 증후군 가능성을 의료진에게 즉시 보고한다."
+    },
+    {
+     "id": "c",
+     "text": "합병증 없는 통증 위기이므로 수혈을 준비한다."
+    },
+    {
+     "id": "d",
+     "text": "열을 낮추기 위해 환자를 눕혀 쉬게 하고 다음 근무자에게 인계한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "겸상적혈구병 환자에게 새로 열, 흉통, 저산소증이 생기면 급성 흉부 증후군을 의심해야 하고, 이는 빠르게 악화하는 흔한 사망 원인입니다. 저산소증이 있으므로 산소를 투여하고 즉시 보고해 흉부 방사선 촬영과 항생제 등 치료를 받게 합니다. 진통제 재평가만 하거나 인계로 미루면 지연되고, 수혈은 합병증 없는 통증 위기에는 도움이 되지 않습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "femoral-cath-site-bleeding-response",
+   "categoryId": "cat-med",
+   "title": "대퇴 접근 카테터 후 출혈 대처",
+   "englishTitle": "Responding to bleeding after femoral catheterization",
+   "tag": "심장 시술 후 관리",
+   "summary": "서혜부로 카테터를 넣은 뒤 삽입 부위에서 출혈이 보이면 눕혀서 부위를 직접 압박합니다. 20분 압박해도 멈추지 않거나 다리가 차고 저리면 즉시 보고합니다.",
+   "notes": [
+    "서혜부 삽입 부위는 작은 멍과 동전 크기의 단단한 덩어리가 며칠 있을 수 있으나 골프공만 한 덩어리나 심한 통증과 부기, 다리의 차가움·저림·과도한 부기는 의료진에게 알려야 하는 신호입니다. 갑자기 팔다리가 약해지거나 감각이 없어지면 응급입니다.",
+    "출혈이 보이면 환자를 눕히고 멸균 거즈로 삽입 부위를 직접 압박하며, 압박해도 20분 안에 멈추지 않으면 응급 도움을 요청합니다. 시술 후 며칠은 배변 시 힘주기, 무거운 물건 들기, 격한 활동을 피하도록 교육합니다."
+   ],
+   "reference": {
+    "label": "클리블랜드 클리닉 · 시술 후 회복",
+    "url": "https://my.clevelandclinic.org/departments/heart/patient-education/recovery-care/interventional-procedures/after-your-interventional-procedure"
+   }
+  },
+  "question": {
+   "id": "practice-femoral-cath-site-bleeding-response",
+   "revision": 1,
+   "topicIds": [
+    "femoral-cath-site-bleeding-response"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "risk-reduction",
+   "kind": "single_select",
+   "stem": "대퇴동맥으로 심장 카테터 시술을 받은 환자의 서혜부 붕대에 피가 배어 나옵니다. 간호사가 먼저 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "붕대를 그대로 두고 30분 뒤 다시 확인한다."
+    },
+    {
+     "id": "b",
+     "text": "환자를 눕히고 삽입 부위를 직접 압박하며 도움을 요청한다."
+    },
+    {
+     "id": "c",
+     "text": "다리를 구부려 편안한 자세로 바꿔 준다."
+    },
+    {
+     "id": "d",
+     "text": "환자를 걷게 해 혈류를 개선한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "서혜부 삽입 부위에서 출혈이 보이면 환자를 눕히고 삽입 부위를 직접 압박해 출혈을 멈추게 하며, 계속되면 즉시 도움을 요청합니다. 출혈을 방치하면 혈종이나 대량 출혈로 이어질 수 있고, 다리를 구부리거나 걷게 하면 출혈이 악화됩니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "bronchoscopy-npo-until-gag-returns",
+   "categoryId": "cat-med",
+   "title": "기관지내시경 후 금식과 합병증 관찰",
+   "englishTitle": "After bronchoscopy: NPO and complications",
+   "tag": "호흡기 검사",
+   "summary": "기관지내시경 전에는 지시에 따라 금식하고, 검사 후에는 구역반사(gag reflex)가 돌아올 때까지 먹거나 마시지 않습니다. 출혈과 기흉 같은 합병증을 관찰합니다.",
+   "notes": [
+    "기관지내시경 전에는 안내받은 대로 음식과 물을 금하고 복용 약 목록을 의료진에게 알려야 합니다. 검사 중 인후에 국소마취를 하므로 구역반사가 돌아오기 전에 삼키면 흡인 위험이 있어, 반사가 돌아올 때까지 금식합니다.",
+    "합병증으로 출혈과 기폐쇄(기흉), 감염, 기관지 천공, 기관지 경련, 후두 경련이 있습니다. 검사 후에는 열, 많은 양의 객혈, 흉통, 호흡곤란, 심한 쉰 목소리를 관찰하고 보고하게 합니다."
+   ],
+   "reference": {
+    "label": "시더스-사이나이 · 기관지내시경",
+    "url": "https://www.cedars-sinai.org/health-topics/bronchoscopy"
+   }
+  },
+  "question": {
+   "id": "practice-bronchoscopy-npo-until-gag-returns",
+   "revision": 1,
+   "topicIds": [
+    "bronchoscopy-npo-until-gag-returns"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "risk-reduction",
+   "kind": "single_select",
+   "stem": "기관지내시경 검사를 마친 환자가 \"목이 마르니 물을 마시고 싶다\"고 합니다. 인후는 아직 얼얼하고 기침이 약합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"한 모금만 천천히 드셔도 됩니다.\""
+    },
+    {
+     "id": "b",
+     "text": "\"구역반사가 돌아올 때까지는 먹거나 마시지 마세요. 돌아오면 알려드릴게요.\""
+    },
+    {
+     "id": "c",
+     "text": "\"차가운 얼음 조각은 괜찮습니다.\""
+    },
+    {
+     "id": "d",
+     "text": "\"기침을 세게 하면 바로 드실 수 있습니다.\""
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "검사 중 인후에 마취를 하므로 구역반사가 돌아올 때까지는 먹거나 마시지 않아야 흡인을 막을 수 있습니다. 한 모금이나 얼음도 삼킴 반사가 없을 때는 위험하고, 기침을 세게 한다고 반사가 돌아왔다고 볼 수 없습니다. 반사가 돌아온 뒤에도 소량부터 시작하며 열, 객혈, 흉통, 호흡곤란은 보고합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "raised-icp-cushing-reflex-response",
+   "categoryId": "cat-med",
+   "title": "두개내압 상승과 쿠싱 반사",
+   "englishTitle": "Raised intracranial pressure and the Cushing reflex",
+   "tag": "신경계 응급",
+   "summary": "두개내압이 오르면 수축기 고혈압과 맥압 증가, 불규칙한 호흡, 서맥(쿠싱 반사)이 나타납니다. 침상 머리를 30도로 올리고 머리를 중앙에 유지해 정맥 배출을 돕고 즉시 보고합니다.",
+   "notes": [
+    "쿠싱 반사는 수축기 고혈압과 맥압 증가, 불규칙한 호흡, 서맥으로, 두개내압이 충분히 오르면 원인과 상관없이 나타납니다. 이 소견은 뇌탈출 위험을 뜻하는 응급 신호입니다.",
+    "침상 머리를 30도 올리면 뇌 정맥 배출이 좋아져 두개내압이 낮아지고(뇌관류압이 유지되는 한), 머리는 중앙에 두고 목의 회전과 굴곡을 최소화합니다. 기관 흡인은 두개내압을 올릴 수 있어 제한하고, 목표는 두개내압 20 mm Hg 이하와 뇌관류압 50~70 mm Hg입니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 뇌탈출",
+    "url": "https://www.msdmanuals.com/en-nz/professional/neurologic-disorders/coma-and-impaired-consciousness/brain-herniation"
+   }
+  },
+  "question": {
+   "id": "practice-raised-icp-cushing-reflex-response",
+   "revision": 1,
+   "topicIds": [
+    "raised-icp-cushing-reflex-response"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "두개내 출혈 환자의 활력징후가 혈압 188/74 mm Hg, 맥박 48회/분, 호흡이 불규칙하게 변했습니다. 침상 머리는 평평하고 머리는 오른쪽으로 돌려져 있습니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "침상 머리를 30도로 올리고 머리를 중앙에 둔 뒤 즉시 의료진에게 보고한다."
+    },
+    {
+     "id": "b",
+     "text": "혈압이 높으므로 환자를 눕힌 채 혈압약만 요청한다."
+    },
+    {
+     "id": "c",
+     "text": "불규칙한 호흡이므로 기관 흡인을 자주 시행한다."
+    },
+    {
+     "id": "d",
+     "text": "30분 뒤 활력징후를 다시 재서 변화가 있으면 보고한다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "수축기 고혈압과 맥압 증가, 서맥, 불규칙한 호흡은 쿠싱 반사로 두개내압이 크게 올랐다는 응급 신호입니다. 침상 머리를 30도로 올리고 머리를 중앙에 두어 정맥 배출을 돕고 즉시 보고합니다. 혈압약만 요청하는 것은 원인을 놓치고(뇌관류압 유지가 필요), 기관 흡인은 두개내압을 올리며, 30분을 기다리는 것은 위험한 지연입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "ckd-complications-diet-teaching",
+   "categoryId": "cat-med",
+   "title": "만성콩팥병의 합병증과 식이 교육",
+   "englishTitle": "CKD complications and diet teaching",
+   "tag": "콩팥 질환",
+   "summary": "만성콩팥병에서는 칼륨과 인이 쌓이고 빈혈과 대사성 산증이 생깁니다. 식이는 칼륨·인·나트륨을 조절하되 단백질을 지나치게 줄이지 않고 개별화합니다.",
+   "notes": [
+    "콩팥이 약해지면 칼륨이 몸에 쌓여 위험하게 오를 수 있고 인도 쌓여 뼈를 약하게 하고 가려움을 일으킵니다. 칼륨 때문에 통조림 과일과 채소는 국물을 버리고 먹고, 칼륨염화물이 든 소금 대체제는 피하며, 인은 첨가인이 든 가공식품을 줄이고 의사가 처방한 인 결합제는 식사와 함께 먹습니다.",
+    "빈혈은 에리트로포이에틴 부족과 철 결핍으로 생기며 헤모글로빈이 10 g/dL 미만일 때 적혈구생성촉진제를 고려하기 전에 철 결핍부터 교정합니다. 나트륨은 하루 2,300 mg 이하(많은 환자는 더 낮게), 단백질은 너무 적으면 영양실조가 되므로 영양사와 균형을 맞추고, 체액이 쌓이는 환자는 수분 제한과 부종 관찰이 필요합니다."
+   ],
+   "reference": {
+    "label": "NIDDK · 만성콩팥병 식이",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/eating-nutrition"
+   }
+  },
+  "question": {
+   "id": "practice-ckd-complications-diet-teaching",
+   "revision": 1,
+   "topicIds": [
+    "ckd-complications-diet-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "혈청 칼륨과 인이 높은 만성콩팥병 환자에게 식이 교육을 했습니다. 환자가 이해했다고 볼 수 있는 말은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"짜지 않게 먹으려고 소금 대신 소금 대체제를 쓰겠습니다.\""
+    },
+    {
+     "id": "b",
+     "text": "\"통조림 과일은 국물을 버리고 먹겠습니다.\""
+    },
+    {
+     "id": "c",
+     "text": "\"인 결합제는 식사와 상관없이 공복에 먹겠습니다.\""
+    },
+    {
+     "id": "d",
+     "text": "\"콩팥을 보호하려고 단백질을 완전히 끊겠습니다.\""
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "통조림 과일과 채소의 국물을 버리면 칼륨 섭취를 줄일 수 있습니다. 소금 대체제에는 칼륨염화물이 들어 있어 고칼륨혈증 위험이 있고, 인 결합제는 식사와 함께 먹어야 음식 속 인과 결합합니다. 단백질을 너무 적게 먹으면 영양실조가 될 수 있어 영양사와 상의해 균형 있게 섭취해야 합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "acute-cholecystitis-murphy-sign-care",
+   "categoryId": "cat-med",
+   "title": "급성 담낭염의 Murphy 징후와 초기 치료",
+   "englishTitle": "Acute cholecystitis: Murphy sign and initial care",
+   "tag": "담도계 질환",
+   "summary": "급성 담낭염은 대개 담석이 담낭관을 막아 생기며, 우상복부 통증과 압통, 깊게 숨 쉴 때 촉진 중 숨이 멈추는 Murphy 징후가 특징입니다. 초기에는 금식, 수액, 진통제를 쓰고 조기에 담낭절제술을 합니다.",
+   "notes": [
+    "대부분 담석이 담낭관을 막아 생기고, 담즙이 정체되며 담낭벽이 허혈에 빠지고 세균 감염이 더해질 수 있습니다. 담낭 질환 발작은 기름진 식사 후에 시작되는 경우가 많습니다. 우상복부 통증이 담석 산통보다 오래 지속되고 심하며 오른쪽 어깨뼈나 등으로 퍼질 수 있고 구토가 흔하며 열은 대개 미열입니다.",
+    "Murphy 징후는 우상복부를 만질 때 깊은 흡기로 통증이 심해져 숨이 멈추는 것이며, 고령 환자는 열 없이 식욕부진 같은 비특이적 증상만 나타날 수 있습니다. 치료는 입원, 정맥 수액, 진통제, 경구 섭취 금지(구토나 장폐색이면 비위관 흡인), 경험적 항생제이고 조기에 복강경 담낭절제술을 권장합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 급성 담낭염",
+    "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+   }
+  },
+  "question": {
+   "id": "practice-acute-cholecystitis-murphy-sign-care",
+   "revision": 1,
+   "topicIds": [
+    "acute-cholecystitis-murphy-sign-care"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "기름진 식사 후 우상복부 통증과 구토로 입원한 환자의 우상복부를 촉진하자 깊게 숨을 들이쉬던 중 통증 때문에 숨을 멈춥니다. 급성 담낭염으로 진단되었을 때 간호사가 예상할 초기 치료는 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "금식과 정맥 수액, 진통제를 주고 조기 담낭절제술을 계획한다."
+    },
+    {
+     "id": "b",
+     "text": "고지방 식사를 시켜 담낭을 비우게 한다."
+    },
+    {
+     "id": "c",
+     "text": "경구 항생제만 주고 외래로 퇴원시킨다."
+    },
+    {
+     "id": "d",
+     "text": "복부 마사지를 해서 담석을 내려보낸다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "깊은 흡기 중 우상복부 촉진 시 숨이 멈추는 소견은 Murphy 징후로 급성 담낭염에 합당합니다. 치료는 입원해 경구 섭취를 금지하고 정맥 수액과 진통제를 주며 필요하면 항생제를 쓰고 조기에 담낭절제술을 합니다. 기름진 식사는 담낭을 수축시켜 통증을 악화시키며, 외래 경구 항생제나 복부 마사지는 폐색을 해결하지 못하고 위험합니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "wernicke-thiamine-before-glucose",
+   "categoryId": "cat-psych",
+   "title": "베르니케 뇌병증과 티아민 우선 투여",
+   "englishTitle": "Wernicke encephalopathy and thiamine before glucose",
+   "tag": "알코올 합병증",
+   "summary": "만성 알코올 사용 장애 환자의 혼돈, 보행 실조, 안구운동 이상은 베르니케 뇌병증을 의심하게 합니다. 포도당 투여 전에 티아민을 먼저 줍니다.",
+   "notes": [
+    "베르니케 뇌병증은 갑작스러운 혼돈, 안진이나 부분적 안구운동마비 같은 눈 증상, 넓은 보폭의 느린 보행 실조가 특징입니다. 세 가지가 모두 나타나지 않는 경우가 많으므로 알코올 사용 장애 환자가 의식이 떨어져 있으면 먼저 의심해야 합니다. 치료하지 않으면 혼미, 혼수, 사망으로 진행할 수 있습니다.",
+    "티아민이 부족한 환자에게 정맥 포도당 같은 탄수화물을 주면 증상이 촉발될 수 있습니다. 그래서 의식이 떨어진 환자에게는 다른 처치보다 먼저 비경구 티아민을 주고, 필요한 경우 포도당을 이어서 투여합니다. 저마그네슘혈증 교정, 수분과 영양 보충도 함께 하며, 알코올 중단이 필수입니다."
+   ],
+   "reference": {
+    "label": "Merck 매뉴얼 · 베르니케 뇌병증",
+    "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/wernicke-encephalopathy"
+   }
+  },
+  "question": {
+   "id": "practice-wernicke-thiamine-before-glucose",
+   "revision": 1,
+   "topicIds": [
+    "wernicke-thiamine-before-glucose"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "만성 알코올 사용 장애 병력이 있는 62세 환자가 혼돈, 넓은 보폭의 불안정한 걸음, 수평 안진으로 응급실에 왔습니다. 혈당은 58 mg/dL입니다. 간호사가 가장 먼저 준비할 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "50% 포도당을 정맥으로 먼저 투여하고, 티아민은 환자가 안정된 뒤에 투여한다."
+    },
+    {
+     "id": "b",
+     "text": "티아민을 정맥으로 먼저 투여하고, 이어서 필요한 포도당을 투여할 수 있도록 준비한다."
+    },
+    {
+     "id": "c",
+     "text": "로라제팜을 투여하고 의식이 돌아올 때까지 관찰한다."
+    },
+    {
+     "id": "d",
+     "text": "경구 비타민 B 복합제를 처방받아 식사와 함께 복용하게 한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "혼돈, 보행 실조, 안구운동 이상은 베르니케 뇌병증의 특징입니다. 티아민이 부족한 상태에서 포도당을 먼저 주면 증상이 촉발되거나 악화될 수 있으므로, 의식이 떨어진 환자에게는 티아민을 먼저 정맥으로 줍니다(b). 포도당을 먼저 주면(a) 위험하고, 로라제팜은 원인 치료가 아니며 의식을 더 떨어뜨릴 수 있습니다(c). 경구 비타민은 급성기에 필요한 용량과 속도를 낼 수 없습니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "disulfiram-hidden-alcohol-teaching",
+   "categoryId": "cat-psych",
+   "title": "디설피람 복용 중 숨은 알코올 교육",
+   "englishTitle": "Disulfiram teaching on hidden alcohol",
+   "tag": "알코올 치료 약물",
+   "summary": "디설피람은 알코올 대사를 막아 아세트알데히드가 쌓이게 해 음주를 불쾌하게 만듭니다. 소스, 식초, 기침 시럽 같은 숨은 알코올도 피하도록 교육합니다.",
+   "notes": [
+    "디설피람을 복용하는 환자가 알코올을 접하면 안면 홍조, 머리와 목의 박동성 두근거림, 두통, 구역, 구토, 발한, 빠른 심박이 생깁니다. 심하면 호흡 억제, 심혈관 허탈, 부정맥이 올 수 있습니다. 약은 환자가 충분히 알고 동의한 상태에서만 주며, 술에 취한 환자에게는 주지 않습니다.",
+    "라벨은 소스, 식초, 기침 시럽 같은 숨은 형태의 알코올과 강장제, 애프터셰이브 로션, 마사지 제품까지 피하라고 안내합니다. 반응은 마지막 복용 후 최대 14일까지 나타날 수 있으므로 약을 끊은 뒤에도 주의가 필요합니다. 약을 복용 중이라는 신분 카드를 지니도록 권합니다."
+   ],
+   "reference": {
+    "label": "FDA 라벨 · 디설피람(Disulfiram)",
+    "url": "https://www.accessdata.fda.gov/spl/data/e594ecbf-a6fe-4722-87db-b970a4639883/e594ecbf-a6fe-4722-87db-b970a4639883.xml"
+   }
+  },
+  "question": {
+   "id": "practice-disulfiram-hidden-alcohol-teaching",
+   "revision": 1,
+   "topicIds": [
+    "disulfiram-hidden-alcohol-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "디설피람을 처음 처방받은 환자에게 간호사가 교육합니다. 옳은 교육 내용을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "기침 시럽이나 강장제처럼 알코올이 들어 있는 의약품도 반응을 일으킬 수 있어 성분을 확인해야 한다."
+    },
+    {
+     "id": "b",
+     "text": "요리용 소스와 식초에는 알코올이 거의 없으므로 먹어도 안전하다."
+    },
+    {
+     "id": "c",
+     "text": "약을 끊은 뒤에도 최대 14일까지 알코올에 반응할 수 있다."
+    },
+    {
+     "id": "d",
+     "text": "애프터셰이브 로션이나 마사지 제품에 든 알코올도 피하는 것이 좋다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c",
+    "d"
+   ],
+   "explanation": "디설피람 라벨은 소스, 식초, 기침 시럽 같은 숨은 알코올과 강장제, 로션류를 피하도록 경고합니다(a, d). 반응은 마지막 복용 후 최대 14일까지 나타날 수 있습니다(c). 소스와 식초는 오히려 숨은 알코올의 대표 예이므로 안전하다는 설명은 틀립니다(b)."
+  }
+ },
+ {
+  "concept": {
+   "id": "alcohol-use-disorder-family-enabling",
+   "categoryId": "cat-psych",
+   "title": "알코올 사용 장애 가족의 부정과 조력 행동",
+   "englishTitle": "Family denial and enabling in alcohol use disorder",
+   "tag": "가족 역동",
+   "summary": "가족은 사랑하는 마음에서 음주의 결과를 대신 막아 주다가 문제를 유지시키기도 합니다. 조력(enabling) 행동을 알아차리고 경계를 세우며 가족 지지 모임으로 연결합니다.",
+   "notes": [
+    "조력 행동은 문제 행동을 정당화하거나 결과를 대신 막아 주는 것으로, 돕고 있다고 믿으면서 본인이 결과를 직면하고 나아지는 것을 막습니다. 결근 사유를 대신 둘러대거나 음주 운전을 불운으로 포장하는 것이 예입니다. 조력하는 가족은 갈등을 피하려고 변명하고 자기 건강, 재정, 관계가 나빠지는 경우가 많습니다.",
+    "간호사는 가족을 비난하지 않고 조력 행동이 어떤 역할을 하는지 설명하며, 더는 대신 막아 주지 않겠다고 단호한 경계를 세우도록 돕습니다. 알코올 문제 가족을 위한 Al-Anon 같은 지지 모임이나 상담이 도움이 됩니다. 환자의 부정은 의지 부족이 아니라 질환의 일부로 이해하는 것이 필요합니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · 조력(enabling) 행동",
+    "url": "https://health.clevelandclinic.org/enabling"
+   }
+  },
+  "question": {
+   "id": "practice-alcohol-use-disorder-family-enabling",
+   "revision": 1,
+   "topicIds": [
+    "alcohol-use-disorder-family-enabling"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "psychosocial",
+   "kind": "single_select",
+   "stem": "알코올 사용 장애가 있는 남편의 아내가 간호사에게 말합니다. \"남편은 문제없다고 해요. 제가 직장에 아프다고 전화해 주고 술병도 치워 주면 끊을 것 같아요.\" 간호사의 가장 치료적인 반응은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"남편분이 술을 못 마시도록 더 철저히 감시하셔야 합니다.\""
+    },
+    {
+     "id": "b",
+     "text": "\"남편분이 인정하지 않는 건 의지가 약하기 때문이니 직접 따져 물으세요.\""
+    },
+    {
+     "id": "c",
+     "text": "\"애써 도우시는 마음은 알겠습니다. 다만 대신 막아 주는 행동이 문제를 이어지게 할 수 있어요. 한계를 정하는 방법과 가족 지지 모임인 Al-Anon을 함께 알아볼까요?\""
+    },
+    {
+     "id": "d",
+     "text": "\"가족이 개입하면 오히려 악화되니 아내분은 전혀 관여하지 않으시는 게 좋습니다.\""
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "아내의 행동은 사랑에서 나왔지만 결과를 대신 막아 주는 조력 행동입니다. 마음을 인정하면서 조력이 문제를 유지시킬 수 있음을 알려 주고, 경계 설정과 Al-Anon 같은 지지 모임을 안내하는 것이 가장 치료적입니다(c). 감시하는 것은(a) 통제와 갈등을 키우고, 의지 탓을 하며 따져 묻는 것은(b) 부정을 더 강하게 만듭니다. 가족을 배제하는 것은(d) 가족의 지지와 교육 기회를 없앱니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "acute-mania-milieu-nutrition-limits",
+   "categoryId": "cat-psych",
+   "title": "급성 조증 환자의 환경, 영양, 한계 설정",
+   "englishTitle": "Acute mania: milieu, nutrition, and limits",
+   "tag": "조증 간호",
+   "summary": "급성 조증에서는 자극이 적은 환경, 움직이면서 먹을 수 있는 고열량 음식, 짧고 일관된 한계 설정이 핵심입니다.",
+   "notes": [
+    "조증 환자는 쉬지 않고 움직여 에너지 소모가 크고 앉아서 식사하지 못해 탈수와 체중 감소가 생기기 쉽습니다. 조용하고 조명이 낮은 방에 배정하고 사람과 소음을 줄이며, 경쟁적이거나 집단 활동은 흥분을 키울 수 있어 피합니다. 걸어 다니면서 먹을 수 있는 고열량, 고단백 음식과 음료를 자주 제공합니다.",
+    "한계는 한 번, 침착하고 간단하게 말하고 모든 직원이 같은 방식으로 적용합니다. 논쟁, 훈계, 농담, 최후통첩은 피하고 부적절한 행동은 다른 사람이 없는 곳에서 다룹니다. 에너지는 직원과 걷기나 글쓰기 같은 혼자 하는 비경쟁 활동으로 돌립니다."
+   ],
+   "reference": {
+    "label": "Nursivelle · 조증 간호 중재",
+    "url": "https://www.nursivelle.com/psychiatric-nursing/disorders/mania-nursing-interventions/"
+   }
+  },
+  "question": {
+   "id": "practice-acute-mania-milieu-nutrition-limits",
+   "revision": 1,
+   "topicIds": [
+    "acute-mania-milieu-nutrition-limits"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "basic-care",
+   "kind": "multiple_select",
+   "stem": "급성 조증으로 입원한 환자가 쉬지 않고 복도를 걸어 다니며 식사 시간에 앉아 있지 못하고, 최근 체중이 줄었습니다. 적절한 간호 중재를 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "조용하고 자극이 적은 방에 배정하고 집단 활동과 경쟁적인 활동은 피한다."
+    },
+    {
+     "id": "b",
+     "text": "걸으면서 먹을 수 있는 고열량, 고단백 음식과 음료를 자주 제공한다."
+    },
+    {
+     "id": "c",
+     "text": "에너지를 쓸 수 있도록 경쟁적인 단체 게임에 참여시킨다."
+    },
+    {
+     "id": "d",
+     "text": "한계를 짧고 침착하게 한 번 말하고 모든 직원이 같은 방식으로 적용한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "d"
+   ],
+   "explanation": "조증에서는 자극을 줄이고(a), 움직이는 환자가 먹을 수 있도록 고열량, 고단백 음식을 자주 제공하며(b), 한계를 간단히 말하고 일관되게 적용합니다(d). 경쟁적인 단체 게임은 흥분과 공격성을 키울 수 있어 부적절합니다(c)."
+  }
+ },
+ {
+  "concept": {
+   "id": "involuntary-admission-client-rights",
+   "categoryId": "cat-mgmt",
+   "title": "비자발적 입원 환자의 권리",
+   "englishTitle": "Rights of involuntarily admitted clients",
+   "tag": "정신보건 법적 권리",
+   "summary": "비자발적 입원이어도 환자는 변호사의 도움을 받을 권리와 치료를 거부할 권리를 갖습니다. 응급 상황이나 법원 명령이 있을 때만 예외입니다.",
+   "notes": [
+    "비자발적으로 입원했다고 해서 치료 결정 권한이 자동으로 병원에 넘어가지는 않습니다. 입원 자체와 약물 치료는 별개의 절차이며, 입원한 환자도 응급 상황이나 법원 명령이 있는 경우를 제외하면 약물을 거부할 수 있습니다. 환자는 입원에 이의를 제기하는 절차에서 변호사의 도움을 받을 권리가 있습니다.",
+    "간호사는 입원 시 환자에게 권리를 이해하기 쉬운 말로 알리고, 환자가 치료를 거부하면 이유를 듣고 의료진에게 보고하며 임의로 투약하지 않습니다. 응급 상황에서의 비자발적 약물은 임박한 위험을 다루는 용도로 제한됩니다. 병원 정책과 주별 법이 다를 수 있으므로 해당 기관의 지침을 확인합니다."
+   ],
+   "reference": {
+    "label": "PMC · 비자발적 입원 안내서(환자의 권리)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8389784/"
+   }
+  },
+  "question": {
+   "id": "practice-involuntary-admission-client-rights",
+   "revision": 1,
+   "topicIds": [
+    "involuntary-admission-client-rights"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "management",
+   "kind": "multiple_select",
+   "stem": "비자발적으로 입원한 환자가 \"입원했으니 이제 제게는 아무 권리도 없고, 약도 거부할 수 없는 거죠?\"라고 묻습니다. 간호사의 적절한 설명을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "변호사의 도움을 받을 권리가 있습니다."
+    },
+    {
+     "id": "b",
+     "text": "응급 상황이거나 법원 명령이 있는 경우를 제외하면 약물을 거부할 수 있습니다."
+    },
+    {
+     "id": "c",
+     "text": "비자발적 입원이 되면 모든 치료 결정 권한이 자동으로 병원에 넘어갑니다."
+    },
+    {
+     "id": "d",
+     "text": "입원이 부당하다고 생각해도 이를 다툴 방법은 없습니다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b"
+   ],
+   "explanation": "비자발적 입원이어도 환자는 변호사의 도움을 받을 권리를 갖고(a), 응급 상황이나 법원 명령이 없으면 약물을 거부할 수 있습니다(b). 입원만으로 모든 치료 결정권이 병원에 넘어가지 않으며(c), 입원에 대해 변호사와 함께 이의를 제기하는 절차가 있습니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "sexual-assault-survivor-care",
+   "categoryId": "cat-psych",
+   "title": "성폭행 생존자 응급 간호",
+   "englishTitle": "Emergency care of a sexual assault survivor",
+   "tag": "위기 간호",
+   "summary": "성폭행 생존자는 안전과 존중을 우선하며, 증거 보존 방법을 설명하고 검사의 모든 단계에서 동의를 구합니다. 경찰 신고는 환자가 동의할 때만 합니다.",
+   "notes": [
+    "검사 전에는 옷 갈아입기, 씻기, 샤워, 질 세척, 양치, 손톱 정리, 구강청결제 사용을 피하도록 이유와 함께 안내합니다. 증거는 36시간이 지나면 약해지지만 지역에 따라 최대 7일까지 수집할 수 있습니다. 검체는 라벨을 붙이고 봉인하며 전달할 때마다 서명하는 증거 인수 기록을 유지합니다.",
+    "검사자는 각 단계 전에 허락을 구하고 무엇을 왜 하는지 설명하며, 환자는 어느 부분이든 거부할 수 있습니다. 경찰에는 환자가 동의할 때만 알립니다. 외상 치료, 성매개감염 예방, 응급 피임을 제공하고, 서두르지 않으며 사생활을 보장하고 공감하는 외상 중심 돌봄을 합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 성폭행 피해자의 의학적 검사",
+    "url": "https://www.msdmanuals.com/professional/special-subjects/intimate-partner-violence-and-sexual-assault/medical-examination-of-the-sexual-assault-victim"
+   }
+  },
+  "question": {
+   "id": "practice-sexual-assault-survivor-care",
+   "revision": 1,
+   "topicIds": [
+    "sexual-assault-survivor-care"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "psychosocial",
+   "kind": "single_select",
+   "stem": "성폭행을 당한 지 1시간 된 환자가 울면서 응급실에 왔고 \"너무 더러워서 샤워하고 싶다\"고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "환자의 동의와 상관없이 즉시 경찰에 연락해 진술을 받게 한다."
+    },
+    {
+     "id": "b",
+     "text": "감정이 가라앉을 때까지 모든 검사와 증거 수집을 며칠 미룬다."
+    },
+    {
+     "id": "c",
+     "text": "당시 왜 저항하지 못했는지 구체적으로 물어 상황을 확인한다."
+    },
+    {
+     "id": "d",
+     "text": "샤워 욕구를 공감해 주고, 증거 보존을 위해 씻기와 옷 갈아입기를 잠시 미루는 이유를 설명하며, 검사의 각 단계마다 동의를 구한다."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "생존자의 불쾌감을 공감하면서 증거 보존을 위해 씻거나 옷을 갈아입는 것을 미루는 이유를 설명하고, 각 검사 단계마다 동의를 구하며 사생활과 지지를 제공하는 것이 외상 중심 돌봄입니다(d). 경찰은 환자가 동의할 때만 알립니다(a). 증거는 시간이 지나면 약해지므로 며칠 미루면 안 됩니다(b). 왜 저항하지 못했는지 묻는 것은 비난으로 느껴져 재외상을 줄 수 있습니다(c)."
+  }
+ },
+ {
+  "concept": {
+   "id": "fetal-heart-rate-deceleration-types",
+   "categoryId": "cat-mat",
+   "title": "태아 심박수 감속 유형별 이해와 대응",
+   "englishTitle": "Early, variable, and late fetal heart rate decelerations",
+   "tag": "분만 중 태아 감시",
+   "summary": "조기 감속은 태아 머리 압박과 관련해 흔하고 예상되는 양상입니다. 가변성 감속은 제대 압박, 후기 감속은 태반 혈류 감소와 관련되며 교정 조치가 필요합니다.",
+   "notes": [
+    "조기 감속은 수축과 함께 심박수가 떨어졌다 기저로 돌아오며 태아 머리 압박과 관련됩니다. 가변성 감속은 심박수가 갑자기 떨어지고 깊이와 지속 시간이 다양하며 제대 압박과 연결됩니다. 후기 감속은 수축이 끝난 뒤 떨어지는 양상으로 태반 혈류 감소와 태아 산소 부족 가능성을 뜻합니다.",
+    "비정상 양상에서는 산모의 자세 변경, 정맥 수액, 옥시토신 감량 또는 중단 같은 자궁 내 소생 조치를 시도하고 계속 감시합니다. 10분 이상 지속되는 서맥은 심각해 응급 분만이 필요할 수 있습니다. 이 분류는 교육에서 널리 쓰이지만 일부 연구는 원인 설명에 이견이 있어, 판단은 항상 전체 양상과 임상 상태를 함께 봅니다."
+   ],
+   "reference": {
+    "label": "Cleveland Clinic · 태아 심박수 모니터링",
+    "url": "https://my.clevelandclinic.org/health/diagnostics/23464-fetal-heart-rate-monitoring"
+   }
+  },
+  "question": {
+   "id": "practice-fetal-heart-rate-deceleration-types",
+   "revision": 1,
+   "topicIds": [
+    "fetal-heart-rate-deceleration-types"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "분만 중인 산모의 태아 심박수 기록을 보고 간호사가 설명합니다. 옳은 설명을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "수축과 함께 떨어졌다 돌아오는 조기 감속은 태아 머리 압박과 관련되며 흔하고 예상되는 소견이다."
+    },
+    {
+     "id": "b",
+     "text": "갑자기 떨어지는 가변성 감속은 제대 압박과 관련되므로 산모의 자세 변경을 시도한다."
+    },
+    {
+     "id": "c",
+     "text": "수축 뒤에 떨어지는 후기 감속은 태반 혈류 감소와 관련되어 태아 산소 부족을 의심하고 교정 조치를 한다."
+    },
+    {
+     "id": "d",
+     "text": "수축 뒤에 떨어지는 후기 감속은 태아 머리 압박 때문이므로 관찰만 하면 된다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "조기 감속은 머리 압박과 관련된 흔한 소견이고(a), 가변성 감속은 제대 압박과 연결되어 자세 변경 같은 조치를 시도하며(b), 후기 감속은 태반 혈류 감소와 태아 산소 부족 가능성을 뜻해 교정이 필요합니다(c). 후기 감속을 머리 압박 탓으로 보고 관찰만 하는 것은 위험합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "labor-phases-active-pushing-guidance",
+   "categoryId": "cat-mat",
+   "title": "분만 1기의 잠복기와 활동기, 힘주기 시점",
+   "englishTitle": "Latent and active phases of labor and timing of pushing",
+   "tag": "분만 단계",
+   "summary": "분만 1기는 잠복기와 활동기로 나뉩니다. 경부가 완전히 열리기 전에 힘을 주면 지치고 경부가 찢어질 수 있어 호흡법으로 참도록 돕습니다.",
+   "notes": [
+    "1기는 진통이 시작될 때부터 경부가 약 10 cm로 완전히 열릴 때까지입니다. 잠복기에는 수축이 불규칙하다가 점차 강하고 규칙적이 되며 경부가 약 4~5 cm까지 열립니다. 활동기에는 경부가 약 4 cm에서 10 cm까지 열리고 태아 머리가 골반으로 내려오며, 초산부에서 대개 5~7시간 걸립니다.",
+    "2기는 완전 개대부터 분만까지로 초산부는 약 2시간, 경산부는 약 1시간이 걸리고 경막외마취가 있으면 더 길어질 수 있습니다. 활동기에 힘주고 싶은 느낌이 들어도 경부가 완전히 열리기 전에 힘을 주면 쓸데없이 지치고 경부가 찢어질 수 있습니다. 간호사는 호흡 기법을 코칭하고 경부 개대와 태아 하강을 평가합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 분만 진행",
+    "url": "https://www.msdmanuals.com/home/women-s-health-issues/labor-and-delivery/labor"
+   }
+  },
+  "question": {
+   "id": "practice-labor-phases-active-pushing-guidance",
+   "revision": 1,
+   "topicIds": [
+    "labor-phases-active-pushing-guidance"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "basic-care",
+   "kind": "single_select",
+   "stem": "초산부의 자궁경부가 6 cm 열렸고 수축이 규칙적이고 강합니다. 산모가 \"힘을 주고 싶어요\"라고 호소합니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "즉시 산모가 원하는 대로 힘을 주게 한다."
+    },
+    {
+     "id": "b",
+     "text": "잠복기이므로 진통이 더 강해질 때까지 귀가시킨다."
+    },
+    {
+     "id": "c",
+     "text": "경부가 완전히 열릴 때까지 힘주기를 참도록 호흡 기법을 코칭하고 경부 개대와 태아 하강을 계속 평가한다."
+    },
+    {
+     "id": "d",
+     "text": "2기가 시작되었으므로 분만 체위를 취하게 하고 힘주기를 지시한다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "6 cm는 활동기이며 경부가 완전히 열리기 전에 힘을 주면 산모가 지치고 경부가 찢어질 수 있습니다. 호흡법으로 참도록 돕고 개대와 하강을 평가합니다(c). 바로 힘주기를 허용하거나 2기로 보고 지시하는 것은 부적절하고(a, d), 활동기 산모를 잠복기로 보고 귀가시키면 안 됩니다(b)."
+  }
+ },
+ {
+  "concept": {
+   "id": "caput-vs-cephalohematoma",
+   "categoryId": "cat-mat",
+   "title": "산류와 두혈종의 구별",
+   "englishTitle": "Caput succedaneum versus cephalohematoma",
+   "tag": "신생아 분만 손상",
+   "summary": "산류는 봉합선을 넘는 피하 부종이고, 두혈종은 골막 아래 출혈로 뼈 하나의 경계 안에 국한됩니다. 두혈종은 고빌리루빈혈증 위험이 있습니다.",
+   "notes": [
+    "산류는 분만 중 선진부 두피에 가해진 압력으로 생기는 피하의 장액혈성 액체 저류로, 보통 두개골 봉합선을 넘습니다. 두혈종은 골막 아래 출혈로 한 뼈의 경계 안에 뚜렷이 국한되며 봉합선을 넘지 않습니다. 두혈종은 보통 생후 며칠 안에 나타나 몇 주에 걸쳐 흡수되고, 드물게 석회화됩니다.",
+    "두혈종 자체는 대개 치료가 필요 없지만 고인 혈액이 분해되며 고빌리루빈혈증과 빈혈이 생길 수 있습니다. 간호사는 황달 정도를 관찰하고 빌리루빈 검사 결과를 확인하며, 부모에게는 자연스럽게 흡수된다는 점과 임의로 주사 배액하지 않는다는 점을 안내합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 신생아 분만 손상",
+    "url": "https://www.msdmanuals.com/professional/pediatrics/perinatal-problems/birth-injuries"
+   }
+  },
+  "question": {
+   "id": "practice-caput-vs-cephalohematoma",
+   "revision": 1,
+   "topicIds": [
+    "caput-vs-cephalohematoma"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "생후 2일 신생아의 오른쪽 두정골 위에 뼈의 경계에서 멈추는 단단한 부기가 만져집니다. 봉합선을 넘지 않습니다. 간호사의 가장 적절한 판단과 교육은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "두혈종이며 골막 아래 출혈이라 몇 주에 걸쳐 흡수됩니다. 빌리루빈이 오를 수 있어 황달을 관찰합니다."
+    },
+    {
+     "id": "b",
+     "text": "산류이며 봉합선을 넘어 퍼지는 피하 부종이므로 황달 관찰은 필요 없습니다."
+    },
+    {
+     "id": "c",
+     "text": "두혈종이므로 고인 피를 빼기 위해 즉시 바늘로 배액해야 합니다."
+    },
+    {
+     "id": "d",
+     "text": "두개 내 출혈의 확실한 증거이므로 부모에게 중증 뇌 손상을 설명합니다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "뼈 하나의 경계 안에 국한되고 봉합선을 넘지 않는 부기는 골막 아래 출혈인 두혈종입니다. 몇 주에 걸쳐 흡수되며 혈액 분해로 고빌리루빈혈증과 빈혈이 생길 수 있어 황달을 관찰합니다(a). 산류는 봉합선을 넘습니다(b). 두혈종은 대개 치료가 필요 없고 바늘 배액은 하지 않으며(c), 두혈종이 곧 두개 내 출혈은 아닙니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "newborn-circumcision-aftercare",
+   "categoryId": "cat-mat",
+   "title": "신생아 포경수술 후 관리와 교육",
+   "englishTitle": "Newborn circumcision aftercare and teaching",
+   "tag": "신생아 간호",
+   "summary": "포경수술 후에는 청결을 유지하고 바셀린을 바르며 노란 딱지는 정상 치유 과정으로 봅니다. 몇 방울을 넘는 출혈이나 8시간 넘는 무뇨는 즉시 연락합니다.",
+   "notes": [
+    "수술 부위 주변의 노란 딱지는 해롭지 않고 감염이 아니며 보통 7~10일 안에 떨어집니다. 처음 4일간은 닦은 뒤마다 절개선과 귀두에 바셀린을 발라 피부를 부드럽게 하고 기저귀가 달라붙지 않게 합니다. 따뜻한 물로 하루 두 번과 배변 뒤에 부드럽게 씻고, 7일 동안은 욕조 목욕을 피합니다.",
+    "기저귀에 묻는 몇 방울의 피는 정상이며 몇 분간 부드럽게 눌러 지혈합니다. 몇 방울을 넘는 출혈이나 소변을 8시간 넘게 못 보는 경우, 소변을 몇 방울만 보는 경우는 즉시 의료진에게 연락하도록 교육합니다. 간호사는 수술 뒤 출혈과 첫 소변 여부를 확인합니다."
+   ],
+   "reference": {
+    "label": "Seattle Children's · 포경수술 후 문제",
+    "url": "https://www.seattlechildrens.org/conditions/a-z/circumcision-problems/"
+   }
+  },
+  "question": {
+   "id": "practice-newborn-circumcision-aftercare",
+   "revision": 1,
+   "topicIds": [
+    "newborn-circumcision-aftercare"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "basic-care",
+   "kind": "single_select",
+   "stem": "포경수술을 받은 신생아의 어머니가 퇴원 교육을 받습니다. 귀두 주위에 노란 딱지가 앉아 있습니다. 간호사가 해야 할 교육으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "노란 딱지는 감염 신호이므로 알코올 솜으로 닦아 모두 제거한다."
+    },
+    {
+     "id": "b",
+     "text": "처음 4일간 닦은 뒤마다 바셀린을 바르며, 노란 딱지는 해롭지 않다. 몇 방울을 넘는 출혈이나 8시간 넘는 무뇨는 즉시 연락한다."
+    },
+    {
+     "id": "c",
+     "text": "딱지가 빨리 떨어지도록 매일 욕조에 오래 담가 준다."
+    },
+    {
+     "id": "d",
+     "text": "소변을 8시간 넘게 못 봐도 하루 정도는 지켜본다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "포경수술 뒤 노란 딱지는 해롭지 않은 정상 치유 소견이므로 제거하지 않습니다. 처음 4일간 바셀린을 바르고, 몇 방울을 넘는 출혈이나 8시간 넘게 소변을 보지 못하면 즉시 연락합니다(b). 알코올로 딱지를 닦으면 자극이 되고(a), 7일 동안은 욕조 목욕을 피합니다(c). 소변을 못 보는 것은 응급 신호입니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "pap-test-preparation-intervals",
+   "categoryId": "cat-mat",
+   "title": "팹 검사 준비와 검진 주기",
+   "englishTitle": "Pap test preparation and screening intervals",
+   "tag": "여성 건강 검진",
+   "summary": "팹 검사 48시간 전부터 성교, 질 세척, 탐폰과 질 크림·젤리를 피하고 가능하면 월경 기간을 피해 검사합니다. 검진은 21세부터 시작합니다.",
+   "notes": [
+    "검사 전 48시간 동안 성교, 질 세척, 탐폰, 질 크림, 거품, 필름, 젤리(살정제 포함)를 사용하지 않도록 교육합니다. 가능하면 월경 기간이 아닌 때에 일정을 잡습니다. 이런 준비는 세포 검체가 가려지거나 씻겨 나가는 것을 막아 검사 정확도를 높입니다.",
+    "검진은 21세부터 시작하며 21세 미만은 권장하지 않습니다. 30세 이상은 팹 검사만 3년마다, 팹과 HPV 동시 검사를 5년마다, 또는 HPV 검사만 5년마다 중에서 선택합니다. 이전 검진이 적절했고 고위험이 아니면 65세 이후에 중단할 수 있으며, 결과에 따라 더 자주 받을 수 있습니다."
+   ],
+   "reference": {
+    "label": "NCCC · 자궁경부암 검진(팹·HPV 검사)",
+    "url": "https://www.nccc-online.org/cervical-cancer-screening/"
+   }
+  },
+  "question": {
+   "id": "practice-pap-test-preparation-intervals",
+   "revision": 1,
+   "topicIds": [
+    "pap-test-preparation-intervals"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "28세 여성이 정기 팹 검사를 예약했습니다. 간호사의 검사 전 교육으로 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "검사 직전에 질 세척을 해서 깨끗한 상태로 오세요."
+    },
+    {
+     "id": "b",
+     "text": "월경 중에 검사가 가장 정확하므로 일부러 월경일로 예약하세요."
+    },
+    {
+     "id": "c",
+     "text": "검사 전날 저녁에 질 내 피임 젤리를 사용해 점막을 보호하세요."
+    },
+    {
+     "id": "d",
+     "text": "검사 48시간 전부터 성교, 질 세척, 탐폰, 질 크림 사용을 피하고, 가능하면 월경 기간이 아닌 때 검사받으세요."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "팹 검사 전 48시간 동안 성교, 질 세척, 탐폰, 질 크림·젤리를 피하고 가능하면 월경 기간을 피합니다(d). 질 세척은 세포를 씻어 내 검사를 방해하고(a), 월경혈은 검체를 가려 정확도를 떨어뜨립니다(b). 질 젤리와 피임 제품도 48시간 전부터 피해야 합니다(c)."
+  }
+ },
+ {
+  "concept": {
+   "id": "piaget-stages-pediatric-teaching",
+   "categoryId": "cat-peds",
+   "title": "피아제 인지발달 단계와 연령별 교육, 놀이",
+   "englishTitle": "Piaget stages and age-appropriate teaching and play",
+   "tag": "성장 발달",
+   "summary": "피아제는 감각운동기, 전조작기, 구체적 조작기, 형식적 조작기를 제시했습니다. 아동의 단계에 맞춰 교육과 놀이를 선택합니다.",
+   "notes": [
+    "감각운동기(출생~2세)는 감각과 움직임으로 배우고 대상 영속성을 익힙니다. 전조작기(2~7세)는 언어와 상징 사고가 발달해 가상 놀이, 그림, 모방을 하며 주로 자기 관점에서 생각합니다. 구체적 조작기(7~11세)는 눈에 보이는 사물에 대해 논리적으로 생각하고 보존, 분류, 순서 개념을 이해합니다.",
+    "형식적 조작기(12세 이후)는 추상적이고 가설적인 추론이 가능합니다. 전조작기 아동에게는 인형이나 실제 물품으로 직접 보여 주고 짧고 구체적으로 설명하며, 추상적이거나 긴 논리 설명은 피합니다. 연령 범위는 대략적이며 개인차가 있습니다."
+   ],
+   "reference": {
+    "label": "Medical News Today · 피아제의 발달 단계",
+    "url": "https://www.medicalnewstoday.com/articles/325030"
+   }
+  },
+  "question": {
+   "id": "practice-piaget-stages-pediatric-teaching",
+   "revision": 1,
+   "topicIds": [
+    "piaget-stages-pediatric-teaching"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "5세 아동이 내일 수술을 받습니다. 간호사가 수술 전 교육을 하려고 합니다. 이 아동의 인지발달 단계에 가장 적합한 방법은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "인형을 사용한 역할 놀이와 실제 물품을 직접 보여 주며 짧고 구체적인 말로 설명한다."
+    },
+    {
+     "id": "b",
+     "text": "\"만약 마취가 안 되면 어떻게 될지\" 같은 가설적 상황을 논리적으로 설명한다."
+    },
+    {
+     "id": "c",
+     "text": "보호자가 안고 있게 하고 감각 자극만 주며 말로는 설명하지 않는다."
+    },
+    {
+     "id": "d",
+     "text": "수술 과정을 도표로 보여 주며 단계별 인과를 길게 논리적으로 설명한다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "5세는 전조작기로 가상 놀이와 상징 사고를 하며 자기 관점에서 생각합니다. 인형 역할 놀이와 실제 물품 시연, 짧고 구체적인 설명이 적합합니다(a). 가설적 추론은 형식적 조작기에 가능하고(b), 감각 자극만 주는 방식은 감각운동기 영아에게 맞습니다(c). 길고 논리적인 도표 설명은 더 큰 아동에게 적합합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "normal-aging-vs-red-flags",
+   "categoryId": "cat-fund",
+   "title": "정상 노화 변화와 평가가 필요한 소견",
+   "englishTitle": "Normal aging changes versus findings needing evaluation",
+   "tag": "노인 간호",
+   "summary": "고음 청력 저하, 피부 건조, 방광 용적 감소는 정상 노화입니다. 갑자기 소변을 못 보는 요폐나 갑작스러운 변화는 즉시 평가해야 합니다.",
+   "notes": [
+    "정상 노화에서는 피부가 얇고 건조하고 탄력이 줄며, 고음 청력이 떨어져 자음이 잘 안 들립니다. 수정체 유연성이 떨어져 근거리 초점과 어두운 곳 시력이 나빠지고, 방광 용적이 줄어 소변 횟수가 늘며, 남성은 전립선이 커질 수 있습니다. 뼈 밀도는 서서히 감소하고 경미한 단기 기억 저하가 생길 수 있습니다.",
+    "기능 상실의 대부분은 노화 자체가 아니라 질환 때문입니다. 소변이 가득 찼는데 나오지 않는 요폐는 즉시 의학적 처치가 필요하고, 갑작스러운 비문증 증가, 골절을 일으킬 정도의 골밀도 감소, 심한 근육 소실은 평가가 필요합니다. 청력 저하는 귀지나 약물 때문일 수 있어 확인합니다."
+   ],
+   "reference": {
+    "label": "MSD 매뉴얼 · 노화에 따른 신체 변화",
+    "url": "https://www.msdmanuals.com/home/older-people-s-health-issues/the-aging-body/changes-in-the-body-with-aging"
+   }
+  },
+  "question": {
+   "id": "practice-normal-aging-vs-red-flags",
+   "revision": 1,
+   "topicIds": [
+    "normal-aging-vs-red-flags"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "health-promotion",
+   "kind": "single_select",
+   "stem": "장기요양시설의 78세 입소자를 간호사가 사정했습니다. 즉시 의료진에게 보고해야 할 소견은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "고음을 알아듣기 어렵다고 호소한다."
+    },
+    {
+     "id": "b",
+     "text": "피부가 이전보다 얇고 건조하다."
+    },
+    {
+     "id": "c",
+     "text": "소변이 마려운데 나오지 않고 하복부가 팽만해 있다."
+    },
+    {
+     "id": "d",
+     "text": "낮 동안 방광이 작아져 화장실에 가는 횟수가 늘었다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "소변이 마려운데 나오지 않고 하복부가 팽만한 것은 요폐로, 즉시 의학적 평가와 처치가 필요합니다(c). 고음 청력 저하(a), 피부 건조와 얇아짐(b), 방광 용적 감소로 인한 빈뇨(d)는 정상 노화 변화입니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "alpha-blocker-first-dose-orthostatic-hypotension",
+   "categoryId": "cat-pharm",
+   "title": "알파차단제 첫 투여 후 기립저혈압",
+   "englishTitle": "First-dose orthostatic hypotension with alpha-blockers",
+   "tag": "혈압약 교육",
+   "summary": "Doxazosin, prazosin 같은 알파차단제는 첫 투여나 증량 후 몇 시간 안에 기립저혈압과 실신이 생길 수 있습니다. 자세를 천천히 바꾸고 운전 같은 위험한 활동을 피하도록 교육합니다.",
+   "notes": [
+    "Doxazosin 라벨은 기립저혈압이 투여 후 몇 시간 안에 나타날 수 있고, 특히 첫 투여나 증량 뒤 실신 위험이 있다고 설명합니다. 첫 투여나 증량, 중단 후 재시작 뒤 24시간은 운전과 위험한 작업을 피하도록 교육하고, 같은 이유로 몇 일 이상 중단했다면 처음 용량부터 다시 시작합니다. 보통 첫 투여는 취침 전에 하도록 권하는 것이 일반적입니다.",
+    "간호사는 누웠다 일어나거나 앉았다 일어날 때 천천히 움직이고, 어지러우면 바로 앉거나 눕도록 알려 줍니다. 전립선비대증(BPH) 환자에게도 쓰이므로 낙상 위험이 높은 고령 환자는 특히 주의해서 살핍니다. 증상이 심하거나 반복되면 임의로 중단하지 말고 처방자에게 알립니다."
+   ],
+   "reference": {
+    "label": "DailyMed · Doxazosin 라벨(기립저혈압 경고)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2110eec5-949d-4718-ad6d-3629e5db8a07"
+   }
+  },
+  "question": {
+   "id": "practice-alpha-blocker-first-dose-orthostatic-hypotension",
+   "revision": 1,
+   "topicIds": [
+    "alpha-blocker-first-dose-orthostatic-hypotension"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "multiple_select",
+   "stem": "전립선비대증으로 doxazosin 1 mg을 처음 처방받은 68세 남성이 약 복용 방법을 묻습니다. 간호사가 해야 할 교육으로 옳은 것을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "처음 복용 후 어지럽거나 실신할 수 있으므로 첫 투여는 취침 전에 하도록 안내한다."
+    },
+    {
+     "id": "b",
+     "text": "어지러우면 증상이 풀리도록 바로 일어나 걸어 다니게 한다."
+    },
+    {
+     "id": "c",
+     "text": "누웠다가 일어날 때는 천천히 일어나고, 첫 투여나 증량 후 24시간은 운전을 피하도록 안내한다."
+    },
+    {
+     "id": "d",
+     "text": "어지러우면 스스로 약을 끊었다가 며칠 뒤 같은 용량으로 다시 시작하게 한다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "c"
+   ],
+   "explanation": "Doxazosin 같은 알파차단제는 첫 투여나 증량 후 몇 시간 안에 기립저혈압과 실신이 생길 수 있습니다. 그래서 첫 투여를 취침 전에 하고(a), 자세를 천천히 바꾸며 24시간 동안 운전을 피하게 합니다(c). 어지러울 때 일어나 걸으면 실신과 낙상 위험이 커져서 오히려 앉거나 눕게 해야 하며(b), 임의로 중단했다가 같은 용량으로 재시작하면 첫 투여 때와 같은 저혈압이 다시 생길 수 있습니다. 중단 후 재시작은 처음 용량부터 하고 처방자와 상의해야 합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "rivaroxaban-teaching-after-joint-replacement",
+   "categoryId": "cat-pharm",
+   "title": "슬관절·고관절 치환술 후 rivaroxaban 교육",
+   "englishTitle": "Rivaroxaban teaching after hip or knee replacement",
+   "tag": "항응고제",
+   "summary": "Rivaroxaban은 인공관절 치환술 뒤 혈전을 예방하는 경구 항응고제입니다. 출혈 징후를 알려 주고, 놓친 용량을 두 배로 먹지 않도록 교육합니다.",
+   "notes": [
+    "Rivaroxaban은 슬관절이나 고관절 치환술 뒤 정맥혈전증 예방에 쓰이는 직접 경구 항응고제(DOAC)입니다. 코피, 잇몸 출혈, 쉽게 생기는 멍, 평소보다 오래 가는 출혈은 흔한 신호이고, 소변이나 대변에 피가 섞이거나 토혈, 객혈, 극심한 두통이 있으면 응급으로 다루어야 합니다.",
+    "놓친 용량은 기억난 즉시 먹되 다음 복용 시간이 가까우면 건너뛰고, 보충하려고 두 배로 먹지 않습니다. Warfarin과 달리 INR 같은 정기 혈액검사로 용량을 조절하지 않습니다. 다른 약이나 건강보조식품을 먹기 전에 처방자와 상의하도록 안내하고, 수술이나 치과 시술 전에는 항응고제 복용 사실을 알리게 합니다."
+   ],
+   "reference": {
+    "label": "NHS · Rivaroxaban 복용 안내",
+    "url": "https://www.nhs.uk/medicines/rivaroxaban/"
+   }
+  },
+  "question": {
+   "id": "practice-rivaroxaban-teaching-after-joint-replacement",
+   "revision": 1,
+   "topicIds": [
+    "rivaroxaban-teaching-after-joint-replacement"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "무릎 인공관절 치환술 후 퇴원을 앞둔 환자가 rivaroxaban을 처방받았습니다. 간호사의 교육 중 가장 적절한 것은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "복용을 한 번 빠뜨리면 다음 복용 때 두 배로 먹어 보충하도록 안내한다."
+    },
+    {
+     "id": "b",
+     "text": "멍이 쉽게 들거나 잇몸에서 피가 나는 것은 이 약의 정상 반응이므로 신경 쓰지 않아도 된다고 안내한다."
+    },
+    {
+     "id": "c",
+     "text": "잇몸 출혈, 소변이나 대변의 혈흔 같은 출혈 징후가 있으면 알리고, 빠뜨린 용량은 다음 복용을 두 배로 먹지 않도록 안내한다."
+    },
+    {
+     "id": "d",
+     "text": "매주 INR 검사를 받아 그 결과로 용량을 조절한다고 안내한다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "Rivaroxaban은 출혈이 가장 중요한 부작용이므로 잇몸 출혈, 코피, 소변이나 대변의 혈흔 같은 징후를 보고하게 합니다. 놓친 용량은 기억난 즉시 먹되 다음 복용이 가깝다면 건너뛰고, 두 배로 먹지 않습니다(c). 두 배 복용은 출혈 위험을 높이고(a), 출혈 징후를 정상으로 여기게 하면 위험한 출혈을 놓칠 수 있습니다(b). INR 모니터링은 warfarin에 쓰는 방법으로, rivaroxaban은 정기 INR 검사로 용량을 조절하지 않습니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "baclofen-sedation-abrupt-withdrawal",
+   "categoryId": "cat-pharm",
+   "title": "Baclofen의 졸림과 급작스러운 중단",
+   "englishTitle": "Baclofen sedation and abrupt discontinuation",
+   "tag": "근이완제",
+   "summary": "Baclofen은 척수 손상 등의 경직을 줄이는 근이완제로 졸림과 어지러움이 흔합니다. 갑자기 끊으면 환각과 경련이 생길 수 있어 서서히 줄여야 합니다.",
+   "notes": [
+    "Baclofen은 중추신경계를 억제해 졸림, 어지러움, 근력 저하를 일으킬 수 있어 운전이나 위험한 기계 조작에 주의하도록 교육하고, 알코올이나 다른 중추신경억제제와 함께 먹으면 효과가 더해질 수 있습니다. 낙상 위험도 있으므로 처음 시작하거나 용량을 올릴 때 특히 살핍니다.",
+    "라벨에는 갑자기 중단하면 환각과 경련이 생길 수 있다고 적혀 있고, 심각한 부작용이 아니라면 용량을 서서히 줄여야 합니다. 졸림이 불편해도 환자가 임의로 끊지 않고 처방자와 상의하도록 안내합니다. 수술이나 입원으로 복용이 끊기지 않게 하는 것도 간호사의 중요한 역할입니다."
+   ],
+   "reference": {
+    "label": "DailyMed · Baclofen 정제 라벨",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=346af8fe-3816-49de-bfd3-5a7425e728f9"
+   }
+  },
+  "question": {
+   "id": "practice-baclofen-sedation-abrupt-withdrawal",
+   "revision": 1,
+   "topicIds": [
+    "baclofen-sedation-abrupt-withdrawal"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "척수 손상으로 baclofen을 몇 달째 복용 중인 환자가 낮에 너무 졸려서 약을 그만 먹고 싶다고 말합니다. 간호사가 가장 적절하게 안내할 내용은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "졸림이 심하면 스스로 중단해도 되며 증상이 사라질 때까지 기다리게 한다."
+    },
+    {
+     "id": "b",
+     "text": "임의로 갑자기 끊으면 환각과 경련이 생길 수 있으니 처방자와 상의해 서서히 줄이게 하고, 그동안 운전과 음주를 피하게 한다."
+    },
+    {
+     "id": "c",
+     "text": "졸림은 일시적이므로 아침에 커피를 마시며 용량을 늘려 보게 한다."
+    },
+    {
+     "id": "d",
+     "text": "약 대신 알코올로 근육 긴장을 풀도록 안내한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "Baclofen을 갑자기 끊으면 환각과 경련 같은 금단 증상이 생길 수 있어, 졸림이 불편하더라도 처방자와 상의해 용량을 서서히 줄여야 합니다. 그동안 졸림 때문에 운전과 위험한 기계 조작은 피하고 알코올도 삼가게 합니다(b). 임의 중단은 금단 위험이 있고(a), 용량을 임의로 올리면 졸림이 더 심해질 수 있으며(c), 알코올은 중추신경억제 효과를 더해 위험합니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "laminectomy-postoperative-nursing-care",
+   "categoryId": "cat-med",
+   "title": "척추 후궁절제술 후 간호",
+   "englishTitle": "Postoperative nursing care after laminectomy",
+   "tag": "수술 후 간호",
+   "summary": "후궁절제술 뒤에는 척추를 일직선으로 유지하며 돌려 눕히고, 하지의 운동·감각을 자주 확인합니다. 맑은 배액이나 체위성 두통 같은 뇌척수액 누출과 배뇨 문제를 살핍니다.",
+   "notes": [
+    "척추 수술 뒤에는 몸통을 비틀지 않도록 통나무 굴리기(log-rolling)로 체위를 바꾸어 척추 정렬을 유지합니다. 정기적으로 양 하지의 근력, 감각, 움직임을 확인해 새로 생긴 약화나 저림을 바로 보고하는 것이 중요합니다.",
+    "수술 부위 드레싱에 맑은 액체가 배어나오거나 앉았을 때 심해지는 두통이 있으면 뇌척수액 누출 가능성을 의심하고 보고합니다. 방광을 조절하지 못하거나 소변을 보기 어렵다면 신경 압박의 신호일 수 있으므로 배뇨와 방광 팽만도 함께 평가합니다. NHS도 새로운 다리 약화·저림, 배뇨·배변 조절 문제, 상처 삼출을 즉시 연락할 증상으로 안내합니다."
+   ],
+   "reference": {
+    "label": "NHS · 요추 감압술의 위험과 경고 증상",
+    "url": "https://www.nhs.uk/tests-and-treatments/lumbar-decompression-surgery/risks/"
+   }
+  },
+  "question": {
+   "id": "practice-laminectomy-postoperative-nursing-care",
+   "revision": 1,
+   "topicIds": [
+    "laminectomy-postoperative-nursing-care"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "multiple_select",
+   "stem": "요추 후궁절제술을 받은 환자가 수술 후 첫날 병동에 있습니다. 간호사가 제공해야 할 간호 중재를 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "체위를 바꿀 때 척추가 비틀리지 않도록 통나무 굴리기(log-rolling)를 한다."
+    },
+    {
+     "id": "b",
+     "text": "양쪽 다리의 근력과 감각, 움직임을 정기적으로 확인하고 새 약화가 있으면 즉시 보고한다."
+    },
+    {
+     "id": "c",
+     "text": "드레싱에 맑은 배액이 있거나 앉으면 심해지는 두통이 있으면 뇌척수액 누출 가능성으로 보고한다."
+    },
+    {
+     "id": "d",
+     "text": "소변을 보지 못해도 환자가 스스로 배뇨할 때까지 평가 없이 지켜본다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "후궁절제술 뒤에는 척추 정렬을 유지하기 위해 통나무 굴리기로 체위를 바꾸고(a), 하지의 운동과 감각을 정기적으로 확인해 새로 생긴 약화를 즉시 보고합니다(b). 맑은 배액이나 체위성 두통은 뇌척수액 누출을 의심해야 하는 신호입니다(c). 소변을 보지 못하거나 방광이 팽만하면 신경 압박이나 요저류의 가능성이 있어 평가하고 보고해야 하므로 평가 없이 지켜보기만 하는 것은 옳지 않습니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "crutch-fitting-and-gaits",
+   "categoryId": "cat-fund",
+   "title": "목발 길이 맞추기와 보행법",
+   "englishTitle": "Crutch fitting and gaits",
+   "tag": "보행 보조",
+   "summary": "목발 윗부분은 겨드랑이에서 손가락 2~3개 아래에 두고 체중은 겨드랑이가 아니라 손으로 받칩니다. 환측에 체중을 실을 수 없으면 3점 보행을 하고, 계단은 오를 때 건측 먼저 올립니다.",
+   "notes": [
+    "목발은 선 자세에서 윗부분이 겨드랑이보다 손가락 2~3개 정도 아래에 오게 하고, 팔을 내렸을 때 손잡이가 손목 높이에 오도록 맞춥니다. 체중을 겨드랑이로 받치면 겨드랑이 신경이 눌려 손상될 수 있으므로 반드시 손과 팔로 지탱합니다.",
+    "3점 보행은 환측 다리에 체중을 싣지 못할 때 씁니다. 두 목발과 환측 다리를 함께 앞으로 내딛고 손잡이를 눌러 건측 다리를 앞으로 옮깁니다. 계단은 '올라갈 때는 건측(good), 내려갈 때는 환측(bad)' 먼저이며, 목발과 환측 다리는 올라갈 때 건측을 따라 올립니다. 처음에는 곁에서 지켜보며 도와줍니다."
+   ],
+   "reference": {
+    "label": "UW Health · 목발 사용법",
+    "url": "https://patient.uwhealth.org/healthfacts/6826"
+   }
+  },
+  "question": {
+   "id": "practice-crutch-fitting-and-gaits",
+   "revision": 1,
+   "topicIds": [
+    "crutch-fitting-and-gaits"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "왼쪽 발목 골절로 체중부하가 금지된 환자가 목발 보행을 배우고 있습니다. 환자가 올바르게 이해했음을 보여 주는 말은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "목발 윗부분이 겨드랑이에 바짝 닿도록 하고 겨드랑이에 체중을 실어 걸을게요."
+    },
+    {
+     "id": "b",
+     "text": "계단을 오를 때는 다친 다리를 먼저 올리고 그다음에 좋은 다리를 올릴게요."
+    },
+    {
+     "id": "c",
+     "text": "걸을 때는 좋은 다리를 먼저 내딛고 그다음에 목발과 다친 다리를 따라 옮길게요."
+    },
+    {
+     "id": "d",
+     "text": "목발은 겨드랑이에서 손가락 2~3개 아래에 오게 하고, 체중은 손으로 받치며 두 목발과 다친 다리를 함께 앞으로 내딛겠습니다."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "목발 윗부분은 겨드랑이에서 손가락 2~3개 아래로 맞추고 체중은 손과 팔로 지탱합니다. 체중부하가 금지된 환측에는 3점 보행으로 두 목발과 환측 다리를 함께 내딛고 건측을 이어서 옮깁니다(d). 겨드랑이에 체중을 실으면 신경이 손상될 수 있고(a), 계단을 오를 때는 건측을 먼저 올려야 하며(b), 건측을 먼저 내딛고 목발이 뒤따르면 3점 보행 순서가 맞지 않습니다(c)."
+  }
+ },
+ {
+  "concept": {
+   "id": "hemiparesis-transfer-and-positioning",
+   "categoryId": "cat-fund",
+   "title": "편마비 환자의 이동과 체위",
+   "englishTitle": "Transfers and positioning for hemiparesis",
+   "tag": "이동 간호",
+   "summary": "편마비 환자는 건강한 쪽(건측)으로 이동하도록 의자를 건측에 두고, 건측 팔다리로 밀어 일어서게 돕습니다. 마비된 팔은 지지하되 당기지 않습니다.",
+   "notes": [
+    "침상에서 휠체어로 옮길 때는 휠체어를 건측에 가깝게 두고 바퀴를 잠급니다. 환자는 건측 팔로 침상을 밀고 일어나며, 건측 손으로 휠체어 팔걸이를 잡고 앉습니다. 건측 팔다리의 힘을 쓰도록 돕는 것이 안전하고 재활에도 도움이 됩니다.",
+    "마비된 팔은 어깨 아래를 받쳐 주되 팔을 잡아당겨 환자를 일으키면 어깨 탈구나 통증이 생길 수 있습니다. 환자가 협조할 수 있을 때 쓰는 방법이며, 환자의 상태에 맞게 이동 방법을 정하고 물리치료사와 상의합니다."
+   ],
+   "reference": {
+    "label": "Encompass Health · 뇌졸중 환자 침상-휠체어 이동",
+    "url": "https://www.encompasshealth.com/health-resources/articles/stroke-recovery-tips-transferring-safely-from-your-bed-to-wheelchair"
+   }
+  },
+  "question": {
+   "id": "practice-hemiparesis-transfer-and-positioning",
+   "revision": 1,
+   "topicIds": [
+    "hemiparesis-transfer-and-positioning"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "뇌졸중으로 왼쪽 편마비가 있는 환자를 침대에서 휠체어로 옮기려 합니다. 간호사가 해야 할 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "휠체어를 환자의 오른쪽(건측)에 가깝게 두고 바퀴를 잠근 뒤, 오른팔로 침상을 밀며 일어서게 하고 왼팔은 받쳐 준다."
+    },
+    {
+     "id": "b",
+     "text": "휠체어를 환자의 왼쪽(마비측)에 두고 왼팔을 잡아당겨 일으켜 세운다."
+    },
+    {
+     "id": "c",
+     "text": "환자의 양쪽 겨드랑이 아래를 당겨 올려 최대한 빨리 옮긴다."
+    },
+    {
+     "id": "d",
+     "text": "휠체어 바퀴를 잠그지 않아야 환자가 자연스럽게 미끄러져 앉을 수 있다."
+    }
+   ],
+   "correctOptionId": "a",
+   "explanation": "편마비 환자는 건측으로 이동하도록 휠체어를 건측에 두고 바퀴를 잠급니다. 환자가 건측 팔로 밀며 일어서고 마비된 팔은 받쳐 주되 당기지 않습니다(a). 마비측으로 옮기거나 마비된 팔을 잡아당기면 어깨 손상 위험이 크고(b), 겨드랑이를 당기는 것은 어깨 손상과 낙상 위험이 있으며(c), 바퀴를 잠그지 않으면 휠체어가 움직여 낙상할 수 있습니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "intramuscular-injection-site-selection",
+   "categoryId": "cat-fund",
+   "title": "근육주사 부위 선택",
+   "englishTitle": "Intramuscular injection site selection",
+   "tag": "주사 기술",
+   "summary": "영아와 걷기 전 소아의 근육주사에는 대퇴외측광근(vastus lateralis)을 선호합니다. 나이와 근육량, 주사량에 따라 부위를 고르고 좌골신경에 가까운 배둔부는 권하지 않습니다.",
+   "notes": [
+    "Royal Children's Hospital 지침은 생후 18개월 미만 영아에서는 대퇴외측광근(vastus lateralis)을 선호하는 부위로 제시합니다. 18개월~3세는 대퇴외측광근이나 삼각근, 3~18세는 근육이 발달한 뒤에는 삼각근을 선호하고 삼각근은 보통 1 mL, 최대 2 mL 정도로 소량에 적합합니다.",
+    "복측둔부(ventrogluteal)는 7개월 이상에서 최대 3 mL까지 쓸 수 있는 부위로 제시되지만, 시행하려면 충분한 훈련이 필요합니다. 배둔부(dorsogluteal)는 좌골신경과 큰 혈관이 가까워 선호하지 않습니다. 약물과 주사량, 환자의 근육량, 바늘 길이를 함께 고려해 선택합니다."
+   ],
+   "reference": {
+    "label": "Royal Children's Hospital · 근육주사 지침",
+    "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Intramuscular_Injections/"
+   }
+  },
+  "question": {
+   "id": "practice-intramuscular-injection-site-selection",
+   "revision": 1,
+   "topicIds": [
+    "intramuscular-injection-site-selection"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 1,
+   "clientNeed": "pharmacological",
+   "kind": "single_select",
+   "stem": "생후 4개월 영아에게 근육주사로 예방접종을 하려 합니다. 간호사가 선택할 가장 적절한 주사 부위는 어디인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "배둔부(dorsogluteal)"
+    },
+    {
+     "id": "b",
+     "text": "삼각근(deltoid)"
+    },
+    {
+     "id": "c",
+     "text": "대퇴외측광근(vastus lateralis)"
+    },
+    {
+     "id": "d",
+     "text": "상완 이두근"
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "생후 18개월 미만 영아는 대퇴외측광근이 가장 발달해 있어 근육주사의 선호 부위입니다(c). 배둔부는 좌골신경과 큰 혈관이 가까워 권하지 않고(a), 삼각근은 영아에게는 근육량이 부족해 3세 이상 소아부터 선호되며(b), 상완 이두근은 근육주사 부위가 아닙니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "hospital-fire-response-race-pass",
+   "categoryId": "cat-mgmt",
+   "title": "병원 화재 대응 RACE와 PASS",
+   "englishTitle": "Hospital fire response: RACE and PASS",
+   "tag": "화재 안전",
+   "summary": "병원 화재에서는 RACE(구조·경보·차단·소화)의 순서를 지킵니다. 소화기는 PASS(당기기·겨누기·쥐기·쓸기)로 불의 아랫부분을 향해 사용합니다.",
+   "notes": [
+    "RACE는 Rescue(위험한 환자를 구조), Alarm(경보를 울리고 비상번호로 신고), Contain 또는 Confine(문을 닫아 연기와 불의 확산 차단, 잠그지는 않음), Extinguish(안전할 때만 소화)입니다. 구조와 경보는 상황에 따라 동시에 하며, 소화를 시도하느라 경보나 대피를 미루면 안 됩니다.",
+    "소화기는 훈련받았고 퇴로가 확보되었을 때만 쓰며, PASS는 안전핀을 당기고(Pull), 노즐을 불꽃의 아랫부분에 겨누고(Aim), 손잡이를 쥐고(Squeeze), 좌우로 쓸어 줍니다(Sweep). 문을 열기 전에 문 윗부분이 뜨거운지 확인합니다."
+   ],
+   "reference": {
+    "label": "Fire Engineering · 병원 화재 안전 RACE와 PASS",
+    "url": "https://www.fireengineering.com/fire-prevention-protection/hospital-fire-safety-race-for-the-extinguisher-and-pass-on-it/"
+   }
+  },
+  "question": {
+   "id": "practice-hospital-fire-response-race-pass",
+   "revision": 1,
+   "topicIds": [
+    "hospital-fire-response-race-pass"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "safety",
+   "kind": "multiple_select",
+   "stem": "간호사가 환자 병실 앞 복도의 휴지통에서 불이 붙은 것을 발견했습니다. RACE와 PASS에 맞는 행동을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "불이 난 구역에 가까운 환자부터 안전한 곳으로 옮긴다."
+    },
+    {
+     "id": "b",
+     "text": "화재 경보를 울리고 병원의 비상번호로 신고한다."
+    },
+    {
+     "id": "c",
+     "text": "주변 병실 문을 닫아 연기와 불이 퍼지지 않게 하되 문을 잠그지는 않는다."
+    },
+    {
+     "id": "d",
+     "text": "소화기를 쓸 때는 노즐을 불꽃 윗부분에 겨누고 위에서 아래로 뿌린다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "RACE에 따라 위험에 처한 환자를 먼저 구조하고(a), 경보를 울려 비상번호로 신고하며(b), 문을 닫되 잠그지 않고 불의 확산을 막습니다(c). 불을 끄려는 시도는 안전하고 훈련받았을 때만 합니다. 소화기는 PASS에 따라 노즐을 불꽃이 아니라 불의 아랫부분(밑둥)에 겨누고 좌우로 쓸어야 하므로 d는 옳지 않습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "mri-safety-screening",
+   "categoryId": "cat-fund",
+   "title": "MRI 검사 전 안전 확인",
+   "englishTitle": "MRI safety screening",
+   "tag": "영상검사 안전",
+   "summary": "MRI는 강한 자기장을 쓰므로 검사 전에 심박동기와 금속 이식물, 몸에 지닌 금속을 반드시 확인합니다. 폐쇄공포증이 있으면 미리 알리고 도움을 줍니다.",
+   "notes": [
+    "NHS는 MRI 전에 수술용 클립, 심박동기, 치과 보철 같은 체내 금속과 이식물이 있는지 의료진에게 알리도록 안내합니다. 어떤 장치가 영향을 받는지는 병원 팀이 평가하므로, 간호사는 이식 기록이 불분명하면 검사를 진행하지 말고 영상의학팀에 알립니다.",
+    "장신구, 보청기, 동전, 열쇠와 금속이 달린 옷은 제거하고 병원 가운으로 갈아입습니다. 일반적인 철제 산소통과 휠체어 같은 자성 물품은 자기장이 강한 검사실에 들이지 않고, MRI 허용 장비로 바꿔야 합니다. 폐쇄공포증이나 불안이 있으면 미리 알려 검사 중 이완을 돕는 약을 쓰거나 동반자가 함께할 수 있습니다."
+   ],
+   "reference": {
+    "label": "NHS · MRI 검사 안내",
+    "url": "https://www.nhs.uk/conditions/mri-scan/"
+   }
+  },
+  "question": {
+   "id": "practice-mri-safety-screening",
+   "revision": 1,
+   "topicIds": [
+    "mri-safety-screening"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "MRI가 예정된 환자가 몇 년 전 심박동기를 삽입했고 현재 이동식 철제 산소통으로 산소를 공급받고 있다고 말합니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "산소통을 침대에 고정해 검사실 안까지 가져가도록 한다."
+    },
+    {
+     "id": "b",
+     "text": "검사 전에 영상의학팀에 심박동기 삽입 사실을 알려 평가받고, 철제 산소통은 검사실에 들이지 않는다."
+    },
+    {
+     "id": "c",
+     "text": "심박동기는 작아서 영향이 없으므로 일반 검사 절차대로 진행한다."
+    },
+    {
+     "id": "d",
+     "text": "폐쇄공포증이 없는지만 확인하고 금속 확인은 검사 후에 한다."
+    }
+   ],
+   "correctOptionId": "b",
+   "explanation": "MRI는 강한 자기장을 쓰므로 심박동기와 금속 이식물, 자성 물품은 검사 전에 확인하고 영상의학팀의 평가를 받아야 합니다. 철제 산소통도 자기장 안으로 끌려들어 갈 수 있어 검사실에 들이지 않습니다(b). 산소통을 가져가거나(a), 심박동기가 영향이 없다고 가정하거나(c), 금속 확인을 검사 후로 미루는 것은(d) 모두 환자와 기기 손상 위험이 있습니다."
+  }
+ },
+ {
+  "concept": {
+   "id": "internal-radiation-brachytherapy-safety",
+   "categoryId": "cat-med",
+   "title": "내부 방사선 치료(근접치료)의 안전",
+   "englishTitle": "Internal radiation therapy (brachytherapy) safety",
+   "tag": "방사선 안전",
+   "summary": "임시 근접치료 환자는 1인실에 있고, 간호사는 시간·거리·차폐 원칙으로 노출을 줄입니다. 선원이 빠지면 맨손으로 만지지 않고 긴 집게로 납 용기에 넣고 방사선 안전 담당자에게 알립니다.",
+   "notes": [
+    "임시 근접치료는 환자가 방사선 선원을 몸에 두는 동안 다른 사람과 같은 방을 쓰지 않고 1인실에서 지냅니다. 방에는 방사선 표지를 붙이고 방문 가능한 장소와 시간을 안내하며, 간호사는 필요한 처치를 하되 머무는 시간을 짧게(time), 선원에서 되도록 멀리(distance), 차폐물을 활용(shielding)해 노출을 줄입니다. 임산부와 어린이는 방문하지 않습니다.",
+    "선원이 몸에서 빠졌다면 맨손으로 만지지 않습니다. 병실 가까이에 비치된 비상 장비로 긴 집게(long-handled forceps)를 써서 납 용기에 넣고, 방사선 안전 담당자와 방사선종양학 담당 의료진에 즉시 알립니다. 구체적인 절차는 해당 병원의 방사선 안전 지침을 따릅니다."
+   ],
+   "reference": {
+    "label": "eCFR · 10 CFR 35.415 근접치료 환자의 안전 수칙",
+    "url": "https://www.ecfr.gov/current/title-10/section-35.415"
+   }
+  },
+  "question": {
+   "id": "practice-internal-radiation-brachytherapy-safety",
+   "revision": 1,
+   "topicIds": [
+    "internal-radiation-brachytherapy-safety"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "safety",
+   "kind": "single_select",
+   "stem": "자궁경부암으로 임시 내부 방사선 치료를 받는 환자의 침구를 정리하던 간호사가 침대 시트 위에서 방사선 선원으로 보이는 물체를 발견했습니다. 가장 먼저 해야 할 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "장갑을 끼고 손으로 집어 환자의 몸 안에 다시 넣는다."
+    },
+    {
+     "id": "b",
+     "text": "일반 의료 폐기물 통에 버리고 다음 근무자에게 인계한다."
+    },
+    {
+     "id": "c",
+     "text": "환자를 다른 방으로 옮긴 뒤 선원을 침대 위에 그대로 둔다."
+    },
+    {
+     "id": "d",
+     "text": "손으로 만지지 않고 긴 집게로 집어 납 용기에 넣은 뒤 방사선 안전 담당자와 담당 의료진에게 즉시 알린다."
+    }
+   ],
+   "correctOptionId": "d",
+   "explanation": "탈락한 방사선 선원은 맨손으로 만지지 않고, 병실에 비치된 긴 집게로 집어 납 용기에 넣는 것이 시간·거리·차폐 원칙에 맞습니다. 그다음 방사선 안전 담당자와 의료진에게 즉시 알립니다(d). 손으로 집으면 손에 방사선을 쬐고(a), 일반 폐기물로 버리면 방사선이 퍼지며(b), 선원을 방치하면 다른 사람이 노출될 수 있습니다(c)."
+  }
+ },
+ {
+  "concept": {
+   "id": "incident-report-principles",
+   "categoryId": "cat-mgmt",
+   "title": "사건 보고서(incident report) 작성 원칙",
+   "englishTitle": "Incident (occurrence) report principles",
+   "tag": "질 관리",
+   "summary": "사건 보고서는 안전을 개선하기 위한 비처벌적 도구로 사실만 객관적으로 적습니다. 보고서를 작성했다는 사실은 환자 차트에 쓰지 않고, 사건 자체와 간호 내용은 차트에 기록합니다.",
+   "notes": [
+    "사건 보고서는 낙상이나 투약 오류 같은 예기치 못한 사건을 기록해 시스템의 문제를 찾고 안전을 개선하기 위한 도구이며 책임을 묻기 위한 것이 아닙니다. 본 것과 확실히 아는 사실만 적고 추측이나 의견, 비난은 넣지 않습니다. 예를 들어 '침대에서 떨어졌다'가 아니라 '환자가 침대 옆 바닥에 있는 것을 발견했다'처럼 씁니다. 목격자의 말은 따옴표로 그대로 적습니다.",
+    "환자 안전을 확보하고 즉시 처치를 한 뒤 가능한 한 빨리(NSO는 24시간 이내 권장) 작성하며, 병원 정책을 따릅니다. 차트에는 사건의 내용, 사정 결과, 중재, 의사 통보와 후속 조치를 객관적으로 기록하되 '사건 보고서를 작성했다'는 내용은 쓰지 않고 보고서 사본도 차트에 넣지 않습니다."
+   ],
+   "reference": {
+    "label": "NSO · 사건 보고서: 안전 도구",
+    "url": "https://www.nso.com/Learning/Artifacts/Articles/Incident-reports-A-safety-tool-en"
+   }
+  },
+  "question": {
+   "id": "practice-incident-report-principles",
+   "revision": 1,
+   "topicIds": [
+    "incident-report-principles"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 2,
+   "clientNeed": "management",
+   "kind": "multiple_select",
+   "stem": "간호사가 야간에 환자가 침대 옆 바닥에 있는 것을 발견했고 환자의 안전과 의사 통보를 마쳤습니다. 간호사가 사건 보고서와 차트 기록에 대해 해야 할 행동을 모두 고르세요.",
+   "options": [
+    {
+     "id": "a",
+     "text": "보고서에는 목격한 사실만 객관적으로 쓰고 추측이나 의견은 넣지 않는다."
+    },
+    {
+     "id": "b",
+     "text": "환자의 안전을 확보하고 처치를 마친 뒤 가능한 한 빨리 보고서를 작성한다."
+    },
+    {
+     "id": "c",
+     "text": "차트에는 사건의 내용과 사정, 중재, 의사 통보를 객관적으로 기록한다."
+    },
+    {
+     "id": "d",
+     "text": "차트에 '사건 보고서를 작성함'이라고 적고 보고서 사본을 함께 끼워 둔다."
+    }
+   ],
+   "correctOptionIds": [
+    "a",
+    "b",
+    "c"
+   ],
+   "explanation": "사건 보고서는 비처벌적인 안전 개선 도구로, 사실만 객관적으로 적고(a) 환자 안전을 확보한 뒤 가능한 한 빨리 작성합니다(b). 환자 차트에는 사건의 내용과 사정, 중재, 의사 통보를 기록합니다(c). 보고서는 환자 기록의 일부가 아니므로 차트에 보고서 작성 사실을 쓰거나 사본을 넣지 않습니다(d)."
+  }
+ },
+ {
+  "concept": {
+   "id": "appendicitis-perforation-warning-signs",
+   "categoryId": "cat-med",
+   "title": "충수염과 천공 위험 신호",
+   "englishTitle": "Appendicitis and signs of perforation",
+   "tag": "급성 복증",
+   "summary": "충수염은 배꼽 주변 통증이 몇 시간 뒤 우하복부(RLQ)로 옮겨 가고 움직이면 심해집니다. 통증이 갑자기 사라지면 천공일 수 있어 즉시 보고하고, 열 적용이나 완하제는 피합니다.",
+   "notes": [
+    "충수염의 전형적인 경과는 배꼽 주위의 둔한 통증이 몇 시간 뒤 우하복부로 옮겨 가고 기침이나 움직임으로 심해지는 것입니다. McBurney 점의 압통과 반동통, 식욕부진, 오심, 미열이 흔하고, 노인이나 임신부는 증상이 덜 뚜렷할 수 있습니다. 치료하지 않으면 괴사와 천공, 농양, 복막염으로 진행합니다.",
+    "NHS는 충수가 터지면 통증이 잠시 갑자기 줄었다가 곧 복부 전체로 심한 통증이 퍼진다고 설명합니다. 따라서 통증이 갑자기 사라지면 호전으로 보지 말고 즉시 보고하고 복막염 징후(복부 경직, 발열, 빈맥)를 사정합니다. 일반적인 간호에서는 수술 전에 복부에 열을 대거나 완하제, 관장을 하지 않습니다. 이는 천공 위험을 높일 수 있기 때문입니다."
+   ],
+   "reference": {
+    "label": "NHS · 충수염",
+    "url": "https://www.nhs.uk/conditions/appendicitis/"
+   }
+  },
+  "question": {
+   "id": "practice-appendicitis-perforation-warning-signs",
+   "revision": 1,
+   "topicIds": [
+    "appendicitis-perforation-warning-signs"
+   ],
+   "lang": "ko",
+   "origin": "web",
+   "difficulty": 3,
+   "clientNeed": "physiological-adaptation",
+   "kind": "single_select",
+   "stem": "우하복부 통증으로 입원해 충수염이 의심되는 환자가 갑자기 \"통증이 거의 없어졌어요\"라고 말합니다. 간호사의 가장 적절한 행동은 무엇인가요?",
+   "options": [
+    {
+     "id": "a",
+     "text": "호전되는 신호이므로 진통제를 줄이고 경과를 지켜본다."
+    },
+    {
+     "id": "b",
+     "text": "남은 불편감을 줄이기 위해 복부에 온찜질을 적용한다."
+    },
+    {
+     "id": "c",
+     "text": "충수 천공 가능성이 있으므로 즉시 의료진에 보고하고 복부 경직, 발열, 빈맥 등 복막염 징후를 사정한다."
+    },
+    {
+     "id": "d",
+     "text": "장을 비우도록 완하제를 투여한다."
+    }
+   ],
+   "correctOptionId": "c",
+   "explanation": "충수염 환자에서 통증이 갑자기 사라지는 것은 충수가 터진 뒤 압력이 줄어든 것일 수 있어 호전의 신호가 아닙니다. 천공과 복막염으로 이어질 수 있으므로 즉시 보고하고 복막염 징후를 사정합니다(c). 호전으로 해석해 경과만 보면 응급 상황을 놓칠 수 있고(a), 열 적용과 완하제는 염증과 천공 위험을 높일 수 있어 피합니다(b, d)."
+  }
+ }
+]
