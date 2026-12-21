@@ -43,7 +43,7 @@ export function resolveLemma(surface: string, glossary: Glossary): string | unde
   const direct = known(word) ?? known(surface.replace(/’/g, "'"))
   if (direct) return direct
   const candidates: string[] = []
-  for (const [suffix, replace] of [['ies', 'y'], ['es', ''], ['s', ''], ['ing', ''], ['ing', 'e'], ['ed', ''], ['ed', 'e'], ['d', ''], ['ly', ''], ['er', ''], ['est', '']] as const) {
+  for (const [suffix, replace] of [['ies', 'y'], ['ied', 'y'], ['es', ''], ['s', ''], ['ing', ''], ['ing', 'e'], ['ed', ''], ['ed', 'e'], ['d', ''], ['ly', ''], ['er', ''], ['est', '']] as const) {
     if (word.endsWith(suffix) && word.length - suffix.length >= 3) {
       const base = word.slice(0, -suffix.length) + replace
       candidates.push(base)

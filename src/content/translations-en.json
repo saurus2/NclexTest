@@ -4858,5 +4858,605 @@
    "d": "A quasi-experimental study without random assignment conducted at one hospital"
   },
   "explanation": "For a question about the effect of an intervention, a systematic review and meta-analysis of multiple RCTs sits at the top of the evidence hierarchy and is the strongest evidence. A quasi-experimental study without randomization (d) is one level below RCTs. A QI project report (c) is classified as non-research evidence and ranks below research evidence. Expert opinion based on experience (a) is at the bottom of the hierarchy."
+ },
+ "practice-live-vaccine-timing-immunosuppressed-child": {
+  "stem": "A 4-year-old child (18 kg) with nephrotic syndrome has been taking prednisolone 2 mg/kg/day for 3 weeks. The second doses of MMR and varicella vaccine are scheduled for today. Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "Give both vaccines today as scheduled.",
+   "b": "Tell the family that the child's 7-year-old brother should also delay his MMR because live vaccines are dangerous.",
+   "c": "Hold the live vaccines while the child is on high-dose steroids and reschedule them with the health care provider.",
+   "d": "Have the child skip only the morning steroid dose on the day of vaccination to lessen immunosuppression."
+  },
+  "explanation": "Prednisolone 2 mg/kg/day for more than 14 days is an immunosuppressive dose, so live vaccines such as MMR and varicella are held, usually until at least 1 month after the steroid is stopped. Giving them as scheduled risks illness from the vaccine virus. Siblings of an immunocompromised child should receive MMR to prevent spread within the household. Skipping one dose does not reverse immunosuppression, and the nurse should not tell the family to skip prescribed doses."
+ },
+ "practice-symptomatic-bradycardia-atropine-pacing": {
+  "stem": "A client on a cardiac monitor shows complete heart block at 36/min, reports dizziness, and has a blood pressure of 76/40 mm Hg with cool, clammy skin. Two prescribed doses of atropine 1 mg have produced no change. What should the nurse prepare next?",
+  "options": {
+   "a": "Apply transcutaneous pacing pads and prepare for pacing.",
+   "b": "Prepare to defibrillate at 200 J.",
+   "c": "Prepare a rapid IV push of adenosine 6 mg.",
+   "d": "Stimulate the vagus nerve with carotid massage."
+  },
+  "explanation": "When symptomatic bradycardia does not respond to atropine, the next step is transcutaneous (or transvenous) pacing, with a dopamine or epinephrine infusion considered as prescribed. Defibrillation is for ventricular fibrillation or pulseless ventricular tachycardia, not for bradycardia with a pulse. Adenosine and carotid massage slow AV-node conduction to stop tachycardias and would worsen the bradycardia."
+ },
+ "practice-childhood-obesity-family-lifestyle-counseling": {
+  "stem": "The nurse is counseling a 10-year-old child whose BMI is at the 97th percentile for age and sex, along with the parents. Which recommendations should the nurse make? Select all that apply.",
+  "options": {
+   "a": "Have the child move for at least 60 minutes every day, for example by walking together as a family after dinner.",
+   "b": "Skip the child's breakfast and serve only lunch and dinner so the child loses weight quickly.",
+   "c": "Make water the usual drink in place of juice or soda.",
+   "d": "Cut back on TV and video-game time and replace it with family activities."
+  },
+  "explanation": "Children aged 6–17 need at least 60 minutes of activity every day, and doing it as a family helps the habit last. Making water the default drink and swapping screen time for family activities are also recommended. Skipping breakfast goes against the advice to provide a healthy breakfast, and weight loss by going hungry is not appropriate for a growing child."
+ },
+ "practice-hypothyroidism-tsh-free-t4-manifestations": {
+  "stem": "A 54-year-old client who reports fatigue and constipation has a TSH of 14 mIU/L (high) and a free T4 of 0.5 ng/dL (low). Which assessment finding does the nurse expect along with these results?",
+  "options": {
+   "a": "Heart rate of 118/min and hand tremor",
+   "b": "Heat intolerance and heavy sweating",
+   "c": "Weight loss of 6 kg over 3 months",
+   "d": "Cold intolerance, dry skin, and a heart rate of 54/min"
+  },
+  "explanation": "A high TSH with a low free T4 is the typical pattern of primary hypothyroidism. Because metabolism slows, the nurse expects cold intolerance, dry skin, and bradycardia. Tachycardia with tremor, heat intolerance, and marked weight loss point to hyperthyroidism."
+ },
+ "practice-dka-fluids-insulin-potassium-sequence": {
+  "stem": "An adult client admitted with DKA has a blood glucose of 520 mg/dL, an arterial pH of 7.12, and a serum potassium of 3.0 mEq/L. After reviewing the prescriptions, which actions should the nurse take? Select all that apply.",
+  "options": {
+   "a": "Start the 0.9% sodium chloride IV infusion at the prescribed rate right away.",
+   "b": "Start the IV insulin infusion immediately and check potassium at the next routine draw.",
+   "c": "Replace potassium first and confirm with the prescriber that insulin is held until potassium is at least 3.3 mEq/L.",
+   "d": "Prepare sodium bicarbonate to correct the acidosis."
+  },
+  "explanation": "DKA treatment begins with isotonic saline to correct dehydration. When potassium is below 3.3 mEq/L, insulin can shift potassium into cells and cause severe hypokalemia and dysrhythmias, so potassium is replaced first and insulin is delayed. Starting insulin without checking potassium is dangerous. Bicarbonate is considered only when pH is below 7.0, so it is not routinely used at a pH of 7.12."
+ },
+ "practice-postpartum-contraception-breastfeeding-timing": {
+  "stem": "A client who gave birth 2 weeks ago is exclusively breastfeeding and asks about birth control. Which statement by the client indicates understanding of the teaching?",
+  "options": {
+   "a": "\"It has been 2 weeks since delivery, so I can start a combined pill right away.\"",
+   "b": "\"As long as I am breastfeeding, I don't need other birth control no matter how old my baby is.\"",
+   "c": "\"If I take a pill now, a progestin-only pill without estrogen is the right choice.\"",
+   "d": "\"Even if my baby gets formula for about half of the feedings, the lactational amenorrhea method will still protect me.\""
+  },
+  "explanation": "Progestin-only pills contain no estrogen and can be started at any time after delivery, including by breastfeeding clients. Estrogen-containing combined pills are contraindicated in the first 21 days postpartum because of the risk of blood clots. The lactational amenorrhea method works only when the client is less than 6 months postpartum, has no menses, and is fully or nearly fully breastfeeding, so it is not reliable after 6 months or when half of the feedings are formula."
+ },
+ "practice-clabsi-prevention-bundle-maintenance": {
+  "stem": "Which actions by the nurse caring for a client with a subclavian central venous catheter follow CLABSI prevention guidelines? Select all that apply.",
+  "options": {
+   "a": "Leave a transparent dressing with a lifted edge in place because it is not due to be changed for 3 more days.",
+   "b": "Scrub the needleless connector with an antiseptic, using friction, immediately before giving a medication.",
+   "c": "Ask for the catheter to be replaced with a new one every 3 days to prevent infection.",
+   "d": "Review with the health care team every day whether the catheter is still needed."
+  },
+  "explanation": "Hubs and connectors must be scrubbed with an antiseptic, using friction, right before every access, and assessing daily whether the line is still needed so it can be removed promptly is a key preventive measure. A dressing that is wet, soiled, or loose is replaced immediately, regardless of the scheduled change date. Routine replacement of central lines to prevent infection is not recommended."
+ },
+ "practice-central-line-removal-air-embolism-prevention": {
+  "stem": "The nurse is about to remove a client's internal jugular central venous catheter. Which action is most appropriate to prevent an air embolism?",
+  "options": {
+   "a": "Have the client sit upright in bed while the catheter is removed.",
+   "b": "Ask the client to take a deep breath in as the catheter comes out.",
+   "c": "Cover the site with plain gauze only and let the client walk to the bathroom right away.",
+   "d": "Position the client flat with the head lowered and have the client hold the breath and bear down as the last part is withdrawn."
+  },
+  "explanation": "A head-down position places the site below the heart and raises venous pressure, and the Valsalva maneuver raises intrathoracic pressure so air is not drawn in. Sitting upright lowers venous pressure and is the most common contributor to air embolism. Breathing in deepens negative intrathoracic pressure, and after removal the site needs an occlusive dressing with the client lying flat for about 30 minutes."
+ },
+ "practice-sterile-field-maintenance-principles": {
+  "stem": "A nursing student is setting up a sterile field for a sterile dressing change. In which situations should the field be considered contaminated? Select all that apply.",
+  "options": {
+   "a": "The student briefly lowered a sterile-gloved hand below the waist.",
+   "b": "A sterile gauze pad was dropped onto the center of the field, inside the 1-inch border.",
+   "c": "Sterile saline spilled and soaked the sterile drape.",
+   "d": "The student turned away from the field to get supplies."
+  },
+  "explanation": "A sterile-gloved hand held below the waist is considered contaminated. A wet drape is no longer sterile, and turning away from the field means it can no longer be monitored, so it is treated as contaminated. Sterile gauze dropped onto the center of the field, inside the 1-inch border, remains sterile."
+ },
+ "practice-egd-aftercare-perforation-warning-signs": {
+  "stem": "The nurse assesses a client 3 hours after an upper endoscopy that included esophageal dilation. Which finding should the nurse report immediately?",
+  "options": {
+   "a": "The client says the throat is a little scratchy and swallowing saliva is uncomfortable.",
+   "b": "The client feels bloated and is passing gas often.",
+   "c": "Substernal pain is steadily worsening and the temperature has risen to 38.4 °C (101.1 °F).",
+   "d": "The client says they do not remember much of the procedure."
+  },
+  "explanation": "Steadily worsening chest pain with fever after endoscopy suggests esophageal perforation and must be reported immediately. A mildly sore throat, bloating, and gas are common and improve within a day or two. Not remembering the procedure is an expected effect of sedation."
+ },
+ "practice-pediatric-pain-scale-selection-by-age": {
+  "stem": "The nurse needs to assess postoperative pain in an 18-month-old toddler after a tonsillectomy. Which tool is most appropriate?",
+  "options": {
+   "a": "FLACC scale",
+   "b": "0–10 numeric rating scale",
+   "c": "Wong-Baker FACES scale",
+   "d": "Visual analog (linear) scale"
+  },
+  "explanation": "An 18-month-old cannot reliably rate or choose a pain level, so the FLACC scale, which observes face, legs, activity, cry, and consolability, is appropriate. Faces scales are used from about age 3. Numeric and linear scales are for children older than about 7 who understand numbers."
+ },
+ "practice-cardiac-cath-pre-post-distal-limb-checks": {
+  "stem": "The nurse assesses a client 1 hour after cardiac catheterization through the right femoral artery. The insertion-site dressing is dry. Which findings should the nurse report immediately? Select all that apply.",
+  "options": {
+   "a": "The right foot is cooler and paler than the left foot.",
+   "b": "The client reports numbness and tingling in the right toes.",
+   "c": "There is a small bruise at the edge of the insertion site.",
+   "d": "The right dorsalis pedis pulse is weaker than it was before the procedure."
+  },
+  "explanation": "A cool, pale leg, numbness and tingling, or a distal pulse weaker than baseline on the procedure side can signal arterial occlusion or reduced blood flow and must be reported immediately. A dry dressing does not make abnormal distal circulation normal. A small bruise at the insertion site is a common finding after the procedure."
+ },
+ "practice-cushing-syndrome-protein-potassium-diet": {
+  "stem": "A client with Cushing syndrome has a serum potassium of 3.2 mEq/L, weakness in the arms and legs, and elevated fasting glucose. Which diet should the nurse recommend?",
+  "options": {
+   "a": "Light meals based on white bread and fruit juice",
+   "b": "A diet lower in protein and higher in carbohydrates",
+   "c": "A diet that avoids potassium-rich foods such as bananas and potatoes",
+   "d": "A high-protein diet with more lean meat, fish, and legumes plus potassium-rich vegetables and fruits"
+  },
+  "explanation": "In Cushing syndrome, cortisol breaks down muscle and causes potassium loss, so a diet rich in protein and potassium is the foundation. White bread, juice, and a higher-carbohydrate diet would raise the already elevated glucose further. Avoiding potassium-rich foods is the wrong direction for a client with hypokalemia."
+ },
+ "practice-prenatal-folic-acid-weight-gain-by-bmi": {
+  "stem": "A 28-year-old client who is planning a pregnancy has a BMI of 31 and no history of a pregnancy affected by a neural tube defect. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "It is enough to start folic acid after the pregnancy is confirmed.",
+   "b": "Start taking a supplement with 400 mcg of folic acid every day now.",
+   "c": "Aim for a total pregnancy weight gain of about 5–9 kg (11–20 lb).",
+   "d": "Because your BMI is high, cut calories sharply so you gain no weight during pregnancy."
+  },
+  "explanation": "Neural tube defects can occur before a person knows they are pregnant, so anyone who could become pregnant should take 400 mcg of folic acid daily ahead of time. With a pre-pregnancy BMI of 30 or higher, the recommended gain is about 5–9 kg (11–20 lb). Starting after the pregnancy is confirmed may be too late, and the goal for a client with obesity is not zero gain or weight loss."
+ },
+ "practice-escalating-aggression-early-signs-deescalation": {
+  "stem": "On a mental health unit, a client is pacing the hallway rapidly with clenched fists and is cursing loudly at another client. The client has not hit anyone or thrown anything. What is the nurse's most appropriate first action?",
+  "options": {
+   "a": "Call security and move the client to the seclusion room immediately.",
+   "b": "Call the client by name in a calm voice, stand at a slight angle at a safe distance, and suggest walking together to a quiet area.",
+   "c": "Firmly explain in front of the other clients that the behavior breaks the unit's rules.",
+   "d": "Secretly mix the prescribed PRN sedative into the client's juice."
+  },
+  "explanation": "Pacing, clenched fists, and a raised voice are early signs of escalating aggression, and the least restrictive, verbal de-escalation comes first. A calm voice, a safe distance and stance, and the choice of moving to a quiet area reduce stimulation. Seclusion without imminent danger, or confronting the client in front of others, can increase aggression. Hiding medication in food is never acceptable."
+ },
+ "practice-hearing-loss-face-to-face-communication": {
+  "stem": "The nurse is about to give discharge teaching to an 82-year-old client who wears hearing aids. The TV is on, and the client is sitting in a chair by the window. Which action by the nurse is most appropriate?",
+  "options": {
+   "a": "Lean close to the client's ear and explain slowly in a loud voice.",
+   "b": "Exaggerate mouth movements and repeat the same sentence several times.",
+   "c": "Stand beside the client and explain while turning the pages of the handout.",
+   "d": "Turn off the TV, sit facing the client where light falls on the nurse's face, and say the client's name before speaking."
+  },
+  "explanation": "The basics of talking with a person who has hearing loss are reducing background noise, facing the person with the nurse's face well lit, and getting the person's attention before speaking. Shouting distorts speech and is uncomfortable for hearing aid users. Exaggerated mouth movements make lip-reading harder, and standing to the side hides the nurse's face."
+ },
+ "practice-heat-cold-therapy-application-safety": {
+  "stem": "A 70-year-old client with diabetic peripheral neuropathy and decreased sensation in the feet and legs says the calf feels stiff and asks for a hot pack. Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "Place the hot pack directly on the skin without a towel so it works better.",
+   "b": "Leave it in place for at least 40 minutes so the muscle fully relaxes.",
+   "c": "Do not apply the hot pack to the area with reduced sensation because of the burn risk, and discuss other pain-relief options with the provider.",
+   "d": "Let the client sleep with an electric heating pad turned on for comfort through the night."
+  },
+  "explanation": "Heat is not applied to areas with reduced sensation, such as limbs affected by diabetic neuropathy, because the client cannot feel a burn developing. Hot packs are always wrapped in towels and limited to about 20 minutes at a time. Placing heat directly on the skin, leaving it on for long periods, or using it while asleep greatly increases the risk of burns."
+ },
+ "practice-rheumatoid-arthritis-joint-protection-energy": {
+  "stem": "A client with rheumatoid arthritis has symmetric swelling of the wrists and finger joints and morning stiffness lasting more than 1 hour. Which teaching points should the nurse include? Select all that apply.",
+  "options": {
+   "a": "Take a warm shower in the morning to warm the joints, then move them gently.",
+   "b": "Stop all joint exercises until symptoms settle to protect the fingers.",
+   "c": "Carry heavy grocery bags hooked over the fingers to move them in one trip.",
+   "d": "Break heavy chores such as cleaning into parts and rest in between."
+  },
+  "explanation": "Heat reduces stiffness in rheumatoid arthritis, so warming the joints in the morning before moving them helps. Splitting heavy tasks and resting often are basics of energy conservation. Stopping all joint exercise leads to contractures and weakness, so rest and exercise are balanced. Heavy loads should be spread over several joints rather than carried on the fingers."
+ },
+ "practice-second-generation-antipsychotic-metabolic-monitoring": {
+  "stem": "The nurse is preparing the baseline assessment for a client with schizophrenia who is starting olanzapine. Which items must be included for metabolic monitoring? Select all that apply.",
+  "options": {
+   "a": "Weight and waist circumference",
+   "b": "Fasting blood glucose or HbA1c",
+   "c": "Fasting lipid panel",
+   "d": "Serum lithium level"
+  },
+  "explanation": "Second-generation antipsychotics such as olanzapine can cause weight gain, hyperglycemia, and dyslipidemia, so weight and waist circumference, fasting glucose or HbA1c, and a fasting lipid panel are checked at baseline and periodically during treatment. A serum lithium level monitors toxicity in clients taking lithium and is not part of metabolic monitoring for olanzapine."
+ },
+ "practice-rhabdomyolysis-ck-dark-urine-fluids": {
+  "stem": "A client was trapped under a collapsed structure with the legs pinned for 6 hours. The client's CK is 42,000 IU/L, potassium is 6.1 mEq/L, the urine is cola-colored, and urine output for the last hour was 20 mL. What should the nurse do first?",
+  "options": {
+   "a": "Suspect dehydration from the dark urine, encourage oral fluids, and reassess in 4 hours.",
+   "b": "Place the client on a cardiac monitor, start the prescribed IV fluids right away, and report the potassium level to the prescriber immediately.",
+   "c": "Wrap the legs in warm towels and massage them to relieve muscle pain.",
+   "d": "Give the prescribed statin at the scheduled evening time."
+  },
+  "explanation": "A markedly high CK after a crush injury, with low urine output and hyperkalemia, indicates rhabdomyolysis with a high risk of acute kidney injury and fatal dysrhythmias. Cardiac monitoring, IV fluids to flush out myoglobin, and immediate reporting of the potassium level come first. Oral fluids alone are not enough, and waiting hours to reassess is dangerous. Massaging the legs can mask signs of compartment syndrome, and statins can worsen muscle injury and should be stopped."
+ },
+ "practice-copd-pursed-lip-and-huff-cough-teaching": {
+  "stem": "A client hospitalized with COPD received teaching on breathing and secretion clearance before discharge. Which statements by the client indicate correct understanding? Select all that apply.",
+  "options": {
+   "a": "\"I will breathe in through my nose for about 2 seconds, then breathe out slowly through pursed lips for 4 seconds or longer.\"",
+   "b": "\"When I climb stairs, it is easier if I hold my breath and go up as fast as I can.\"",
+   "c": "\"I will sit up, take a deep breath, hold it for 2 to 3 seconds, and breathe out forcefully with a 'huff' a few times, then finish with one strong cough.\"",
+   "d": "\"I will drink as little water as possible so I make less mucus.\""
+  },
+  "explanation": "Pursed-lip breathing makes exhalation longer than inhalation, keeping the airways open longer and releasing trapped air, so option A is correct. Huff coughing involves a deep breath, a brief hold, forceful exhalations repeated a few times, and then one strong cough to bring up mucus, so option C is also correct. The client should not hold the breath during exertion but should use pursed-lip breathing instead. Adequate fluids thin secretions and make them easier to clear, so restricting fluids is incorrect."
+ },
+ "practice-postpartum-perineal-hygiene-and-infection-signs": {
+  "stem": "A client who had a vaginal birth with an episiotomy tells the home health nurse several things on postpartum day 4. Which statement should the nurse report to the health care provider?",
+  "options": {
+   "a": "\"My perineum feels a little sore when I sit down.\"",
+   "b": "\"Pouring warm water while I urinate makes it sting less.\"",
+   "c": "\"Yellow, pus-like fluid is coming from my stitches, it smells bad, and it hurts more than yesterday.\"",
+   "d": "\"The ice pack wrapped in a towel brings the swelling down.\""
+  },
+  "explanation": "Pus-like drainage, a foul odor, and pain that is getting worse at the suture line suggest a perineal wound infection and should be reported. Mild soreness when sitting is a common discomfort during healing. Pouring warm water during urination and using a towel-wrapped ice pack show that the client is performing self-care correctly as taught."
+ },
+ "practice-dysphagia-mealtime-aspiration-precautions": {
+  "stem": "A client with dysphagia after a stroke has had a swallowing evaluation, and the speech-language pathologist recommended a texture-modified diet and thickened liquids. Which action by the nurse is most appropriate when assisting the client with lunch?",
+  "options": {
+   "a": "Lower the head of the bed flat right after the meal so the client can rest.",
+   "b": "Give plain water instead of thickened liquid this one time because the client asks for it.",
+   "c": "Feed the client quickly with a large spoon to shorten mealtime.",
+   "d": "Seat the client upright, offer small amounts slowly, cue a chin tuck when swallowing, and keep the client upright after the meal."
+  },
+  "explanation": "An upright position, small amounts eaten slowly, postural strategies such as the chin tuck, and remaining upright after eating are key measures that reduce aspiration risk. Lying the client flat right after a meal increases aspiration risk. Thin water in place of prescribed thickened liquid can be aspirated, so the speech-language pathologist's recommendation must be followed even if the client asks otherwise. Feeding quickly with a large spoon goes against the principle of a slow pace."
+ },
+ "practice-aphasia-broca-wernicke-communication-strategies": {
+  "stem": "A client who developed Broca (expressive) aphasia after a left-sided stroke appears frustrated while trying to say what they want. Which communication strategies should the nurse use? Select all that apply.",
+  "options": {
+   "a": "Speak in short, simple sentences and repeat or write down key words.",
+   "b": "Immediately correct the client each time a word is said incorrectly.",
+   "c": "Accept any form of communication, such as gestures, pointing, or drawing, and allow plenty of time to respond.",
+   "d": "Speak slowly in a high-pitched voice, as one would to a young child, to aid understanding."
+  },
+  "explanation": "Short, simple sentences with repeated or written key words help clients with aphasia, and accepting any form of communication such as gestures or drawings while allowing ample time is recommended. Correcting every error increases frustration and should be avoided. The nurse should keep a natural adult tone rather than speaking as if to a child."
+ },
+ "practice-acyclovir-not-a-cure-early-start-hydration": {
+  "stem": "A client prescribed oral acyclovir for recurrent genital herpes has received teaching. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"I will start taking the medicine as soon as I feel the tingling begin.\"",
+   "b": "\"This medicine will get rid of the herpes completely, so I no longer need to worry about giving it to my partner.\"",
+   "c": "\"I will drink plenty of fluids while I take this medicine.\"",
+   "d": "\"I will avoid sexual intercourse when I have blisters or symptoms.\""
+  },
+  "explanation": "Acyclovir does not cure genital herpes, and there is no evidence that it prevents transmission to others, so option B needs further teaching. For recurrences, therapy should begin at the first sign or prodromal symptom. Adequate hydration is recommended to reduce the risk of kidney injury, and intercourse should be avoided when lesions or symptoms are present."
+ },
+ "practice-pca-patient-only-button-oversedation-monitoring": {
+  "stem": "The daughter of a client using a morphine PCA after surgery says, \"My mother grimaces while she sleeps. It is fine if I press the button for her, right?\" What is the nurse's most appropriate response?",
+  "options": {
+   "a": "\"Only your mother should press the button. If someone else presses it while she is sleepy, she could get too much medicine and her breathing could slow down.\"",
+   "b": "\"You may press it for her only while she is awake.\"",
+   "c": "\"The pump has a lockout time, so an overdose cannot happen. You can press it whenever she needs it.\"",
+   "d": "\"I will press the button for her instead.\""
+  },
+  "explanation": "The built-in safeguard of PCA is that a sleepy client cannot press the button, so further doses stop; therefore no one other than the client, including family members and the nurse, should press it. Doses given by someone else can cause oversedation and respiratory depression. The lockout interval only prevents doses too close together and does not remove the risk of PCA by proxy. The nurse pressing the button is not acceptable for the same reason."
+ },
+ "practice-clean-intermittent-self-catheterization-schedule": {
+  "stem": "A client with a neurogenic bladder from a spinal cord injury received teaching on clean intermittent self-catheterization before discharge. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"I will wash my hands with soap and water and clean my genital area before inserting the catheter.\"",
+   "b": "\"I will put water-soluble lubricant on the catheter tip and insert it gently until urine flows.\"",
+   "c": "\"I will wait until my bladder feels completely full and catheterize only once or twice a day.\"",
+   "d": "\"I will call the clinic if I develop a fever or see blood in my urine.\""
+  },
+  "explanation": "Intermittent self-catheterization is usually done on a regular schedule about four to six times a day, or every 4 to 6 hours, so the bladder does not overfill; option C needs further teaching. Hand washing, cleaning the genital area, using water-soluble lubricant, and gentle insertion are correct steps. Fever and blood in the urine may indicate infection or injury and should be reported."
+ },
+ "practice-newborn-blood-spot-screening-24-hour-timing": {
+  "stem": "The newborn of a client who requested early discharge had the blood spot (heel stick) screen collected at 18 hours of age and is being prepared for discharge. What is the most appropriate teaching by the nurse to the parents?",
+  "options": {
+   "a": "\"The screening is already done, so it does not need to be repeated.\"",
+   "b": "\"If your baby is feeding well and looks healthy, a repeat test is not needed.\"",
+   "c": "\"The hearing test can be done after your baby starts talking.\"",
+   "d": "\"When blood is collected before 24 hours of age, results for some conditions may not be accurate, so your baby needs a repeat test on the schedule you are given.\""
+  },
+  "explanation": "The blood spot screen is done 24 to 48 hours after birth, and a specimen collected within the first 24 hours is not valid for some conditions, so option D, which tells the parents to obtain a repeat test, is correct. Saying one early test is enough, or that a repeat is unnecessary because the baby looks healthy, defeats the purpose of screening. Newborn hearing screening is done in the newborn period before discharge."
+ },
+ "practice-cocaine-toxicity-benzodiazepines-avoid-beta-blockers": {
+  "stem": "A client arrives in the emergency department after using cocaine and is severely agitated and reports chest pain. Heart rate is 142/min, blood pressure is 192/112 mm Hg, and temperature is 104.4°F (40.2°C). Which interventions should the nurse anticipate and prepare for? Select all that apply.",
+  "options": {
+   "a": "Administer the prescribed IV benzodiazepine and prepare to repeat it based on response.",
+   "b": "Prepare IV metoprolol to lower the heart rate and blood pressure.",
+   "c": "Apply external cooling, such as an ice bath or evaporative cooling.",
+   "d": "Skip the ECG because the chest pain is drug-related, and reassess after sedation."
+  },
+  "explanation": "Initial treatment of cocaine toxicity is IV benzodiazepines titrated to effect, and hyperthermia is treated aggressively with sedation plus external cooling and IV fluids. Beta-blockers are contraindicated in cocaine toxicity. Cocaine-related chest pain may reflect coronary vasospasm or myocardial ischemia and must be evaluated with serial ECGs and cardiac markers, so the ECG should not be skipped."
+ },
+ "practice-graduated-compression-stockings-application-skin-checks": {
+  "stem": "The nurse observes a client who is wearing knee-length graduated compression stockings to prevent venous thromboembolism. Which situation requires immediate correction?",
+  "options": {
+   "a": "The stocking was put on by positioning the toes and heel and then drawing it up gradually.",
+   "b": "The top of the stocking has rolled down two or three times below the knee, forming a thick band.",
+   "c": "The stockings were removed at night, the legs were washed, and the skin was inspected.",
+   "d": "When the client reported pins and needles in the foot, the stockings were removed right away and the finding was reported."
+  },
+  "explanation": "A rolled band at the top of the stocking constricts the leg at that point, impairing blood flow and pressing on the skin, so it must be smoothed out and reapplied immediately. Positioning the toes and heel and drawing the stocking up gradually is correct technique. Removing the stockings at night to wash the legs and inspect the skin is recommended care. Removing the stockings immediately and reporting a change in sensation such as tingling is correct."
+ },
+ "practice-stress-vs-functional-incontinence-management": {
+  "stem": "An 82-year-old nursing home resident with moderate dementia who uses a walker often cannot find the bathroom or leaks urine before reaching it. Urologic testing showed no bladder dysfunction. Which intervention should the nurse plan?",
+  "options": {
+   "a": "Teach the resident to perform pelvic floor (Kegel) exercises independently three times a day.",
+   "b": "Apply an absorbent pad and change it only when it is wet.",
+   "c": "Recommend a surgical consultation because the bladder muscles have weakened.",
+   "d": "Prompt and assist the resident to the toilet about every 2 hours, and place a portable commode near the bed."
+  },
+  "explanation": "Leakage that occurs because cognitive impairment, limited mobility, and the environment keep the resident from reaching the toilet in time, despite normal bladder function, is functional incontinence. Prompted, scheduled voiding about every 2 hours and environmental changes such as a portable commode address the cause. Kegel exercises are first-line treatment for stress incontinence and are hard for a resident with dementia to perform independently. Pads should not replace measures that control incontinence, and surgery does not apply because the bladder is normal."
+ },
+ "practice-nursing-ethical-principles-and-ethics-committee": {
+  "stem": "Which pairs of an ethical principle and a nursing action are correctly matched? Select all that apply.",
+  "options": {
+   "a": "Nonmaleficence: checking the client's name band before giving medication to prevent errors.",
+   "b": "Justice: caring for every client by the same standards regardless of insurance status or wealth.",
+   "c": "Fidelity: telling the client the truth honestly when asked about the diagnosis.",
+   "d": "Beneficence: proceeding with a treatment for a good outcome even though the client refuses it."
+  },
+  "explanation": "Checking a name band to prevent errors is an example of nonmaleficence, avoiding harm, and caring for all clients by the same standards regardless of wealth or insurance is an example of justice. Telling the truth honestly reflects veracity, not fidelity. Forcing a treatment that a competent client has refused violates autonomy and is not justified as beneficence."
+ },
+ "practice-endometrial-cancer-risk-factors-estrogen-exposure": {
+  "stem": "A nurse in a gynecology clinic is preparing a women's health teaching session. Which factors increase the risk of endometrial cancer? Select all that apply.",
+  "options": {
+   "a": "Long-term use of estrogen without a progestin by a postmenopausal woman who has a uterus",
+   "b": "Obesity and weight gain in adulthood",
+   "c": "Long-term use of combined estrogen-progestin oral contraceptives",
+   "d": "Taking tamoxifen for breast cancer for the past 3 years"
+  },
+  "explanation": "Estrogen-only hormone therapy in a woman with a uterus, obesity and adult weight gain, and taking tamoxifen for more than 2 years all increase the risk of endometrial cancer. In contrast, combined estrogen-progestin oral contraceptives lower the risk, and the protective effect grows with longer use."
+ },
+ "practice-cervical-spinal-cord-injury-breathing-priority": {
+  "stem": "A client with a C4 spinal cord injury from a diving accident arrived in the emergency department wearing a cervical collar 2 hours ago. Which assessment finding should the nurse address first?",
+  "options": {
+   "a": "Heart rate of 54/min",
+   "b": "Shallow, rapid respirations of 30/min with an oxygen saturation of 87%",
+   "c": "Blood pressure of 88/52 mm Hg",
+   "d": "Warm, dry skin below the level of injury"
+  },
+  "explanation": "A C4 injury can affect phrenic nerve input from C3 to C5, causing respiratory muscle weakness and respiratory failure, so shallow, rapid breathing with low oxygen saturation is an airway and breathing problem that must be addressed first. Bradycardia, hypotension, and warm, dry skin suggest neurogenic shock, which also needs treatment, but after airway and breathing. Hypoxia worsens spinal cord injury, so the nurse should immediately prepare for oxygenation and ventilatory support."
+ },
+ "practice-anticholinergic-drugs-older-adults-diphenhydramine": {
+  "stem": "An 84-year-old client has been taking an over-the-counter sleep aid containing diphenhydramine every night for the past 2 weeks. Which findings could be adverse effects of this drug and should be reported by the nurse? Select all that apply.",
+  "options": {
+   "a": "New-onset confusion and disorientation",
+   "b": "Reports of difficulty starting to urinate",
+   "c": "Constipation with no bowel movement for 3 days",
+   "d": "Loose diarrhea and increased salivation"
+  },
+  "explanation": "Diphenhydramine is strongly anticholinergic and can cause confusion, difficulty starting to urinate (urinary retention), constipation, dry mouth, blurred vision, and dizziness in older adults. Older adults are more sensitive to these effects because acetylcholine levels decline with age. Diarrhea and increased salivation are cholinergic effects, the opposite of anticholinergic effects, so they are unlikely to be caused by this drug."
+ },
+ "practice-guaiac-fecal-occult-blood-test-preparation": {
+  "stem": "The nurse taught a client who received a guaiac fecal occult blood test kit. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"I will put stool from two spots on the card from each of three separate bowel movements.\"",
+   "b": "\"I will be careful not to let urine mix with the stool.\"",
+   "c": "\"The high-dose vitamin C I take to prevent colds does not affect the result, so I will keep taking it.\"",
+   "d": "\"I will ask my provider first whether I should keep taking my aspirin.\""
+  },
+  "explanation": "High-dose vitamin C before the test can cause a false-negative result, so option C needs further teaching. The guaiac test uses two samples from each of three separate bowel movements, and urine contamination can spoil the sample. Aspirin and NSAIDs can affect the result, so asking the provider before stopping them is correct."
+ },
+ "practice-postmortem-care-autopsy-lines-family-viewing": {
+  "stem": "A client who was recovering after surgery died unexpectedly, and an autopsy is planned. The family will arrive at the room shortly. Which postmortem care actions by the nurse are appropriate? Select all that apply.",
+  "options": {
+   "a": "Leave the IV line, surgical drain, and indwelling urinary catheter in place.",
+   "b": "Close the eyes, gently clean soiled areas, and place clean linens.",
+   "c": "Transfer the body to the morgue before the family arrives so they will not be upset.",
+   "d": "Ask the family whether there are cultural or religious practices to observe."
+  },
+  "explanation": "When an autopsy is planned, lines and tubes must not be removed. Closing the eyes, gently cleaning soiled areas, and placing clean linens preserve dignity before family viewing, and cultural and religious wishes should be identified and honored. Moving the body before the family arrives takes away their chance to say goodbye; they should be given private time in a quiet space."
+ },
+ "practice-wound-healing-nutrition-protein-vitamin-c-zinc": {
+  "stem": "The nurse taught a client with a stage 3 pressure injury on the sacrum about diet for wound healing. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"When I do not feel like eating, I will eat the protein foods, such as eggs or fish, first.\"",
+   "b": "\"I will make sure to eat foods high in vitamin C, such as bell peppers, strawberries, and kiwi.\"",
+   "c": "\"Until the wound heals, I will eat hardly any meat, eggs, or dairy so I do not gain weight.\"",
+   "d": "\"I will keep a water bottle nearby and take small sips often.\""
+  },
+  "explanation": "Protein is essential for tissue repair and collagen formation, and inadequate intake slows wound healing, so option C, which sharply limits protein foods, needs further teaching. Eating protein first when appetite is poor, choosing vitamin C-rich foods that support collagen production, and drinking fluids often to maintain skin elasticity all show correct understanding."
+ },
+ "practice-umbilical-cord-stump-home-care-omphalitis-signs": {
+  "stem": "Parents received teaching on umbilical cord care before their newborn's discharge. Which statement by the parents indicates a need for further teaching?",
+  "options": {
+   "a": "\"We will fold the top of the diaper below the cord so it does not get wet with urine.\"",
+   "b": "\"We will call the pediatrician if the skin around the cord turns red or there is a foul-smelling yellow discharge.\"",
+   "c": "\"We know a few drops of blood on the diaper around the time the cord falls off are okay.\"",
+   "d": "\"If the cord has not fallen off by 5 weeks of age, we can just wait until it falls off on its own.\""
+  },
+  "explanation": "The cord stump usually falls off by about 3 weeks of age, and a stump still attached after that needs a medical visit, so option D needs further teaching. Folding the diaper below the cord is correct care, and redness or a foul-smelling yellow discharge are signs of omphalitis that should be reported. A few drops of blood on the diaper around the time the stump falls off are normal."
+ },
+ "practice-chemotherapy-oral-mucositis-mouth-care": {
+  "stem": "The nurse taught mouth care to a client who developed mouth sores in the second week of chemotherapy. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"I will rinse several times a day with an alcohol-containing mouthwash to keep my mouth feeling fresh.\"",
+   "b": "\"I will brush gently with a very soft toothbrush after meals and at bedtime.\"",
+   "c": "\"I will rinse with water mixed with salt and baking soda five or six times a day.\"",
+   "d": "\"I will eat soft, bland foods instead of spicy foods or sour fruits.\""
+  },
+  "explanation": "Clients with mucositis should use alcohol-free mouthwash, so option A, frequent use of an alcohol-containing product, needs further teaching. Gentle brushing with a very soft toothbrush, rinsing five or six times a day with a salt and baking soda solution, and choosing soft, bland foods while avoiding spicy and acidic foods are all recommended."
+ },
+ "practice-personality-disorder-clusters-nursing-approach": {
+  "stem": "A nurse on a mental health unit is explaining the care of clients with personality disorders to a newly hired nurse. Which statements are accurate? Select all that apply.",
+  "options": {
+   "a": "Paranoid personality disorder belongs to Cluster A, and its core feature is mistrust and suspicion of others.",
+   "b": "Avoidant personality disorder belongs to Cluster B, the dramatic and emotionally erratic cluster.",
+   "c": "For a client with borderline personality disorder, limits on maladaptive behavior often need to be set and enforced.",
+   "d": "Being kind enough and giving good advice usually changes personality traits."
+  },
+  "explanation": "Paranoid personality disorder is in Cluster A (odd or eccentric), and mistrust and suspicion are central to it. In borderline, antisocial, and avoidant personality disorders, limits on behavior often must be established and enforced. Avoidant personality disorder is in Cluster C (anxious or fearful), not Cluster B. Kindness and sensible advice alone do not change personality disorders; psychotherapy is the mainstay of treatment."
+ },
+ "practice-newborn-rashes-birthmarks-normal-vs-report": {
+  "stem": "The parents of a 1-week-old newborn ask about several skin findings on their baby. Which findings should the nurse report to the health care provider immediately? Select all that apply.",
+  "options": {
+   "a": "Tiny white bumps scattered over the nose and cheeks",
+   "b": "Small purple spots that were not present at birth",
+   "c": "A flat blue-gray patch over the buttocks and lower back",
+   "d": "A cluster of tiny blisters on one area of the scalp"
+  },
+  "explanation": "Purple or blood-colored spots that were not present at birth need prompt evaluation. Clustered blisters on the scalp or face in the first 2 weeks may be herpes simplex and must be reported right away. Tiny white bumps on the nose and cheeks are milia, which resolve on their own by 1 to 2 months. A flat blue-gray patch on the back and buttocks is a Mongolian spot and does not indicate illness."
+ },
+ "practice-herbal-supplements-warfarin-ginkgo-st-johns-wort": {
+  "stem": "A 72-year-old client who takes warfarin for atrial fibrillation says, \"I started taking ginkgo 2 weeks ago because it's supposed to help my memory. Lately my gums bleed when I brush my teeth.\" What is the nurse's most appropriate action?",
+  "options": {
+   "a": "Only advise the client to use a soft toothbrush, because gum bleeding is common with aging.",
+   "b": "Explain that switching from ginkgo to St John's wort will avoid any interaction with warfarin.",
+   "c": "Report the ginkgo use and the bleeding to the health care provider, because ginkgo with warfarin can increase bleeding risk.",
+   "d": "Advise the client to stop taking warfarin for a few days on their own until the bleeding stops."
+  },
+  "explanation": "Taking ginkgo with warfarin is associated with a higher risk of major bleeding than warfarin alone, so the supplement use and gum bleeding should be reported so the provider can check the INR and give direction. Bleeding should not be dismissed as a normal part of aging. St John's wort induces liver enzymes and has clinically significant interactions with warfarin, so it is not a safe alternative. Stopping warfarin without direction raises the risk of clots."
+ },
+ "practice-toddler-two-year-milestones-act-early": {
+  "stem": "At a 24-month well-child visit, a mother says, \"A few months ago he was saying several words, but now he hardly talks at all. He'll start again when he's older, right?\" What is the nurse's most appropriate response?",
+  "options": {
+   "a": "\"It's common for speech to drop off and come back at this age, so just watch him until he turns 3.\"",
+   "b": "\"If you let him watch more videos, his vocabulary will pick up again.\"",
+   "c": "\"Putting two words together is a 3-year milestone, so there's nothing to worry about yet.\"",
+   "d": "\"Losing words he used to say is a sign that needs to be checked right away. Let's talk with the provider today about developmental screening.\""
+  },
+  "explanation": "Losing skills a child once had is a reason to act early: talk with the provider without waiting and ask about developmental screening. Telling the parent to wait until age 3 delays early intervention. Saying at least two words together is a 2-year milestone, not a 3-year one. More screen time does not replace evaluation and referral."
+ },
+ "practice-child-poison-prevention-home-storage": {
+  "stem": "The nurse teaches the parents of an 18-month-old about preventing poisoning at home. Which statement by a parent indicates correct understanding?",
+  "options": {
+   "a": "\"If my child swallows medicine, I'll put my finger down her throat to make her vomit right away.\"",
+   "b": "\"I'll keep the detergent in its original container in a high, locked cabinet where she can't see it.\"",
+   "c": "\"Medicine bottles with child-resistant caps are fine to leave on the kitchen table.\"",
+   "d": "\"I'll call her medicine candy so she takes it more easily.\""
+  },
+  "explanation": "Keeping cleaning products and medicines in their original containers, locked up, and out of a child's sight and reach is the safest approach. Parents should not make a child vomit after a swallowed poison; they should call Poison Help. Child-resistant caps are not childproof, so bottles should not be left within reach. Calling medicine candy makes a child more likely to seek it out."
+ },
+ "practice-tee-before-cardioversion-nursing-care": {
+  "stem": "A client with atrial fibrillation had a transesophageal echocardiogram (TEE) with IV sedation and a throat-numbing spray before planned cardioversion. Twenty minutes after the procedure, the client says, \"My throat is dry. Can I have some water?\" What is the nurse's most appropriate response?",
+  "options": {
+   "a": "\"I'll bring you a warm cup of tea. It will also help your sore throat.\"",
+   "b": "\"Your throat is still numb, so you could choke. I'll give you something once the numbness wears off and I've checked that you can swallow normally.\"",
+   "c": "\"Water is fine. You just can't eat food until tomorrow.\"",
+   "d": "\"You seem alert now, so you can drink some water and drive yourself home.\""
+  },
+  "explanation": "The throat stays numb for about an hour after a TEE, and eating or drinking before the numbness wears off can cause choking. The nurse should wait until sensation and normal swallowing return before offering anything by mouth. Warm tea or plain water is just as unsafe while the throat is numb, and food alone is not the only restriction. Because of the sedation, the client must not drive for 24 hours."
+ },
+ "practice-misoprostol-cervical-ripening-precautions": {
+  "stem": "A client at term has a prescription for vaginal misoprostol for cervical ripening. Which findings should the nurse clarify with the health care provider before giving the medication? Select all that apply.",
+  "options": {
+   "a": "The client had a cesarean birth with her first child 5 years ago.",
+   "b": "The cervix is closed, long, and firm.",
+   "c": "Over the last 30 minutes, the client has averaged 6 contractions every 10 minutes.",
+   "d": "This is the client's first pregnancy."
+  },
+  "explanation": "A prior cesarean birth increases the risk of uterine rupture with misoprostol, so it should not be used. More than 5 contractions in 10 minutes averaged over 30 minutes is already tachysystole, a situation in which further uterine stimulation is inappropriate. A closed, long, firm cervix is the reason ripening is needed. A first pregnancy is not a contraindication."
+ },
+ "practice-open-angle-glaucoma-timolol-drop-teaching": {
+  "stem": "A client with primary open-angle glaucoma is newly prescribed timolol eye drops. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "\"You can stop the drops once your eye pressure is normal and your eyes feel comfortable.\"",
+   "b": "\"After instilling a drop, close your eye and press gently on the inner corner for a moment to reduce absorption into your body.\"",
+   "c": "\"Tell us if you start wheezing, notice a slow pulse, or feel very tired. Don't assume it's just your age.\"",
+   "d": "\"Eye drops act only on the eye, so you don't need to tell your other providers you use them.\""
+  },
+  "explanation": "Closing the eye and pressing on the inner corner after instillation may help reduce systemic absorption. Timolol is absorbed systemically and can cause bronchospasm, bradycardia, and fatigue that develop gradually and are easily blamed on aging, so these must be reported. Vision lost to glaucoma cannot be recovered, so drops must be continued even without symptoms. Because the drug is absorbed systemically, other providers need to know about it."
+ },
+ "practice-heparin-warfarin-overlap-bridging": {
+  "stem": "A client with deep vein thrombosis is on a continuous heparin infusion, and warfarin was added yesterday. Today's INR is 1.3. The client asks, \"Why am I on two blood thinners?\" What is the nurse's best explanation?",
+  "options": {
+   "a": "\"Warfarin takes several days to reach its full effect, so heparin is continued until your INR is in the target range.\"",
+   "b": "\"Warfarin prevents the bleeding side effects of heparin, so they are given together.\"",
+   "c": "\"Since warfarin has been started, the heparin infusion will be stopped today.\"",
+   "d": "\"Heparin helps the liver process warfarin so it works faster.\""
+  },
+  "explanation": "Warfarin's peak effect can be delayed 72 to 96 hours because existing clotting factors must clear first. Heparin is therefore overlapped for at least 4 to 5 days and stopped only after the INR reaches the therapeutic range. An INR of 1.3 is below the target of 2 to 3, so heparin should not be stopped today. Warfarin does not prevent bleeding, and heparin does not speed warfarin metabolism."
+ },
+ "practice-contraction-frequency-duration-timing": {
+  "stem": "The nurse is recording a laboring client's contractions. The first contraction began at 14:00:00 and ended at 14:00:50. The next began at 14:03:30 and ended at 14:04:20. Which frequency and duration should the nurse record?",
+  "options": {
+   "a": "Frequency 2 minutes 40 seconds, duration 50 seconds",
+   "b": "Frequency 4 minutes 20 seconds, duration 50 seconds",
+   "c": "Frequency 3 minutes 30 seconds, duration 50 seconds",
+   "d": "Frequency 3 minutes 30 seconds, duration 3 minutes 30 seconds"
+  },
+  "explanation": "Frequency is measured from the start of one contraction (14:00:00) to the start of the next (14:03:30), which is 3 minutes 30 seconds. Duration is measured from the start to the end of one contraction, which is 50 seconds. Two minutes 40 seconds is the rest period between contractions, a common error. Four minutes 20 seconds runs from the start of the first contraction to the end of the second, and 3 minutes 30 seconds is the frequency, not the duration."
+ },
+ "practice-assertive-communication-cus-two-challenge": {
+  "stem": "During surgery, the client's blood pressure keeps falling. The circulating nurse tells the surgeon once, but the surgeon continues operating without responding. What should the nurse do next?",
+  "options": {
+   "a": "Document the blood pressure readings and trust the surgeon's judgment.",
+   "b": "Say, \"You always ignore what the nurses tell you.\"",
+   "c": "Talk to a coworker about the surgeon's attitude after the case.",
+   "d": "Say again, \"The blood pressure has dropped to 80/40 and I'm concerned. This is a safety issue. Can we pause and check?\" and notify a supervisor if there is still no response."
+  },
+  "explanation": "Under the Two-Challenge Rule, a safety concern that is ignored should be voiced firmly at least twice, using CUS language with specific facts and a proposed action. If there is still no response, the nurse escalates through the chain of command. Simply documenting or complaining later does nothing to protect the client. A blaming remark is not assertive communication, which must be respectful and nonthreatening."
+ },
+ "practice-conflict-management-modes-situations": {
+  "stem": "A nurse manager matched conflict management modes with situations in which each is appropriate. Which pairings are correct? Select all that apply.",
+  "options": {
+   "a": "Immediate role assignments are needed during a cardiac arrest – competing",
+   "b": "You realize your own judgment was wrong – competing",
+   "c": "Both parties' concerns are too important for either side to give way – avoiding",
+   "d": "The issue is trivial and more important problems are pressing – avoiding"
+  },
+  "explanation": "Competing fits situations such as emergencies, when quick, decisive action is vital. Avoiding can be appropriate when an issue is trivial or more important issues are pressing. When you find you are wrong, accommodating, not competing, is appropriate. When both sets of concerns are too important to compromise, collaborating, not avoiding, is used to find an integrative solution."
+ },
+ "practice-nitroglycerin-patch-nitrate-free-interval": {
+  "stem": "A client with stable angina is prescribed a transdermal nitroglycerin patch. Which teaching points should the nurse include? Select all that apply.",
+  "options": {
+   "a": "\"Keep the patch on 24 hours a day and never take it off, so it keeps working.\"",
+   "b": "\"If chest pain starts, put on an extra patch to stop the pain.\"",
+   "c": "\"Take the patch off for 10 to 12 hours each day so you don't build up a tolerance to the medicine.\"",
+   "d": "\"Apply each new patch to a different area of skin.\""
+  },
+  "explanation": "Continuous use can lead to tolerance within 24 hours, so a daily nitrate-free interval of 10 to 12 hours is used. Each new patch is placed on a different skin site. Wearing the patch around the clock causes loss of effect. The patch acts too slowly to stop an acute angina attack, so adding another patch during chest pain is incorrect."
+ },
+ "practice-clonidine-patch-abrupt-withdrawal-teaching": {
+  "stem": "The nurse teaches a client with hypertension who uses a clonidine transdermal patch. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"I'll change the patch once a week, on the same day, and put it in a different spot.\"",
+   "b": "\"If my mouth gets dry, I'll chew sugarless gum or sip water.\"",
+   "c": "\"When my blood pressure reads normal, I'll take the patch off that day and stop using it.\"",
+   "d": "\"If I need an MRI, I'll tell them ahead of time that I'm wearing the patch.\""
+  },
+  "explanation": "Stopping clonidine suddenly can cause a rapid rise in blood pressure along with nervousness, headache, and tremor, so it must be tapered gradually as directed by the provider. Planning to remove the patch once blood pressure is normal shows a need for more teaching. The patch is changed every 7 days to a new site, and sugarless gum or water helps dry mouth. The patch contains aluminum and must be removed before an MRI."
+ },
+ "practice-asystole-pea-nonshockable-arrest-care": {
+  "stem": "A client on a medical unit is unresponsive, is not breathing, and has no carotid pulse. The cardiac monitor shows a flat line. Which actions should the nurse and resuscitation team take? Select all that apply.",
+  "options": {
+   "a": "Begin high-quality chest compressions immediately.",
+   "b": "Defibrillate right away because the rhythm might be fine ventricular fibrillation.",
+   "c": "Check the lead connections and confirm the rhythm in another lead.",
+   "d": "Give epinephrine as soon as possible once IV or IO access is established."
+  },
+  "explanation": "A pulseless client needs immediate high-quality chest compressions. A loose or disconnected lead can mimic asystole, so connections are checked and the rhythm is confirmed in another lead. For asystole, epinephrine 1 mg is given as soon as possible and repeated every 3 to 5 minutes. Asystole is not shockable, and defibrillating it on the theory that it may be fine VF can injure the nonperfused heart."
+ },
+ "practice-ear-irrigation-cerumen-technique": {
+  "stem": "An adult client has a prescription for ear irrigation to remove cerumen. There is no history or finding suggesting eardrum damage. Which action by the nurse is most appropriate?",
+  "options": {
+   "a": "Pull the pinna down and back to straighten the ear canal.",
+   "b": "Warm the irrigation solution to about body temperature.",
+   "c": "Aim a forceful stream directly at the eardrum to remove the wax quickly.",
+   "d": "Continue irrigating until the wax comes out, even if the client reports severe dizziness and pain."
+  },
+  "explanation": "The irrigating solution should be at body temperature, because cooler fluid can cause vertigo, bradycardia, and nausea. In adults the pinna is pulled up and back; pulling down and back is the technique for children. A forceful stream aimed at the eardrum can damage or rupture it. Severe vertigo or pain means the nurse should stop and check the ear for injury."
+ },
+ "practice-mononucleosis-spleen-rupture-prevention": {
+  "stem": "The nurse is teaching a 16-year-old soccer player who has been diagnosed with infectious mononucleosis, along with the parents. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "\"Avoid contact sports like soccer until you have fully recovered.\"",
+   "b": "\"Once your fever is gone, you can go straight back to games next week.\"",
+   "c": "\"If your throat hurts, you can take the amoxicillin you have at home.\"",
+   "d": "\"Don't share cups or toothbrushes with others, and avoid kissing.\""
+  },
+  "explanation": "An enlarged spleen can rupture during strenuous activity, so contact sports must be avoided until full recovery. The virus spreads mainly through saliva, so the client should not share cups or toothbrushes or kiss others. Returning to games as soon as the fever is gone is unsafe before recovery is complete. Penicillin antibiotics such as amoxicillin should not be taken for mono."
+ },
+ "practice-niacin-flushing-liver-monitoring-teaching": {
+  "stem": "The nurse teaches a client with dyslipidemia who is newly prescribed extended-release niacin. Which statement by the client indicates correct understanding?",
+  "options": {
+   "a": "\"I'll take it at bedtime with a low-fat snack, and if needed I'll take aspirin about 30 minutes before.\"",
+   "b": "\"If my face feels hot and flushed, the drug doesn't agree with me, so I'll stop it right away.\"",
+   "c": "\"I'll take it in the morning on an empty stomach with hot coffee.\"",
+   "d": "\"If it's hard to swallow, I'll split the tablet in half.\""
+  },
+  "explanation": "Extended-release niacin is taken at bedtime with a low-fat snack, and aspirin (up to 325 mg) about 30 minutes before the dose can reduce flushing. Flushing is the most common side effect and usually lessens over several weeks, so it is not a reason to stop on one's own. Hot drinks can worsen flushing and itching. Extended-release tablets must be swallowed whole, not broken or chewed."
+ },
+ "practice-psyllium-bulk-forming-laxative-teaching": {
+  "stem": "A client with chronic constipation is starting psyllium powder. What is the most appropriate teaching?",
+  "options": {
+   "a": "\"Put the powder in your mouth without water and swallow it with saliva for a better effect.\"",
+   "b": "\"For convenience, mix it together with your morning prescription medicines.\"",
+   "c": "\"Stir each dose into at least 8 ounces (240 mL) of water or another beverage and drink it right away.\"",
+   "d": "\"If you have chest pain or trouble swallowing after a dose, it's temporary, so just wait it out.\""
+  },
+  "explanation": "Psyllium must be mixed with at least 8 ounces of water or another fluid and taken promptly. Without enough fluid, it can swell and block the throat or esophagus and cause choking. Oral prescription medicines should be taken at least 2 hours before or after psyllium. Chest pain or difficulty swallowing after a dose needs immediate medical attention."
+ },
+ "practice-ileostomy-fluid-intake-blockage-prevention": {
+  "stem": "The nurse teaches a client who is about to be discharged after ileostomy surgery. Which statement by the client indicates correct understanding?",
+  "options": {
+   "a": "\"I'll chew nuts, popcorn, and corn very thoroughly and drink about 8 to 10 glasses of fluid a day.\"",
+   "b": "\"Since my output is loose, I'll drink less water to reduce the amount.\"",
+   "c": "\"If the output stops and my belly hurts, I'll try taking a laxative.\"",
+   "d": "\"I'll wait until the pouch is completely full before emptying it.\""
+  },
+  "explanation": "A client with an ileostomy loses more fluid and electrolytes and needs about 8 to 10 glasses of fluid a day, and high-fiber foods such as nuts, popcorn, and corn must be chewed well to prevent blockage. Drinking less only raises the risk of dehydration. A laxative should not be taken when a blockage is suspected. The pouch should be emptied when it is one-third to one-half full to prevent bulging and leaks."
  }
 }

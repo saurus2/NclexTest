@@ -26,12 +26,15 @@ import gapCare from '../src/content/expansion-gap-care.json' with { type: 'json'
 import highYield from '../src/content/expansion-high-yield.json' with { type: 'json' }
 import moreAdult from '../src/content/expansion-more-adult.json' with { type: 'json' }
 import moreMixed from '../src/content/expansion-more-mixed.json' with { type: 'json' }
+import talkA from '../src/content/expansion-talk-a.json' with { type: 'json' }
+import talkB from '../src/content/expansion-talk-b.json' with { type: 'json' }
+import talkC from '../src/content/expansion-talk-c.json' with { type: 'json' }
 
 export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical,
   ...systemsAdult, ...systemsFamily, ...systemsPsychPharm, ...systemsSafetyCare,
   ...ocrAdultA, ...ocrAdultB, ...ocrMaternity, ...ocrPediatrics, ...ocrPharm, ...ocrPsychMgmt, ...ocrFundComm,
   ...sourcedAdultFund, ...sourcedFamilyPsych, ...recallTopics, ...studyGaps, ...naxlexGaps,
-  ...gapAdult, ...gapFamily, ...gapCare, ...highYield, ...moreAdult, ...moreMixed]
+  ...gapAdult, ...gapFamily, ...gapCare, ...highYield, ...moreAdult, ...moreMixed, ...talkA, ...talkB, ...talkC]
 export const practiceCount = questions.length + newPractice.length
 
 const [copd, postoperative] = questions

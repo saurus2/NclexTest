@@ -25,6 +25,9 @@ import gapFamily from './expansion-gap-family.json'
 import gapAdult from './expansion-gap-adult.json'
 import moreAdult from './expansion-more-adult.json'
 import moreMixed from './expansion-more-mixed.json'
+import talkA from './expansion-talk-a.json'
+import talkB from './expansion-talk-b.json'
+import talkC from './expansion-talk-c.json'
 
 const collections = [
   { title: '성인·약리·정신간호 추가 연습', entries: adult },
@@ -54,6 +57,9 @@ const collections = [
   { title: '자주 나오는 주제 모음', entries: highYield },
   { title: '빈출 성인·약리 추가', entries: moreAdult },
   { title: '빈출 모성·아동·관리 추가', entries: moreMixed },
+  { title: '핵심 주제 보강 1', entries: talkA },
+  { title: '핵심 주제 보강 2', entries: talkB },
+  { title: '핵심 주제 보강 3', entries: talkC },
 ]
 
 export const expandedEntries = collections.flatMap(({ entries }) => entries)
