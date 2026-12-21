@@ -2,11 +2,10 @@
 /* global console, TextEncoder, Buffer */
 // Encrypt the local recalled-exam collection for the password-protected 기출 모음 page.
 // Reads .nclex-local-archive.json and .nclex-local-recalls.json (both gitignored, never published as plaintext),
-// gzips them and encrypts with AES-256-GCM using a PBKDF2-SHA256 key derived from the password in
+// and encrypts with AES-256-GCM using a PBKDF2-SHA256 key derived from the password in
 // .nclex-past-password (gitignored; created with a random value if missing). Writes public/past-exams.enc.json.
 import { randomBytes, webcrypto } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, writeFileSync, chmodSync } from 'node:fs'
-import { gzipSync } from 'node:zlib'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -50,11 +49,12 @@ const key = await subtle.deriveKey(
   false,
   ['encrypt'],
 )
-const ciphertext = new Uint8Array(await subtle.encrypt({ name: 'AES-GCM', iv }, key, gzipSync(JSON.stringify(payload))))
+// No compression: older mobile browsers (iOS Safari before 16.4) have no DecompressionStream.
+const ciphertext = new Uint8Array(await subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(payload))))
 const out = resolve(root, 'public/past-exams.enc.json')
 mkdirSync(dirname(out), { recursive: true })
 writeFileSync(out, JSON.stringify({
-  v: 1, kdf: 'PBKDF2-SHA256', iterations, cipher: 'AES-256-GCM', compression: 'gzip',
+  v: 1, kdf: 'PBKDF2-SHA256', iterations, cipher: 'AES-256-GCM', compression: 'none',
   salt: salt.toString('base64'), iv: iv.toString('base64'), data: Buffer.from(ciphertext).toString('base64'),
 }))
 console.log(`암호화 완료: ${out} (주제 ${payload.topics.length}개, 복기 ${payload.recalls.length}개)`)

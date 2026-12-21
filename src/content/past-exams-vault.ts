@@ -1,7 +1,7 @@
 import type { DatedTopic } from '../domain/past-exams'
 
 /** Shape of public/past-exams.enc.json, written by scripts/encrypt-past-exams.mjs. */
-interface Envelope { v: 1; iterations: number; salt: string; iv: string; data: string }
+interface Envelope { v: 1; iterations: number; salt: string; iv: string; data: string; compression?: 'gzip' | 'none' }
 
 export interface RecallItem { id: string; source: string; date: string | null; place: string | null; title: string; category: string }
 export interface PastExamVault {
@@ -20,12 +20,13 @@ function bytes(base64: string) {
 
 export async function fetchEnvelope(): Promise<Envelope> {
   const response = await fetch(`${import.meta.env.BASE_URL}past-exams.enc.json`, { cache: 'no-store' })
-  if (!response.ok) throw new Error('기출 자료 파일을 불러오지 못했어요.')
+  if (!response.ok) throw new Error('network')
   return await response.json() as Envelope
 }
 
 /** Decrypts with the password; throws 'wrong-password' when it does not match. */
 export async function openVault(envelope: Envelope, password: string): Promise<PastExamVault> {
+  if (!globalThis.crypto?.subtle) throw new Error('no-crypto')
   const baseKey = await crypto.subtle.importKey('raw', new TextEncoder().encode(password.trim()), 'PBKDF2', false, ['deriveKey'])
   const key = await crypto.subtle.deriveKey(
     { name: 'PBKDF2', hash: 'SHA-256', salt: bytes(envelope.salt), iterations: envelope.iterations },
@@ -40,8 +41,12 @@ export async function openVault(envelope: Envelope, password: string): Promise<P
   } catch {
     throw new Error('wrong-password')
   }
-  const stream = new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'))
-  return JSON.parse(await new Response(stream).text()) as PastExamVault
+  if (envelope.compression === 'gzip') {
+    if (typeof DecompressionStream === 'undefined') throw new Error('old-browser')
+    const stream = new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'))
+    return JSON.parse(await new Response(stream).text()) as PastExamVault
+  }
+  return JSON.parse(new TextDecoder().decode(plain)) as PastExamVault
 }
 
 export function rememberVault(vault: PastExamVault) { opened = vault }

@@ -61,7 +61,7 @@ test('runs a timed mock exam without feedback, resumes it and reports after time
   await expect(page.locator('.mock-history li')).toHaveCount(1)
 })
 
-async function vaultFixture(password: string) {
+async function vaultFixture(password: string, compression: 'gzip' | 'none' = 'none') {
   const payload = {
     version: 1, builtAt: '2026-12-20T00:00:00.000Z',
     categories: [{ id: 'cat-x', label: '테스트 분야' }],
@@ -76,8 +76,9 @@ async function vaultFixture(password: string) {
   const iterations = 1000
   const base = await webcrypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey'])
   const key = await webcrypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt'])
-  const data = new Uint8Array(await webcrypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, gzipSync(JSON.stringify(payload))))
-  return JSON.stringify({ v: 1, iterations, salt: salt.toString('base64'), iv: iv.toString('base64'), data: Buffer.from(data).toString('base64') })
+  const plain = compression === 'gzip' ? gzipSync(JSON.stringify(payload)) : new TextEncoder().encode(JSON.stringify(payload))
+  const data = new Uint8Array(await webcrypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, plain))
+  return JSON.stringify({ v: 1, compression, iterations, salt: salt.toString('base64'), iv: iv.toString('base64'), data: Buffer.from(data).toString('base64') })
 }
 
 test('locks the past-exam collection behind a password and opens it only in memory', async ({ page }) => {
@@ -106,6 +107,14 @@ test('locks the past-exam collection behind a password and opens it only in memo
   expect(await page.evaluate(() => JSON.stringify({ ...localStorage }) + JSON.stringify({ ...sessionStorage }))).not.toContain('가상')
   await page.reload()
   await expect(page.getByRole('heading', { name: /비밀번호로 잠겨 있어요/ })).toBeVisible()
+
+  // Files encrypted by the first version (gzip inside) still open.
+  const gzipped = await vaultFixture('fixture-pass-2030', 'gzip')
+  await page.unroute('**/past-exams.enc.json')
+  await page.route('**/past-exams.enc.json', (route) => route.fulfill({ contentType: 'application/json', body: gzipped }))
+  await page.locator('#past-password').fill('fixture-pass-2030')
+  await page.getByRole('button', { name: '열기' }).click()
+  await expect(page.getByText('가상 주제 하나')).toBeVisible()
 })
 
 test('review-mode mock exam flags, moves back and submits everything after a final check', async ({ page }) => {

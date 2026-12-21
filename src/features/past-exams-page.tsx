@@ -40,9 +40,12 @@ function LockScreen({ onOpen }: { onOpen: (vault: PastExamVault) => void }) {
       setPassword('')
       onOpen(vault)
     } catch (reason) {
-      setError(reason instanceof Error && reason.message === 'wrong-password'
-        ? '비밀번호가 맞지 않아요. 대소문자와 하이픈(-)까지 확인해 주세요.'
-        : '기출 자료를 열지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.')
+      const code = reason instanceof Error ? reason.message : ''
+      console.error('Past exams unlock failed', reason)
+      setError(code === 'wrong-password' ? '비밀번호가 맞지 않아요. 대소문자와 하이픈(-)까지 확인해 주세요.'
+        : code === 'network' || reason instanceof TypeError && /fetch|network|load/i.test(code) ? '기출 자료 파일을 받지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.'
+        : code === 'no-crypto' || code === 'old-browser' ? '이 브라우저는 암호 해제를 지원하지 않아요. 브라우저(또는 iOS)를 최신 버전으로 업데이트해 주세요.'
+        : `기출 자료를 열지 못했어요. 새로고침한 뒤 다시 시도해 주세요. (오류: ${reason instanceof Error ? reason.name : '알 수 없음'})`)
       input.current?.focus()
     } finally {
       setBusy(false)
