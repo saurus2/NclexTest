@@ -4698,5 +4698,165 @@
    "d": "Both incidence and prevalence have decreased."
   },
   "explanation": "Prevalence includes both new and existing cases, so it rises when people live longer without a cure even if the number of new cases (incidence) is unchanged. New diagnoses were stable, so incidence did not increase, and a rise in prevalence does not by itself mean more new infections."
+ },
+ "practice-hypomagnesemia-signs-replacement": {
+  "stem": "A client admitted with alcohol use disorder who takes furosemide has a serum magnesium level of 1.1 mg/dL. Despite 2 days of potassium replacement, the potassium level remains low. Which findings should the nurse expect in this client? Select all that apply.",
+  "options": {
+   "a": "Diminished or absent deep tendon reflexes",
+   "b": "Hand tremors and muscle fasciculations",
+   "c": "A positive Chvostek sign, with facial twitching when the cheek is tapped",
+   "d": "Hypokalemia that is difficult to correct until magnesium is replaced"
+  },
+  "explanation": "Hypomagnesemia causes neuromuscular excitability, such as tremors, fasciculations, and positive Chvostek and Trousseau signs. A magnesium deficit also makes hypokalemia hard to correct, so magnesium must be repleted first. Diminished or absent deep tendon reflexes indicate hypermagnesemia; in hypomagnesemia, reflexes are hyperactive."
+ },
+ "practice-sle-flare-photosensitivity-teaching": {
+  "stem": "A client with systemic lupus erythematosus who takes hydroxychloroquine says they plan to attend an outdoor event next month. Which statement by the client indicates understanding of the nurse's teaching?",
+  "options": {
+   "a": "\"I'll get a little sun on purpose before the event so my skin gets used to it.\"",
+   "b": "\"I haven't had symptoms lately, so I can take a break from my medicine during the event.\"",
+   "c": "\"I'll use an SPF 50 or higher sunscreen that blocks both UVA and UVB and wear a hat and long sleeves.\"",
+   "d": "\"If I get a fever and swollen joints, I'll wait until my next scheduled appointment.\""
+  },
+  "explanation": "Ultraviolet light can trigger an SLE flare, so the client should limit exposure with a broad-spectrum (UVA and UVB) sunscreen of SPF 50 or higher, a hat, and long sleeves. Deliberate sun exposure only increases flare risk. Prescribed medications should not be stopped without the provider, even when the client feels well. Fever and joint swelling can signal a flare or an infection and should be reported promptly."
+ },
+ "practice-als-airway-swallowing-communication": {
+  "stem": "The nurse assesses a client admitted with amyotrophic lateral sclerosis (ALS). Which finding should the nurse report and address first?",
+  "options": {
+   "a": "The client has a weak cough, cannot clear secretions, and becomes short of breath when lying flat.",
+   "b": "Fasciculations are visible in the muscles of the arms and shoulders.",
+   "c": "The client reports calf cramps at night that disturb sleep.",
+   "d": "The client sometimes laughs or cries suddenly when the situation is not emotional."
+  },
+  "explanation": "Respiratory failure from respiratory muscle weakness is the usual cause of death in ALS. A weak cough, inability to clear secretions, and dyspnea when lying flat signal a threat to the airway and breathing, so this finding is the priority. Fasciculations and cramps are expected lower motor neuron findings, and pseudobulbar affect is part of the disease but is not an immediate threat to safety."
+ },
+ "practice-meniere-vertigo-safety-low-sodium": {
+  "stem": "The nurse is providing discharge teaching to a client newly diagnosed with Ménière disease. Which instructions should the nurse include? Select all that apply.",
+  "options": {
+   "a": "Keep the prescribed vertigo medication with you and take it as soon as an attack begins.",
+   "b": "Limit daily sodium intake to 1,500 to 2,000 mg or less.",
+   "c": "If vertigo starts while driving, speed up to reach your destination quickly.",
+   "d": "Cut back on caffeinated drinks such as coffee and on alcohol."
+  },
+  "explanation": "Ménière attacks come without warning, so carrying medication and taking it at the onset of an attack helps relieve symptoms. Limiting sodium to about 1,500 to 2,000 mg per day and reducing caffeine and alcohol are lifestyle measures used to control symptoms. The client should not drive at all when vertigo begins; speeding up increases the risk of a crash."
+ },
+ "practice-glasgow-coma-scale-scoring-decline": {
+  "stem": "A client admitted with a head injury had a Glasgow Coma Scale (GCS) score of 13 two hours ago. Now the client opens the eyes only to painful stimuli, makes only incomprehensible sounds, and withdraws the arm from pain. Which interpretation and action by the nurse is most appropriate?",
+  "options": {
+   "a": "The GCS is 10, which is moderate, so reassess at the routine neurologic check in 1 hour.",
+   "b": "The GCS has dropped to 8, so notify the provider immediately and prepare airway and suction equipment.",
+   "c": "The GCS is 8, but the client may still be drowsy from sleep, so try to wake the client again in 30 minutes.",
+   "d": "The GCS is 6, so give a sedative to reduce unnecessary movement."
+  },
+  "explanation": "Eye opening to pain is 2 points, incomprehensible sounds is 2 points, and withdrawal from pain is 4 points, for a total of 8. A drop from 13 to 8 is a significant deterioration, and a score of 8 or less indicates impaired airway protective reflexes that typically require airway management, so the nurse should notify the provider immediately and prepare the airway and suction. Options with an incorrect score or a delayed reassessment would miss the deterioration, and a sedative would obscure the neurologic assessment and further depress breathing."
+ },
+ "practice-dic-lab-pattern-bleeding-precautions": {
+  "stem": "A client being treated for gram-negative sepsis has persistent bleeding from the peripheral IV site and venipuncture sites. The provider suspects disseminated intravascular coagulation (DIC). Which laboratory results support this diagnosis? Select all that apply.",
+  "options": {
+   "a": "Markedly decreased platelet count",
+   "b": "Fibrinogen level above normal",
+   "c": "Elevated D-dimer",
+   "d": "Shortened prothrombin time (PT)"
+  },
+  "explanation": "In acute DIC, widespread clotting consumes platelets and clotting factors, so the platelet count drops sharply, and fibrin breakdown raises the D-dimer. Fibrinogen is also consumed, so it falls rather than rises. Because clotting factors are depleted, the PT and PTT are prolonged, not shortened."
+ },
+ "practice-nitroprusside-bp-light-cyanide-thiocyanate": {
+  "stem": "A client with chronic kidney disease has been receiving a continuous nitroprusside infusion for a hypertensive emergency for 3 days. Which finding should the nurse recognize as a sign of thiocyanate toxicity and report immediately?",
+  "options": {
+   "a": "The solution inside the opaque cover has a faint brownish tint.",
+   "b": "The blood pressure measured by arterial line is within the prescribed target range.",
+   "c": "Venous blood drawn from the client is the usual dark red color.",
+   "d": "The client reports ringing in the ears, and the pupils are constricted with hyperactive deep tendon reflexes."
+  },
+  "explanation": "Cyanide released from nitroprusside is converted to thiocyanate, which is excreted by the kidneys, so it accumulates when a client with poor renal function receives an infusion for several days. Tinnitus, miosis, and hyperreflexia are neurologic signs of thiocyanate toxicity and must be reported immediately. A faint brownish color is normal for the solution, and a blood pressure within the target range is the intended effect. Dark red venous blood is normal; in cyanide toxicity, venous blood instead becomes bright red."
+ },
+ "practice-moderate-sedation-monitoring-reversal": {
+  "stem": "A client receiving moderate sedation with midazolam and fentanyl is undergoing an endoscopy while on oxygen by nasal cannula. The client's breathing becomes slow and shallow, the end-tidal carbon dioxide rises, and the client does not respond when called by name. What should the nurse do first?",
+  "options": {
+   "a": "Give flumazenil 1 mg as a single rapid IV push.",
+   "b": "Continue to observe until the procedure ends because the oxygen saturation is still normal.",
+   "c": "Stop further sedative doses, stimulate the client by tapping the shoulder, reposition the airway, and maintain oxygen.",
+   "d": "Give naloxone and, once it takes effect, transfer the client to recovery and end monitoring."
+  },
+  "explanation": "When respiratory depression occurs, the first actions are to stop the sedative, stimulate the client, reposition the airway, and provide oxygen, followed by bag-valve-mask ventilation and reversal agents if needed. With supplemental oxygen, oxygen saturation falls late, so a rising end-tidal carbon dioxide already indicates hypoventilation and should not simply be observed. Flumazenil is given in small increments (0.2 mg), not as a rapid 1 mg dose. Reversal agents can wear off before the sedatives do, causing resedation, so monitoring must continue after they are given."
+ },
+ "practice-leopold-maneuvers-fetal-lie-presentation": {
+  "stem": "The nurse performs Leopold maneuvers on a client at 36 weeks of gestation. A large, soft, irregular part is felt in the fundus; a smooth, continuous surface is felt on the client's left side; small, knobby parts are felt on the right side; and a hard, round part is felt just above the symphysis pubis. Where is the most appropriate place to position the external fetal heart rate transducer?",
+  "options": {
+   "a": "Right upper quadrant, above the umbilicus",
+   "b": "Left upper quadrant, above the umbilicus",
+   "c": "Left lower quadrant, below the umbilicus",
+   "d": "Right lower quadrant, below the umbilicus"
+  },
+  "explanation": "The soft, irregular part in the fundus is the buttocks and the hard, round part above the pubis is the head, so the fetus is in a cephalic (vertex) presentation; the smooth surface on the left is the fetal back. Fetal heart tones are heard best through the fetal back, and in a vertex presentation they are heard below the umbilicus, so the left lower quadrant is correct. The areas above the umbilicus (a, b) are where heart tones are sought in a breech presentation. The right lower quadrant (d) lies over the extremities, where the signal is weaker and easily disrupted by fetal movement."
+ },
+ "practice-organ-donation-opo-referral-nurse-role": {
+  "stem": "A 72-year-old client in the intensive care unit is receiving mechanical ventilation after a severe traumatic brain injury and has a history of treated prostate cancer. After the health care provider explains that recovery is very unlikely, the family says they will discuss withdrawing life-sustaining treatment tomorrow. Which action should the nurse take first?",
+  "options": {
+   "a": "Skip the referral to the organ procurement organization (OPO) because the client's age and cancer history rule out donation.",
+   "b": "Refer the client to the OPO now according to hospital policy, and plan the donation conversation with the family together with the OPO.",
+   "c": "Ask the family directly about organ donation before they make their decision.",
+   "d": "Contact the OPO after life-sustaining treatment is withdrawn and death is declared."
+  },
+  "explanation": "Clients whose death is imminent must be referred to the OPO in a timely manner under hospital policy and the hospital-OPO agreement, and discussion of withdrawing treatment signals that it is time to refer. The OPO, not the nurse, determines medical suitability, so the nurse must not skip the referral because of age or cancer history (a). The donation request is initiated by an OPO representative or a trained designated requestor as part of a planned approach, not raised by the nurse alone (c). Waiting until after death (d) delays evaluation and the family conversation and can cost the opportunity to donate."
+ },
+ "practice-teach-back-client-education": {
+  "stem": "The nurse has taught a client with heart failure who is being discharged how to weigh themselves daily and when to call the health care provider. Which actions by the nurse correctly use the teach-back method? Select all that apply.",
+  "options": {
+   "a": "Asks, “I want to be sure I explained this clearly. Can you tell me in your own words when you'll weigh yourself at home and when you'll call?”",
+   "b": "Asks, “You understand, right?” and documents the teaching as complete when the client nods.",
+   "c": "When the client states the call criteria incorrectly, re-explains using different words and a picture, then asks the client to explain again in their own words.",
+   "d": "Has the client read the handout aloud word for word to check their memory."
+  },
+  "explanation": "Teach-back asks the client to explain what they learned in their own words to reveal what was understood and what needs reteaching, so asking an open-ended question (a) is correct. When a gap appears, reteaching with a different approach and checking again (c) is also correct use of the method. A yes/no question followed by a nod (b) may only be politeness and is not evidence of understanding. Reading the handout verbatim (d) is not an explanation in the client's own words, so it does not show real understanding."
+ },
+ "practice-hazardous-antineoplastic-drug-spill-handling": {
+  "stem": "During an IV infusion of an antineoplastic drug, the tubing disconnects and about 200 mL spills onto the floor of the client's room. The client has been safely moved to another bed. Which actions by the nurse are appropriate for managing the spill? Select all that apply.",
+  "options": {
+   "a": "Puts on a surgical mask and a single pair of nonsterile gloves and wipes up the spill before going to get the spill kit.",
+   "b": "Places a warning sign to keep others out of the spill area.",
+   "c": "Wipes from the center, where the most drug has pooled, outward to reduce contamination quickly.",
+   "d": "Places contaminated absorbent pads and removed PPE in a sealed hazardous drug waste bag for disposal as hazardous waste."
+  },
+  "explanation": "The spill area should be marked with a warning sign to restrict access and prevent others from being exposed (b), and contaminated materials and PPE are sealed in hazardous drug waste bags and disposed of as hazardous waste (d). A surgical mask and a single pair of gloves (a) do not provide adequate protection; the nurse should first don two pairs of chemotherapy gloves, an impermeable gown, and a face shield. Cleaning should proceed from the less contaminated area toward the more contaminated area; wiping from the center outward (c) spreads the contamination."
+ },
+ "practice-clubfoot-ponseti-serial-casting-care": {
+  "stem": "The parent of a 4-week-old infant who just had the third Ponseti cast applied for congenital clubfoot calls the clinic. Which report requires immediate evaluation by the health care provider?",
+  "options": {
+   "a": "“The baby was a little fussy for a while on the afternoon the new cast was put on.”",
+   "b": "“The baby's toes are warm and pink.”",
+   "c": "“The cast goes from the toes to above the thigh.”",
+   "d": "“Today I can't see the tops of the baby's toes at the end of the cast anymore.”"
+  },
+  "explanation": "The tops of the toes should always be visible at the end of the cast; if they are not, the cast may have slipped and the correction may be lost, so the parent should call right away. Brief fussiness on the day a new cast is applied (a) is common; parents should call if the infant is still very fussy after a day or two. Warm, pink toes (b) indicate normal circulation. A Ponseti cast is a long-leg cast that normally extends from the toes to above the thigh (c)."
+ },
+ "practice-down-syndrome-atlantoaxial-instability-teaching": {
+  "stem": "At a pediatric clinic visit, the mother of a 7-year-old child with Down syndrome says, “For the past 2 weeks my child has been falling a lot, walking around with the head tilted to one side, and having daytime wetting accidents again.” Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "Notify the health care provider immediately so the child is evaluated today, and have the child avoid activities and play that strain the neck until then.",
+   "b": "Explain that this is common because of low muscle tone in Down syndrome and plan to recheck at the next routine visit.",
+   "c": "Have the child do daily stretches bending the neck forward and back to strengthen the neck muscles.",
+   "d": "Obtain only a urine test first because the wetting is most likely due to a urinary tract infection, and wait for the results."
+  },
+  "explanation": "A new change in walking, a persistently tilted head, and new loss of bladder control together are warning signs of spinal cord compression from atlantoaxial instability, so the child needs to be reported and evaluated immediately, and neck-straining activity should be avoided in the meantime. Attributing the changes to low muscle tone and waiting (b) can miss neurologic injury. Neck flexion and extension stretches (c) are dangerous with an unstable cervical spine. A urinary tract infection would not explain the gait change and head tilt, so waiting on a urine test alone (d) is not the priority."
+ },
+ "practice-erikson-psychosocial-stages-client-care": {
+  "stem": "The nurse is planning interventions that support Erikson's psychosocial developmental tasks for hospitalized clients of different ages. Which interventions are appropriate? Select all that apply.",
+  "options": {
+   "a": "Let a 2-year-old choose the color of the cup used to take liquid medicine.",
+   "b": "Rotate a different nurse each shift for a 6-month-old infant so the infant gets used to many people.",
+   "c": "Discuss a 16-year-old's treatment plan only with the parents and leave the adolescent out of decisions to reduce confusion.",
+   "d": "Take time to listen as an 80-year-old client talks about their life and family."
+  },
+  "explanation": "A 2-year-old is in the autonomy vs. shame and doubt stage, and small, safe choices give the child an experience of doing things independently (a). An 80-year-old is in the ego integrity vs. despair stage, and listening as the client reflects on life and finds meaning supports integrity (d). A 6-month-old is in the trust vs. mistrust stage, so frequently changing caregivers (b) undermines predictable care. A 16-year-old is in the identity vs. role confusion stage, and excluding the adolescent from decisions about their own care (c) interferes with identity formation and may provoke rebellion."
+ },
+ "practice-evidence-hierarchy-levels-ebp": {
+  "stem": "A unit's evidence-based practice committee has gathered sources to answer the question, “In adult clients with central venous catheters, does daily chlorhexidine bathing reduce central line–associated bloodstream infections?” Which source provides the strongest evidence?",
+  "options": {
+   "a": "The expert opinion of a nurse with 20 years of infection-control experience",
+   "b": "A systematic review and meta-analysis of multiple randomized controlled trials (RCTs)",
+   "c": "A before-and-after quality improvement (QI) project report from one hospital",
+   "d": "A quasi-experimental study without random assignment conducted at one hospital"
+  },
+  "explanation": "For a question about the effect of an intervention, a systematic review and meta-analysis of multiple RCTs sits at the top of the evidence hierarchy and is the strongest evidence. A quasi-experimental study without randomization (d) is one level below RCTs. A QI project report (c) is classified as non-research evidence and ranks below research evidence. Expert opinion based on experience (a) is at the bottom of the hierarchy."
  }
 }

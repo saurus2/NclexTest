@@ -54,7 +54,7 @@ test('study map shows the difficulty tree, a lesson path and starts the suggeste
 
   const themes = page.locator('details.sm-themes')
   await themes.locator('summary').click()
-  await expect(themes.getByRole('link')).toHaveCount(28)
+  await expect(themes.getByRole('link')).toHaveCount(30)
 })
 
 test('opens a concept with a keyboard and starts its related question directly on a phone', async ({ page }) => {
