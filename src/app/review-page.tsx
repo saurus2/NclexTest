@@ -5,6 +5,7 @@ import type { Attempt, Bookmark } from '../domain/models'
 import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
 import { ReviewView } from '../features/study-views'
 import { StudyStorage } from '../features/study-storage'
+import { useNotes } from '../storage/notes'
 import { studyRepository } from '../storage/studyRepository'
 import { buildReviewRows, viewRows } from './review-rows'
 import { SessionStartDialog, useSessionStart } from './session-start'
@@ -13,7 +14,9 @@ import { errorMessage, Notice, Screen } from './study-screen'
 
 export function ReviewPage({ bank }: { bank: StudyBank }) {
   const [params, setParams] = useSearchParams()
-  const tab = params.get('tab') === 'bookmarked' ? 'bookmarked' : 'incorrect'
+  const tabParam = params.get('tab')
+  const tab = tabParam === 'bookmarked' || tabParam === 'notes' ? tabParam : 'incorrect'
+  const notes = useNotes()
   const [filter, setFilter] = useReviewFilter()
   const [saved, setSaved] = useState<{ bookmarks: Bookmark[]; latest: Attempt[]; history: Attempt[]; now: number }>()
   const [loadVersion, setLoadVersion] = useState(0)
@@ -54,10 +57,12 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
     const incorrect = latestIncorrectIds(saved.latest)
     const sources = tab === 'bookmarked'
       ? [...saved.bookmarks].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).map(({ questionId, createdAt }) => ({ id: questionId, bookmarkedAt: Date.parse(createdAt) || undefined }))
-      : bank.catalog.filter(({ question }) => incorrect.has(question.id)).map(({ question }) => ({ id: question.id }))
+      : tab === 'notes'
+        ? Object.entries(notes).sort(([, a], [, b]) => b.updatedAt.localeCompare(a.updatedAt)).map(([id]) => ({ id }))
+        : bank.catalog.filter(({ question }) => incorrect.has(question.id)).map(({ question }) => ({ id: question.id }))
     const built = buildReviewRows(bank, sources, saved.history.length ? saved.history : saved.latest)
     return { built, ...viewRows(built, sources.map(({ id }) => id), filter, saved.now), total: sources.length }
-  }, [bank, saved, tab, filter])
+  }, [bank, saved, tab, filter, notes])
 
   const mastered = tab === 'bookmarked' && view ? [...view.built.mastered] : []
 

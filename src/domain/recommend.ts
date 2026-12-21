@@ -2,6 +2,7 @@ import { groupStats, latestPerQuestion, minSolvedForVerdict, percent } from './a
 import type { Fact } from './analytics'
 import type { ClientNeed, PracticeQuestion } from './models'
 import { clientNeedLabels, clientNeeds, difficultyLabels } from './question-labels'
+import { intervalForStreak } from './today-review'
 
 export type RecommendationKind = 'missed' | 'weak' | 'due' | 'coverage' | 'level-up' | 'bookmarked' | 'starter'
 
@@ -15,6 +16,35 @@ export interface Recommendation {
   questions: PracticeQuestion[]
 }
 
+/** How much the user wants each kind of card: 0 off, 1 normal, 2 first and twice as much in the mixed set. */
+export type RecommendWeight = 0 | 1 | 2
+export type TunableKind = Exclude<RecommendationKind, 'starter'>
+export const tunableKinds: readonly { kind: TunableKind; label: string }[] = [
+  { kind: 'missed', label: '최근 오답' },
+  { kind: 'weak', label: '약한 영역' },
+  { kind: 'due', label: '복습 시기' },
+  { kind: 'coverage', label: '덜 푼 영역' },
+  { kind: 'level-up', label: '난이도 올리기' },
+  { kind: 'bookmarked', label: '북마크' },
+]
+export interface RecommendSettings { size: 5 | 10 | 20; weights: Record<TunableKind, RecommendWeight> }
+export const defaultRecommendSettings: RecommendSettings = {
+  size: 10,
+  weights: { missed: 1, weak: 1, due: 1, coverage: 1, 'level-up': 1, bookmarked: 1 },
+}
+
+/** Reads saved settings, falling back field by field so an old or broken value never breaks the page. */
+export function parseRecommendSettings(raw: unknown): RecommendSettings {
+  const value = (raw && typeof raw === 'object' ? raw : {}) as Partial<RecommendSettings>
+  const size = value.size === 5 || value.size === 20 ? value.size : 10
+  const weights = { ...defaultRecommendSettings.weights }
+  for (const { kind } of tunableKinds) {
+    const weight = value.weights?.[kind]
+    if (weight === 0 || weight === 1 || weight === 2) weights[kind] = weight
+  }
+  return { size, weights }
+}
+
 export interface RecommendInput {
   questions: readonly PracticeQuestion[]
   /** Every graded attempt (all periods, all modes). */
@@ -24,11 +54,10 @@ export interface RecommendInput {
   now: number
   /** Questions per card. */
   size?: number
+  weights?: Record<TunableKind, RecommendWeight>
 }
 
 const day = 86_400_000
-/** A fully correct answer is worth seeing again after this long. */
-export const dueAfterDays = 7
 export const levelUpPercent = 80
 
 function shuffleStable<T extends { id: string }>(items: readonly T[], seed: number) {
@@ -41,7 +70,8 @@ function shuffleStable<T extends { id: string }>(items: readonly T[], seed: numb
  * Turns the study record into at most six "what to solve next" cards, most useful first.
  * Each card's questions are distinct from earlier cards' so "start all" does not repeat a question.
  */
-export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, size = 10 }: RecommendInput): Recommendation[] {
+export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, size = 10, weights = defaultRecommendSettings.weights }: RecommendInput): Recommendation[] {
+  const on = (kind: TunableKind) => weights[kind] > 0
   const latest = latestPerQuestion(facts)
   const latestById = new Map(latest.map((fact) => [fact.question.id, fact]))
   const seed = Math.floor(now / day)
@@ -84,7 +114,7 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
   }
 
   const missed = latest.filter((fact) => fact.points < fact.maxPoints).sort((left, right) => right.at - left.at)
-  if (missed.length) {
+  if (missed.length && on('missed')) {
     const picked = take(missed.map(({ question }) => question))
     if (picked.length) {
       cards.push({
@@ -101,7 +131,7 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
     ...groupStats(latest, questions, categoryOf).map((stat) => ({ stat, of: categoryOf, what: '분야' })),
   ].filter(({ stat }) => stat.verdict === 'weak').sort((left, right) => left.stat.percent - right.stat.percent)
   const weakest = areas[0]
-  if (weakest) {
+  if (weakest && on('weak')) {
     const picked = take(missedFirst((question) => weakest.of(question).key === weakest.stat.key))
     if (picked.length) {
       cards.push({
@@ -112,15 +142,20 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
     }
   }
 
+  // Same spacing as 오늘 복습: 1, 3, 7, 14, 30 days by correct answers in a row.
+  const streak = new Map<string, number>()
+  for (const fact of [...facts].sort((left, right) => left.at - right.at)) {
+    streak.set(fact.question.id, fact.points === fact.maxPoints ? (streak.get(fact.question.id) ?? 0) + 1 : 0)
+  }
   const due = latest
-    .filter((fact) => fact.points === fact.maxPoints && now - fact.at >= dueAfterDays * day)
+    .filter((fact) => fact.points === fact.maxPoints && now - fact.at >= intervalForStreak(streak.get(fact.question.id) ?? 1) * day)
     .sort((left, right) => left.at - right.at)
-  if (due.length) {
+  if (due.length && on('due')) {
     const picked = take(due.map(({ question }) => question))
     if (picked.length) {
       cards.push({
         kind: 'due', chip: '복습 시기', title: `잊기 전에 ${picked.length}문항 복습`,
-        reason: `맞힌 지 ${dueAfterDays}일이 넘은 문항이 ${due.length}개예요. 오래된 것부터 다시 확인해요.`,
+        reason: `복습 간격(연속 정답 횟수에 따라 1·3·7·14·30일)이 지난 문항이 ${due.length}개예요. 오래된 것부터 다시 확인해요.`,
         questions: picked,
       })
     }
@@ -135,7 +170,7 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
       .map(({ id, label, weight }) => ({ id, label, share: (solvedByNeed.get(id) ?? 0) / latest.length, target: weight / totalWeight }))
       .filter(({ id }) => questions.some((question) => question.clientNeed === id && !latestById.has(question.id)))
       .sort((left, right) => (left.share - left.target) - (right.share - right.target))[0]
-    if (gap && gap.share < gap.target) {
+    if (gap && gap.share < gap.target && on('coverage')) {
       const picked = take(unseen((question) => question.clientNeed === gap.id))
       if (picked.length) {
         cards.push({
@@ -146,7 +181,7 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
       }
     }
 
-    for (const level of [1, 2] as const) {
+    for (const level of on('level-up') ? [1, 2] as const : []) {
       const atLevel = latest.filter(({ question }) => question.difficulty === level)
       const rate = percent(atLevel.reduce((sum, { points }) => sum + points, 0), atLevel.reduce((sum, { maxPoints }) => sum + maxPoints, 0))
       const next = (level + 1) as 2 | 3
@@ -167,7 +202,7 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
 
   const bookmarked = questions.filter(({ id }) => bookmarkedIds.has(id))
     .filter(({ id }) => { const fact = latestById.get(id); return !fact || now - fact.at >= 3 * day })
-  if (bookmarked.length) {
+  if (bookmarked.length && on('bookmarked')) {
     const picked = take(bookmarked)
     if (picked.length) {
       cards.push({
@@ -184,16 +219,32 @@ export function recommend({ questions, facts, bookmarkedIds, categoryOf, now, si
       cards.push({ kind: 'coverage', chip: '새 문항', title: `안 푼 문항 ${picked.length}개`, reason: '지금은 특별히 약한 곳이 없어요. 아직 안 푼 문항으로 범위를 넓혀요.', questions: picked })
     }
   }
-  return cards
+  // "First" (weight 2) cards move ahead of normal ones; the order within each weight stays as built.
+  const weightOf = (card: Recommendation) => card.kind === 'starter' ? 3 : weights[card.kind]
+  return cards.map((card, index) => ({ card, index }))
+    .sort((left, right) => weightOf(right.card) - weightOf(left.card) || left.index - right.index)
+    .map(({ card }) => card)
 }
 
 /** One mixed set from the top cards, alternating so every reason is represented. */
-export function mixRecommendations(cards: readonly Recommendation[], size = 10): PracticeQuestion[] {
+export function mixRecommendations(
+  cards: readonly Recommendation[],
+  size = 10,
+  weights: Record<TunableKind, RecommendWeight> = defaultRecommendSettings.weights,
+): PracticeQuestion[] {
   const mixed: PracticeQuestion[] = []
-  for (let index = 0; mixed.length < size; index += 1) {
-    const round = cards.map(({ questions }) => questions[index]).filter((question): question is PracticeQuestion => !!question)
-    if (!round.length) break
-    mixed.push(...round.slice(0, size - mixed.length))
+  const cursor = cards.map(() => 0)
+  // Each round takes one question from every card, two from cards set to "first".
+  while (mixed.length < size) {
+    const before = mixed.length
+    cards.forEach((card, index) => {
+      const take = card.kind === 'starter' ? 1 : Math.max(1, weights[card.kind])
+      for (let step = 0; step < take && mixed.length < size; step += 1) {
+        const next = card.questions[cursor[index]]
+        if (next) { mixed.push(next); cursor[index] += 1 }
+      }
+    })
+    if (mixed.length === before) break
   }
   return mixed
 }

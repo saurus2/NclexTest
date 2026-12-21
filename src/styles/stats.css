@@ -59,3 +59,18 @@
 .stats-chip-due { background: #e8f5ec; color: #1d5b34; }
 .stats-chip-level-up { background: #f1e9fb; color: #5a2d8a; }
 .stats-charts .chart-donut-center strong { font-size: clamp(1.05rem, 5vw, 1.4rem); }
+.stats-recommend-settings { margin-top: .6rem; border: 1px solid var(--study-border); border-radius: .8rem; padding: .4rem .8rem; background: #fff; }
+.stats-recommend-settings summary { min-height: 2.4rem; display: flex; align-items: center; gap: .4rem; font-weight: 700; cursor: pointer; }
+.stats-recommend-settings ul { display: grid; gap: .45rem; margin: .5rem 0; padding: 0; list-style: none; }
+.stats-recommend-settings li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem .6rem; font-size: .9rem; }
+.stats-weight { display: inline-flex; border: 1px solid #c9d2dc; border-radius: 999px; overflow: hidden; }
+.stats-weight label { position: relative; display: inline-flex; align-items: center; min-height: 2.3rem; padding: 0 .75rem; font-size: .84rem; cursor: pointer; }
+.stats-weight label + label { border-left: 1px solid #c9d2dc; }
+.stats-weight label.active { background: #1f4f8a; color: #fff; font-weight: 700; }
+.stats-weight input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.stats-weight label:focus-within { outline: 3px solid #8fb0d8; outline-offset: -3px; }
+.stats-settings-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .3rem; font-size: .9rem; }
+.stats-settings-row select { min-height: 2.3rem; border: 1px solid #b9c4d6; border-radius: .5rem; font: inherit; }
+.stats-import { position: relative; cursor: pointer; }
+.stats-import input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.stats-import:focus-within { outline: 3px solid #8fb0d8; outline-offset: 2px; }

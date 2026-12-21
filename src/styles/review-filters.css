@@ -33,3 +33,9 @@
 .review-row-tags .result-partial { background: #fff3df; color: #7a4a00; }
 .review-row-tags .result-correct { background: #e8f5ec; color: #1d5b34; }
 .review-mastered { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; margin: 0 0 .6rem; border-radius: .7rem; padding: .5rem .8rem; background: #e8f5ec; color: #1d5b34; font-size: .9rem; }
+.note-editor { margin-top: .6rem; border: 1px dashed #b9c4d6; border-radius: .7rem; padding: .35rem .7rem; background: #fffdf6; }
+.note-editor summary { min-height: 2.3rem; display: flex; align-items: center; gap: .35rem; font-weight: 700; font-size: .9rem; cursor: pointer; }
+.note-editor textarea { width: 100%; min-height: 5rem; margin-top: .3rem; border: 1px solid #c9d2dc; border-radius: .55rem; padding: .55rem .65rem; font: inherit; font-size: .95rem; line-height: 1.5; resize: vertical; }
+.note-editor-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .7rem; margin: .4rem 0 .2rem; }
+.note-editor-status { color: #1d5b34; font-size: .84rem; }
+.review-note-preview { margin-top: .4rem; border-left: 3px solid #e3b341; padding: .2rem .6rem; background: #fffbeb; color: #5b4500; font-size: .88rem; white-space: pre-wrap; }

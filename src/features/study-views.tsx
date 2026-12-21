@@ -5,11 +5,14 @@ import type { PublishedConcept } from '../content/published-concepts';
 import type { ClientNeed, QuestionDifficulty, QuestionOrigin } from '../domain/models';
 import { clientNeeds, difficulties, difficultyDescriptions, difficultyLabels, originDescriptions, originLabels } from '../domain/question-labels';
 import { maxSessionQuestions } from '../domain/study';
+import { useNotes } from '../storage/notes';
+import { NoteEditor } from './note-editor';
 import '../styles/study.css';
+import '../styles/review-filters.css';
 
 export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past' | 'stats';
 export type QuestionKind = 'single_select' | 'multiple_select';
-export type ReviewTab = 'incorrect' | 'bookmarked';
+export type ReviewTab = 'incorrect' | 'bookmarked' | 'notes';
 
 export interface BankQuestionSummary {
   id: string;
@@ -417,7 +420,10 @@ export function QuizView({
   timer,
   mockMode = false,
   reviewControls,
+  notes = false,
 }: {
+  /** Show the wrong-answer note editor under the feedback (practice only). */
+  notes?: boolean;
   question: QuizQuestion;
   timer?: ReactNode;
   mockMode?: boolean;
@@ -542,6 +548,7 @@ export function QuizView({
                 )}
                 <p lang={question.language}>{feedback.rationale}</p>
                 {feedback.concept && <RationaleLinks concept={feedback.concept} />}
+                {notes && <NoteEditor key={question.id} questionId={question.id} defaultOpen={!feedback.correct} />}
               </section>
             )}
           </div>
@@ -609,7 +616,8 @@ export function ReviewView({
   const heading = useRef<HTMLHeadingElement>(null);
   const available = entries.flatMap((entry) => entry.question ? [entry.id] : []);
   const filtered = totalCount !== undefined && totalCount !== entries.length;
-  const listLabel = tab === 'incorrect' ? '남은 오답 문항' : '북마크 문항';
+  const listLabel = tab === 'incorrect' ? '남은 오답 문항' : tab === 'notes' ? '오답 노트 문항' : '북마크 문항';
+  const notes = useNotes();
 
   useEffect(() => {
     heading.current?.focus();
@@ -627,6 +635,9 @@ export function ReviewView({
               {tags && tags.length > 0 && (
                 <div className="review-row-tags">{tags.map(({ text, tone }) => <span key={text} className={tone}>{text}</span>)}</div>
               )}
+              {tab === 'notes'
+                ? <NoteEditor questionId={id} defaultOpen label="내 메모" />
+                : notes[id] && <p className="review-note-preview"><span aria-hidden="true">📝 </span><span className="study-visually-hidden">내 메모: </span>{notes[id].text}</p>}
             </>
           ) : (
             <>
@@ -658,6 +669,7 @@ export function ReviewView({
         <div className="study-tab-group" role="group" aria-label="복습 목록">
           <button type="button" aria-pressed={tab === 'incorrect'} onClick={() => onTab('incorrect')}>남은 오답</button>
           <button type="button" aria-pressed={tab === 'bookmarked'} onClick={() => onTab('bookmarked')}>북마크</button>
+          <button type="button" aria-pressed={tab === 'notes'} onClick={() => onTab('notes')}>오답 노트</button>
         </div>
         {available.length > 0 && (
           <button className="study-button" type="button" onClick={() => onStart(available)} disabled={busy}>
@@ -697,7 +709,9 @@ export function ReviewView({
         <p className="study-empty" role="status">
           {busy ? '복습 목록을 불러오는 중입니다.'
             : filtered ? '필터에 맞는 문항이 없어요. 필터를 줄여 보세요.'
-            : tab === 'incorrect' ? '다시 풀 오답이 없습니다.' : '저장한 북마크가 없습니다.'}
+            : tab === 'incorrect' ? '다시 풀 오답이 없습니다.'
+            : tab === 'notes' ? '아직 쓴 메모가 없어요. 문제를 풀고 채점 결과 아래 ‘오답 노트’에 적어 보세요.'
+            : '저장한 북마크가 없습니다.'}
         </p>
       )}
     </section>

@@ -575,6 +575,7 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
       <QuizView
         timer={timer}
         mockMode={!!mock}
+        notes={!mock}
         reviewControls={reviewControls || undefined}
         question={{ ...summarizeQuestion(bank, entry, language), options }}
         language={language}

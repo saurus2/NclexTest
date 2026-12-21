@@ -41,6 +41,8 @@ export interface StudyRepository {
   finishMockSession(session: StudySession, attempts: readonly Attempt[], expectedVersion: number): Promise<StudySession>
   listBookmarks(): Promise<Bookmark[]>
   setBookmark(questionId: string, bookmarked: boolean): Promise<Bookmark | null>
+  /** Adds records from a backup that are not here yet; nothing already stored is changed. */
+  importRecords(data: { sessions: StudySession[]; attempts: Attempt[]; bookmarks: Bookmark[] }): Promise<{ sessions: number; attempts: number; bookmarks: number }>
 }
 
 let databasePromise: Promise<IDBDatabase> | undefined
@@ -407,6 +409,32 @@ export const studyRepository: StudyRepository = {
       const bookmark: Bookmark = { questionId, createdAt: new Date().toISOString() }
       await requestResult(bookmarks.add(bookmark))
       return bookmark
+    })
+  },
+
+  importRecords({ sessions, attempts, bookmarks }) {
+    return inTransaction(['sessions', 'attempts', 'bookmarks'], 'readwrite', async (transaction) => {
+      const added = { sessions: 0, attempts: 0, bookmarks: 0 }
+      const sessionStore = transaction.objectStore('sessions')
+      for (const session of sessions) {
+        if (await requestResult(sessionStore.getKey(session.id)) !== undefined) continue
+        // An unfinished session from another device must not become this device's active session.
+        await requestResult(sessionStore.add(session.status === 'active' ? { ...session, status: 'abandoned', endedAt: session.endedAt ?? new Date().toISOString() } : session))
+        added.sessions += 1
+      }
+      const attemptStore = transaction.objectStore('attempts')
+      for (const attempt of attempts) {
+        if (await requestResult(attemptStore.getKey([attempt.sessionId, attempt.itemId])) !== undefined) continue
+        await requestResult(attemptStore.add(attempt))
+        added.attempts += 1
+      }
+      const bookmarkStore = transaction.objectStore('bookmarks')
+      for (const bookmark of bookmarks) {
+        if (await requestResult(bookmarkStore.getKey(bookmark.questionId)) !== undefined) continue
+        await requestResult(bookmarkStore.add(bookmark))
+        added.bookmarks += 1
+      }
+      return added
     })
   },
 }

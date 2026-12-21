@@ -26,7 +26,7 @@ function reasonLabel(reason: TodayReviewItem['reason']) {
       return '최근 풀이에서 오답'
     case 'due': {
       const [, month, day] = reason.dueDay.split('-')
-      return `복습 예정일 도달 · ${Number(month)}월 ${Number(day)}일`
+      return `복습 예정일 도달 · ${Number(month)}월 ${Number(day)}일${reason.intervalDays && reason.intervalDays > 1 ? ` (${reason.intervalDays}일 간격)` : ''}`
     }
     case 'new':
       return '아직 풀지 않은 문제'
@@ -84,7 +84,8 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
   const view = useMemo(() => {
     if (!snapshot) return undefined
     // Every missed and due question stays on the list as it grows; new questions only top it up to the daily size.
-    const all = buildTodayReview(bank.practiceQuestions, snapshot.attempts, snapshot.today, bank.practiceQuestions.length)
+    // Full history gives the correct-answer streak behind the 1/3/7/14/30-day schedule.
+    const all = buildTodayReview(bank.practiceQuestions, snapshot.history.length ? snapshot.history : snapshot.attempts, snapshot.today, bank.practiceQuestions.length)
     const owed = all.filter(({ reason }) => reason.kind !== 'new')
     const items = [...owed, ...all.filter(({ reason }) => reason.kind === 'new').slice(0, Math.max(0, todayReviewLimit - owed.length))]
     const catalog = new Map(bank.practiceCatalog.map((entry) => [entry.question.id, entry]))

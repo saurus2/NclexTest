@@ -9,10 +9,12 @@ import { minSolvedForVerdict } from '../domain/analytics'
 import { mockFormats } from '../domain/mock'
 import type { Attempt, PracticeQuestion, StudySession } from '../domain/models'
 import { clientNeedLabels, clientNeeds, difficultyLabels, originLabels } from '../domain/question-labels'
-import { mixRecommendations, recommend } from '../domain/recommend'
-import type { Recommendation } from '../domain/recommend'
+import { defaultRecommendSettings, mixRecommendations, parseRecommendSettings, recommend, tunableKinds } from '../domain/recommend'
+import type { Recommendation, RecommendSettings, RecommendWeight } from '../domain/recommend'
 import { practiceFor } from '../domain/weak-areas'
 import { chartColors, Donut, resultColors, ScoreRing } from './charts'
+import { parseBackup } from '../domain/backup'
+import { getNotes, mergeNotes } from '../storage/notes'
 import { studyRepository } from '../storage/studyRepository'
 import type { QuestionKind } from './study-views'
 import '../styles/stats.css'
@@ -35,6 +37,17 @@ const verdictText: Record<Verdict, { icon: string; label: string }> = {
   early: { icon: '…', label: '아직 판단하기 일러요' },
 }
 
+const settingsKey = 'nclex-recommend-settings'
+
+function loadSettings(): RecommendSettings {
+  try {
+    const raw = localStorage.getItem(settingsKey)
+    return raw ? parseRecommendSettings(JSON.parse(raw)) : defaultRecommendSettings
+  } catch {
+    return defaultRecommendSettings
+  }
+}
+
 interface History { sessions: StudySession[]; attempts: Attempt[]; bookmarks: Set<string>; loadedAt: number }
 
 function weekLabel(start: number) {
@@ -50,6 +63,11 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
   const [dimension, setDimension] = useState<Dimension>('need')
   const [period, setPeriod] = useState<Period>('all')
   const [mode, setMode] = useState<FactMode>('all')
+  const [settings, setSettings] = useState<RecommendSettings>(loadSettings)
+  function saveSettings(next: RecommendSettings) {
+    setSettings(next)
+    try { localStorage.setItem(settingsKey, JSON.stringify(next)) } catch { /* private mode: keep for this visit */ }
+  }
 
   useEffect(() => {
     let live = true
@@ -114,7 +132,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       facts,
       results,
       needShare: clientNeeds.map(({ id, label, weight }, index) => ({ key: id, label, value: solvedByNeed.get(id) ?? 0, color: chartColors[index % chartColors.length], note: `시험 ${weight}%` })),
-      recommendations: recommend({ questions: bank.practiceQuestions, facts: all, bookmarkedIds: history.bookmarks, categoryOf, now: history.loadedAt }),
+      recommendations: recommend({ questions: bank.practiceQuestions, facts: all, bookmarkedIds: history.bookmarks, categoryOf, now: history.loadedAt, size: settings.size, weights: settings.weights }),
       latest: latestPerQuestion(all),
       summary: summarize(facts, bank.practiceQuestions.length, history.loadedAt),
       stats: groupStats(facts, bank.practiceQuestions, groupers[dimension].of, groupers[dimension].order)
@@ -126,7 +144,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       mocks,
       groupers,
     }
-  }, [bank, history, period, mode, dimension, categoryOf])
+  }, [bank, history, period, mode, dimension, categoryOf, settings])
 
   function practice(dim: Dimension, key: string) {
     if (!view) return
@@ -141,7 +159,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
 
   function exportBackup() {
     void Promise.all([studyRepository.listStudyHistory(), studyRepository.listBookmarks()]).then(([data, bookmarks]) => {
-      const blob = new Blob([JSON.stringify({ app: 'nclex-test-study', exportedAt: new Date().toISOString(), bankVersion: bank.bankVersion, ...data, bookmarks }, null, 1)], { type: 'application/json' })
+      const blob = new Blob([JSON.stringify({ app: 'nclex-test-study', exportedAt: new Date().toISOString(), bankVersion: bank.bankVersion, ...data, bookmarks, notes: getNotes() }, null, 1)], { type: 'application/json' })
       const url = URL.createObjectURL(blob)
       const link = document.createElement('a')
       link.href = url
@@ -149,6 +167,21 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       link.click()
       window.setTimeout(() => URL.revokeObjectURL(url), 1000)
     }, (reason: unknown) => setLoadError(errorMessage(reason)))
+  }
+
+  const [importStatus, setImportStatus] = useState<string>()
+  async function importBackup(file: File) {
+    setImportStatus('기록을 읽는 중이에요.')
+    try {
+      const data = parseBackup(JSON.parse(await file.text()))
+      const added = await studyRepository.importRecords(data)
+      const notes = mergeNotes(data.notes as Record<string, never>)
+      setImportStatus(`가져왔어요: 풀이 ${added.attempts}개, 세션 ${added.sessions}개, 북마크 ${added.bookmarks}개, 메모 ${notes}개. 이미 있던 기록은 그대로 두었어요.${data.skipped ? ` 형식이 맞지 않은 ${data.skipped}개는 건너뛰었어요.` : ''}`)
+      const [history, bookmarks] = await Promise.all([studyRepository.listStudyHistory(), studyRepository.listBookmarks()])
+      setHistory({ ...history, bookmarks: new Set(bookmarks.map(({ questionId }) => questionId)), loadedAt: Date.now() })
+    } catch (reason) {
+      setImportStatus(reason instanceof SyntaxError ? 'JSON 파일을 읽지 못했어요.' : errorMessage(reason))
+    }
   }
 
   const maxWeek = Math.max(1, ...(view?.trend.map(({ attempts }) => attempts) ?? [1]))
@@ -162,7 +195,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
         </header>
 
 
-        {view && <Recommendations cards={view.recommendations} busy={start.busy} onStart={(questions) => { void start.start(questions) }} />}
+        {view && <Recommendations cards={view.recommendations} settings={settings} onSettings={saveSettings} busy={start.busy} onStart={(questions) => { void start.start(questions) }} />}
 
         <div className="stats-controls">
           <fieldset>
@@ -321,8 +354,19 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
 
         <section className="stats-card" aria-labelledby="stats-backup-heading">
           <h2 id="stats-backup-heading">기록 백업</h2>
-          <p className="stats-muted">기록은 이 브라우저에만 저장돼요. 브라우저 데이터를 지우면 사라지니 가끔 파일로 내려받아 두세요.</p>
-          <button className="study-button study-button-secondary" type="button" onClick={exportBackup}>기록 내보내기 (JSON)</button>
+          <p className="stats-muted">기록은 이 브라우저에만 저장돼요. 브라우저 데이터를 지우면 사라지니 가끔 파일로 내려받아 두세요. 다른 기기에서 내보낸 파일을 가져오면 없는 기록만 더해요.</p>
+          <div className="stats-actions">
+            <button className="study-button study-button-secondary" type="button" onClick={exportBackup}>기록 내보내기 (JSON)</button>
+            <label className="study-button study-button-secondary stats-import">
+              기록 가져오기 (JSON)
+              <input type="file" accept="application/json,.json" onChange={(event) => {
+                const file = event.currentTarget.files?.[0]
+                event.currentTarget.value = ''
+                if (file) void importBackup(file)
+              }} />
+            </label>
+          </div>
+          {importStatus && <p className="stats-muted" role="status">{importStatus}</p>}
         </section>
       </div>
       <SessionStartDialog start={start} />
@@ -330,9 +374,58 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
   )
 }
 
-function Recommendations({ cards, busy, onStart }: { cards: Recommendation[]; busy: boolean; onStart: (questions: Recommendation['questions']) => void }) {
-  if (!cards.length) return null
-  const mixed = mixRecommendations(cards, 10)
+const weightLabels: Record<RecommendWeight, string> = { 0: '끄기', 1: '보통', 2: '우선' }
+
+function RecommendSettingsPanel({ settings, onChange }: { settings: RecommendSettings; onChange: (next: RecommendSettings) => void }) {
+  return (
+    <details className="stats-recommend-settings">
+      <summary>추천 설정 <span className="stats-muted">(이유별 비중 · 카드당 문항 수)</span></summary>
+      <p className="stats-muted">‘우선’은 카드를 앞으로 올리고 섞어 풀기에서 두 배로 넣어요. ‘끄기’는 그 이유의 카드를 숨겨요. 설정은 이 기기에만 저장돼요.</p>
+      <ul>
+        {tunableKinds.map(({ kind, label }) => (
+          <li key={kind}>
+            <span>{label}</span>
+            <span className="stats-weight" role="radiogroup" aria-label={`${label} 비중`}>
+              {([0, 1, 2] as const).map((weight) => (
+                <label key={weight} className={settings.weights[kind] === weight ? 'active' : undefined}>
+                  <input type="radio" name={`weight-${kind}`} checked={settings.weights[kind] === weight}
+                    onChange={() => onChange({ ...settings, weights: { ...settings.weights, [kind]: weight } })} />
+                  {weightLabels[weight]}
+                </label>
+              ))}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <div className="stats-settings-row">
+        <label>카드당 문항 수{' '}
+          <select value={settings.size} onChange={(event) => onChange({ ...settings, size: Number(event.target.value) as RecommendSettings['size'] })}>
+            {[5, 10, 20].map((value) => <option key={value} value={value}>{value}문항</option>)}
+          </select>
+        </label>
+        <button type="button" className="stats-link" onClick={() => onChange(defaultRecommendSettings)}>기본값으로</button>
+      </div>
+    </details>
+  )
+}
+
+function Recommendations({ cards, busy, onStart, settings, onSettings }: {
+  cards: Recommendation[]
+  busy: boolean
+  onStart: (questions: Recommendation['questions']) => void
+  settings: RecommendSettings
+  onSettings: (next: RecommendSettings) => void
+}) {
+  if (!cards.length) {
+    return (
+      <section className="stats-card stats-recommend" aria-labelledby="stats-recommend-heading">
+        <h2 id="stats-recommend-heading">다음에 풀 문제 추천</h2>
+        <p className="stats-muted">켜 둔 이유에 맞는 문항이 지금은 없어요. 추천 설정에서 다른 이유를 켜 보세요.</p>
+        <RecommendSettingsPanel settings={settings} onChange={onSettings} />
+      </section>
+    )
+  }
+  const mixed = mixRecommendations(cards, settings.size, settings.weights)
   const [first, ...rest] = cards
   return (
     <section className="stats-card stats-recommend" aria-labelledby="stats-recommend-heading">
@@ -345,6 +438,7 @@ function Recommendations({ cards, busy, onStart }: { cards: Recommendation[]; bu
         )}
       </div>
       <p className="stats-muted">내 풀이 기록(오답, 약한 영역, 복습 시기, 덜 푼 영역, 난이도)을 보고 골랐어요.</p>
+      <RecommendSettingsPanel settings={settings} onChange={onSettings} />
       <ul className="stats-recommend-list">
         {[first, ...rest].map((card, index) => (
           <li key={card.kind} className={index === 0 ? 'stats-recommend-primary' : undefined}>

@@ -3,7 +3,7 @@ import { loadPublishedBank } from '../content/bank'
 import { donutArcs } from '../features/charts'
 import { toFacts } from './analytics'
 import type { Attempt, PracticeQuestion } from './models'
-import { mixRecommendations, recommend } from './recommend'
+import { defaultRecommendSettings, mixRecommendations, parseRecommendSettings, recommend } from './recommend'
 
 const day = 86_400_000
 const now = Date.parse('2026-12-20T12:00:00.000Z')
@@ -36,7 +36,8 @@ describe('recommendations', () => {
     const attempts = [
       ...safety.map((question, index) => attempt(question, index < 1 ? (question.kind === 'single_select' ? 1 : question.correctOptionIds.length) : 0, now - day)),
       ...easy.map((question) => attempt(question, 1, now - 10 * day)),
-      attempt(singles[40], 1, now - 4 * day),
+      // Three correct in a row → 7-day spacing, so this bookmark is not due yet.
+      ...[20, 12, 4].map((days) => attempt(singles[40], 1, now - days * day)),
     ]
     const facts = toFacts(questions, attempts, new Set())
     const cards = recommend({ questions, facts, bookmarkedIds: new Set([singles[40].id]), categoryOf, now })
@@ -54,6 +55,24 @@ describe('recommendations', () => {
     const mixed = mixRecommendations(cards, 10)
     expect(mixed).toHaveLength(10)
     expect(new Set(mixed.map(({ id }) => id)).size).toBe(10)
+  })
+
+  it('follows the user\'s weights: off hides a card, first moves it ahead and doubles it in the mix', () => {
+    const missedOnes = singles.slice(0, 6)
+    const dueOnes = singles.slice(10, 16)
+    const attempts = [
+      ...missedOnes.map((question) => attempt(question, 0, now - day)),
+      ...dueOnes.map((question) => attempt(question, 1, now - 5 * day)),
+    ]
+    const facts = toFacts(questions, attempts, new Set())
+    const weights = { ...defaultRecommendSettings.weights, missed: 0 as const, due: 2 as const }
+    const cards = recommend({ questions, facts, bookmarkedIds: new Set(), categoryOf, now, size: 5, weights })
+    expect(cards.map(({ kind }) => kind)).not.toContain('missed')
+    expect(cards[0].kind).toBe('due')
+    expect(cards[0].questions).toHaveLength(5)
+    const mixed = mixRecommendations(cards, 6, weights)
+    expect(mixed.slice(0, 2).every((question) => dueOnes.includes(question))).toBe(true)
+    expect(parseRecommendSettings({ size: 7, weights: { due: 5, weak: 0 } })).toEqual({ size: 10, weights: { ...defaultRecommendSettings.weights, weak: 0 } })
   })
 
   it('lays donut slices end to end and drops empty ones', () => {

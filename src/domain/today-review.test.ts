@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Attempt, PracticeQuestion } from './models'
-import { buildTodayReview, todayReviewLimit } from './today-review'
+import { buildTodayReview, intervalForStreak, todayReviewLimit } from './today-review'
 
 function question(id: string, revision = 1): PracticeQuestion {
   return {
@@ -93,6 +93,22 @@ describe('today’s review recommendations', () => {
     expect(buildTodayReview([answered], [record], submittedAt)).toEqual([])
     expect(buildTodayReview([answered], [record], dayAfter))
       .toEqual([{ question: answered, reason: { kind: 'due', dueDay } }])
+  })
+
+  it('spaces correct answers in a row 1, 3, 7, 14 and 30 days apart and resets after a miss', () => {
+    const target = question('spaced')
+    const correctOn = (...days: number[]) => days.map((day) => attempt(target, 'correct', new Date(2026, 11, day, 9)))
+    // Three correct in a row, last on Dec 10 → next review Dec 17.
+    const three = correctOn(1, 3, 10)
+    expect(buildTodayReview([target], three, new Date(2026, 11, 16, 12))).toEqual([])
+    expect(buildTodayReview([target], three, new Date(2026, 11, 17, 8)))
+      .toEqual([{ question: target, reason: { kind: 'due', dueDay: '2026-12-17', intervalDays: 7 } }])
+    // A miss in between resets the streak to one → next day.
+    const reset = [...correctOn(1, 3), attempt(target, 'incorrect', new Date(2026, 11, 5, 9)), ...correctOn(10)]
+    expect(buildTodayReview([target], reset, new Date(2026, 11, 11, 8)))
+      .toEqual([{ question: target, reason: { kind: 'due', dueDay: '2026-12-11' } }])
+    expect(intervalForStreak(0)).toBe(1)
+    expect(intervalForStreak(9)).toBe(30)
   })
 
   it('uses a deterministic winning record for legacy timestamps that tie', () => {
