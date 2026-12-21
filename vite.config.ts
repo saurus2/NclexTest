@@ -199,7 +199,8 @@ function localStudySources(): Plugin {
 }
 
 export default defineConfig({
-  base: process.env.PAGES_BASE_PATH || '/',
+  // GitHub Pages gives '/NclexTest' with no trailing slash; Vite's BASE_URL must end in '/'.
+  base: `${(process.env.PAGES_BASE_PATH || '/').replace(/\/+$/, '')}/`,
   plugins: [react(), localStudySources()],
   server: {
     fs: {

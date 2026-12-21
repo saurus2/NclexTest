@@ -19,7 +19,8 @@ function bytes(base64: string) {
 }
 
 export async function fetchEnvelope(): Promise<Envelope> {
-  const response = await fetch(`${import.meta.env.BASE_URL}past-exams.enc.json`, { cache: 'no-store' })
+  const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`
+  const response = await fetch(`${base}past-exams.enc.json`, { cache: 'no-store' })
   if (!response.ok) throw new Error('network')
   return await response.json() as Envelope
 }
