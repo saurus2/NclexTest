@@ -9,6 +9,8 @@ test('keeps a wrong-answer note, lists it, and carries it through a backup into 
   await page.getByText(single.wrong, { exact: true }).click()
   await page.getByRole('button', { name: '답 제출' }).click()
   await expect(page.getByRole('heading', { name: '오답입니다' })).toBeVisible()
+  // A small love note and quote appear after a miss.
+  await expect(page.getByRole('complementary', { name: '응원 한마디' })).toContainText('—')
 
   // The note editor opens by itself after a wrong answer.
   const note = page.getByLabel('오답 노트 내용')

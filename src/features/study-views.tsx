@@ -7,11 +7,24 @@ import { clientNeeds, difficulties, difficultyDescriptions, difficultyLabels, or
 import { maxSessionQuestions } from '../domain/study';
 import { useNotes } from '../storage/notes';
 import { NoteEditor } from './note-editor';
+import { endNotes, loveNotes, pick, quotes } from '../content/cheers';
 import '../styles/study.css';
 import '../styles/review-filters.css';
 
 export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past' | 'stats';
 export type QuestionKind = 'single_select' | 'multiple_select';
+/** A one-line love note and a short quote after a miss: warm, small, and out of the way. */
+function Cheer({ seed }: { seed: string }) {
+  const note = pick(loveNotes, seed);
+  const quote = pick(quotes, `${seed}-q`);
+  return (
+    <aside className="study-cheer" aria-label="응원 한마디">
+      <p className="study-cheer-note">{note}</p>
+      <p className="study-cheer-quote">“{quote.text}” <span>— {quote.by}</span></p>
+    </aside>
+  );
+}
+
 export type ReviewTab = 'incorrect' | 'bookmarked' | 'notes';
 
 export interface BankQuestionSummary {
@@ -155,8 +168,8 @@ export function StudyShell({
             <span className="study-brand study-brand-static"><span className="study-brand-mark" aria-hidden="true">✦</span>모의고사 진행 중</span>
           ) : (
             <button className="study-brand" type="button" onClick={() => go(onBank)}>
-              <span className="study-brand-mark" aria-hidden="true">✦</span>
-              간호 문제은행
+              <span className="study-brand-mark" aria-hidden="true">💗</span>
+              지원이의 공부방
             </button>
           )}
           {onExit && <button className="study-header-link study-exit" type="button" onClick={onExit}>나가기 <span className="study-visually-hidden">(시간은 계속 흘러요)</span></button>}
@@ -263,8 +276,8 @@ export function BankView({
   return (
     <>
       <section className="study-bank-intro" aria-labelledby="bank-heading">
-        <h1 id="bank-heading">NCLEX 연습 문제</h1>
-        <p>분야별 창작 문제를 풀고 해설과 근거 자료를 확인하세요.</p>
+        <h1 id="bank-heading">지원이의 NCLEX 연습장</h1>
+        <p>오늘도 한 문제씩, 간호사 지원이에게 가까워지는 중이에요 🌷</p>
         {language && onLanguage && <LanguageToggle language={language} onChange={onLanguage} />}
         <div className="study-actions study-bank-actions">
           {resume && onResume && (
@@ -547,6 +560,7 @@ export function QuizView({
                   </p>
                 )}
                 <p lang={question.language}>{feedback.rationale}</p>
+                {notes && !feedback.correct && <Cheer seed={question.id} />}
                 {feedback.concept && <RationaleLinks concept={feedback.concept} />}
                 {notes && <NoteEditor key={question.id} questionId={question.id} defaultOpen={!feedback.correct} />}
               </section>
@@ -768,6 +782,7 @@ export function ResultsView({
       <div className="study-results-heading">
         <h1 id="results-heading" ref={heading} tabIndex={-1}>{mockReport ? '문항 확인' : '연습 결과'}</h1>
         <p>전체 {total}문항 중 {graded}문항을 풀었습니다.</p>
+        {!mockReport && graded > 0 && <p className="study-cheer-end">{pick(endNotes, `${total}-${graded}`)}</p>}
       </div>
 {!mockReport && (
       <div className="study-score">

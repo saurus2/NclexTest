@@ -267,7 +267,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
                   center={`${view.summary.coverage}%`}
                   sub="진도"
                   slices={[
-                    { key: 'solved', label: '푼 문항', value: view.summary.solved, color: '#3147a9' },
+                    { key: 'solved', label: '푼 문항', value: view.summary.solved, color: '#c2185b' },
                     { key: 'left', label: '안 푼 문항', value: Math.max(0, bank.practiceQuestions.length - view.summary.solved), color: resultColors.unseen },
                   ]}
                 />

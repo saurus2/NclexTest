@@ -95,7 +95,7 @@ test('finds practice from the archive and resumes an answer after visiting it ag
   const menu = page.getByRole('navigation', { name: '학습 메뉴' })
 
   await menu.getByRole('button', { name: '문제 풀기', exact: true }).click()
-  await expect(page.getByRole('heading', { name: 'NCLEX 연습 문제' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '지원이의 NCLEX 연습장' })).toBeVisible()
   await page.getByRole('button', { name: '연습 시작' }).click()
   const answer = page.getByRole('radio', { name: single.correct, exact: true })
   await answer.check()

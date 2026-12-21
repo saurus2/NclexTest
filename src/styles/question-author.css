@@ -23,7 +23,7 @@
   font-weight: 500;
 }
 .author-panel textarea { resize: vertical; }
-.author-panel :is(select, textarea):focus-visible { outline: 3px solid #566de1; outline-offset: 2px; }
+.author-panel :is(select, textarea):focus-visible { outline: 3px solid #ec4899; outline-offset: 2px; }
 .author-options { min-width: 0; margin: 0; border: 1px solid var(--study-border); border-radius: .75rem; padding: .75rem; }
 .author-options legend { padding-inline: .3rem; font-weight: 700; }
 .author-options > p { font-size: .88rem; }

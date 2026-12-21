@@ -73,7 +73,7 @@ export function Donut({ slices, label, center, sub, legend = true, size = 'md' }
 
 /** Score ring: one value out of 100 with the number in the middle. */
 export function ScoreRing({ value, label, tone = 'accent', sub }: { value: number; label: string; tone?: 'accent' | 'good' | 'warn' | 'bad'; sub?: ReactNode }) {
-  const color = { accent: '#3147a9', good: '#2f7d4f', warn: '#b7791f', bad: '#c0392b' }[tone]
+  const color = { accent: '#c2185b', good: '#2f7d4f', warn: '#b7791f', bad: '#c0392b' }[tone]
   const clamped = Math.max(0, Math.min(100, value))
   return (
     <figure className="chart-donut chart-donut-md">

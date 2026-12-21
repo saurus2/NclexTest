@@ -5,7 +5,7 @@ import { multiple, single } from './practice-fixtures'
 test('studies two question formats and restores draft, feedback and result on reload', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 800 })
   await page.goto('./')
-  await expect(page.getByRole('heading', { name: 'NCLEX 연습 문제' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '지원이의 NCLEX 연습장' })).toBeVisible()
   await page.getByRole('combobox', { name: '문제 수' }).selectOption('2')
   await expect(page.getByText(multiple.stem)).toBeVisible()
   await page.getByRole('button', { name: '연습 시작' }).click()
@@ -22,7 +22,7 @@ test('studies two question formats and restores draft, feedback and result on re
   await expect(page.getByText(single.explanation)).toBeVisible()
   await page.reload()
   await expect(page.getByText(single.explanation)).toBeVisible()
-  await page.getByRole('button', { name: '간호 문제은행' }).click()
+  await page.getByRole('button', { name: '지원이의 공부방' }).click()
   await page.getByRole('button', { name: /이어 풀기/ }).click()
   await page.getByRole('button', { name: '다음 문제' }).click()
   await expect(page.getByText(multiple.stem)).toHaveAttribute('lang', 'ko')

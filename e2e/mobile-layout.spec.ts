@@ -22,7 +22,7 @@ async function assertFits(page: Page, width: number, context: string) {
 }
 
 const screens = [
-  { path: '/', heading: 'NCLEX 연습 문제' },
+  { path: '/', heading: '지원이의 NCLEX 연습장' },
   { path: '/archive?view=overview', heading: '학습 아카이브' },
   { path: '/archive?topic=copd-assessment', heading: 'COPD 증상 사정' },
   { path: '/study-map', heading: '학습 지도' },

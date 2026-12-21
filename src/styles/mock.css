@@ -5,8 +5,8 @@
 .mock-formats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
 .mock-format { position: relative; display: grid; gap: .15rem; border: 2px solid #d5dbe3; border-radius: .7rem; padding: .7rem .6rem; background: #fff; cursor: pointer; text-align: center; }
 .mock-format input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
-.mock-format.selected { border-color: #1f4f8a; background: #eef4fb; }
-.mock-format:has(input:focus-visible) { outline: 3px solid #1f4f8a; outline-offset: 2px; }
+.mock-format.selected { border-color: #ad1457; background: #eef4fb; }
+.mock-format:has(input:focus-visible) { outline: 3px solid #ad1457; outline-offset: 2px; }
 .mock-format strong { font-size: 1.05rem; }
 .mock-format span { color: #536273; font-size: .82rem; }
 .mock-check { display: flex; align-items: center; gap: .45rem; margin-top: .8rem; font-weight: 600; }
@@ -53,8 +53,8 @@
 .mock-modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .5rem; }
 .mock-mode { position: relative; display: grid; gap: .1rem; border: 2px solid #d5dbe3; border-radius: .8rem; padding: .75rem .85rem; background: #fff; cursor: pointer; }
 .mock-mode input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
-.mock-mode.selected { border-color: #1f4f8a; background: #eef4fb; }
-.mock-mode:has(input:focus-visible) { outline: 3px solid #1f4f8a; outline-offset: 2px; }
+.mock-mode.selected { border-color: #ad1457; background: #eef4fb; }
+.mock-mode:has(input:focus-visible) { outline: 3px solid #ad1457; outline-offset: 2px; }
 .mock-mode span { color: #536273; font-size: .84rem; }
 .mock-rules-box { margin-top: .8rem; border: 1px solid #e3e8ee; border-radius: .7rem; padding: .55rem .8rem; }
 .mock-rules-box summary { cursor: pointer; font-weight: 700; min-height: 2rem; display: flex; align-items: center; }

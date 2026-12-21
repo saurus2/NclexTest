@@ -5,7 +5,7 @@ import { multiple, single } from './practice-fixtures'
 // Hash-only page.goto does not re-route an open app, so move with the app's own buttons.
 async function answerWrong(page: Page, query: string, option: string, feedback: RegExp) {
   if (!page.url().startsWith('http')) await page.goto('./')
-  else await page.getByRole('button', { name: '간호 문제은행' }).click()
+  else await page.getByRole('button', { name: '지원이의 공부방' }).click()
   await page.getByRole('searchbox', { name: '문제 검색' }).fill(query)
   await page.getByRole('button', { name: '연습 시작' }).click()
   await page.getByText(option, { exact: true }).click()

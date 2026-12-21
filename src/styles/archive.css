@@ -234,7 +234,7 @@
 }
 
 .study-app :is(.archive-back, .archive-card a, .archive-toolbar select):focus-visible {
-  outline: 3px solid #566de1;
+  outline: 3px solid #ec4899;
   outline-offset: 3px;
 }
 
@@ -280,7 +280,7 @@
 .study-app .archive-card-dates > * {
   padding: 0.125rem 0.5rem;
   border-radius: 999px;
-  background: #eef2ff;
+  background: #fdf2f8;
 }
 
 .study-app .archive-card-dates > span:first-child {

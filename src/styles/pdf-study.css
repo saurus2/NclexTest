@@ -39,7 +39,7 @@
 .pdf-study-prose p { white-space: pre-line; word-break: keep-all; overflow-wrap: anywhere; font-size: 1.0625rem; line-height: 1.65; }
 .pdf-study-actions { border-top: 1px solid var(--study-border); padding-top: .85rem; }
 .pdf-study-original { min-height: 2.75rem; display: inline-flex; align-items: center; color: var(--study-accent); }
-.pdf-study :is(select, a):focus-visible { outline: 3px solid #566de1; outline-offset: 3px; }
+.pdf-study :is(select, a):focus-visible { outline: 3px solid #ec4899; outline-offset: 3px; }
 
 .pdf-study-select select {
   max-width: 100%;

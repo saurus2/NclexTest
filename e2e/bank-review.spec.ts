@@ -138,7 +138,7 @@ test('confirms replacing an active session and keeps its submitted result', asyn
   await page.getByRole('radio', { name: single.wrong, exact: true }).press('Space')
   await page.getByRole('button', { name: '답 제출' }).click()
   await expect(page.getByRole('heading', { name: '오답입니다' })).toBeVisible()
-  await page.getByRole('button', { name: '간호 문제은행' }).click()
+  await page.getByRole('button', { name: '지원이의 공부방' }).click()
 
   const newSession = page.getByRole('button', { name: '새 세션 시작' })
   await newSession.click()

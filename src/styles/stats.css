@@ -19,10 +19,10 @@
 .stats-areas li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem; overflow-wrap: anywhere; }
 .stats-tabs { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .8rem; }
 .stats-tabs label { display: inline-flex; align-items: center; min-height: 2.4rem; border: 1px solid #c9d2dc; border-radius: 999px; padding: 0 .85rem; font-size: .88rem; cursor: pointer; }
-.stats-tabs label.active { border-color: #1f4f8a; background: #1f4f8a; color: #fff; font-weight: 700; }
+.stats-tabs label.active { border-color: #ad1457; background: #ad1457; color: #fff; font-weight: 700; }
 .stats-tabs input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
 .stats-tabs label { position: relative; }
-.stats-tabs label:focus-within { outline: 3px solid #8fb0d8; outline-offset: 2px; }
+.stats-tabs label:focus-within { outline: 3px solid #f9a8d4; outline-offset: 2px; }
 .stats-rows { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; }
 .stats-row-head, .stats-row-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem .6rem; }
 .stats-row-foot { color: #536273; font-size: .84rem; }
@@ -34,7 +34,7 @@
 .verdict-weak .stats-bar span { background: #d08a2c; }
 .verdict-strong .stats-bar span { background: #3c8a5a; }
 .stats-row-links { display: inline-flex; gap: .7rem; }
-.stats-link { border: 0; padding: 0; background: none; color: #1f4f8a; font: inherit; text-decoration: underline; cursor: pointer; min-height: 2rem; }
+.stats-link { border: 0; padding: 0; background: none; color: #ad1457; font: inherit; text-decoration: underline; cursor: pointer; min-height: 2rem; }
 .stats-link:disabled { color: #8895a3; cursor: default; }
 .stats-trend { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .stats-trend li { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr) auto; align-items: center; gap: .5rem; font-size: .85rem; }
@@ -52,8 +52,8 @@
 .stats-recommend-list li { display: grid; align-content: start; gap: .35rem; border: 1px solid var(--study-border); border-radius: .9rem; padding: .85rem; background: #fff; }
 .stats-recommend-list li p { color: #536273; font-size: .86rem; line-height: 1.5; }
 .stats-recommend-list li .study-button { justify-self: start; margin-top: .2rem; }
-.stats-recommend-primary { border-color: #3147a9 !important; box-shadow: 0 0 0 1px #3147a9 inset; }
-.stats-chip { justify-self: start; border-radius: 999px; padding: .1rem .55rem; background: #edf1ff; color: #24358a; font-size: .76rem; font-weight: 700; }
+.stats-recommend-primary { border-color: #c2185b !important; box-shadow: 0 0 0 1px #c2185b inset; }
+.stats-chip { justify-self: start; border-radius: 999px; padding: .1rem .55rem; background: #fdf2f8; color: #24358a; font-size: .76rem; font-weight: 700; }
 .stats-chip-missed { background: #fdecea; color: #8e2a1f; }
 .stats-chip-weak { background: #fff3df; color: #7a4a00; }
 .stats-chip-due { background: #e8f5ec; color: #1d5b34; }
@@ -66,11 +66,11 @@
 .stats-weight { display: inline-flex; border: 1px solid #c9d2dc; border-radius: 999px; overflow: hidden; }
 .stats-weight label { position: relative; display: inline-flex; align-items: center; min-height: 2.3rem; padding: 0 .75rem; font-size: .84rem; cursor: pointer; }
 .stats-weight label + label { border-left: 1px solid #c9d2dc; }
-.stats-weight label.active { background: #1f4f8a; color: #fff; font-weight: 700; }
+.stats-weight label.active { background: #ad1457; color: #fff; font-weight: 700; }
 .stats-weight input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
-.stats-weight label:focus-within { outline: 3px solid #8fb0d8; outline-offset: -3px; }
+.stats-weight label:focus-within { outline: 3px solid #f9a8d4; outline-offset: -3px; }
 .stats-settings-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .3rem; font-size: .9rem; }
 .stats-settings-row select { min-height: 2.3rem; border: 1px solid #b9c4d6; border-radius: .5rem; font: inherit; }
 .stats-import { position: relative; cursor: pointer; }
 .stats-import input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
-.stats-import:focus-within { outline: 3px solid #8fb0d8; outline-offset: 2px; }
+.stats-import:focus-within { outline: 3px solid #f9a8d4; outline-offset: 2px; }

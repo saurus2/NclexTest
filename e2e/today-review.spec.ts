@@ -15,7 +15,7 @@ async function openToday(page: Page) {
 }
 
 async function startSingleQuestion(page: Page, query: string) {
-  await page.getByRole('button', { name: '간호 문제은행' }).click()
+  await page.getByRole('button', { name: '지원이의 공부방' }).click()
   await page.getByRole('searchbox', { name: '문제 검색' }).fill(query)
   await page.getByRole('button', { name: '연습 시작' }).click()
 }
