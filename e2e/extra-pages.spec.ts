@@ -17,8 +17,8 @@ test('fits the simplified mobile navigation', async ({ page }) => {
   await expect(menu.getByRole('button')).toHaveCount(4)
   await expect(more).toHaveAttribute('aria-expanded', 'false')
   await more.tap()
-  await expect(menu.getByRole('button')).toHaveCount(9)
-  for (const name of ['문제 풀기', '개념 정리', '모의고사', '오늘 복습', '오답·북마크', '내 학습 분석', '학습 지도', '기출 모음']) {
+  await expect(menu.getByRole('button')).toHaveCount(10)
+  for (const name of ['문제 풀기', '개념 정리', '모의고사', '오늘 복습', '오답·북마크', '단어장', '내 학습 분석', '학습 지도', '기출 모음']) {
     await expect(menu.getByRole('button', { name, exact: true })).toBeInViewport()
   }
   for (const name of ['PDF 학습', '자료 현황', '새 문항 제작']) {

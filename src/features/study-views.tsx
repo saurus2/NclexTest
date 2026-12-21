@@ -8,13 +8,21 @@ import { maxSessionQuestions } from '../domain/study';
 import { useNotes } from '../storage/notes';
 import { NoteEditor } from './note-editor';
 import { SelectBar, usePicked } from './review-dashboard';
+import { TappableText, WordTools } from './vocab/word-help';
 import { randomCheer, randomEndNote } from '../content/cheers';
 import '../styles/study.css';
 import '../styles/review-filters.css';
 
-export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past' | 'stats';
+export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past' | 'stats' | 'words';
 export type QuestionKind = 'single_select' | 'multiple_select';
 /** A one-line love note and a short quote after a miss: warm, small, and out of the way. */
+const koreanSideKey = 'nclex-ko-side';
+/** "한국어 함께 보기" stays on across questions once turned on. */
+function useKoreanSide(): [boolean, (value: boolean) => void] {
+  const [value, setValue] = useState(() => { try { return localStorage.getItem(koreanSideKey) === '1'; } catch { return false; } });
+  return [value, (next) => { setValue(next); try { localStorage.setItem(koreanSideKey, next ? '1' : '0'); } catch { /* storage blocked */ } }];
+}
+
 function Cheer() {
   // Drawn once per feedback card: a new note on every miss, even on the same question.
   const [{ note, quote }] = useState(() => randomCheer());
@@ -114,6 +122,7 @@ export function StudyShell({
   onMock,
   onPast,
   onStats,
+  onWords,
   onExit,
   children,
 }: {
@@ -129,6 +138,7 @@ export function StudyShell({
   onMock?: () => void;
   onPast?: () => void;
   onStats?: () => void;
+  onWords?: () => void;
   /** Mock exam focus mode: only this exit button in the header. */
   onExit?: () => void;
   children: ReactNode;
@@ -139,6 +149,7 @@ export function StudyShell({
   const moreItems = [
     { label: '오늘 복습', view: 'today', action: onToday },
     { label: '오답·북마크', view: 'review', action: onReview },
+    { label: '단어장', view: 'words', action: onWords },
     { label: '내 학습 분석', view: 'stats', action: onStats },
     { label: '학습 지도', view: 'map', action: onMap },
     { label: '기출 모음', view: 'past', action: onPast },
@@ -440,9 +451,12 @@ export function QuizView({
   mockMode = false,
   reviewControls,
   notes = false,
+  english,
 }: {
   /** Show the wrong-answer note editor under the feedback (practice only). */
   notes?: boolean;
+  /** English text with its Korean original: turns on word help (not during a mock exam). */
+  english?: { questionId: string; ko: { stem: string; options: Record<string, string>; explanation: string } };
   question: QuizQuestion;
   timer?: ReactNode;
   mockMode?: boolean;
@@ -468,6 +482,11 @@ export function QuizView({
 }) {
   const name = useId();
   const heading = useRef<HTMLHeadingElement>(null);
+  const help = english && !mockMode ? english : undefined;
+  const [korean, setKorean] = useKoreanSide();
+  const [wordMode, setWordMode] = useState(false);
+  useEffect(() => { setWordMode(false); }, [help?.questionId]);
+  const block = (kind: 'stem' | 'option' | 'explanation', en: string, ko: string, optionId?: string) => ({ questionId: help?.questionId ?? '', kind, en, ko, optionId });
   const feedbackHeading = useRef<HTMLHeadingElement>(null);
   const submitButton = useRef<HTMLButtonElement>(null);
   const focusNext = useRef(false);
@@ -510,6 +529,7 @@ export function QuizView({
           )}
         </div>
         <h1 id={`${name}-heading`} ref={heading} tabIndex={-1}>{question.topic}</h1>
+        {help && <WordTools questionId={help.questionId} korean={korean} onKorean={setKorean} wordMode={wordMode} onWordMode={setWordMode} graded={!!feedback} />}
         <form onSubmit={(event) => {
           event.preventDefault();
           if (canSubmit) {
@@ -518,7 +538,9 @@ export function QuizView({
           }
         }}>
           <fieldset className="study-answers" disabled={!!feedback} aria-describedby={`${name}-hint`}>
-            <legend lang={question.language}>{question.prompt}</legend>
+            <legend lang={question.language}>{help
+              ? <><TappableText text={question.prompt} block={block('stem', question.prompt, help.ko.stem)} />{korean && <span className="vw-ko-line" lang="ko">{help.ko.stem}</span>}</>
+              : question.prompt}</legend>
             <p id={`${name}-hint`} className="study-answer-hint">
               {question.language === 'en'
                 ? <span lang="en">{multiple ? 'Select all that apply.' : 'Select one answer.'}</span>
@@ -544,7 +566,9 @@ export function QuizView({
                     />
                     <span className="study-option-content">
                       <span className="study-option-letter" aria-hidden="true">{index + 1}</span>
-                      <span className="study-option-text" lang={question.language}>{option.text}</span>
+                      <span className="study-option-text" lang={question.language}>{help && (feedback || wordMode)
+                        ? <TappableText text={option.text} block={block('option', option.text, help.ko.options[option.id] ?? '', option.id)} capture={!feedback} />
+                        : option.text}{help && korean && <span className="vw-ko-line" lang="ko">{help.ko.options[option.id]}</span>}</span>
                     </span>
                     {feedback && (correct || selected) && (
                       <span className="study-option-status">
@@ -565,7 +589,8 @@ export function QuizView({
                     맞게 고른 보기 {feedback.score.hits}개 +{feedback.score.hits}, 틀리게 고른 보기 {feedback.score.misses}개 −{feedback.score.misses} → <strong>{feedback.score.points}/{feedback.score.maxPoints}점</strong>
                   </p>
                 )}
-                <p lang={question.language}>{feedback.rationale}</p>
+                <p lang={question.language}>{help ? <TappableText text={feedback.rationale} block={block('explanation', feedback.rationale, help.ko.explanation)} /> : feedback.rationale}</p>
+                {help && korean && <p className="vw-ko-line">{help.ko.explanation}</p>}
                 {notes && !feedback.correct && <Cheer />}
                 {feedback.concept && <RationaleLinks concept={feedback.concept} />}
                 {notes && <NoteEditor key={question.id} questionId={question.id} defaultOpen={!feedback.correct} />}

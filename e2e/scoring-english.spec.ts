@@ -56,6 +56,6 @@ test('questions can be answered in English and the choice is remembered', async 
   await page.getByRole('button', { name: '다음 문제' }).click()
   await expect(page.getByText(postoperative.stem)).toBeVisible()
 
-  await page.getByRole('button', { name: '한국어' }).click()
+  await page.getByRole('button', { name: '한국어', exact: true }).click()
   await expect(page.getByText(multiple.stem)).toHaveAttribute('lang', 'ko')
 })

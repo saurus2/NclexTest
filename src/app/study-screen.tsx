@@ -23,6 +23,7 @@ export function Screen({ view, children, focus = false }: { view: StudyView; chi
       onMock={() => navigate('/mock')}
       onPast={() => navigate('/past-exams')}
       onStats={() => navigate('/stats')}
+      onWords={() => navigate('/words')}
     >
       {children}
     </StudyShell>

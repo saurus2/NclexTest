@@ -1,0 +1,78 @@
+/* English word help: tappable words, the word card (popover or bottom sheet) and the question word list. */
+.vw-text .vw-known { cursor: pointer; border-radius: .2rem; }
+.vw-text .vw-known:hover { background: #fde2ef; }
+.vw-text .vw-saved { text-decoration: underline dotted #db2777; text-underline-offset: .2em; background: #fff1f7; }
+.vw-text .vw[tabindex]:focus { outline: 2px solid #ec4899; }
+.vw-capture .vw-known { background: #fff1f7; }
+
+.vw-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .2rem 0 .8rem; }
+.vw-tools > button { border: 1px solid #f6c9dc; border-radius: 99px; padding: .35rem .8rem; background: #fff; color: #9d174d; font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; }
+.vw-tools > button[aria-pressed='true'] { background: #c2185b; border-color: #c2185b; color: #fff; }
+.vw-mode-note { flex-basis: 100%; margin: 0; color: #9d174d; font-size: .82rem; }
+.vw-ko-line { display: block; margin-top: .3rem; color: #6b5a64; font-size: .86rem; font-weight: 400; }
+
+.vw-card, .vw-list { z-index: 60; background: #fff; color: #2b2128; border: 1px solid #f6c9dc; box-shadow: 0 18px 44px rgba(136, 14, 79, .22); display: grid; gap: .5rem; }
+.vw-card-pop { position: absolute; width: min(22rem, calc(100vw - 1.5rem)); max-height: 70vh; overflow: auto; border-radius: 1rem; padding: .85rem 1rem; }
+.vw-card-sheet, .vw-list { position: fixed; inset: auto 0 0; max-height: 62vh; overflow: auto; border-radius: 1.2rem 1.2rem 0 0; padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom)); }
+@media (min-width: 640px) { .vw-list { inset: 10vh auto auto 50%; transform: translateX(-50%); width: min(30rem, 92vw); border-radius: 1rem; max-height: 76vh; } }
+.vw-card-head { display: flex; align-items: center; gap: .45rem; }
+.vw-card-head h2 { margin: 0; font-size: 1.25rem; font-weight: 800; color: #880e4f; }
+.vw-pos { border-radius: 99px; padding: .05rem .5rem; background: #fce7f3; color: #9d174d; font-size: .75rem; font-weight: 700; }
+.vw-icon { border: 0; background: none; font-size: 1.05rem; cursor: pointer; padding: .2rem .35rem; border-radius: .4rem; }
+.vw-icon:hover { background: #fdf2f8; }
+.vw-close { margin-left: auto; color: #6b5a64; }
+.vw-form { margin: 0; color: #8f7382; font-size: .82rem; }
+.vw-meaning { margin: 0; font-size: 1.05rem; font-weight: 700; }
+.vw-missing { font-weight: 500; color: #6b5a64; font-size: .92rem; }
+.vw-med { margin: 0; border-radius: .7rem; padding: .45rem .6rem; background: #f0fdf4; color: #065f46; font-size: .88rem; }
+.vw-section { border-top: 1px solid #f6e3ec; padding-top: .5rem; display: grid; gap: .3rem; }
+.vw-label { margin: 0; color: #8f7382; font-size: .76rem; font-weight: 700; }
+.vw-sentence, .vw-examples p { margin: 0; font-size: .92rem; line-height: 1.5; }
+.vw-sentence mark, .vw-examples mark { background: #fbcfe3; color: inherit; border-radius: .2rem; padding: 0 .1rem; }
+.vw-ko { margin: 0; border-radius: .6rem; padding: .45rem .6rem; background: #fff5f9; color: #4b3a44; font-size: .9rem; }
+.vw-link { justify-self: start; border: 0; background: none; padding: 0; color: #c2185b; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: .2em; }
+.vw-examples { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.vw-examples details { font-size: .82rem; color: #6b5a64; }
+.vw-examples summary { cursor: pointer; color: #9d174d; }
+.vw-save { border: 1px solid #c2185b; border-radius: 99px; padding: .5rem 1rem; background: #fff; color: #c2185b; font: inherit; font-weight: 800; cursor: pointer; }
+.vw-save.on { background: #c2185b; color: #fff; }
+.vw-toast { margin: 0; min-height: 1em; color: #9d174d; font-size: .82rem; }
+.vw-list ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .3rem; }
+.vw-list li button { width: 100%; display: flex; align-items: baseline; gap: .55rem; border: 1px solid #f6e3ec; border-radius: .7rem; padding: .45rem .65rem; background: #fff; font: inherit; text-align: left; cursor: pointer; }
+.vw-list li button:hover { border-color: #f49cc4; background: #fff5f9; }
+.vw-list li span:not(.vw-star) { color: #6b5a64; font-size: .86rem; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.vw-star { color: #db2777; }
+
+/* 단어장 page */
+.vb-page { display: grid; gap: 1rem; }
+.vb-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.vb-note { margin: 0; color: #6b5a64; }
+.vb-filters { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.vb-filters .review-search { flex: 1 1 10rem; min-width: 0; }
+.vb-filters .review-search input { width: 100%; }
+.vb-select { display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; color: #6b5a64; }
+.vb-select select { border: 1px solid #f1dbe5; border-radius: .6rem; padding: .35rem .5rem; background: #fff; font: inherit; }
+.vb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.vb-item { border: 1px solid #f1dbe5; border-radius: .9rem; background: #fff; }
+.vb-item summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .7rem; padding: .7rem .9rem; cursor: pointer; list-style: none; }
+.vb-item summary::-webkit-details-marker { display: none; }
+.vb-item summary strong { font-size: 1.05rem; color: #880e4f; }
+.vb-meaning { flex: 1 1 10rem; min-width: 0; color: #4b3a44; overflow-wrap: anywhere; }
+.vb-status { border-radius: 99px; padding: .05rem .5rem; font-size: .74rem; font-weight: 700; background: #f1f5f9; color: #475569; }
+.vb-status-unsure { background: #fee2e2; color: #991b1b; }
+.vb-status-known { background: #fce7f3; color: #9d174d; }
+.vb-status-mastered { background: #dcfce7; color: #065f46; }
+.vb-detail { display: grid; gap: .5rem; padding: 0 .9rem .9rem; }
+.vb-due { margin: 0; color: #8f7382; font-size: .82rem; }
+.vb-context { border-left: 3px solid #fbcfe3; padding-left: .6rem; }
+.vb-context p { margin: 0; font-size: .9rem; }
+.vb-context-ko { color: #6b5a64; font-size: .84rem !important; }
+.vb-empty { display: grid; gap: .5rem; justify-items: start; padding: 1.2rem; }
+.vb-empty-title { margin: 0; font-weight: 800; color: #880e4f; font-size: 1.05rem; }
+.vb-card { display: grid; gap: .6rem; justify-items: center; text-align: center; padding: 1.4rem 1rem; }
+.vb-card progress { width: 100%; accent-color: #c2185b; }
+.vb-card-count { margin: 0; color: #8f7382; font-size: .82rem; }
+.vb-card h2.vb-card-word { margin: 0; font-size: clamp(1.8rem, 6vw, 2.6rem); font-weight: 800; color: #880e4f; }
+.vb-card-context { margin: 0; color: #4b3a44; max-width: 36rem; }
+.vb-card .vb-card-meaning { margin: 0; font-size: 1.25rem; font-weight: 800; }
+.vb-card-context mark { background: #fbcfe3; color: inherit; border-radius: .2rem; padding: 0 .1rem; }

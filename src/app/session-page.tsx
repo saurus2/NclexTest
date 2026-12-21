@@ -578,6 +578,10 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
         timer={timer}
         mockMode={!!mock}
         notes={!mock}
+        english={!mock && shown.lang === 'en' && question.lang === 'ko' ? {
+          questionId: question.id,
+          ko: { stem: question.stem, options: Object.fromEntries(question.options.map(({ id, text }) => [id, text])), explanation: question.explanation },
+        } : undefined}
         reviewControls={reviewControls || undefined}
         question={{ ...summarizeQuestion(bank, entry, language), options }}
         language={language}

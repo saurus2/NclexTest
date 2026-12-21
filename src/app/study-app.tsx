@@ -7,6 +7,7 @@ import { readStudyBank } from './study-bank'
 import { Notice, Screen } from './study-screen'
 import { PracticeRoute } from './practice-route'
 import { TodayPage } from './today-page'
+import { WordHelpProvider } from '../features/vocab/word-help'
 
 const ArchivePage = lazy(() => import('../features/archive-page'))
 // Maintainer tools: only in the local dev server, not in the public app.
@@ -16,6 +17,7 @@ const StudyMapPage = lazy(() => import('../features/study-map-page'))
 const MockPage = lazy(() => import('../features/mock-page'))
 const PastExamsPage = lazy(() => import('../features/past-exams-page'))
 const StatsPage = lazy(() => import('../features/stats-page'))
+const WordsPage = lazy(() => import('../features/vocab/words-page'))
 const QuestionAuthorPage = import.meta.env.DEV ? lazy(() => import('../features/question-author-page')) : null
 const MasterStudyPage = import.meta.env.DEV ? lazy(() => import('../features/master-study-page')) : null
 
@@ -45,6 +47,7 @@ export function StudyApp() {
   }
 
   return (
+    <WordHelpProvider questions={bank.practiceQuestions}>
     <Routes>
       <Route path="/" element={<BankPage bank={bank} />} />
       <Route path="/archive" element={(
@@ -67,7 +70,9 @@ export function StudyApp() {
       <Route path="/review" element={<ReviewPage bank={bank} />} />
       <Route path="/today" element={<TodayPage bank={bank} />} />
       <Route path="/practice" element={<PracticeRoute bank={bank} />} />
+      <Route path="/words" element={<Suspense fallback={<Screen view="words"><Notice>단어장을 불러오는 중이에요.</Notice></Screen>}><WordsPage bank={bank} /></Suspense>} />
       <Route path="*" element={<MissingRoute />} />
     </Routes>
+    </WordHelpProvider>
   )
 }
