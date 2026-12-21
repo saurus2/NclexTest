@@ -3808,5 +3808,895 @@
    "d": "A nurse followed hospital policy, and the client developed a known, expected complication."
   },
   "explanation": "Option a has a duty (caring for the client), a breach (giving ten times the dose without verification), causation, and harm (severe hypoglycemia and ICU admission), which makes it malpractice. Without harm there is no negligence (b). Posting an unfounded statement that damages a coworker's reputation is defamation (libel), not malpractice (c). Following policy with a known, expected complication involves no breach of duty (d)."
+ },
+ "practice-acs-types-troponin-ecg": {
+  "stem": "A client comes to the emergency department with chest pain that began while resting. The 12-lead ECG shows no ST-segment elevation but ST depression in several leads. The troponin level is above the reference limit (99th percentile). Which type of acute coronary syndrome best fits these findings?",
+  "options": {
+   "a": "Stable angina",
+   "b": "Unstable angina",
+   "c": "Non-ST-elevation myocardial infarction (NSTEMI)",
+   "d": "ST-elevation myocardial infarction (STEMI)"
+  },
+  "explanation": "The elevated troponin shows myocardial injury, and ST depression without ST elevation makes this an NSTEMI. In unstable angina the troponin stays below the reference limit. STEMI requires ST-segment elevation in two or more contiguous leads. Stable angina does not fit pain at rest or a rising troponin."
+ },
+ "practice-acs-initial-treatment-priorities": {
+  "stem": "A client arrives at the emergency department with sudden chest pressure. Blood pressure is 132/80 mm Hg and oxygen saturation is 96% on room air. Acute coronary syndrome is suspected. Which actions should the nurse perform or prepare? Select all that apply.",
+  "options": {
+   "a": "Obtain a 12-lead ECG within 10 minutes of arrival.",
+   "b": "Start high-flow oxygen by nonrebreather mask regardless of oxygen saturation.",
+   "c": "Have the client chew the prescribed aspirin rather than swallow it whole.",
+   "d": "Begin pain control with repeated morphine doses instead of nitroglycerin."
+  },
+  "explanation": "When ACS is suspected, a 12-lead ECG is obtained within 10 minutes to identify STEMI, and aspirin is chewed so it is absorbed quickly. Oxygen is given when saturation is below 90%, so routine high-flow oxygen for a client at 96% is not indicated. Opioids such as morphine may blunt the effect of P2Y12 inhibitors and are used cautiously; nitrates are used first for chest pain."
+ },
+ "practice-svt-vagal-adenosine-rapid-push": {
+  "stem": "A hemodynamically stable client has a regular narrow-complex tachycardia at 200/min. The Valsalva maneuver did not work, and adenosine 6 mg IV is prescribed. How should the nurse give the medication?",
+  "options": {
+   "a": "Inject it slowly over 5 minutes to prevent hypotension.",
+   "b": "Mix it in 100 mL of normal saline and infuse it over 30 minutes.",
+   "c": "Give it intramuscularly and recheck the heart rate in 30 minutes.",
+   "d": "Give it as a rapid IV bolus followed immediately by a rapid normal saline flush."
+  },
+  "explanation": "Adenosine is broken down within seconds, so it must be given as a rapid IV bolus followed immediately by a rapid saline flush (20 mL in adults) to reach the heart. A slow injection or a diluted infusion has little effect. Intramuscular injection is not a route for adenosine. A brief pause of 2 to 3 seconds may follow the dose, so the nurse gives it on a cardiac monitor and warns the client beforehand."
+ },
+ "practice-post-thyroidectomy-airway-hypocalcemia": {
+  "stem": "The nurse is caring for a client 1 day after a total thyroidectomy. Which findings should the nurse report to the surgeon immediately? Select all that apply.",
+  "options": {
+   "a": "The client says the neck is getting more swollen and breathing feels tight.",
+   "b": "The client reports mild incision pain and discomfort when swallowing.",
+   "c": "The client reports numbness and tingling in the fingertips and around the mouth.",
+   "d": "The client's voice is slightly hoarse, but breathing is comfortable with no noisy breathing."
+  },
+  "explanation": "Increasing neck swelling with tight breathing may mean a hematoma is compressing the trachea, which is an emergency. Tingling of the fingertips and around the mouth is the first sign of hypocalcemia from parathyroid injury and needs a calcium level and replacement. Mild incision pain and swallowing discomfort are common after surgery. Slight hoarseness with comfortable breathing is also common and often temporary, but hoarseness with noisy breathing or respiratory distress is an emergency."
+ },
+ "practice-radioactive-iodine-home-precautions": {
+  "stem": "The nurse gives discharge teaching to a 30-year-old woman going home after radioactive iodine therapy for hyperthyroidism. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "“For a few days I will sleep alone and avoid long hugs or kissing.”",
+   "b": "“I will flush the toilet twice after urinating and use my own towels.”",
+   "c": "“Now that treatment is over, I can start trying to get pregnant next month.”",
+   "d": "“If my thyroid hormone becomes low later, I may need to take a pill for life.”"
+  },
+  "explanation": "Women should avoid pregnancy for 6 to 12 months after radioactive iodine therapy, so trying to conceive next month shows a misunderstanding. Sleeping alone and avoiding close contact for a few days, flushing twice and using separate towels are correct radiation safety measures. Hypothyroidism after treatment is common and expected, and it is treated with lifelong levothyroxine, so that statement is correct."
+ },
+ "practice-cranial-nerve-trigeminal-facial-exam": {
+  "stem": "During a neurologic assessment, the nurse wants to test the motor function of the trigeminal nerve (cranial nerve V). Which method is most appropriate?",
+  "options": {
+   "a": "Ask the client to wrinkle the forehead and close the eyes tightly.",
+   "b": "Ask the client to clench the teeth and palpate both masseter muscles to compare strength.",
+   "c": "Ask the client to stick out the tongue and watch whether it deviates.",
+   "d": "Ask the client to shrug both shoulders against resistance."
+  },
+  "explanation": "The motor branch of the trigeminal nerve supplies the muscles of chewing, so the nurse has the client clench the teeth and palpates both masseters for strength and symmetry. Wrinkling the forehead and closing the eyes tightly tests the facial nerve (VII). Tongue protrusion tests the hypoglossal nerve (XII), and a shoulder shrug tests the spinal accessory nerve (XI)."
+ },
+ "practice-bell-palsy-eye-care-vs-stroke": {
+  "stem": "A client reports that the right side of the face began to droop yesterday afternoon. The client cannot wrinkle the right forehead and cannot fully close the right eye. Arm and leg strength and speech are normal. The client is diagnosed with Bell palsy. Which actions or teaching should the nurse include? Select all that apply.",
+  "options": {
+   "a": "Use artificial tears often and cover the right eye with a patch during sleep.",
+   "b": "Start the prescribed corticosteroid now and take every dose as directed.",
+   "c": "Explain that eye drops are not needed because the eye will not dry out.",
+   "d": "Explain that weakness of the arm and leg on the same side later is a common course of Bell palsy and can be watched."
+  },
+  "explanation": "In Bell palsy the eye does not close, so the cornea can dry out and be injured; frequent artificial tears and a patch during sleep protect it. Corticosteroids help recovery when started within the first 3 days, so the client should start now and take them consistently. Tear production can drop, so saying eye drops are unnecessary is wrong. Arm or leg weakness points to stroke rather than Bell palsy and needs emergency evaluation."
+ },
+ "practice-dementia-sundowning-wandering-care": {
+  "stem": "A nursing home resident with Alzheimer disease has recently become restless every evening around sunset and walks to the exit door trying to open it. Which interventions should the nurse include in the plan of care? Select all that apply.",
+  "options": {
+   "a": "Assess for causes of the behavior change such as pain, constipation or urinary retention.",
+   "b": "Increase daytime physical activity and keep consistent meal, bed and toileting times tailored to the client.",
+   "c": "Install a door alarm or lock so the client cannot leave alone.",
+   "d": "Request an antipsychotic every evening before symptoms start as the first-line intervention."
+  },
+  "explanation": "Behavior changes in dementia can come from physical causes such as pain, constipation or urinary retention, so these are assessed first. Daytime physical activity and a consistent individualized routine are recommended nondrug measures, and door alarms or locks keep a client who wanders safe. Antipsychotics are used only when other approaches fail or safety requires it; in older adults with dementia they may increase the risk of stroke and death, so they are not first-line."
+ },
+ "practice-donepezil-cholinesterase-inhibitor-teaching": {
+  "stem": "The daughter of a 78-year-old client who has taken donepezil 5 mg for Alzheimer disease for 2 weeks calls to report several changes. Which report should the nurse communicate to the health care provider first?",
+  "options": {
+   "a": "The client had mild nausea for a few days after starting the medication.",
+   "b": "The client's memory has not fully returned to what it used to be.",
+   "c": "The client's pulse is 46/min and the client nearly fainted today.",
+   "d": "The client takes a little longer to fall asleep at night."
+  },
+  "explanation": "Donepezil has vagotonic effects that can cause bradycardia or heart block, and syncope has been reported, so a slow pulse with near-fainting is reported first. Early mild nausea and insomnia are common and usually temporary. Donepezil does not cure Alzheimer disease, so incomplete return of memory is expected."
+ },
+ "practice-irritable-bowel-syndrome-care": {
+  "stem": "The nurse teaches a 28-year-old client newly diagnosed with irritable bowel syndrome. Which statement by the client shows correct understanding?",
+  "options": {
+   "a": "“My bowel will be damaged over time and may turn into colon cancer, so I need a colonoscopy every month.”",
+   "b": "“Reducing stress and getting enough sleep can also help manage my symptoms.”",
+   "c": "“Since I feel bloated, I should cut out fiber completely from now on.”",
+   "d": "“This is a mind-related condition, so I will not need any medicine or diet changes.”"
+  },
+  "explanation": "Managing IBS includes lifestyle changes such as reducing stress, getting enough sleep and staying active, so statement b is correct. IBS does not damage the digestive tract or lead to other diseases, so monthly colonoscopy is not needed. Fiber is usually increased rather than eliminated, and symptom-based medicines and diet approaches such as a low FODMAP diet are part of treatment."
+ },
+ "practice-myasthenic-vs-cholinergic-crisis": {
+  "stem": "A client with myasthenia gravis who takes pyridostigmine says the client recently increased the dose without asking. The client now has worsening weakness, heavy drooling, sweating and tearing, abdominal cramps, diarrhea and muscle fasciculations. The pupils are small. Which situation and action should the nurse anticipate?",
+  "options": {
+   "a": "Myasthenic crisis; prepare to increase the pyridostigmine dose.",
+   "b": "Cholinergic crisis; hold the anticholinesterase, support breathing and prepare atropine.",
+   "c": "Myasthenic crisis; prepare to give IV magnesium sulfate.",
+   "d": "A simple drug side effect; observe until the next scheduled dose."
+  },
+  "explanation": "After a dose increase, weakness with increased saliva, sweat and tears, abdominal cramps, diarrhea, small pupils and fasciculations points to cholinergic crisis from too much anticholinesterase. The drug is stopped, breathing is supported and atropine is prepared. Giving more drug would worsen the crisis. Magnesium sulfate can worsen myasthenia gravis, and simply observing is unsafe because respiratory muscle weakness can progress."
+ },
+ "practice-pyridostigmine-dose-timing-teaching": {
+  "stem": "The nurse teaches a client with myasthenia gravis who has trouble chewing and swallowing at meals about taking pyridostigmine. Which statement by the client shows correct understanding?",
+  "options": {
+   "a": "“I will take my dose 30 to 60 minutes before meals so my strength is best when I eat.”",
+   "b": "“I will skip a dose on good days and take a double dose on weak days.”",
+   "c": "“If saliva pools in my throat and breathing gets hard, I will wait until my next dose is due.”",
+   "d": "“Antibiotics have nothing to do with myasthenia, so I do not need to mention it when one is prescribed.”"
+  },
+  "explanation": "Pyridostigmine starts working in about 30 minutes, so taking it 30 to 60 minutes before meals gives the best chewing and swallowing strength while eating. Skipping or doubling doses makes the effect unstable and risks overdose. Saliva pooling with difficulty breathing is a sign of myasthenic crisis and needs emergency help right away. Antibiotics such as aminoglycosides can worsen myasthenia gravis, so the client should mention the condition whenever a new drug is prescribed."
+ },
+ "practice-left-vs-right-heart-failure-signs": {
+  "stem": "The nurse is assessing a client with left-sided heart failure. Which finding is most directly related to left-sided heart failure?",
+  "options": {
+   "a": "Reports sleeping on 3 pillows because breathing is hard when lying flat",
+   "b": "Pitting edema of both ankles",
+   "c": "Reports abdominal fullness from ascites and an enlarged liver",
+   "d": "Reports poor appetite and nausea"
+  },
+  "explanation": "Left-sided heart failure backs blood up into the lungs, so orthopnea (shortness of breath when lying flat) is a classic finding. Ankle edema, ascites with liver enlargement, and poor appetite with nausea from congestion of the liver and gut reflect right-sided heart failure, in which blood backs up into the systemic veins."
+ },
+ "practice-acute-pulmonary-edema-emergency-care": {
+  "stem": "A client with heart failure suddenly says the client cannot breathe and appears anxious. The client is coughing up frothy sputum, and crackles are heard throughout both lungs. Oxygen saturation is 85%. Which interventions should the nurse perform or prepare right away? Select all that apply.",
+  "options": {
+   "a": "Raise the head of the bed and place the client in an upright sitting position.",
+   "b": "Give oxygen by face mask.",
+   "c": "Prepare and give the prescribed IV diuretic.",
+   "d": "Infuse normal saline rapidly to maintain blood pressure."
+  },
+  "explanation": "In acute pulmonary edema the client is sat upright to ease breathing, oxygen is given by mask, and an IV diuretic removes fluid from the lungs; nitroglycerin may also be given. Rapid IV fluid would worsen pulmonary congestion and is contraindicated."
+ },
+ "practice-unstable-svt-synchronized-cardioversion": {
+  "stem": "A client with a regular narrow-complex tachycardia at 210/min has a blood pressure of 74/40 mm Hg and says the client feels about to faint. A pulse is present. The provider decides to give electrical therapy immediately. What should the nurse prepare?",
+  "options": {
+   "a": "Leave the defibrillator in unsynchronized mode so a shock can be given right away.",
+   "b": "Delay the procedure until an 8-hour fast is complete because it is elective.",
+   "c": "Massage both carotid arteries at the same time before the shock to see whether the rhythm changes.",
+   "d": "Prepare the prescribed sedation and analgesia, and in synchronized mode confirm that a sync marker appears on each QRS on the monitor."
+  },
+  "explanation": "An unstable tachycardia with a pulse is treated with synchronized cardioversion; because it is painful, sedation and analgesia are given, and the sync marker on each QRS is confirmed so the shock does not fall on the T wave. Unsynchronized shocks (defibrillation) are for pulseless VF or VT and can trigger VF if used in a tachycardia with a pulse. Carotid massage is done on one side only, and treatment of an unstable client must not be delayed. Fasting applies to planned procedures, not emergencies."
+ },
+ "practice-smoke-inhalation-airway-co-poisoning": {
+  "stem": "A client rescued after being trapped in a small burning room arrives at the emergency department. There are burns around the mouth, singed nasal hairs, and black sputum when the client coughs. Pulse oximetry reads 99%. What is the nurse's priority action?",
+  "options": {
+   "a": "Observe the client on room air because the oxygen saturation is normal.",
+   "b": "Conclude the airway will stay safe because airway swelling appears immediately and none is present now.",
+   "c": "Start 100% oxygen by mask and notify the provider immediately to prepare for early intubation.",
+   "d": "Dress the burns first and assess the airway after the dressings are done."
+  },
+  "explanation": "Confinement in a burning space, perioral burns, singed nasal hair and carbonaceous sputum suggest inhalation injury, so 100% oxygen is started and early intubation is prepared before the airway swells. A standard pulse oximeter cannot tell carboxyhemoglobin from normal hemoglobin and can read falsely high. Airway swelling can progress over hours, and airway and breathing come before burn dressings."
+ },
+ "practice-parkland-formula-burn-fluid": {
+  "stem": "A 70-kg adult has partial- and full-thickness burns over 40% of the body and superficial burns over another 10%. Using the Parkland formula, what is the correct lactated Ringer's infusion rate for the first 8 hours?",
+  "options": {
+   "a": "350 mL/hr",
+   "b": "700 mL/hr",
+   "c": "875 mL/hr",
+   "d": "1,400 mL/hr"
+  },
+  "explanation": "Superficial burns are not counted, so the 24-hour total is 4 mL x 70 kg x 40 = 11,200 mL. Half of that, 5,600 mL, is given over the first 8 hours, which is 700 mL/hr. 875 mL/hr wrongly includes the 10% superficial burns, 350 mL/hr spreads the first half over 16 hours, and 1,400 mL/hr gives the whole total in 8 hours. The rate is then adjusted to urine output (0.5 mL/kg/hr in adults)."
+ },
+ "practice-gerd-hiatal-hernia-lifestyle": {
+  "stem": "The nurse teaches lifestyle measures to a client with a sliding hiatal hernia and gastroesophageal reflux disease. Which statement by the client shows correct understanding?",
+  "options": {
+   "a": "“When I have heartburn, I will have milk and chocolate cookies before bed and lie down right away.”",
+   "b": "“Drinking peppermint tea after meals will reduce my reflux.”",
+   "c": "“Lifting heavy things or bending over at work has nothing to do with my symptoms.”",
+   "d": "“I will raise the head of my bed 6 to 8 inches and finish dinner at least 3 hours before lying down.”"
+  },
+  "explanation": "Raising the head 6 to 8 inches during sleep and finishing meals at least 3 hours before lying down are key measures to reduce reflux. Bedtime snacks and chocolate can worsen reflux. Bending forward, straining and heavy lifting worsen hiatal hernia symptoms. Mint is a food that can trigger reflux symptoms."
+ },
+ "practice-ileal-conduit-urostomy-care": {
+  "stem": "A client recovering from an ileal conduit for bladder cancer says, “There are white, sticky clumps in the urine in my pouch. Is it an infection?” What is the nurse's best response?",
+  "options": {
+   "a": "“Because the urostomy was made from part of your bowel, mucus is normal. Drinking plenty of fluids helps.”",
+   "b": "“That is evidence of a urinary tract infection, so I will get an antibiotic prescribed right away.”",
+   "c": "“That is a sign the stoma tissue is dying, so you may need emergency surgery.”",
+   "d": "“If you drink less water, the mucus will decrease.”"
+  },
+  "explanation": "An ileal conduit is made from a segment of ileum, and the bowel lining keeps producing mucus, so white mucus in the urine is normal. Drinking plenty of fluids dilutes the urine and helps. Mucus alone does not mean infection or stoma necrosis, and cutting back on fluids is not advisable."
+ },
+ "practice-pad-vs-venous-insufficiency-legs": {
+  "stem": "The nurse is assessing a client who comes to the clinic with a leg ulcer. Which findings suggest chronic venous insufficiency rather than arterial disease? Select all that apply.",
+  "options": {
+   "a": "A shallow, moist ulcer near the medial malleolus",
+   "b": "Pain that worsens when the legs are raised and eases when they dangle over the side of the bed",
+   "c": "Brown hyperpigmentation and edema of the lower legs",
+   "d": "Absent dorsalis pedis pulses and pallor of the foot when the leg is raised"
+  },
+  "explanation": "Chronic venous insufficiency causes pooling of blood, leading to edema, brown hyperpigmentation and shallow, moist ulcers near the medial malleolus. Rest pain that worsens with elevation and eases when the legs dangle, absent pulses and pallor on elevation reflect peripheral artery disease with poor blood supply. That is why clients with venous insufficiency are taught to elevate the legs, while those with arterial disease are not."
+ },
+ "practice-breast-cancer-risk-factor-teaching": {
+  "stem": "At a women's health class, the nurse is explaining breast cancer risk factors that a person can reduce or change. Which factors should the nurse include? Select all that apply.",
+  "options": {
+   "a": "Regular alcohol use",
+   "b": "A BRCA1 gene mutation",
+   "c": "Obesity after menopause",
+   "d": "Menarche at age 11"
+  },
+  "explanation": "Breast cancer risk rises as alcohol intake rises, so drinking is a modifiable factor. Overweight and obesity after menopause can also be changed through weight management and physical activity. A BRCA1 mutation and early menarche increase risk but cannot be changed; clients with these factors are guided toward genetic counseling or a screening plan."
+ },
+ "practice-mastectomy-drain-home-care": {
+  "stem": "The nurse has taught a client going home after a mastectomy how to care for a Jackson-Pratt (JP) drain. Which client statement indicates a need for further teaching?",
+  "options": {
+   "a": "\"I'll strip the tubing to move clots into the bulb before I empty it.\"",
+   "b": "\"If I have two drains, I'll record the amount from each one separately.\"",
+   "c": "\"After emptying it, I'll leave the bulb expanded so fluid can collect, then close the stopper.\"",
+   "d": "\"I'll call right away if the drainage turns bright red or my temperature is 101°F (38.3°C) or higher.\""
+  },
+  "explanation": "The bulb must be squeezed flat before the stopper is replaced so that suction pulls fluid out of the wound. Leaving the bulb expanded means there is no suction and fluid can build up, so this client needs more teaching. Stripping the tubing before emptying, recording each drain separately, and reporting bright red drainage or a fever of 101°F (38.3°C) or higher are all correct."
+ },
+ "practice-tamoxifen-adverse-effect-teaching": {
+  "stem": "A 58-year-old postmenopausal client is starting tamoxifen after breast cancer surgery. Which findings should the nurse teach the client to report to the provider right away? Select all that apply.",
+  "options": {
+   "a": "Vaginal bleeding or spotting",
+   "b": "Occasional hot flashes",
+   "c": "Swelling and tenderness in one calf",
+   "d": "Sudden shortness of breath"
+  },
+  "explanation": "Tamoxifen acts like estrogen on the endometrium and raises the risk of uterine cancer, so vaginal bleeding after menopause needs prompt evaluation. It also increases the risk of thromboembolism, so one-sided calf swelling and tenderness (possible DVT) and sudden shortness of breath (possible pulmonary embolism) must be reported right away. Hot flashes are the most common expected side effect; the client can discuss them, but they are not an urgent finding."
+ },
+ "practice-menopause-symptom-management-teaching": {
+  "stem": "A 52-year-old client with an intact uterus is starting menopausal hormone therapy for severe hot flashes and has questions. Which statement by the nurse is most accurate?",
+  "options": {
+   "a": "\"Using estrogen alone is the safest choice for your uterus.\"",
+   "b": "\"The goal is to use the lowest dose that works for the shortest time needed.\"",
+   "c": "\"Any vaginal bleeding during hormone therapy is a normal period and is nothing to worry about.\"",
+   "d": "\"Hormone therapy is not linked to blood clots or stroke.\""
+  },
+  "explanation": "Hormone therapy is the most effective treatment for hot flashes, but it carries risks such as blood clots, stroke, gallbladder disease, and, with longer use, breast cancer, so the lowest effective dose is used for the shortest time. In a client with a uterus, estrogen alone raises the risk of endometrial cancer, so a progestogen is added. Vaginal bleeding during hormone therapy must be evaluated to rule out endometrial cancer."
+ },
+ "practice-midlife-amenorrhea-pregnancy-test-first": {
+  "stem": "A sexually active 46-year-old client comes to the clinic and says, \"I haven't had a period in 4 months and I get hot flashes sometimes. I think menopause is starting.\" What should the nurse prepare first?",
+  "options": {
+   "a": "Schedule a bone density scan.",
+   "b": "Provide written information about menopausal hormone therapy.",
+   "c": "Obtain a pregnancy test (hCG).",
+   "d": "Reassure the client that birth control is no longer needed."
+  },
+  "explanation": "Pregnancy is the most common cause of amenorrhea in women of reproductive age, so a pregnancy test comes before any other evaluation or treatment. Menopause is confirmed only after 12 months without a period, so 4 months of amenorrhea does not establish menopause, and contraception is still needed until then. A bone density scan or hormone therapy teaching is considered only after pregnancy is ruled out and the diagnosis is confirmed."
+ },
+ "practice-pph-uterotonic-choice-by-comorbidity": {
+  "stem": "Several postpartum clients with uterine atony continue to bleed despite an oxytocin infusion, and a second-line uterotonic has been prescribed for each. In which situations should the nurse clarify the prescription with the provider before giving the drug? Select all that apply.",
+  "options": {
+   "a": "Carboprost is prescribed for a client with asthma who uses an inhaler.",
+   "b": "Methylergonovine is prescribed for a client with preeclampsia whose blood pressure is 162/108 mm Hg.",
+   "c": "Methylergonovine is prescribed for a client with no significant history whose blood pressure is 118/72 mm Hg.",
+   "d": "Methylergonovine is prescribed for a client with a history of asthma whose blood pressure is 120/76 mm Hg."
+  },
+  "explanation": "Prostaglandins such as carboprost can cause bronchospasm and are avoided in clients with asthma, so that prescription needs clarification. Methylergonovine constricts blood vessels and raises blood pressure, so it is contraindicated in clients with preeclampsia or hypertension. Methylergonovine for a client with normal blood pressure, with or without asthma, does not fall under these contraindications."
+ },
+ "practice-chorionic-villus-sampling-timing-followup": {
+  "stem": "A client at 11 weeks of gestation who is blood type O, Rh-negative, and antibody-negative has just had chorionic villus sampling (CVS). Which actions are appropriate for the nurse's plan? Select all that apply.",
+  "options": {
+   "a": "Prepare to give Rho(D) immune globulin after the procedure.",
+   "b": "Instruct the client to have maternal serum AFP screening at 16 to 18 weeks to screen for neural tube defects.",
+   "c": "Explain that CVS also shows whether the fetus has a neural tube defect.",
+   "d": "Teach the client to report vaginal bleeding, leaking fluid, or fever right away."
+  },
+  "explanation": "An Rh-negative, unsensitized client receives Rho(D) immune globulin after CVS to prevent sensitization. CVS cannot measure amniotic fluid AFP and therefore cannot assess neural tube defects, so maternal serum AFP screening at 16 to 18 weeks is still needed, and saying CVS detects neural tube defects is incorrect. Bleeding, fluid leakage, and signs of infection after the procedure may signal pregnancy loss or infection and should be reported."
+ },
+ "practice-contraction-stress-test-interpretation": {
+  "stem": "During a contraction stress test, a client at 37 weeks of gestation has three contractions lasting 45 to 50 seconds in 10 minutes. After each contraction, the fetal heart rate gradually drops and recovers late. How should the nurse interpret this result?",
+  "options": {
+   "a": "Negative; the fetus is expected to tolerate labor well.",
+   "b": "Unsatisfactory; there were too few contractions to interpret.",
+   "c": "Positive; the fetus may not tolerate the stress of labor contractions.",
+   "d": "Reactive; the fetal autonomic nervous system is functioning normally."
+  },
+  "explanation": "Three contractions of at least 40 seconds in 10 minutes meet the requirement for interpretation. Late decelerations with half or more of the contractions (here, all of them) make the test positive, which is abnormal and suggests that placental reserve may be too low for the fetus to tolerate labor. A negative result has no decelerations, and \"reactive\" is a term used for the nonstress test."
+ },
+ "practice-uterine-rupture-recognition": {
+  "stem": "A client with a previous cesarean birth is attempting a vaginal birth and is in labor on an oxytocin infusion. Which findings should make the nurse suspect uterine rupture? Select all that apply.",
+  "options": {
+   "a": "The fetal heart rate suddenly drops to 80/min and does not recover.",
+   "b": "The fetal station, which was +1 an hour ago, is now -2.",
+   "c": "Abdominal pain that eased between contractions suddenly becomes severe and constant.",
+   "d": "Contractions are regular every 2 to 3 minutes, and the uterus relaxes well between them."
+  },
+  "explanation": "The most common sign of uterine rupture is a sudden fetal heart rate abnormality such as bradycardia, and loss of fetal station (a presenting part that moves back up) is characteristic. Severe, constant abdominal pain also suggests rupture. Regular contractions with good uterine relaxation between them are a normal labor pattern."
+ },
+ "practice-postpartum-endometritis-recognition": {
+  "stem": "The nurse is assessing a client on postpartum day 3 after an emergency cesarean birth that followed 18 hours of labor. Which finding should the nurse report immediately?",
+  "options": {
+   "a": "Temperature of 101.1°F (38.4°C), uterine tenderness, and foul-smelling lochia",
+   "b": "A firm fundus palpated 2 cm below the umbilicus",
+   "c": "A moderate amount of red lochia with a fleshy, bloody odor",
+   "d": "Cramping pain during breastfeeding (afterpains)"
+  },
+  "explanation": "An unscheduled cesarean birth during labor is the strongest risk factor for postpartum endometritis, and fever with uterine tenderness and foul-smelling lochia are classic signs, so they must be reported right away. A firm fundus below the umbilicus, red lochia on day 3, and afterpains during breastfeeding are expected postpartum findings."
+ },
+ "practice-breastfeeding-contraindications-cdc": {
+  "stem": "A postpartum nurse is reviewing feeding plans. In which situations should the infant not receive breast milk at all, either directly from the breast or expressed? Select all that apply.",
+  "options": {
+   "a": "An infant confirmed on newborn screening to have classic galactosemia",
+   "b": "A mother who is stable on methadone maintenance treatment",
+   "c": "A mother with confirmed HTLV-1 infection",
+   "d": "A mother newly diagnosed with active pulmonary tuberculosis who has not started treatment"
+  },
+  "explanation": "An infant with classic galactosemia cannot metabolize the lactose in breast milk, and HTLV-1 can be transmitted through breast milk, so breast milk is not given in either case. Mothers who are stable on methadone or buprenorphine are encouraged to breastfeed. With untreated active tuberculosis, the mother temporarily stops breastfeeding directly because of airborne spread, but another caregiver may feed the infant her expressed milk."
+ },
+ "practice-expressed-breast-milk-storage-handling": {
+  "stem": "The nurse has taught a breastfeeding client who is returning to work how to store expressed breast milk. Which statement by the client shows correct understanding?",
+  "options": {
+   "a": "\"When I'm in a hurry, I'll warm the frozen milk quickly in the microwave.\"",
+   "b": "\"If milk I thawed in the refrigerator is left over, I'll refreeze it.\"",
+   "c": "\"I'll keep the milk in the door of the refrigerator so it's easy to reach.\"",
+   "d": "\"I'll throw away any milk my baby leaves in the bottle after 2 hours.\""
+  },
+  "explanation": "Milk left over from a feeding can grow bacteria, so it should be used within 2 hours after the feeding and then discarded. A microwave can create hot spots that burn the baby and destroy nutrients. Thawed milk should never be refrozen, and milk should be stored toward the back of the refrigerator, not in the door, where the temperature changes less."
+ },
+ "practice-cleft-lip-repair-postop-care": {
+  "stem": "The nurse has given discharge teaching to the parents of a 3-month-old infant who had a cleft lip repair. Which statement by a parent indicates a need for further teaching?",
+  "options": {
+   "a": "\"At bath time, I'll take off only one elbow immobilizer at a time and watch the baby closely.\"",
+   "b": "\"I'll scrub the lip incision firmly with a washcloth so no scabs form.\"",
+   "c": "\"I'll call the clinic if the baby is drinking less than before surgery.\"",
+   "d": "\"The immobilizers stay on for 2 to 3 weeks, even during sleep.\""
+  },
+  "explanation": "The suture line should be cleaned gently with a moistened swab or cloth and patted dry; scrubbing can damage the repair, so this parent needs more teaching. Immobilizers are worn around the clock for about 2 to 3 weeks and removed one at a time, with close supervision, for baths or arm exercise. Drinking less than before surgery is a sign that should be reported."
+ },
+ "practice-chickenpox-home-care-school-return": {
+  "stem": "The nurse has taught the parent of a 6-year-old child with chickenpox about home care. Which statements by the parent show correct understanding? Select all that apply.",
+  "options": {
+   "a": "\"I'll send my child back to school once every blister has crusted over.\"",
+   "b": "\"If my child has a fever, I'll give aspirin to bring it down.\"",
+   "c": "\"I'll keep my child's nails short and use an oatmeal bath for the itching.\"",
+   "d": "\"It's fine for my pregnant sister to stay with my child while visiting.\""
+  },
+  "explanation": "Chickenpox is contagious until all blisters have crusted, so that is when the child may return to school. Short nails and oatmeal baths reduce scratching and the risk of skin infection. Aspirin given to a child with a fever carries a risk of Reye syndrome, so acetaminophen is used instead, and a pregnant person who is not immune should avoid contact because of the risk of birth defects."
+ },
+ "practice-mumps-isolation-complications": {
+  "stem": "A 15-year-old boy was diagnosed with mumps after swelling and pain developed below both ears yesterday. Which teaching by the nurse to the parents is most appropriate?",
+  "options": {
+   "a": "\"Once the fever is gone, he can go back to school tomorrow.\"",
+   "b": "\"He needs to stay home for 5 days from the day the swelling started, and call right away if his testicles become swollen or painful.\"",
+   "c": "\"He has to stay home until all of his lesions have crusted over.\"",
+   "d": "\"Mumps spreads only through the air, so sharing a room is fine as long as the window is open.\""
+  },
+  "explanation": "Mumps is contagious until 5 days after parotid swelling begins, so the client should stay home during that time. Males past puberty can develop orchitis, so the parents should report testicular pain or swelling. Returning to school as soon as the fever is gone risks spreading the virus, \"until lesions crust\" is the rule for chickenpox, and mumps spreads through saliva and respiratory droplets."
+ },
+ "practice-apgar-score-components-interpretation": {
+  "stem": "At 5 minutes after birth, a newborn has a heart rate of 110/min, slow and irregular respirations, some flexion of the extremities, and a grimace when a catheter is placed in the nose. The trunk is pink and the hands and feet are blue. What is this newborn's Apgar score?",
+  "options": {
+   "a": "5",
+   "b": "6",
+   "c": "7",
+   "d": "8"
+  },
+  "explanation": "Heart rate above 100/min scores 2, slow and irregular breathing 1, some flexion 1, grimace 1, and pink body with blue extremities 1, for a total of 6. A 5-minute score of 4 to 6 is intermediate, so the newborn needs continued support and repeated assessment. Scoring the heart rate as 1 gives 5, and scoring the grimace or tone as 2 gives 7 or more, both of which are errors."
+ },
+ "practice-neonatal-phototherapy-nursing-care": {
+  "stem": "The nurse is caring for a 3-day-old newborn receiving phototherapy for hyperbilirubinemia. Which nursing interventions are appropriate? Select all that apply.",
+  "options": {
+   "a": "Leave only a diaper on and expose as much skin as possible.",
+   "b": "Cover the newborn with a light blanket to prevent chilling.",
+   "c": "Apply opaque eye shields and remove them during feedings or care to check the eyes.",
+   "d": "Turn off the phototherapy lights while a serum bilirubin sample is drawn."
+  },
+  "explanation": "Phototherapy works better when more skin is exposed, so the newborn wears only a diaper. Opaque eye shields protect the retina and are removed periodically to check for discharge or injury. Light breaks down bilirubin in the blood sample and makes the result inaccurate, so the lights are turned off during the blood draw. A blanket would block the light from the skin; warmth is maintained with a radiant warmer or incubator instead."
+ },
+ "practice-nine-month-developmental-milestones": {
+  "stem": "During a 9-month well-child visit, the parent shares several concerns. Which concern should the nurse identify as needing further evaluation?",
+  "options": {
+   "a": "\"When someone new tries to hold my baby, she cries and clings to me.\"",
+   "b": "\"A month ago she could sit by herself, but now she can't stay sitting even when I set her up.\"",
+   "c": "\"She doesn't say 'mama' with meaning yet; she just makes 'mamama' sounds.\"",
+   "d": "\"When she drops a toy, she leans over to look for it.\""
+  },
+  "explanation": "Loss of a skill the child once had is a sign that needs developmental screening and further evaluation at any age, and a 9-month-old is expected to sit without support. Crying with strangers (stranger anxiety) and looking for a dropped object are expected at 9 months. Babbling sounds such as \"mamama\" are normal language development at this age; words with meaning come later."
+ },
+ "practice-toilet-training-readiness-signs": {
+  "stem": "The parent of a 26-month-old child asks whether it is time to start toilet training. Which behaviors indicate that the child is ready? Select all that apply.",
+  "options": {
+   "a": "The diaper stays dry for more than 2 hours after a nap.",
+   "b": "The child goes to a corner, squats, and grunts before having a bowel movement.",
+   "c": "The child keeps playing in a wet diaper without seeming bothered.",
+   "d": "The child follows simple directions such as \"pull down your pants\" and tries to pull them down."
+  },
+  "explanation": "Staying dry for 2 hours or more shows developing bladder control, and squatting or grunting before a bowel movement shows that the child recognizes body signals. Following simple instructions and trying to pull down pants are also readiness signs. Disliking a wet diaper and asking to be changed is a readiness sign, so indifference to a wet diaper suggests the child is not yet ready."
+ },
+ "practice-car-seat-safety-stages": {
+  "stem": "The parent of a 26-month-old child who weighs 13 kg (28.7 lb) asks, \"Now that he's over two, can we turn the car seat to face forward?\" The child is still within the rear-facing limit (18 kg [40 lb]) of the convertible seat. Which response by the nurse is best?",
+  "options": {
+   "a": "\"Yes, switching to forward-facing is recommended after age 2.\"",
+   "b": "\"Keep him rear-facing as long as possible, until he reaches the seat's rear-facing weight or height limit.\"",
+   "c": "\"Once his legs touch the back of the vehicle seat, turn him forward to prevent leg fractures.\"",
+   "d": "\"To keep him rear-facing, install the seat in the front passenger seat so you can see him.\""
+  },
+  "explanation": "Current guidance is based on the seat's limits, not age: children ride rear-facing as long as possible, until they reach the manufacturer's highest rear-facing weight or height. A rear-facing seat spreads crash forces across the whole back and protects the neck and spine. Legs touching the vehicle seat is not a reason to turn the seat, and placing a rear-facing seat in front of an active passenger airbag is very dangerous."
+ },
+ "practice-schizophrenia-delusion-command-voice-safety": {
+  "stem": "A client hospitalized with schizophrenia states, \"The news anchor on TV is sending signals only to me. The voices keep telling me to punish him.\" Which response by the nurse is the priority?",
+  "options": {
+   "a": "\"What are the voices telling you to do right now? Do you feel you have to do what they say?\"",
+   "b": "\"That anchor does not know you. That is not true.\"",
+   "c": "\"Tell me in detail what each signal from the anchor means.\"",
+   "d": "\"Watching TV is confusing you, so please stay in your room today.\""
+  },
+  "explanation": "Voices that tell the client to harm someone are command hallucinations and a safety issue, so the nurse first assesses what the voices command and whether the client intends to obey. Telling the client the belief is false is arguing, which strengthens the delusion and erodes trust. Asking for details of the signals reinforces the delusion. Confining the client to the room isolates them without assessing risk and is not the priority."
+ },
+ "practice-first-episode-psychosis-rule-out-substance": {
+  "stem": "A 17-year-old student is admitted for the first time after several days of not sleeping, talking to himself, and saying \"Someone is watching me.\" Which actions should the nurse consider appropriate during the diagnostic workup? Select all that apply.",
+  "options": {
+   "a": "Ask about recent drug or substance use or withdrawal and complete the prescribed tests.",
+   "b": "Obtain information from family members and teachers about when the symptoms began and how they changed.",
+   "c": "Postpone suicide risk assessment because this is a first episode and the client is young.",
+   "d": "Explain that structural changes on brain imaging can confirm schizophrenia."
+  },
+  "explanation": "No single test confirms schizophrenia, so psychosis caused by substance use, withdrawal, or a medical condition must be ruled out first, and collateral information from others is important to the diagnosis. Young clients with a psychotic episode have a significant suicide risk, so the assessment should not be delayed. Structural brain changes are not specific enough to diagnose schizophrenia."
+ },
+ "practice-defense-mechanism-examples-compare": {
+  "stem": "A nursing student matched defense mechanisms with examples. Which pairs are correct? Select all that apply.",
+  "options": {
+   "a": "Sublimation: an adolescent with strong aggressive urges throws himself into boxing training.",
+   "b": "Projection: an employee scolded by the boss goes home and yells at the children.",
+   "c": "Rationalization: a client who spent living expenses on expensive shoes says, \"Buying on sale actually saves money.\"",
+   "d": "Suppression: memories of childhood abuse stay out of awareness without the person realizing it."
+  },
+  "explanation": "Sublimation channels an unacceptable impulse into a socially accepted activity such as sports, and rationalization gives a plausible-sounding reason for behavior, so those pairs are correct. Taking anger at the boss out on the children shifts the target of the emotion, which is displacement, not projection. Memories pushed out of awareness without the person knowing is repression, which is unconscious; suppression is a conscious decision to set thoughts aside."
+ },
+ "practice-somatic-symptom-disorder-consistent-care": {
+  "stem": "A client who visited many clinics over the past year for headaches, abdominal pain, and fatigue, with no cause found, is diagnosed with somatic symptom disorder. Which approach is most appropriate for the nurse to include in the plan?",
+  "options": {
+   "a": "Request that a full workup be repeated every time the client reports a symptom.",
+   "b": "Repeatedly reassure the client, \"Your tests were normal, so there is nothing to worry about.\"",
+   "c": "Tell the client you know the symptoms are made up so the client can admit it.",
+   "d": "Arrange regularly scheduled visits with a consistent primary care team and reevaluate when new objective findings appear."
+  },
+  "explanation": "In somatic symptom disorder, a consistent primary care clinician who sees the client regularly, checks symptoms, and protects the client from unnecessary tests and procedures is helpful, with reevaluation when symptoms change or objective findings appear. Repeated testing for the same symptoms is discouraged. Saying \"nothing is wrong\" dismisses the client's distress, and confrontation is inappropriate because the symptoms are not intentionally produced."
+ },
+ "practice-conversion-disorder-functional-neuro-care": {
+  "stem": "Right after witnessing a car crash, a client comes to the emergency department stating that both legs suddenly cannot move. Neurologic evaluation has not started yet. Which actions by the nurse are appropriate? Select all that apply.",
+  "options": {
+   "a": "Tell the client, \"You are just shocked from the accident; you could walk if you really wanted to.\"",
+   "b": "Collaborate so that a complete evaluation for neurologic and medical causes is carried out.",
+   "c": "Skip the neurologic assessment because the symptoms are probably stress related.",
+   "d": "Acknowledge that the client's distress is real and respond in a calm, supportive way."
+  },
+  "explanation": "Conversion disorder can be diagnosed only after neurologic and medical causes are thoroughly ruled out, so the evaluation comes first. The symptoms arise unconsciously and are not under the client's control, so a supportive approach that acknowledges real distress is appropriate. Saying the client could walk if they wanted treats the symptom as intentional, and skipping the neurologic assessment could miss a true neurologic disorder."
+ },
+ "practice-factitious-disorder-vs-malingering": {
+  "stem": "A client admitted for recurrent fever of unknown origin is seen injecting tap water into their own IV line. The client has no link to insurance payments, time off work, or other gain. Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "Document the observation objectively, report it to the treatment team, and support a nonjudgmental psychiatric consultation.",
+   "b": "Firmly confront the client: \"I know you are causing your fevers on purpose.\"",
+   "c": "Classify the behavior as malingering because there is no external gain, and inform the family.",
+   "d": "Prepare the client for immediate discharge because deception has been confirmed."
+  },
+  "explanation": "Intentionally producing symptoms without an obvious external reward is characteristic of factitious disorder; a nonpunitive, nonconfrontational approach with early psychiatric consultation helps avoid risky tests and unnecessary treatment. Confrontation tends to provoke anger. Malingering involves a clear external incentive, so it does not fit this situation. Immediate discharge ignores client safety and linkage to care."
+ },
+ "practice-peripheral-iv-infiltration-phlebitis-actions": {
+  "stem": "A client is receiving normal saline through a peripheral IV. The site is pale, cool, and swollen, and the client reports pain there. Which actions should the nurse take? Select all that apply.",
+  "options": {
+   "a": "Stop the infusion, remove the catheter, and check that the tip is intact.",
+   "b": "Flush forcefully with normal saline in case the line is occluded.",
+   "c": "Elevate the extremity, apply a compress per agency protocol, and notify the provider.",
+   "d": "Reinsert a new catheter in the same vein just above the current site because IV access is still needed."
+  },
+  "explanation": "A pale, cool, swollen, painful site indicates infiltration, so the nurse stops the infusion right away, removes the catheter, and checks that it is intact. The nurse then elevates the limb, applies a compress per protocol, and notifies the provider. Flushing pushes more fluid into the tissue. A new IV should be started in a different area, not in the damaged vein."
+ },
+ "practice-ear-drops-pinna-by-age": {
+  "stem": "The nurse is about to instill ear drops in a 2-year-old child with otitis media. Which technique is most appropriate?",
+  "options": {
+   "a": "Instill the drops straight from the refrigerator so the cool sensation eases pain.",
+   "b": "Pull the pinna up and back and aim the drops directly at the eardrum.",
+   "c": "Pull the pinna down and back and let room-temperature drops run along the wall of the ear canal.",
+   "d": "Wipe inside the ear canal with a cotton swab right after instilling the drops."
+  },
+  "explanation": "In children younger than 3 years, the ear canal is shorter and more horizontal, so the pinna is pulled down and back, and the drops are directed along the canal wall. Cold drops can cause dizziness and nausea, so they are warmed to about room temperature. Pulling up and back is for children 3 and older and adults, and drops should not be aimed directly at the eardrum. Cotton swabs should not be placed in the ear."
+ },
+ "practice-eye-drops-ointment-instillation": {
+  "stem": "A client has prescriptions for glaucoma eye drops and an antibiotic eye ointment in the same eye. Which actions by the nurse are correct? Select all that apply.",
+  "options": {
+   "a": "Drop the medication directly onto the center of the cornea for better absorption.",
+   "b": "Instill the drops into the conjunctival sac formed by pulling down the lower lid.",
+   "c": "Give the eye drops first, then apply the ointment along the inside of the lower lid.",
+   "d": "If the dropper tip touches the eye, wipe it with an alcohol pad and keep using it."
+  },
+  "explanation": "Eye drops go into the conjunctival sac formed by pulling down the lower lid, and when drops and ointment are ordered for the same eye, the drops are given first and the ointment second. Dropping medication onto the cornea can irritate or injure it. The dropper tip should not touch anything, and wiping or rinsing it for reuse does not meet contamination-prevention principles."
+ },
+ "practice-hypercalcemia-signs-fluid-first": {
+  "stem": "A client with breast cancer and bone metastases is confused, constipated, and has polyuria. The serum calcium is 13.4 mg/dL, and there is no history of heart failure. Which prescription does the nurse expect to implement first?",
+  "options": {
+   "a": "Oral calcium and vitamin D supplements",
+   "b": "Oral hydrochlorothiazide",
+   "c": "Strict bed rest to prevent falls",
+   "d": "IV normal saline"
+  },
+  "explanation": "Clients with hypercalcemia are often volume depleted from polyuria, so if there is no heart failure, rehydration with IV normal saline is the first step, followed as needed by a loop diuretic and a bisphosphonate. Calcium and vitamin D supplements raise calcium further. Thiazides reduce calcium excretion and can cause hypercalcemia. Immobilization releases more calcium from bone, so strict bed rest is not appropriate."
+ },
+ "practice-selegiline-maob-safety-teaching": {
+  "stem": "Selegiline 5 mg twice daily is added for a client with Parkinson disease who takes levodopa/carbidopa. Which teaching points are appropriate? Select all that apply.",
+  "options": {
+   "a": "If you feel down, you may also take the SSRI antidepressant you have at home.",
+   "b": "Do not take more than 10 mg a day, even if the effect seems insufficient.",
+   "c": "This drug is enough on its own, so you may stop levodopa/carbidopa yourself.",
+   "d": "Always tell the prescriber that you take selegiline when you are prescribed a pain medication."
+  },
+  "explanation": "Above 10 mg a day, selegiline loses MAO-B selectivity and the risk of a tyramine-related hypertensive reaction increases, so the recommended dose should not be exceeded. Meperidine is contraindicated and caution extends to other opioids, so the client should disclose selegiline use when given pain medication. Selegiline is an adjunct to levodopa with no evidence of benefit alone. Combining it with an SSRI has caused severe CNS toxicity and should be avoided."
+ },
+ "practice-thrombolytic-vs-anticoagulant-bleeding-care": {
+  "stem": "The nurse is caring for a client receiving IV alteplase for an acute myocardial infarction. Which nursing action is most appropriate?",
+  "options": {
+   "a": "Give the prescribed analgesic for chest pain by intramuscular injection.",
+   "b": "Perform a new venipuncture each time blood work is needed.",
+   "c": "Avoid IM injections and unnecessary punctures, and frequently check puncture sites, urine, and level of consciousness for bleeding.",
+   "d": "Start bleeding monitoring after the infusion ends because alteplase only prevents new clots."
+  },
+  "explanation": "Thrombolytics dissolve existing clots, so bleeding is the most important adverse effect, especially at puncture sites. The nurse avoids IM injections and unnecessary punctures and monitors frequently for signs of bleeding. IM injections and repeated venipunctures increase bleeding risk. Alteplase is a clot-dissolving drug, not a preventive one, and bleeding monitoring begins as soon as the infusion starts."
+ },
+ "practice-clopidogrel-antiplatelet-teaching": {
+  "stem": "A client taking clopidogrel after coronary stent placement makes several statements. Which statement indicates a need for further teaching?",
+  "options": {
+   "a": "\"I will call right away if my stools turn black.\"",
+   "b": "\"I will talk with the prescriber before my tooth extraction next month.\"",
+   "c": "\"When my back hurts, I will ask about alternatives to ibuprofen.\"",
+   "d": "\"If I bruise a lot, I can skip the pill for a few days and then restart it.\""
+  },
+  "explanation": "Stopping clopidogrel without provider direction increases the risk of cardiovascular events such as stent thrombosis, so skipping doses because of bruising needs further teaching; bleeding should be reported while the drug is continued as directed. Reporting black stools, consulting the prescriber before a procedure, and avoiding NSAIDs that increase bleeding risk all show correct understanding."
+ },
+ "practice-hydrochlorothiazide-adverse-effect-teaching": {
+  "stem": "The nurse is teaching a client newly prescribed hydrochlorothiazide for hypertension. Which symptoms should the nurse tell the client to report right away? Select all that apply.",
+  "options": {
+   "a": "Leg muscle cramps with marked weakness and an irregular heartbeat",
+   "b": "Urinating more often than usual during the first few days",
+   "c": "Sudden redness, swelling, and severe pain in the big toe",
+   "d": "Sudden eye pain or a change in vision"
+  },
+  "explanation": "Muscle cramps, weakness, and an irregular heartbeat suggest hypokalemia; sudden pain and redness in the big toe suggest a gout flare; and sudden eye pain or vision change is also an adverse effect to report promptly. More frequent urination after starting a diuretic is an expected effect, not one that needs urgent reporting."
+ },
+ "practice-veracity-family-requests-nondisclosure": {
+  "stem": "A 78-year-old client with decision-making capacity is diagnosed with pancreatic cancer. The client's daughter asks the nurse, \"Please never tell my mother it is cancer; she will be devastated.\" Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "\"If that is what the family wants, I will tell her it is gastritis.\"",
+   "b": "\"I understand you do not want her to be hurt. Let's find out how much your mother wants to know about her condition, and I will discuss this with her physician.\"",
+   "c": "\"Patients have a right to know, so I will tell your mother the diagnosis right now.\"",
+   "d": "\"That decision belongs to the family, so I will do as you wish.\""
+  },
+  "explanation": "For a client with decision-making capacity, whether information is withheld depends on the client's own wishes, not the family's, so the nurse acknowledges the daughter's concern, helps determine how much the client wants to know, and involves the physician. Giving a false diagnosis violates veracity. Disclosing the diagnosis alone and immediately ignores the client's readiness and team discussion. Handing the decision to the family violates the client's autonomy."
+ },
+ "practice-rsv-contact-precautions-assignment": {
+  "stem": "A pediatric nurse is caring for an 8-month-old infant admitted with RSV bronchiolitis. Which additional client is most appropriate to assign to this nurse?",
+  "options": {
+   "a": "A 6-year-old with neutropenia after chemotherapy",
+   "b": "A 10-year-old in traction for a femur fracture",
+   "c": "A 3-month-old preterm infant with congenital heart disease",
+   "d": "A 4-year-old recovering from a bone marrow transplant"
+  },
+  "explanation": "RSV spreads easily on hands and contaminated surfaces, so the nurse caring for a client with RSV should be assigned clients at low risk of severe disease if infected. A school-age child in traction for a fracture has normal immunity and is the most appropriate assignment. A child with neutropenia, a preterm infant with congenital heart disease, and a child after bone marrow transplant are all at high risk of severe RSV."
+ },
+ "practice-hepatitis-c-blood-transmission-room": {
+  "stem": "A client with chronic hepatitis C is admitted to a medical unit. Which statements about infection control and client teaching should the nurse consider correct? Select all that apply.",
+  "options": {
+   "a": "Standard precautions are used, and the client may share a room with another client.",
+   "b": "Teach the client not to share razors or toothbrushes with family members.",
+   "c": "Provide separate disposable dishes because the virus spreads through eating utensils.",
+   "d": "Recommend that family members receive the hepatitis C vaccine."
+  },
+  "explanation": "Hepatitis C spreads through blood, so only standard precautions are needed in the hospital and the client may share a room. Personal items that may contact blood, such as razors and toothbrushes, should not be shared. Sharing eating utensils does not spread the virus, so disposable dishes are unnecessary, and there is no vaccine for hepatitis C."
+ },
+ "practice-latex-fruit-cross-reactivity-screening": {
+  "stem": "During a preoperative assessment for orthopedic surgery, a client says, \"I have no drug allergies, but my lips swell and itch when I eat bananas or kiwi.\" Which action should the nurse take first?",
+  "options": {
+   "a": "Document \"no known allergies\" because the client has no drug allergies.",
+   "b": "Ask whether the client has reacted to latex, document a possible latex allergy, and notify the surgical team.",
+   "c": "Ask the dietary department to remove only bananas and kiwi from the postoperative diet.",
+   "d": "Instruct the client to take an antihistamine on the morning of surgery."
+  },
+  "explanation": "Allergies to fruits such as banana and kiwi can cross-react with latex and are a clue to latex allergy. Because surgery involves latex exposure through gloves, catheters, and other items, the priority is to ask about latex reactions and alert the team so a latex-free environment can be prepared. Recording no allergies or adjusting only the diet misses the risk of intraoperative anaphylaxis. Telling the client to take a medication without a prescription is outside the nurse's independent scope."
+ },
+ "practice-do-not-crush-extended-release-enteric": {
+  "stem": "The nurse is preparing morning medications for a client who has difficulty swallowing pills after a stroke. Which medications should the nurse not crush? Select all that apply.",
+  "options": {
+   "a": "Nifedipine extended-release (ER) tablet",
+   "b": "Scored immediate-release acetaminophen tablet",
+   "c": "Enteric-coated aspirin",
+   "d": "Sublingual nitroglycerin tablet"
+  },
+  "explanation": "Crushing an extended-release tablet can release the whole dose at once and cause serious adverse effects, and crushing an enteric-coated tablet breaks the coating and changes how the drug works or is absorbed. A sublingual tablet is designed to dissolve and absorb under the tongue, so it is not crushed or swallowed. An immediate-release acetaminophen tablet can be crushed and mixed with an easy-to-swallow food."
+ },
+ "practice-fentanyl-transdermal-patch-heat-disposal": {
+  "stem": "The nurse is teaching a client with cancer pain and the family about a newly applied fentanyl transdermal patch. Which teaching points are correct? Select all that apply.",
+  "options": {
+   "a": "Placing an electric heating pad over the patch makes it work better when back pain is severe.",
+   "b": "Clean the application site with clear water only, without soap or alcohol, and let it dry completely before applying.",
+   "c": "Fold a used patch so the sticky sides stick together, dispose of it right away as directed, and keep it out of children's reach.",
+   "d": "If the patch is too large, it can be cut in half with scissors."
+  },
+  "explanation": "Cleaning the site with clear water only and letting it dry keeps absorption consistent, and used patches still contain drug, so they are folded adhesive-to-adhesive, disposed of promptly, and kept away from children. Heat over the patch increases fentanyl release and can cause an overdose with respiratory depression. A patch that has been cut or damaged must not be used."
+ },
+ "practice-living-will-vs-health-care-poa": {
+  "stem": "An alert client with decision-making capacity has a living will stating \"I do not want mechanical ventilation\" and has named their son as health care agent. Today the client says, \"I changed my mind. If needed, I would like to try ventilation for a short time.\" Which action by the nurse is most appropriate?",
+  "options": {
+   "a": "Continue to follow the written living will refusing ventilation because it takes priority.",
+   "b": "Call the son, as health care agent, to make the final decision.",
+   "c": "Respect and document the client's current wishes, and notify the physician so the documents can be updated.",
+   "d": "Explain that a court process is required to change a living will."
+  },
+  "explanation": "Advance directives take effect only when the client loses the capacity to decide, and a client with capacity may change their mind at any time. The nurse documents the current wishes and notifies the physician so the documents can be updated. Placing the written document above current wishes, or having the agent decide for a capable client, violates autonomy. A court process is not needed to change the document."
+ },
+ "practice-hospice-eligibility-comfort-care": {
+  "stem": "The family of a client with end-stage heart failure asks about hospice. Which statements about hospice under Medicare are correct? Select all that apply.",
+  "options": {
+   "a": "Treatment aimed at curing the heart failure continues to be covered along with hospice.",
+   "b": "A physician must certify a life expectancy of 6 months or less if the illness runs its usual course.",
+   "c": "Hospice ends automatically after 6 months regardless of the client's condition.",
+   "d": "Short-term inpatient respite care is included so family caregivers can rest."
+  },
+  "explanation": "Hospice requires physician certification of a life expectancy of 6 months or less, and it includes short-term inpatient respite care for caregivers. Hospice does not end automatically at 6 months; with recertification it continues in 60-day periods. Once hospice is elected, treatment intended to cure the terminal illness is not covered, and care focuses on comfort."
+ },
+ "practice-social-worker-case-manager-referral": {
+  "stem": "A client readmitted with heart failure says, \"The pills are so expensive that I took my diuretic only every other day. I also don't understand my insurance.\" To which team member should the nurse refer the client?",
+  "options": {
+   "a": "Social worker",
+   "b": "Physical therapist",
+   "c": "Occupational therapist",
+   "d": "Speech therapist"
+  },
+  "explanation": "Medication costs and health insurance problems are social and financial issues, so the social worker, who connects clients with community resources and insurance, is most appropriate. Physical therapists address mobility and gait, occupational therapists address activities of daily living, adaptive devices, and home safety, and speech therapists address swallowing and communication."
+ },
+ "practice-quality-improvement-pdsa-first-step": {
+  "stem": "A medical unit has reported more falls over the past few months. The nurse manager wants to start a quality improvement (QI) project. What should be done first?",
+  "options": {
+   "a": "Immediately place bed alarms on all clients.",
+   "b": "Set the improvement goal (for example, a 10% reduction in falls within 1 year), the measures, and a data collection schedule.",
+   "c": "Discipline the staff members involved in the falls.",
+   "d": "Design a randomized controlled trial to develop a new fall-prevention method."
+  },
+  "explanation": "QI follows the Plan-Do-Study-Act (PDSA) cycle, and in the first step, Plan, the team decides what will be measured, the goal and timeline, and how data will be collected. Implementing an intervention without a plan makes it impossible to judge its effect. Discipline does not fit QI, which aims to improve systems. A randomized controlled trial that generates new knowledge is research, not QI."
+ },
+ "practice-home-health-visit-prioritization": {
+  "stem": "A home health nurse reviews the four clients scheduled for visits today. Which client should the nurse visit first?",
+  "options": {
+   "a": "A client with stable type 2 diabetes scheduled for review of insulin pen technique",
+   "b": "A client who needs a scheduled dressing change for a sacral pressure injury",
+   "c": "A client with long-standing osteoarthritis who reports the usual knee stiffness",
+   "d": "A client with COPD who called to report more shortness of breath since this morning and sputum that has turned green"
+  },
+  "explanation": "Worsening dyspnea and changed sputum in a client with COPD are a new, acute change affecting breathing and a decline from baseline, so this client is seen first. Teaching for a client with stable diabetes and a scheduled dressing change are routine care, and the usual stiffness of osteoarthritis is an expected chronic symptom that can wait."
+ },
+ "practice-sepsis-first-hour-priorities": {
+  "stem": "A 78-year-old client admitted with pneumonia becomes suddenly confused this morning. Temperature is 100.9°F (38.6°C), heart rate 118/min, respiratory rate 26/min, blood pressure 92/54 mm Hg, and serum lactate 3.4 mmol/L. After receiving sepsis orders, which actions should the nurse take? Select all that apply.",
+  "options": {
+   "a": "Obtain blood cultures before giving the antibiotic.",
+   "b": "Hold the antibiotic until blood culture results are available.",
+   "c": "Rapidly infuse the prescribed isotonic crystalloid and reassess blood pressure, urine output, and lung sounds.",
+   "d": "Start the norepinephrine infusion before giving any fluid."
+  },
+  "explanation": "Cultures are drawn before antibiotics, but antibiotics are not delayed for them and should ideally start within 1 hour of recognizing sepsis. Hypotension and an elevated lactate indicate poor tissue perfusion, so crystalloid is given rapidly and the client is reassessed for blood pressure, urine output, and signs of pulmonary edema. Waiting for culture results is a dangerous delay. Vasopressors are used when hypotension persists after adequate fluid resuscitation."
+ },
+ "practice-multiple-sclerosis-heat-relapse-teaching": {
+  "stem": "The nurse has taught a client with relapsing-remitting multiple sclerosis about self-management. Which statement by the client indicates a need for further teaching?",
+  "options": {
+   "a": "\"If my symptoms flare briefly on a hot day, I'll cool off somewhere cool.\"",
+   "b": "\"Exercise makes the disease progress faster, so I should rest in bed as much as possible.\"",
+   "c": "\"Smoking is bad for this disease, so I'm going to try to quit.\"",
+   "d": "\"I'll bathe in lukewarm water instead of hot water.\""
+  },
+  "explanation": "Regular exercise helps conditioning, spasticity, and mood even in advanced multiple sclerosis, so avoiding exercise needs correction. A rise in body temperature temporarily worsens symptoms, so cooling off and avoiding hot baths are appropriate. Quitting smoking is also recommended."
+ },
+ "practice-malignant-hyperthermia-dantrolene": {
+  "stem": "During induction of general anesthesia, a client develops jaw rigidity right after receiving succinylcholine. End-tidal carbon dioxide is rising rapidly and the heart rate is 132/min. Temperature is 99.3°F (37.4°C). Which action should the nurse anticipate first?",
+  "options": {
+   "a": "Measure the temperature every 15 minutes to see whether it exceeds 104°F (40°C).",
+   "b": "Stop the inhaled anesthetic immediately and prepare to give IV dantrolene.",
+   "c": "Give an acetaminophen suppository to prevent fever.",
+   "d": "Prepare IV verapamil to slow the heart rate."
+  },
+  "explanation": "Jaw rigidity, rising end-tidal CO2, and tachycardia are early signs of malignant hyperthermia; high fever appears later, so waiting for the temperature to rise delays treatment. Stopping the triggering agent and giving dantrolene come first. Antipyretics do not treat heat produced by runaway muscle metabolism, and calcium channel blockers such as verapamil should be avoided in this situation."
+ },
+ "practice-pheochromocytoma-alpha-blockade-first": {
+  "stem": "The nurse is caring for a client with pheochromocytoma who is scheduled for adrenalectomy. Which actions belong in the plan of care? Select all that apply.",
+  "options": {
+   "a": "Palpate the abdomen deeply to estimate the size of the tumor.",
+   "b": "Verify that the prescribed alpha-blocker was started before the beta-blocker.",
+   "c": "Check blood glucose after the tumor is removed because hypoglycemia can occur.",
+   "d": "Measure and report the blood pressure right away if the client reports sudden headache, sweating, and palpitations."
+  },
+  "explanation": "Giving a beta-blocker without prior alpha blockade can paradoxically raise blood pressure, so the alpha-blocker comes first. After tumor removal, catecholamine levels drop abruptly and hypotension and hypoglycemia can occur, so glucose is monitored. Headache, sweating, and palpitations suggest a hypertensive paroxysm that requires an immediate blood pressure check and report. Palpating the tumor or compressing the abdomen can trigger a paroxysm."
+ },
+ "practice-neurogenic-shock-vs-hypovolemic": {
+  "stem": "A client with a C6 spinal cord injury from a motorcycle crash arrives in the emergency department. Blood pressure is 84/48 mm Hg, heart rate is 48/min, and the skin of the extremities is warm and dry. Which interpretation by the nurse is most accurate?",
+  "options": {
+   "a": "These are classic findings of hypovolemic shock from bleeding.",
+   "b": "These findings indicate neurogenic shock from loss of sympathetic signals.",
+   "c": "This is spinal shock, a loss of reflexes unrelated to circulation.",
+   "d": "These findings indicate the onset of autonomic dysreflexia."
+  },
+  "explanation": "Hypotension, bradycardia, and warm, dry skin are hallmarks of neurogenic shock caused by loss of sympathetic function after cervical cord injury. Hypovolemic shock causes tachycardia with cool, clammy skin. Spinal shock is a temporary loss of reflexes and muscle tone, and autonomic dysreflexia is characterized by severe hypertension."
+ },
+ "practice-norepinephrine-infusion-extravasation": {
+  "stem": "A client in septic shock is receiving an IV norepinephrine infusion after fluid resuscitation. Which actions by the nurse are appropriate? Select all that apply.",
+  "options": {
+   "a": "If the infusion site becomes pale and cool, stop the infusion at that site and obtain and prepare a prescription for local phentolamine infiltration.",
+   "b": "Measure blood pressure every 2 minutes until the target pressure is reached.",
+   "c": "Turn the infusion off all at once when a discontinuation order is received.",
+   "d": "Conclude that perfusion is adequate once blood pressure is normal, even if urine output falls."
+  },
+  "explanation": "Extravasation is treated as soon as possible by infiltrating the ischemic area with phentolamine to prevent necrosis, and blood pressure is checked every 2 minutes until the target is reached. Abrupt discontinuation can cause marked hypotension, so the rate is reduced gradually. Intense vasoconstriction can reduce renal perfusion even when blood pressure looks normal, so falling urine output must be reported."
+ },
+ "practice-zolpidem-complex-sleep-behaviors": {
+  "stem": "A client taking zolpidem says, \"I took my pill and went to bed last night, and this morning I found I'd eaten food from the refrigerator. I don't remember it at all.\" Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "\"That's common, so try taking half a tablet tonight.\"",
+   "b": "\"Stop taking this medicine and let the prescriber know right away.\"",
+   "c": "\"Taking the pill after a full dinner will make that less likely.\"",
+   "d": "\"If you didn't drink alcohol with it, there's nothing to worry about.\""
+  },
+  "explanation": "Activity during sleep that the client cannot remember is a complex sleep behavior; zolpidem should be stopped immediately and the prescriber notified, and the drug is contraindicated afterward. Continuing at a lower dose is not safe, and taking it right after a meal only delays its effect. These behaviors can occur at recommended doses without alcohol."
+ },
+ "practice-epoetin-hemoglobin-target-bp": {
+  "stem": "It is time to give epoetin alfa to a client with chronic kidney disease on hemodialysis. In which situations should the nurse hold the dose and check with the prescriber first? Select all that apply.",
+  "options": {
+   "a": "Blood pressure today is 188/108 mm Hg and has not been controlled with the client's usual medications.",
+   "b": "The most recent hemoglobin is 11.8 g/dL.",
+   "c": "Transferrin saturation is 15%, and the client is receiving prescribed iron supplementation along with the drug.",
+   "d": "The most recent hemoglobin is 9.2 g/dL."
+  },
+  "explanation": "Uncontrolled hypertension is a contraindication, so the dose is held and reported. A hemoglobin above 11 g/dL increases the risk of cardiovascular events and thrombosis and calls for a dose reduction or interruption. Iron supplementation when transferrin saturation is below 20% is recommended care, and a hemoglobin of 9.2 g/dL is in the range that warrants treatment."
+ },
+ "practice-rabies-post-exposure-prophylaxis": {
+  "stem": "An adult who has never received rabies vaccine was bitten on the hand by a raccoon and will receive rabies post-exposure prophylaxis. Which actions by the nurse are appropriate? Select all that apply.",
+  "options": {
+   "a": "Wash the bite wound immediately and thoroughly with soap and water.",
+   "b": "Infiltrate the prescribed HRIG into and around the wound as much as possible and give any remainder at a site away from the vaccine.",
+   "c": "Mix the first vaccine dose with HRIG in the same syringe and inject it into the gluteal muscle.",
+   "d": "Explain that one dose of vaccine today is enough."
+  },
+  "explanation": "Immediate washing with soap and water is the first step, and HRIG is infiltrated into and around the wound as much as possible with any remainder given at a site distant from the vaccine. HRIG and vaccine are never given in the same syringe or site, and the vaccine goes in the deltoid, not the gluteal area. A previously unvaccinated person receives 4 doses on days 0, 3, 7, and 14."
+ },
+ "practice-recombinant-zoster-vaccine-adults": {
+  "stem": "A 58-year-old client who had shingles 3 years ago asks whether the recombinant zoster vaccine is needed. The client has no current rash and normal immune function. Which response by the nurse is best?",
+  "options": {
+   "a": "\"Since you've already had shingles, you don't need the vaccine.\"",
+   "b": "\"We'll check a varicella antibody test first and decide based on the result.\"",
+   "c": "\"It's recommended even after a previous episode, and it's given as two doses 2 to 6 months apart.\"",
+   "d": "\"One dose gives you lifelong immunity.\""
+  },
+  "explanation": "The recombinant zoster vaccine is recommended for adults 50 and older regardless of a prior shingles episode and is given as 2 doses 2 to 6 months apart. No waiting period is needed unless shingles is currently active. Screening for varicella history or antibody testing is unnecessary and not recommended, and a single dose does not complete the series."
+ },
+ "practice-amniotic-fluid-embolism-triad": {
+  "stem": "A client undergoing labor induction suddenly says, \"I can't breathe,\" and becomes cyanotic right after rupture of membranes. Blood pressure is 70/40 mm Hg and oxygen saturation is 82%, and shortly afterward blood begins oozing from the IV site. What should the nurse do first?",
+  "options": {
+   "a": "Call for emergency help, give oxygen, and begin airway and circulatory support.",
+   "b": "Apply pressure to the IV site and start a new IV line at another site.",
+   "c": "Double the oxytocin infusion rate to reduce bleeding.",
+   "d": "Take vital signs every 15 minutes until coagulation results are available."
+  },
+  "explanation": "Sudden hypoxia, hypotension, and subsequent bleeding from coagulopathy during labor suggest amniotic fluid embolism, which can rapidly progress to cardiac arrest. The first priority is to call the team and support oxygenation, airway, and circulation. Bleeding at the IV site reflects the coagulopathy and is not the first priority, and increasing oxytocin on the nurse's own initiative is inappropriate. Waiting for lab results is a fatal delay."
+ },
+ "practice-toxoplasmosis-prevention-pregnancy": {
+  "stem": "A client at 10 weeks' gestation has two cats and asks what precautions to take. Which teaching points are appropriate? Select all that apply.",
+  "options": {
+   "a": "Have another household member clean the litter box daily if possible.",
+   "b": "The cats must be rehomed during the pregnancy.",
+   "c": "Cook meat thoroughly and wear gloves when gardening.",
+   "d": "Keep the cats indoors and do not feed them raw meat."
+  },
+  "explanation": "Someone else should clean the litter box daily if possible; if the client must do it, gloves and handwashing are needed. Undercooked meat and soil are also sources, so meat is cooked thoroughly and gloves are worn for gardening. Keeping cats indoors and not feeding them raw meat lowers the cats' chance of infection. Giving up the cats is not necessary."
+ },
+ "practice-newborn-erythromycin-eye-prophylaxis": {
+  "stem": "The parents of a newborn delivered by planned cesarean birth ask, \"Since the baby was born by surgery, the eye ointment isn't needed, right?\" Which response by the nurse is best?",
+  "options": {
+   "a": "\"That's right. The baby didn't pass through the birth canal, so it can be skipped.\"",
+   "b": "\"We skip it if the mother's STI tests were negative.\"",
+   "c": "\"We can apply the eye ointment when the baby is discharged.\"",
+   "d": "\"It's a preventive measure given to every newborn as soon as possible, regardless of how the baby was born.\""
+  },
+  "explanation": "Erythromycin eye prophylaxis is given to all newborns, whether born vaginally or by cesarean, as soon as possible after birth and no later than 24 hours. It is not omitted based on the birth method or maternal test results, and waiting until discharge misses the recommended timing."
+ },
+ "practice-acute-rheumatic-fever-prophylaxis": {
+  "stem": "A 9-year-old who had a sore throat 3 weeks ago is admitted with fever and joint pain that moves between the knees and elbows and is diagnosed with acute rheumatic fever. Which finding should the nurse report to the health care provider immediately?",
+  "options": {
+   "a": "The child says the knee hurt yesterday and the elbow hurts today.",
+   "b": "Temperature is 100.4°F (38.0°C).",
+   "c": "A new heart murmur and shortness of breath when lying flat.",
+   "d": "A non-itchy, ring-shaped red rash on the trunk that appeared briefly and faded."
+  },
+  "explanation": "A new murmur with orthopnea suggests carditis and heart failure, the most important complication of rheumatic fever, and requires immediate reporting. Migratory large-joint pain, fever, and a transient non-itchy ring-shaped rash (erythema marginatum) are expected findings."
+ },
+ "practice-needlestick-exposure-first-steps": {
+  "stem": "A nurse sustains a needlestick to the finger while discarding a used needle. What should the nurse do first?",
+  "options": {
+   "a": "Wash the puncture site with soap and water.",
+   "b": "Check the client's HIV and hepatitis test results in the medical record.",
+   "c": "Complete an incident report after the shift ends.",
+   "d": "Squeeze the wound to make it bleed and soak it in alcohol."
+  },
+  "explanation": "The first step after a needlestick is to wash the site with soap and water, then report immediately and get a medical evaluation. Checking the client's record first or reporting after the shift delays post-exposure prophylaxis. Squeezing the wound or soaking it in a disinfectant is not a recommended step."
+ },
+ "practice-nurse-social-media-confidentiality": {
+  "stem": "Which statements about a nurse's use of social media are correct? Select all that apply.",
+  "options": {
+   "a": "Using only the room number and diagnosis instead of the client's name is not a breach of confidentiality.",
+   "b": "Even on an account set to friends only, the nurse does not post content that could identify a client.",
+   "c": "A post deleted a few hours later can still be retrieved and used as evidence.",
+   "d": "A nurse who finds that a coworker posted a client photo reports it according to facility policy."
+  },
+  "explanation": "Privacy settings do not guarantee privacy, and deleted posts remain on servers and can be discoverable in court. A breach of confidentiality by a coworker should be reported promptly. A room number or diagnosis can still identify a client, so omitting the name does not prevent a breach."
+ },
+ "practice-professional-boundaries-red-flags": {
+  "stem": "Which behaviors by a nurse caring for a client with a long hospital stay suggest a professional boundary problem that requires the charge nurse to intervene? Select all that apply.",
+  "options": {
+   "a": "The nurse gave the client a personal phone number and said, \"Don't tell the other nurses.\"",
+   "b": "The nurse met the client's family for dinner after work.",
+   "c": "The nurse answered the client's questions about the medication schedule after discharge.",
+   "d": "The nurse refused to let another nurse be assigned, saying, \"I'm the only one who really understands this client.\""
+  },
+  "explanation": "Keeping secrets with a client, meeting the client or family outside the care setting, and believing that only you understand the client are red flags for overinvolvement. Because maintaining boundaries is the nurse's responsibility, the charge nurse intervenes to review the relationship. Explaining the post-discharge medication schedule is part of a normal therapeutic relationship."
+ },
+ "practice-ocd-exposure-response-prevention": {
+  "stem": "A client with obsessive-compulsive disorder who washes the hands dozens of times a day because of contamination fears is starting exposure and response prevention. Which explanation of this therapy is most accurate?",
+  "options": {
+   "a": "\"You'll be gradually exposed to situations that cause anxiety while resisting handwashing, and the anxiety will lessen over time.\"",
+   "b": "\"You'll practice washing right away whenever you feel the urge so the anxiety drops quickly.\"",
+   "c": "\"We'll change your surroundings so you avoid everything that might be contaminated.\"",
+   "d": "\"Starting today, handwashing is completely banned and you'll hold back by willpower.\""
+  },
+  "explanation": "Exposure and response prevention gradually exposes the client to anxiety-provoking triggers while the client refrains from rituals, so anxiety declines through habituation. Washing immediately or avoiding all triggers maintains the obsessive-compulsive cycle. An abrupt total ban without graded steps does not follow the principle of gradual exposure."
+ },
+ "practice-prolonged-grief-vs-normal-grief": {
+  "stem": "A 52-year-old client whose spouse died in a car crash 14 months ago says at a routine visit, \"All I think about every day is my husband. It feels like part of me died too. I quit my job and I don't see anyone.\" Which action by the nurse is most appropriate?",
+  "options": {
+   "a": "Reassure the client, \"It will get better naturally with more time.\"",
+   "b": "Ask directly about suicidal thoughts and refer the client to a mental health professional.",
+   "c": "Encourage the client to start a new hobby to stay busy.",
+   "d": "Document the findings as normal grief and reassess at the next visit."
+  },
+  "explanation": "More than a year after the loss, daily preoccupation with the deceased, feeling that part of oneself died, social withdrawal, and impaired functioning suggest prolonged grief. Prolonged grief can cause suicidal thoughts, so the nurse asks directly about suicide and connects the client to treatment. False reassurance, redirecting, or simply observing delays needed evaluation and care."
+ },
+ "practice-antisocial-personality-disorder-features": {
+  "stem": "The nurse reviews data for a 24-year-old man undergoing psychiatric evaluation after an assault. Which findings support antisocial personality disorder? Select all that apply.",
+  "options": {
+   "a": "He shows no remorse, saying, \"He looked at me the wrong way first, so he deserved it.\"",
+   "b": "He has a record of repeated theft, cruelty to animals, and truancy starting around age 13.",
+   "c": "He threatens to harm himself at every shift change because he fears being abandoned.",
+   "d": "He used aliases to borrow money from several people and never paid it back."
+  },
+  "explanation": "Blaming the victim without remorse, evidence of conduct disorder before age 15, and deceit and irresponsibility for personal gain are features of antisocial personality disorder. Threatening self-harm out of fear of abandonment is manipulation to obtain nurturing, which is more consistent with borderline personality disorder."
+ },
+ "practice-hypospadias-circumcision-delay": {
+  "stem": "A newborn examination shows the urethral opening on the underside of the penis. The parents ask for a circumcision before discharge. Which response by the nurse is best?",
+  "options": {
+   "a": "\"Circumcision will also correct the opening, so we'll do it today.\"",
+   "b": "\"Circumcision is delayed until a pediatric urologist evaluates the baby because it can affect the repair.\"",
+   "c": "\"Circumcision and the repair are done together at age 3 or 4 after toilet training.\"",
+   "d": "\"The opening will move to the tip on its own as he grows.\""
+  },
+  "explanation": "With hypospadias, circumcision can make later repair more difficult, so it is delayed until a pediatric urologist or surgeon evaluates the infant. Circumcision does not correct the opening, and the opening does not move on its own. Repair is preferably done starting around 6 months, before walking and toilet training."
+ },
+ "practice-infant-dehydration-oral-rehydration": {
+  "stem": "The nurse taught home care to the parents of an 8-month-old with diarrhea and vomiting. Which statements by the parents indicate that the teaching was effective? Select all that apply.",
+  "options": {
+   "a": "\"We'll give small amounts of oral rehydration solution often.\"",
+   "b": "\"We'll stop the formula and give only apple juice until the diarrhea stops.\"",
+   "c": "\"If there are fewer wet diapers than usual or no tears when crying, we'll call right away.\"",
+   "d": "\"We'll mix the formula as usual and give smaller amounts more often.\""
+  },
+  "explanation": "Oral rehydration solution is given in small, frequent amounts, formula is continued without diluting it, and signs of dehydration such as fewer wet diapers or no tears require prompt care. Stopping feeds or giving fruit juice can worsen dehydration and diarrhea."
+ },
+ "practice-clean-catch-urine-specimen": {
+  "stem": "The nurse taught a female client with a suspected urinary tract infection how to collect a urine culture specimen. Which statement by the client shows correct understanding?",
+  "options": {
+   "a": "\"I'll fill the cup with the first part of my first morning urine.\"",
+   "b": "\"I'll clean the urethral opening, let the first few drops go into the toilet, and then collect the midstream urine.\"",
+   "c": "\"I won't clean first, because cleaning removes the germs and makes the result wrong.\"",
+   "d": "\"After I finish, I'll scoop the urine out of the toilet into the cup.\""
+  },
+  "explanation": "A clean-catch midstream specimen is collected by cleaning the urethral opening, letting the first few drops flush the urethra, and catching the midstream urine in a sterile cup. Collecting the first portion, urine from the toilet, or urine without cleaning introduces surrounding bacteria and contaminates the culture."
+ },
+ "practice-incidence-vs-prevalence": {
+  "stem": "A community health nurse reviews 5 years of local HIV data. The number of new diagnoses each year stayed about the same, but deaths fell sharply with new treatment and the proportion of people living with HIV rose steadily. Which interpretation is most accurate?",
+  "options": {
+   "a": "Incidence has increased, so prevention programs for new infections must be expanded urgently.",
+   "b": "Incidence stayed similar while prevalence increased because people are living longer.",
+   "c": "The rise in prevalence means new infections have increased.",
+   "d": "Both incidence and prevalence have decreased."
+  },
+  "explanation": "Prevalence includes both new and existing cases, so it rises when people live longer without a cure even if the number of new cases (incidence) is unchanged. New diagnoses were stable, so incidence did not increase, and a rise in prevalence does not by itself mean more new infections."
  }
 }

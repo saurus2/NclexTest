@@ -28,6 +28,7 @@ test('filters, groups and restarts a growing wrong-answer list', async ({ page }
   await page.getByRole('group', { name: '빠른 필터' }).getByRole('button', { name: '복수 선택' }).click()
   await expect(page.locator('.review-summary')).toHaveText('2문항 중 1문항')
   await page.getByRole('group', { name: '빠른 필터' }).getByRole('button', { name: '복수 선택' }).click()
+  await expect(page.locator('.review-summary')).toHaveText('2문항')
 
   await page.getByRole('searchbox', { name: '복습 목록 검색' }).fill('COPD')
   await expect(page.locator('.review-summary')).toHaveText('2문항 중 1문항')

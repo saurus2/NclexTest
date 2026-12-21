@@ -19,6 +19,10 @@ import sourcedFamilyPsych from './expansion-sourced-family-psych.json'
 import recallTopics from './expansion-recall-topics.json'
 import studyGaps from './expansion-study-gaps.json'
 import naxlexGaps from './expansion-naxlex-gaps.json'
+import highYield from './expansion-high-yield.json'
+import gapCare from './expansion-gap-care.json'
+import gapFamily from './expansion-gap-family.json'
+import gapAdult from './expansion-gap-adult.json'
 
 const collections = [
   { title: '성인·약리·정신간호 추가 연습', entries: adult },
@@ -42,6 +46,10 @@ const collections = [
   { title: '임상 주제 보강', entries: recallTopics },
   { title: '약리·계통 핵심 보강', entries: studyGaps },
   { title: '시술·감각기·모성·아동 보강', entries: naxlexGaps },
+  { title: '성인 계통 심화', entries: gapAdult },
+  { title: '모성·아동 심화', entries: gapFamily },
+  { title: '정신·안전·관리 심화', entries: gapCare },
+  { title: '자주 나오는 주제 모음', entries: highYield },
 ]
 
 export const expandedEntries = collections.flatMap(({ entries }) => entries)

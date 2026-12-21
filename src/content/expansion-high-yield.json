@@ -1,0 +1,1333 @@
+[
+  {
+    "concept": {
+      "id": "sepsis-first-hour-priorities",
+      "categoryId": "cat-med",
+      "title": "패혈증 조기 인지와 첫 1시간 우선순위",
+      "englishTitle": "Sepsis recognition and first-hour priorities",
+      "tag": "응급·쇼크",
+      "summary": "패혈증은 감염에 대한 조절되지 않은 반응으로 장기 기능이 떨어진 상태입니다. 배양 검체 채취, 1시간 안의 항생제, 빠른 수액, 필요 시 승압제 순서로 대응합니다.",
+      "notes": [
+        "패혈증은 감염에 몸이 지나치게 반응해 장기 기능이 떨어지는 상태입니다. 패혈성 쇼크는 수액을 충분히 준 뒤에도 평균동맥압 65 mmHg 이상을 지키려면 승압제가 필요하고 혈청 젖산이 2 mmol/L를 넘는 경우를 말합니다. 사망률이 패혈증은 약 25~30%, 패혈성 쇼크는 40~60%에 이르러 일찍 알아채는 것이 가장 중요합니다.",
+        "초기 단서는 38℃ 넘는 발열 또는 36℃ 미만 저체온, 맥박 90회 초과, 호흡 20회 초과, 새로 생긴 혼돈이나 각성 저하입니다. 특히 노인과 어린 아이는 의식 변화가 먼저 보일 수 있습니다. 혈압이 아직 정상이어도 패혈증일 수 있고, 시간당 소변량이 0.5 mL/kg 아래로 줄면 신장 손상이 시작된다는 신호입니다.",
+        "쇼크 초기에는 혈압이 떨어져도 피부가 따뜻한 경우가 많습니다. 진행하면 손발이 차고 창백하며 얼룩덜룩해지거나 청색증이 나타납니다. 따라서 따뜻한 피부만 보고 순환이 괜찮다고 판단하면 안 됩니다.",
+        "처치 순서는 혈액 등 배양 검체를 항생제 전에 채취하되 그 때문에 항생제를 늦추지 않는 것입니다. 광범위 항생제는 패혈증을 인지한 뒤 가능하면 1시간 안에 시작합니다. 등장성 결정질 수액을 빠르게 주는데 처음 3시간 동안 대개 30 mL/kg 이상이 필요하고, 수액으로 용적을 채운 뒤에도 저혈압이 계속되면 norepinephrine 같은 승압제로 평균동맥압 65 mmHg 이상을 유지합니다. 감염된 카테터 제거나 농양 배액처럼 감염원을 없애는 것도 함께 합니다.",
+        "치료 반응은 젖산을 반복 측정해 6~8시간 동안 10~20% 이상 떨어지는지, 시간당 소변량이 회복되는지로 봅니다. 수액을 많이 주는 동안 수포음이나 산소포화도 저하 같은 폐부종 징후도 관찰합니다. 배양 결과를 기다렸다가 항생제를 주거나, 수액 없이 승압제부터 시작하는 것은 흔한 오답입니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Sepsis and Septic Shock",
+        "url": "https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock"
+      }
+    },
+    "question": {
+      "id": "practice-sepsis-first-hour-priorities",
+      "revision": 1,
+      "topicIds": [
+        "sepsis-first-hour-priorities"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
+      "kind": "multiple_select",
+      "stem": "폐렴으로 입원한 78세 환자가 오늘 아침 갑자기 혼돈을 보입니다. 체온 38.6℃, 맥박 118회/분, 호흡 26회/분, 혈압 92/54 mmHg, 혈청 젖산 3.4 mmol/L입니다. 패혈증 처방을 받은 간호사가 할 조치로 옳은 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "항생제를 투여하기 전에 혈액배양 검체를 채취한다."
+        },
+        {
+          "id": "b",
+          "text": "혈액배양 결과가 나올 때까지 항생제 투여를 미룬다."
+        },
+        {
+          "id": "c",
+          "text": "처방된 등장성 결정질 수액을 빠르게 주입하고 혈압, 소변량, 폐음을 다시 사정한다."
+        },
+        {
+          "id": "d",
+          "text": "수액을 주기 전에 norepinephrine 주입부터 시작한다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "배양 검체는 항생제 전에 채취하지만 그 때문에 항생제를 늦추지 않으며, 항생제는 인지 후 가능하면 1시간 안에 시작합니다. 저혈압과 높은 젖산은 조직 관류 저하를 뜻하므로 결정질 수액을 빠르게 주고 혈압, 소변량, 폐부종 징후를 다시 확인합니다. 배양 결과를 기다리는 것은 사망률을 높이는 지연입니다. 승압제는 수액으로 용적을 채운 뒤에도 저혈압이 계속될 때 씁니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "multiple-sclerosis-heat-relapse-teaching",
+      "categoryId": "cat-med",
+      "title": "다발성 경화증: 열에 의한 악화와 재발 관리",
+      "englishTitle": "Multiple sclerosis: heat sensitivity and relapse management",
+      "tag": "신경",
+      "summary": "다발성 경화증은 뇌와 척수의 수초가 여러 곳에서 손상되는 면역 매개 질환입니다. 열은 증상을 일시적으로 악화시키므로 과열을 피하고, 규칙적인 운동과 금연을 교육합니다.",
+      "notes": [
+        "다발성 경화증(MS)은 뇌와 척수, 시신경의 수초가 면역 반응으로 여기저기 손상되는 질환입니다. 초기에는 저림 같은 감각 이상, 손이나 다리의 약화와 서투름, 시각 장애가 흔합니다. 시신경염은 눈을 움직일 때 아프고 중심 시야가 먼저 흐려집니다.",
+        "목을 앞으로 숙일 때 척추나 팔다리로 전기가 흐르는 느낌(Lhermitte 징후), 소변 급박·빈뇨·요실금 또는 요정체, 심한 피로, 우울, 인지 변화, 경직도 나타납니다. 우울은 MS에서 가장 흔한 정서 증상이므로 기분 변화도 함께 사정합니다.",
+        "가장 흔한 형태는 재발-완화형으로, 악화와 회복이 번갈아 옵니다. 더운 날씨, 뜨거운 목욕, 발열처럼 체온이 오르면 증상이 일시적으로 심해지는데(Uhthoff 현상), 이는 새 재발이 아니라 열 때문일 수 있어 몸을 식히면 나아집니다. 다만 발열 자체는 감염 여부를 확인해야 합니다.",
+        "급성 재발에는 methylprednisolone 같은 고용량 스테로이드를 3~5일 짧게 씁니다. 스테로이드는 재발 기간을 줄이지만 장기적인 장애 진행을 늦춘다는 근거는 없습니다. 재발을 줄이는 질병조절치료(interferon beta, glatiramer, natalizumab 등)를 쓰며, natalizumab은 진행성 다초점 백질뇌증 위험이 있어 시작 전에 JC 바이러스 항체를 확인합니다. 경직에는 baclofen이나 tizanidine을 씁니다.",
+        "교육의 핵심은 진행된 경우에도 규칙적인 운동을 하고, 과로와 피로, 지나친 열을 피하며, 담배를 끊는 것입니다. 비타민 D 보충이 흔히 권장되고, 예방접종은 재발을 늘리지 않는 것으로 보입니다. '운동은 병을 악화시키니 쉬어야 한다'거나 '사우나로 근육을 풀면 좋다'는 말은 바로잡아야 할 오해입니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Multiple Sclerosis",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms"
+      }
+    },
+    "question": {
+      "id": "practice-multiple-sclerosis-heat-relapse-teaching",
+      "revision": 1,
+      "topicIds": [
+        "multiple-sclerosis-heat-relapse-teaching"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
+      "kind": "single_select",
+      "stem": "재발-완화형 다발성 경화증 환자에게 자가 관리 교육을 했습니다. 추가 교육이 필요한 환자의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "더운 날 증상이 잠깐 심해지면 시원한 곳에서 몸을 식혀 볼게요."
+        },
+        {
+          "id": "b",
+          "text": "운동하면 병이 빨리 진행되니까 되도록 누워서 쉬어야겠어요."
+        },
+        {
+          "id": "c",
+          "text": "담배는 병에 좋지 않으니 끊어 보려고 해요."
+        },
+        {
+          "id": "d",
+          "text": "목욕은 뜨거운 물보다 미지근한 물로 할게요."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "규칙적인 운동은 진행된 다발성 경화증에서도 체력, 경직, 기분에 도움이 되므로 운동을 피하겠다는 말은 바로잡아야 합니다. 체온이 오르면 증상이 일시적으로 심해지므로 몸을 식히고 뜨거운 목욕을 피하는 것은 옳습니다. 금연도 권장되는 생활 관리입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "malignant-hyperthermia-dantrolene",
+      "categoryId": "cat-med",
+      "title": "악성 고열증: 조기 징후와 dantrolene",
+      "englishTitle": "Malignant hyperthermia: early signs and dantrolene",
+      "tag": "수술 전후",
+      "summary": "악성 고열증은 흡입마취제나 succinylcholine에 의해 유발되는 유전성 근육 대사 위기입니다. 턱 경직, 빈맥, 호기말 CO2 상승이 먼저 오고 고열은 나중에 나타나며, 즉시 유발 약물을 끊고 dantrolene을 줍니다.",
+      "notes": [
+        "악성 고열증은 상염색체 우성으로 유전되는 골격근 이상(주로 ryanodine 수용체 변이)으로, sevoflurane 같은 강력한 흡입마취제와 탈분극성 근이완제 succinylcholine에 노출되면 근육 대사가 폭발적으로 늘어납니다. 첫 마취에서도 생길 수 있고, 이전에 여러 번 마취를 문제없이 받았다고 안전이 보장되지는 않습니다.",
+        "턱 경직(교근 경직)이 흔한 첫 징후이며, 설명되지 않는 빈맥과 부정맥, 빈호흡, 호기말 이산화탄소(ETCO2) 상승이 일찍 나타납니다. ETCO2 상승이 가장 먼저 보일 수도 있습니다. 40℃ 이상의 고열은 오히려 나중에 나타나므로 체온이 오를 때까지 기다리면 늦습니다.",
+        "진행하면 호흡성·대사성 산증, 고칼륨혈증, 저칼슘혈증, 횡문근융해로 인한 갈색 소변과 급성 신부전, 파종성 혈관내 응고(DIC)가 생깁니다. 즉시 확진할 검사는 없어 임상으로 진단하며 ECG, 전해질, CK, BUN·크레아티닌, 응고 검사, 소변 미오글로빈을 확인합니다.",
+        "처치는 모든 흡입마취제를 즉시 중단하고 도움을 요청한 뒤 dantrolene 2.5 mg/kg을 정맥으로, 심박수와 ETCO2를 보며 필요하면 5분마다 반복하는 것입니다. 총 10 mg/kg에도 반응이 없으면 진단을 다시 생각합니다. 적극적인 냉각을 함께 하고, 부정맥에는 amiodarone이나 단시간 작용 베타차단제를 쓰며 verapamil과 diltiazem은 피합니다.",
+        "예방이 중요하므로 수술 전에 본인과 가족에게 마취 후 고열이나 근육 경직 같은 이상 반응이 있었는지 묻습니다. 감수성이 있거나 가족력이 강한 환자는 흡입마취제와 succinylcholine을 피하고 가능하면 국소·부위마취를 쓰며 dantrolene을 곁에 준비합니다. 가족력이 있으면 감수성 검사(카페인-할로탄 구축 검사 또는 유전자 검사)를 권합니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Malignant Hyperthermia",
+        "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/malignant-hyperthermia"
+      }
+    },
+    "question": {
+      "id": "practice-malignant-hyperthermia-dantrolene",
+      "revision": 1,
+      "topicIds": [
+        "malignant-hyperthermia-dantrolene"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
+      "kind": "single_select",
+      "stem": "전신마취 유도 중 succinylcholine을 투여한 직후 환자에게 턱 경직이 생기고 호기말 이산화탄소가 빠르게 오르며 심박수가 132회/분이 되었습니다. 체온은 37.4℃입니다. 간호사가 가장 먼저 예상해야 할 조치는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "체온이 40℃를 넘는지 15분마다 측정하며 지켜본다."
+        },
+        {
+          "id": "b",
+          "text": "흡입마취제를 즉시 중단하고 dantrolene 정맥 투여를 준비한다."
+        },
+        {
+          "id": "c",
+          "text": "acetaminophen 좌약을 투여해 열을 예방한다."
+        },
+        {
+          "id": "d",
+          "text": "심박수를 낮추기 위해 verapamil 정맥 투여를 준비한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "턱 경직, ETCO2 상승, 빈맥은 악성 고열증의 조기 징후이며 고열은 나중에 나타나므로 체온을 기다리면 늦습니다. 즉시 유발 약물을 끊고 dantrolene을 투여하는 것이 우선입니다. 해열제는 근육 대사 항진으로 생기는 열에 효과가 없고, verapamil 같은 칼슘통로차단제는 이 상황에서 피해야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "pheochromocytoma-alpha-blockade-first",
+      "categoryId": "cat-med",
+      "title": "갈색세포종: 발작성 고혈압과 알파차단 우선",
+      "englishTitle": "Pheochromocytoma: paroxysms and alpha blockade first",
+      "tag": "내분비",
+      "summary": "갈색세포종은 카테콜아민을 분비하는 종양으로 발작성 고혈압, 두통, 발한, 심계항진을 일으킵니다. 수술 전에는 알파차단제를 먼저 쓰고 베타차단제는 그 뒤에 추가하며, 종양 제거 후에는 저혈압과 저혈당을 관찰합니다.",
+      "notes": [
+        "갈색세포종은 주로 부신수질에서 생겨 epinephrine과 norepinephrine을 과다하게 분비하는 종양입니다. 대부분 고혈압이 있고, 상당수는 발작적으로 혈압이 치솟습니다. 심한 두통, 발한, 심계항진과 빈맥, 창백하고 차가운 피부, 구역, 시야 장애, 곧 죽을 것 같은 불안감이 함께 나타날 수 있습니다.",
+        "발작은 종양 촉진, 자세 변화, 복부 압박이나 마사지, 마취 유도, 정서적 스트레스, 알파차단 없이 쓴 베타차단제로 유발될 수 있습니다. 따라서 복부를 깊게 촉진하지 않고, 발작 증상이 생기면 바로 혈압을 재고 보고합니다.",
+        "진단에는 혈장 유리 metanephrine이 가장 민감하고, 24시간 소변 metanephrine도 씁니다. MAO 억제제, 삼환계 항우울제, SSRI·SNRI 같은 약, 일부 음식, 스트레스가 수치를 높일 수 있어 검사 전 복용 약을 확인합니다.",
+        "수술 전에는 phenoxybenzamine이나 doxazosin 같은 알파차단제를 먼저 시작하고 그 뒤에 propranolol 같은 베타차단제를 더합니다. 알파차단 없이 베타차단제를 먼저 쓰면 베타 수용체를 통한 혈관 확장이 막혀 혈압이 오히려 더 오를 수 있습니다. 혈압 목표는 130/80 mmHg 미만이며 10~14일쯤 준비하고, 혈압이 조절되면 고염식으로 혈관 내 용적을 늘립니다. 고혈압 위기에 대비해 phentolamine을 준비합니다.",
+        "수술 중에는 동맥관으로 혈압을 연속 관찰합니다. 종양을 제거하면 카테콜아민이 갑자기 줄어 저혈압이 올 수 있어 수액과 필요하면 norepinephrine을 쓰며, 특히 경구 혈당강하제를 쓰던 환자는 저혈당이 생길 수 있어 혈당을 확인합니다. 수술 후에도 고혈압만 걱정하는 것은 흔한 함정입니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Pheochromocytoma",
+        "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/adrenal-disorders/pheochromocytoma"
+      }
+    },
+    "question": {
+      "id": "practice-pheochromocytoma-alpha-blockade-first",
+      "revision": 1,
+      "topicIds": [
+        "pheochromocytoma-alpha-blockade-first"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
+      "clientNeed": "physiological-adaptation",
+      "kind": "multiple_select",
+      "stem": "갈색세포종으로 부신절제술이 예정된 환자를 돌보고 있습니다. 간호 계획으로 옳은 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "종양 크기를 확인하기 위해 복부를 깊게 촉진한다."
+        },
+        {
+          "id": "b",
+          "text": "처방된 알파차단제가 베타차단제보다 먼저 시작되었는지 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "종양 제거 후 저혈당이 생길 수 있으므로 혈당을 측정한다."
+        },
+        {
+          "id": "d",
+          "text": "갑작스러운 두통, 발한, 심계항진을 호소하면 즉시 혈압을 측정하고 보고한다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "베타차단제를 알파차단 없이 먼저 쓰면 혈압이 역설적으로 오를 수 있어 알파차단제를 먼저 시작합니다. 종양을 제거하면 카테콜아민이 갑자기 줄어 저혈압과 저혈당이 올 수 있으므로 혈당을 확인합니다. 두통, 발한, 심계항진은 발작성 고혈압의 증상이므로 즉시 혈압을 재고 보고합니다. 종양 촉진과 복부 압박은 발작을 유발할 수 있어 피합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "neurogenic-shock-vs-hypovolemic",
+      "categoryId": "cat-med",
+      "title": "신경성 쇼크: 서맥과 따뜻한 피부",
+      "englishTitle": "Neurogenic shock versus hypovolemic shock",
+      "tag": "척수 손상",
+      "summary": "경수나 상부 흉수 손상으로 교감신경 신호가 끊기면 저혈압, 서맥, 따뜻하고 건조한 피부가 나타납니다. 빈맥과 차가운 피부를 보이는 저혈량 쇼크, 반사가 사라지는 척수쇼크와 구분합니다.",
+      "notes": [
+        "신경성 쇼크는 주로 경수 손상으로 자율신경 기능이 무너져 생깁니다. 교감신경 신호가 끊기면 혈관이 늘어나 혈압이 떨어지고, 심장을 느리게 하는 미주신경 작용만 남아 서맥이 옵니다. 다른 쇼크와 달리 피부가 따뜻하고 건조한 것이 특징입니다.",
+        "저혈량(출혈성) 쇼크는 혈압이 떨어지면서 맥박이 빨라지고 피부가 차고 축축해집니다. 신경성 쇼크는 혈압이 떨어지는데 맥박은 느리고 피부는 따뜻하다는 점이 시험에서 구분하는 핵심입니다. 척수쇼크는 손상 부위 아래의 반사, 근긴장, 움직임이 일시적으로 모두 사라지는 신경학적 현상으로, 순환 문제인 신경성 쇼크와 다른 개념입니다.",
+        "척수 손상 환자는 척추를 고정한 상태로 다룹니다. 목은 손으로 일직선을 유지하고 단단한 경추 보조기와 평평한 판으로 전체 척추를 고정합니다. C5보다 위쪽 손상은 대개 기관삽관과 호흡 보조가 필요하므로 호흡 양상을 계속 관찰합니다.",
+        "2차 척수 손상을 막기 위해 저혈압과 저산소를 피하는 것이 중요합니다. 많은 전문가가 평균동맥압 85~90 mmHg를 5~7일간 목표로 삼고 산소포화도를 90% 이상으로 유지합니다. 결정질 수액 등으로 용적을 보충하고, T6~T7보다 위쪽 손상에는 심박수도 올리는 norepinephrine이나 dopamine을, 아래쪽 손상에는 phenylephrine을 쓸 수 있습니다.",
+        "고용량 스테로이드는 일상적으로 권장되지 않습니다. 부정맥과 혈압 불안정이 이어질 수 있어 심전도와 혈압을 계속 관찰합니다. 서맥과 저혈압이 함께 있는데 '출혈 쇼크의 전형'이라고 고르거나, 척수쇼크와 혼동하는 것이 흔한 오답입니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Spinal Trauma",
+        "url": "https://www.msdmanuals.com/professional/injuries-poisoning/spinal-trauma/spinal-trauma"
+      }
+    },
+    "question": {
+      "id": "practice-neurogenic-shock-vs-hypovolemic",
+      "revision": 1,
+      "topicIds": [
+        "neurogenic-shock-vs-hypovolemic"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
+      "kind": "single_select",
+      "stem": "오토바이 사고로 C6 척수 손상을 입은 환자가 응급실에 도착했습니다. 혈압 84/48 mmHg, 맥박 48회/분이며 팔다리 피부가 따뜻하고 건조합니다. 이 소견에 대한 간호사의 해석으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "출혈로 인한 저혈량 쇼크의 전형적인 소견이다."
+        },
+        {
+          "id": "b",
+          "text": "교감신경 신호가 끊겨 생긴 신경성 쇼크의 소견이다."
+        },
+        {
+          "id": "c",
+          "text": "척수쇼크로 반사가 사라진 것이며 순환과는 관계없다."
+        },
+        {
+          "id": "d",
+          "text": "자율신경 반사부전이 시작된 소견이다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "저혈압, 서맥, 따뜻하고 건조한 피부는 경수 손상 후 교감신경 기능이 사라져 생기는 신경성 쇼크의 특징입니다. 저혈량 쇼크는 빈맥과 차고 축축한 피부를 보입니다. 척수쇼크는 반사와 근긴장이 일시 소실되는 신경학적 현상이고, 자율신경 반사부전은 심한 고혈압이 특징입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "norepinephrine-infusion-extravasation",
+      "categoryId": "cat-pharm",
+      "title": "Norepinephrine 주입: 용적 교정, 혈압 감시, 유출 처치",
+      "englishTitle": "Norepinephrine infusion: volume, monitoring, and extravasation",
+      "tag": "고위험 약물",
+      "summary": "Norepinephrine은 급성 중증 저혈압에 쓰는 혈관수축제로, 시작 전 저혈량을 교정하고 큰 정맥으로 주입합니다. 유출되면 조직 괴사를 막기 위해 phentolamine을 국소에 침윤하고, 끊을 때는 서서히 줄입니다.",
+      "notes": [
+        "Norepinephrine은 혈관을 강하게 수축시켜 급성 중증 저혈압에서 혈압을 올립니다. 시작 전에 저혈량을 먼저 교정해야 합니다. 저혈량 상태에서 쓰면 혈압 수치는 정상처럼 보여도 심한 혈관 수축으로 신장 관류가 줄고 조직에 산소가 부족해지며, 반응이 없으면 숨은 저혈량을 의심합니다.",
+        "원액을 그대로 쓰지 않고 희석하며(예: 4 mg을 5% 포도당 1,000 mL에 섞어 4 mcg/mL), 생리식염수 단독 희석은 권장되지 않습니다. 큰 정맥으로 주입하고 노인이나 하지 폐쇄성 혈관질환 환자는 다리 정맥을 피합니다. 목표 혈압에 이를 때까지 2분마다, 그 뒤에는 5분마다 혈압을 재며 속도를 조절합니다.",
+        "주입 부위가 잘 흐르는지 자주 확인하고 창백함, 차가움, 부종 같은 유출 징후를 살핍니다. 유출되면 괴사와 조직 탈락을 막기 위해 가능한 빨리 phentolamine 5~10 mg을 생리식염수 10~15 mL에 섞어 가는 바늘로 허혈 부위에 침윤하며, 12시간 안에 할수록 효과가 뚜렷합니다. 환자와 가족에게도 주입 부위 이상을 바로 알리도록 설명합니다.",
+        "끊을 때는 주입 속도를 서서히 줄이면서 수액으로 용적을 보충합니다. 갑자기 중단하면 심한 저혈압이 올 수 있습니다. 부작용으로 손발 허혈과 괴저, 부정맥, 서맥, 두통, 호흡곤란, 폐부종이 있고, MAO 억제제(linezolid 포함)나 삼환계 항우울제와 함께 쓰면 심하고 오래가는 고혈압이 생길 수 있습니다.",
+        "시험에서는 '혈압이 올랐으니 소변량 감소는 괜찮다', '중단 지시가 나오면 바로 끈다', '유출 부위에 찜질만 한다' 같은 보기가 오답입니다. 혈압 수치뿐 아니라 소변량, 손발 색과 온기로 관류를 함께 평가합니다."
+      ],
+      "reference": {
+        "label": "DailyMed · Norepinephrine bitartrate injection label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4408987e-690a-41ac-9677-e24604fa9793"
+      }
+    },
+    "question": {
+      "id": "practice-norepinephrine-infusion-extravasation",
+      "revision": 1,
+      "topicIds": [
+        "norepinephrine-infusion-extravasation"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "pharmacological",
+      "kind": "multiple_select",
+      "stem": "패혈성 쇼크 환자가 수액 투여 후 norepinephrine 정맥 주입을 받고 있습니다. 간호사의 조치로 옳은 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "주입 부위가 창백하고 차가우면 그 부위 주입을 멈추고 phentolamine 국소 침윤 처방을 받아 준비한다."
+        },
+        {
+          "id": "b",
+          "text": "목표 혈압에 이를 때까지 2분마다 혈압을 측정한다."
+        },
+        {
+          "id": "c",
+          "text": "중단 처방이 나오면 주입을 즉시 한 번에 끈다."
+        },
+        {
+          "id": "d",
+          "text": "혈압이 정상 범위에 들면 소변량이 줄어도 관류는 충분하다고 판단한다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "유출되면 조직 괴사를 막기 위해 가능한 빨리 phentolamine을 허혈 부위에 침윤하며, 주입 초기에는 목표 혈압까지 2분마다 혈압을 확인합니다. 갑자기 끊으면 심한 저혈압이 올 수 있어 서서히 줄입니다. 혈관수축으로 혈압 수치가 정상이어도 신장 관류가 줄 수 있으므로 소변량 감소는 보고해야 합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "zolpidem-complex-sleep-behaviors",
+      "categoryId": "cat-pharm",
+      "title": "Zolpidem: 복합 수면 행동과 다음 날 운전",
+      "englishTitle": "Zolpidem: complex sleep behaviors and next-day impairment",
+      "tag": "수면제",
+      "summary": "Zolpidem은 몽유, 수면 운전 같은 복합 수면 행동을 일으킬 수 있어 한 번이라도 생기면 즉시 끊습니다. 잠자리에 들기 직전, 7~8시간 잘 수 있을 때만 복용하고 술과 함께 쓰지 않습니다.",
+      "notes": [
+        "Zolpidem, eszopiclone, zaleplon에는 복합 수면 행동에 대한 박스 경고가 있습니다. 완전히 깨어 있지 않은 상태로 걷거나 운전하거나 다른 활동을 하고 기억하지 못하는 것으로, 심각한 손상이나 사망으로 이어진 사례가 있습니다. 첫 복용이든 이후 복용이든, 권장 용량만 먹어도, 술이나 다른 중추신경 억제제 없이도 생길 수 있습니다.",
+        "이런 행동이 한 번이라도 있었다면 즉시 약을 끊고 의료진에게 알리며, 이전에 복합 수면 행동을 겪은 환자에게는 금기입니다. 간호사는 복용 후 기억나지 않는 행동이 있었는지 묻고, 가족에게도 밤중 이상 행동을 관찰하도록 설명합니다.",
+        "복용은 하룻밤 한 번, 잠자리에 들기 직전에 하며 기상 예정까지 7~8시간이 남아 있을 때만 합니다. 식사와 함께 또는 직후에 먹으면 효과가 늦어지고, 같은 밤에 다시 먹지 않습니다. 여성은 약이 더 천천히 제거되어 시작 용량이 5 mg이고, 노인과 경~중등도 간 기능 저하 환자도 5 mg으로 시작합니다.",
+        "잠이 덜 깬 채로 다음 날 운전하면 위험하므로 복용 후 적어도 8시간이 지나고 충분히 잔 뒤에 운전하도록 교육합니다. 그날 저녁 술을 마셨다면 복용하지 않으며, 벤조디아제핀, 오피오이드, 삼환계 항우울제와 함께 쓰면 진정이 깊어집니다. 노인은 졸음으로 낙상 위험이 커집니다.",
+        "공격성, 환각 같은 새 행동 변화나 우울·자살 생각이 악화되면 바로 평가합니다. 단기간 쓰는 약이며 7~10일 뒤에도 불면이 나아지지 않으면 숨은 정신·신체 질환을 다시 평가하고, 갑자기 끊으면 금단 증상이 생길 수 있습니다."
+      ],
+      "reference": {
+        "label": "DailyMed · Zolpidem tartrate tablets label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af87ae17-a3c5-a3a5-e053-2a95a90aa4b0"
+      }
+    },
+    "question": {
+      "id": "practice-zolpidem-complex-sleep-behaviors",
+      "revision": 1,
+      "topicIds": [
+        "zolpidem-complex-sleep-behaviors"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "pharmacological",
+      "kind": "single_select",
+      "stem": "Zolpidem을 처방받은 환자가 \"어젯밤 약을 먹고 잤는데 아침에 보니 냉장고 음식을 꺼내 먹은 흔적이 있었어요. 전혀 기억이 안 나요.\"라고 말합니다. 간호사의 가장 적절한 반응은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"그런 일은 흔하니 오늘은 반 알만 드셔 보세요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"이 약을 더 이상 드시지 말고 처방한 의료진에게 바로 알려야 합니다.\""
+        },
+        {
+          "id": "c",
+          "text": "\"저녁을 충분히 드신 뒤 약을 드시면 그런 일이 줄어듭니다.\""
+        },
+        {
+          "id": "d",
+          "text": "\"술을 함께 드시지 않았다면 걱정하지 않으셔도 됩니다.\""
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "기억하지 못하는 야간 행동은 복합 수면 행동이며, 한 번이라도 생기면 zolpidem을 즉시 끊고 의료진에게 알려야 합니다. 이후 이 약은 금기입니다. 용량을 줄여 계속 먹는 것은 안전하지 않고, 식사 직후 복용은 효과만 늦춥니다. 이 행동은 술 없이 권장 용량에서도 생길 수 있습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "epoetin-hemoglobin-target-bp",
+      "categoryId": "cat-pharm",
+      "title": "Epoetin alfa: 헤모글로빈 목표, 혈압, 철분",
+      "englishTitle": "Epoetin alfa: hemoglobin target, blood pressure, and iron",
+      "tag": "만성 콩팥병 빈혈",
+      "summary": "Epoetin alfa 같은 적혈구 생성 자극제는 헤모글로빈을 너무 높이면 사망, 심근경색, 뇌졸중, 혈전 위험이 커집니다. 혈압을 조절하고 철분 상태를 확인하며 헤모글로빈 11 g/dL에 가까워지면 용량을 줄입니다.",
+      "notes": [
+        "Epoetin alfa는 만성 콩팥병 등으로 생긴 빈혈에서 적혈구 생성을 늘려 수혈을 줄이는 약입니다. 박스 경고에 따르면 적혈구 생성 자극제는 사망, 심근경색, 뇌졸중, 정맥 혈전, 혈관 접근로 혈전, 종양 진행 위험을 높이며, 만성 콩팥병에서 헤모글로빈을 11 g/dL 넘게 목표로 하면 위험이 더 큽니다. 그래서 수혈을 줄일 수 있는 가장 낮은 용량을 씁니다.",
+        "투석 중인 성인은 헤모글로빈이 10 g/dL 미만일 때 시작하고, 11 g/dL에 가까워지거나 넘으면 용량을 줄이거나 멈춥니다. 헤모글로빈은 안정될 때까지 적어도 매주, 그 뒤엔 매달 확인하며 2주 사이 1 g/dL 넘게 오르면 용량을 줄입니다.",
+        "조절되지 않는 고혈압에는 금기이며, 시작 전과 치료 중 혈압을 조절해야 합니다. 혈압 조절이 어려우면 용량을 줄이거나 보류합니다. 만성 콩팥병 환자는 경련 위험도 늘어 처음 몇 달은 전조 증상을 관찰합니다.",
+        "치료 전과 치료 중 철분 상태를 평가하고, 페리틴이 100 mcg/L 미만이거나 트랜스페린 포화도가 20% 미만이면 철분을 보충합니다. 반응이 없으면 철결핍, 감염, 염증, 출혈을 먼저 찾습니다. 바이알은 흔들지 않고, 흔들렸거나 얼었던 약은 쓰지 않습니다.",
+        "'헤모글로빈은 높을수록 좋다'거나 '혈압이 높아도 빈혈 치료가 우선'이라는 보기는 오답입니다. 투여 전 확인할 것은 혈압, 최근 헤모글로빈, 철분 수치입니다."
+      ],
+      "reference": {
+        "label": "DailyMed · Epogen (epoetin alfa) label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f2d0b28-9cc5-4523-80b8-637fdaf3f7a5"
+      }
+    },
+    "question": {
+      "id": "practice-epoetin-hemoglobin-target-bp",
+      "revision": 1,
+      "topicIds": [
+        "epoetin-hemoglobin-target-bp"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
+      "clientNeed": "pharmacological",
+      "kind": "multiple_select",
+      "stem": "혈액투석 중인 만성 콩팥병 환자에게 epoetin alfa 투여 시간이 되었습니다. 간호사가 투여를 보류하고 처방자에게 먼저 확인해야 하는 상황을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "오늘 혈압이 188/108 mmHg이고 평소 약으로 조절되지 않고 있다."
+        },
+        {
+          "id": "b",
+          "text": "최근 헤모글로빈이 11.8 g/dL이다."
+        },
+        {
+          "id": "c",
+          "text": "트랜스페린 포화도가 15%로 철분 보충이 처방되어 함께 투여 중이다."
+        },
+        {
+          "id": "d",
+          "text": "최근 헤모글로빈이 9.2 g/dL이다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "조절되지 않는 고혈압은 금기이므로 보류하고 보고합니다. 헤모글로빈이 11 g/dL를 넘으면 심혈관 사건과 혈전 위험이 커져 용량 감량이나 중단이 필요하므로 확인합니다. 트랜스페린 포화도 20% 미만에서 철분을 함께 보충하는 것은 권장되는 관리이고, 헤모글로빈 9.2 g/dL는 치료가 필요한 범위입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "rabies-post-exposure-prophylaxis",
+      "categoryId": "cat-comm",
+      "title": "동물에게 물린 뒤 광견병 노출 후 예방",
+      "englishTitle": "Rabies post-exposure prophylaxis after an animal bite",
+      "tag": "감염병 예방",
+      "summary": "광견병 노출 후에는 즉시 상처를 비누와 물로 충분히 씻고, 백신을 맞은 적 없는 사람에게는 사람 광견병 면역글로불린(HRIG)과 백신 4회를 줍니다. 백신은 삼각근에 놓고 둔부에는 놓지 않습니다.",
+      "notes": [
+        "광견병은 증상이 나타나면 거의 치명적이어서 노출 뒤 예방(PEP)이 중요합니다. 첫 조치는 모든 상처를 곧바로 비누와 물로 충분히 씻는 것이며, 가능하면 포비돈 요오드 같은 바이러스 사멸제로 세척합니다. 항생제와 봉합 여부는 상처를 보고 결정합니다.",
+        "광견병 백신을 맞은 적 없는 사람은 HRIG 20 IU/kg을 가능한 한 전량 상처 안과 주변에 침윤하고, 남은 양은 백신과 떨어진 부위에 근육주사합니다. HRIG는 첫 백신과 같은 주사기나 같은 부위에 놓지 않고, 총량이 40 IU/kg을 넘지 않게 합니다. 0일에 빠뜨렸다면 7일째까지는 줄 수 있습니다.",
+        "백신은 1.0 mL를 0, 3, 7, 14일에 근육주사합니다. 성인은 삼각근, 어린이는 대퇴 전외측도 가능하며 둔부에는 절대 놓지 않고, 둔부에 맞았다면 다시 맞습니다. 면역저하자는 28일째를 더한 5회 접종 후 항체 검사로 반응을 확인합니다.",
+        "이전에 광견병 백신을 맞은 사람은 HRIG 없이 0일과 3일에 백신 2회만 맞습니다. 임신은 노출 후 예방의 금기가 아니므로 임신부도 필요한 예방을 받습니다.",
+        "'상처가 작으니 소독만 하고 지켜본다', 'HRIG와 백신을 같은 부위에 놓는다', '엉덩이 근육에 주사한다'는 대표적인 오답입니다. 접종 일정을 지키도록 날짜를 적어 주고 빠짐없이 오도록 교육합니다."
+      ],
+      "reference": {
+        "label": "CDC · Rabies Post-exposure Prophylaxis Guidance",
+        "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html"
+      }
+    },
+    "question": {
+      "id": "practice-rabies-post-exposure-prophylaxis",
+      "revision": 1,
+      "topicIds": [
+        "rabies-post-exposure-prophylaxis"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "risk-reduction",
+      "kind": "multiple_select",
+      "stem": "광견병 백신을 맞은 적 없는 성인이 너구리에게 손을 물려 광견병 노출 후 예방을 받게 되었습니다. 간호사의 조치로 옳은 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "물린 상처를 즉시 비누와 물로 충분히 씻는다."
+        },
+        {
+          "id": "b",
+          "text": "처방된 HRIG를 가능한 한 상처 안과 주변에 침윤하고 남은 양은 백신과 다른 부위에 주사한다."
+        },
+        {
+          "id": "c",
+          "text": "백신 첫 회를 HRIG와 같은 주사기에 섞어 둔부에 주사한다."
+        },
+        {
+          "id": "d",
+          "text": "백신은 오늘 한 번 맞으면 충분하다고 설명한다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "상처를 즉시 비누와 물로 씻는 것이 첫 조치이며, HRIG는 가능한 한 상처 안과 주변에 침윤하고 남은 양은 백신과 떨어진 부위에 줍니다. HRIG와 백신은 같은 주사기나 부위에 놓지 않고, 백신은 둔부가 아닌 삼각근에 놓습니다. 백신을 맞은 적 없는 사람은 0, 3, 7, 14일에 4회 접종합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "recombinant-zoster-vaccine-adults",
+      "categoryId": "cat-comm",
+      "title": "성인 대상포진 재조합 백신 접종",
+      "englishTitle": "Recombinant zoster vaccine for adults",
+      "tag": "성인 예방접종",
+      "summary": "대상포진 재조합 백신(RZV)은 50세 이상 성인과 면역저하가 있는 19세 이상 성인에게 2회 접종합니다. 이전에 대상포진을 앓았어도 맞으며, 수두 병력 확인은 필요 없지만 급성 대상포진 중에는 접종하지 않습니다.",
+      "notes": [
+        "대상포진 재조합 백신(RZV, Shingrix)은 면역 기능이 정상인 50세 이상 성인과, 면역결핍이 있거나 면역억제 치료를 받는(또는 받을 예정인) 19세 이상 성인에게 권장됩니다. 2회 접종이며 두 번째는 첫 접종 2~6개월 뒤에 맞습니다. 면역저하자는 필요하면 1~2개월 간격으로 짧게 맞을 수 있습니다.",
+        "두 번째 접종이 6개월을 넘겨 늦어졌다면 처음부터 다시 시작하지 않고 가능한 빨리 두 번째를 맞습니다. 다른 성인 백신과 같은 날 다른 부위에 함께 맞을 수 있습니다.",
+        "이전에 대상포진을 앓은 사람도 접종 대상이며 특별한 대기 기간은 없지만, 지금 급성 대상포진을 앓는 중에는 접종하지 않습니다. 수두를 앓았는지 확인하거나 수두 항체 검사를 할 필요는 없고 권장되지도 않습니다. 이 백신은 수두 예방용이 아닙니다.",
+        "예전 생백신(Zostavax)을 맞았던 사람도 적어도 8주가 지나면 RZV를 맞을 수 있습니다. 시험에서는 '대상포진을 앓았으니 맞을 필요 없다', '수두 병력을 먼저 확인해야 한다', '두 번째가 늦었으니 처음부터 다시'가 흔한 오답입니다."
+      ],
+      "reference": {
+        "label": "CDC · Clinical Considerations for Shingrix",
+        "url": "https://www.cdc.gov/shingles/hcp/vaccine-considerations/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-recombinant-zoster-vaccine-adults",
+      "revision": 1,
+      "topicIds": [
+        "recombinant-zoster-vaccine-adults"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "health-promotion",
+      "kind": "single_select",
+      "stem": "58세 환자가 3년 전 대상포진을 앓았다며 대상포진 재조합 백신을 맞아야 하는지 묻습니다. 현재 발진은 없고 면역 기능은 정상입니다. 간호사의 가장 적절한 답은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"이미 대상포진을 앓으셨으니 백신은 필요 없습니다.\""
+        },
+        {
+          "id": "b",
+          "text": "\"먼저 수두 항체 검사를 해서 결과를 보고 결정합니다.\""
+        },
+        {
+          "id": "c",
+          "text": "\"이전에 앓으셨어도 권장되며, 2~6개월 간격으로 두 번 맞습니다.\""
+        },
+        {
+          "id": "d",
+          "text": "\"한 번만 맞으면 평생 면역이 생깁니다.\""
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "대상포진 재조합 백신은 50세 이상 성인에게 이전 대상포진 병력과 관계없이 권장되며 2~6개월 간격으로 2회 맞습니다. 급성 대상포진 중이 아니면 기다릴 필요가 없습니다. 수두 병력 확인이나 항체 검사는 필요 없고 권장되지 않으며, 1회로는 접종이 완료되지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "amniotic-fluid-embolism-triad",
+      "categoryId": "cat-mat",
+      "title": "양수색전증: 갑작스러운 저산소, 저혈압, 응고장애",
+      "englishTitle": "Amniotic fluid embolism: hypoxia, hypotension, coagulopathy",
+      "tag": "분만 합병증",
+      "summary": "양수색전증은 분만 중이나 직후 갑자기 생기는 저산소, 저혈압, 응고장애의 3징후로 의심합니다. 즉시 도움을 요청하고 기도·호흡·순환을 지원하며, 심정지가 풀리지 않으면 4분에 응급 제왕절개를 시작합니다.",
+      "notes": [
+        "양수색전증은 태아 항원이 산모 순환에 들어가 패혈증과 비슷한 강한 염증 반응을 일으키는 증후군입니다. 이름과 달리 혈관이 막히는 것이 아니라, 폐와 심장이 손상되고 응고계가 활성화되어 파종성 혈관내 응고(DIC)로 이어집니다. 드물지만 분만 중 갑작스러운 사망의 주요 원인입니다.",
+        "대개 진통·분만 중이나 직후에 생깁니다. 갑작스러운 호흡곤란, 빈맥, 빈호흡, 저혈압이 나타나고 청색증, 저산소, 폐 수포음이 동반된 호흡부전으로 진행하며, 심정지가 첫 징후일 수도 있습니다. 응고장애로 자궁, 절개 부위, 정맥 천자 부위에서 출혈이 나고, 자궁 관류가 떨어져 자궁 이완과 태아 곤란이 생깁니다.",
+        "확진 검사는 없고 분만 중이나 직후의 갑작스러운 저산소, 저혈압, 응고장애로 임상 진단합니다. 위험요인으로 고령 임신, 다태, 양수과다, 전치태반·태반유착·태반조기박리, 유도분만, 제왕절개, 겸자분만 등이 거론되지만 근거는 일관되지 않습니다.",
+        "처치는 산과와 중환자 팀이 즉시 함께 합니다. 기관삽관과 산소로 기도와 호흡을 확보하고 흔히 심폐소생술이 필요합니다. 자궁을 옆으로 밀거나 기울여 정맥 환류를 돕고, 수액 과부하는 피하며 필요하면 승압제를 씁니다. 출혈에는 적혈구와 함께 용량 부담이 적은 동결침전제제를 우선 써 응고장애를 교정하고, 자궁수축제를 예방적으로 줍니다.",
+        "산모 심정지가 회복되지 않으면 4분에 응급 제왕절개(소생적 자궁절개)를 시작해 5분까지 분만하는데, 이는 태아 생존뿐 아니라 산모 소생에도 도움이 됩니다. 시험에서는 분만 직후 갑작스러운 호흡곤란과 저혈압, 이어지는 출혈을 보면 양수색전증을 떠올리고 '응급 도움 요청과 기도·순환 지원'을 먼저 고릅니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Amniotic Fluid Embolism",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormalities-and-complications-of-labor-and-delivery/amniotic-fluid-embolism"
+      }
+    },
+    "question": {
+      "id": "practice-amniotic-fluid-embolism-triad",
+      "revision": 1,
+      "topicIds": [
+        "amniotic-fluid-embolism-triad"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
+      "clientNeed": "physiological-adaptation",
+      "kind": "single_select",
+      "stem": "유도분만 중인 산모가 양막 파열 직후 갑자기 \"숨을 못 쉬겠어요\"라고 말하며 청색증을 보입니다. 혈압 70/40 mmHg, 산소포화도 82%이고, 잠시 뒤 정맥 주사 부위에서 피가 스며 나옵니다. 간호사가 가장 먼저 해야 할 조치는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "응급 도움을 요청하고 산소를 투여하며 기도·순환 지원을 시작한다."
+        },
+        {
+          "id": "b",
+          "text": "정맥 주사 부위를 압박하고 새 부위에 정맥로를 다시 확보한다."
+        },
+        {
+          "id": "c",
+          "text": "옥시토신 주입 속도를 두 배로 올려 출혈을 줄인다."
+        },
+        {
+          "id": "d",
+          "text": "혈액 응고 검사 결과가 나올 때까지 활력징후를 15분마다 측정한다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "분만 중 갑작스러운 저산소, 저혈압, 이어지는 출혈(응고장애)은 양수색전증을 시사하며 심정지로 빠르게 진행할 수 있습니다. 가장 먼저 팀을 부르고 산소, 기도, 순환을 지원합니다. 주사 부위 출혈은 응고장애의 결과일 뿐 우선 문제가 아니며, 옥시토신을 임의로 올리는 것은 적절하지 않습니다. 검사 결과를 기다리는 것은 치명적인 지연입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "toxoplasmosis-prevention-pregnancy",
+      "categoryId": "cat-mat",
+      "title": "임신 중 톡소플라스마증 예방: 고양이 배변과 고기",
+      "englishTitle": "Preventing toxoplasmosis during pregnancy",
+      "tag": "산전 교육",
+      "summary": "임신 중 처음 감염된 톡소플라스마는 태반을 통해 태아에게 전해져 유산, 시력 손실, 경련 등을 일으킬 수 있습니다. 고양이 배변 상자는 가능하면 다른 사람이 치우고, 고기는 충분히 익히며 흙을 만질 때는 장갑을 낍니다.",
+      "notes": [
+        "톡소플라스마는 고양이 배설물에 오염된 음식·물·흙, 덜 익힌 고기(특히 양고기, 돼지고기), 날조개류, 살균하지 않은 염소젖을 통해 감염됩니다. 건강한 성인은 대부분 증상이 없거나 림프절이 붓는 정도로 지나갑니다.",
+        "임신 중에 처음 감염되면 태반을 통해 태아에게 전해질 수 있습니다. 유산, 사산, 태아 성장 지연, 조산을 일으키고, 아기는 맥락망막염으로 인한 시력 손실, 경련, 지적장애, 머리 크기 이상을 보일 수 있으며 몇 달이나 몇 년 뒤에 문제가 드러나기도 합니다. 임신 전에 감염된 사람은 면역이 약하지 않다면 대개 전하지 않습니다.",
+        "고양이를 다른 곳에 보낼 필요는 없지만 배변 상자는 가능하면 다른 사람이 치우게 합니다. 직접 해야 한다면 일회용 장갑을 끼고 매일 치운 뒤 손을 씻습니다. 배설물은 나온 뒤 1~5일이 지나야 감염력이 생기므로 매일 치우면 위험이 줄어듭니다. 고양이는 실내에서 키우고 날고기를 먹이지 않으며, 길고양이를 만지거나 입양하지 않습니다.",
+        "고기는 온도계로 확인하며 충분히 익히고(통고기 63℃, 간 고기 71℃, 가금류 74℃ 이상), 익히기 전에 맛보지 않습니다. 날고기를 다룬 뒤 손과 도마를 씻고, 과일과 채소는 씻거나 껍질을 벗깁니다. 정원 일을 할 때는 장갑을 끼고 모래 놀이터는 덮어 둡니다.",
+        "'고양이를 키우면 임신 중 반드시 다른 곳에 보내야 한다'거나 '배변 상자는 일주일에 한 번 치우면 된다'는 보기는 틀립니다. 임신 중 감염이 확인되면 톡소플라스마증을 잘 아는 전문의 진료를 받게 합니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Consumer · Toxoplasmosis",
+        "url": "https://www.msdmanuals.com/home/infections/parasitic-infections-extraintestinal-protozoa/toxoplasmosis"
+      }
+    },
+    "question": {
+      "id": "practice-toxoplasmosis-prevention-pregnancy",
+      "revision": 1,
+      "topicIds": [
+        "toxoplasmosis-prevention-pregnancy"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "health-promotion",
+      "kind": "multiple_select",
+      "stem": "임신 10주인 여성이 고양이 두 마리를 키운다며 주의할 점을 묻습니다. 간호사의 교육 내용으로 옳은 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "배변 상자는 가능하면 다른 가족이 매일 치우게 한다."
+        },
+        {
+          "id": "b",
+          "text": "임신 중에는 고양이를 반드시 다른 집에 보내야 한다."
+        },
+        {
+          "id": "c",
+          "text": "고기는 속까지 충분히 익혀 먹고, 정원 일을 할 때는 장갑을 낀다."
+        },
+        {
+          "id": "d",
+          "text": "고양이에게 날고기를 먹이지 않고 실내에서 키운다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "배변 상자는 가능하면 다른 사람이 매일 치우고, 직접 해야 하면 장갑을 낀 뒤 손을 씻습니다. 덜 익힌 고기와 흙도 감염 경로이므로 고기를 충분히 익히고 정원 일에 장갑을 낍니다. 고양이를 실내에서 키우고 날고기를 먹이지 않으면 고양이의 감염을 줄일 수 있습니다. 고양이를 다른 곳에 보낼 필요는 없습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "newborn-erythromycin-eye-prophylaxis",
+      "categoryId": "cat-mat",
+      "title": "신생아 erythromycin 안연고 예방",
+      "englishTitle": "Newborn erythromycin eye prophylaxis",
+      "tag": "신생아 간호",
+      "summary": "모든 신생아에게 임균성 신생아 안염 예방을 위해 출생 후 가능한 빨리 erythromycin 0.5% 안연고를 양쪽 눈에 바릅니다. 제왕절개 출생아도 대상이며 늦어도 24시간 안에 투여합니다.",
+      "notes": [
+        "신생아 안염 예방은 분만 중 산도에서 옮는 임균 감염으로 인한 실명을 막기 위한 것입니다. 미국에서 권장되고 구할 수 있는 유일한 약은 erythromycin 0.5% 안연고이며, 양쪽 눈에 한 번씩 바릅니다.",
+        "출생 후 가능한 빨리 주며, 질식분만이든 제왕절개든 모든 신생아가 대상입니다. 분만실에서 주지 못했다면 모든 아기가 24시간 안에 받도록 확인 체계를 둡니다. 감염 전파를 막기 위해 여러 번 쓰는 튜브보다 일회용 튜브나 앰풀을 씁니다.",
+        "질산은과 테트라사이클린은 더 이상 생산되지 않고, bacitracin은 효과가 없으며, gentamicin 안연고는 심한 눈 반응과 관련이 있어 쓰지 않습니다. erythromycin을 구할 수 없으면 위험이 높은 아기에게 ceftriaxone을 한 번 주사할 수 있습니다.",
+        "임균성 안염은 대개 생후 2~5일에 급성으로 나타나 눈이 붓고 고름 같은 분비물이 생깁니다. 이런 증상이 보이면 보고하며, 결막 분비물 검사와 함께 클라미디아 검사도 시행합니다. 치료는 ceftriaxone 1회 주사이며 패혈증, 관절염, 수막염 같은 전신 감염도 평가합니다.",
+        "'제왕절개로 태어났으니 필요 없다', '엄마 검사가 음성이면 생략한다'는 흔한 오답입니다. 부모가 목적을 물으면 아기의 눈 감염과 시력 손상을 막는 예방 조치라고 설명합니다."
+      ],
+      "reference": {
+        "label": "CDC · STI Treatment Guidelines: Gonococcal Infections Among Neonates",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm"
+      }
+    },
+    "question": {
+      "id": "practice-newborn-erythromycin-eye-prophylaxis",
+      "revision": 1,
+      "topicIds": [
+        "newborn-erythromycin-eye-prophylaxis"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "safety",
+      "kind": "single_select",
+      "stem": "계획된 제왕절개로 태어난 신생아의 부모가 \"수술로 태어났으니 눈 연고는 안 발라도 되지 않나요?\"라고 묻습니다. 간호사의 가장 적절한 답은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"맞아요, 산도를 지나지 않았으니 생략해도 됩니다.\""
+        },
+        {
+          "id": "b",
+          "text": "\"엄마의 성병 검사가 음성이라면 생략합니다.\""
+        },
+        {
+          "id": "c",
+          "text": "\"눈 연고는 아기가 퇴원할 때 바르면 됩니다.\""
+        },
+        {
+          "id": "d",
+          "text": "\"분만 방법과 관계없이 모든 신생아에게 가능한 빨리 바르는 예방 조치입니다.\""
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "erythromycin 안연고 예방은 질식분만이든 제왕절개든 모든 신생아에게 출생 후 가능한 빨리, 늦어도 24시간 안에 시행합니다. 분만 방법이나 엄마의 검사 결과로 생략하지 않으며, 퇴원 때까지 미루는 것도 권장 시점을 놓치는 것입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "acute-rheumatic-fever-prophylaxis",
+      "categoryId": "cat-peds",
+      "title": "급성 류마티스열: 증상과 2차 예방",
+      "englishTitle": "Acute rheumatic fever: features and secondary prophylaxis",
+      "tag": "심혈관·감염",
+      "summary": "급성 류마티스열은 A군 연쇄상구균 인두염이나 피부 감염 1~5주 뒤 생기는 자가면역 합병증으로 5~15세에 흔합니다. 심장염이 가장 중요하며, 재발을 막기 위해 benzathine penicillin을 3~4주마다 오래 맞습니다.",
+      "notes": [
+        "급성 류마티스열은 A군 연쇄상구균 인두염이나 농가진 같은 피부 감염이 지나고 1~5주 뒤 나타나는 자가면역 반응입니다. 5~15세 어린이에게 가장 흔하고 3세 이하에서는 드뭅니다. 확진 검사가 없어 Jones 기준으로 진단합니다.",
+        "대개 열이 있고, 첫 발병의 50~70%에서 심장염(주로 승모판)이 생겨 새 심잡음, 심비대, 심부전, 심낭 마찰음, PR 간격 연장이 나타날 수 있습니다. 무릎, 발목, 팔꿈치, 손목 같은 큰 관절을 옮겨 다니는 다발성 관절염이 가장 흔합니다.",
+        "Sydenham 무도병은 갑작스러운 불수의 운동과 근력 약화, 감정 기복으로 나타나며 유일한 증상일 수도 있습니다. 몸통이나 팔다리 위쪽에 가렵지도 아프지도 않은 고리 모양 홍반(변연홍반)과 관절 바깥면의 단단하고 통증 없는 피하결절은 10% 미만에서 보입니다.",
+        "치료는 아스피린 같은 항염증제로 증상을 조절하고, 남은 균을 없애기 위해 항생제를 줍니다. 가장 중요한 장기 합병증은 판막을 손상시키는 류마티스 심장질환으로 부정맥, 심부전, 심내막염, 뇌졸중으로 이어질 수 있습니다.",
+        "1차 예방은 연쇄상구균 인두염을 빨리 진단하고 처방된 항생제를 끝까지 복용하는 것입니다. 류마티스열을 앓은 아이는 재발 방지를 위해 benzathine penicillin을 3~4주마다 근육주사(또는 매일 경구 penicillin)하며, 기간은 개인별로 정하지만 대개 적어도 21세까지 계속합니다. 증상이 나아졌다고 예방 주사를 멈추는 것은 흔한 오답입니다."
+      ],
+      "reference": {
+        "label": "CDC · Clinical Guidance for Acute Rheumatic Fever",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+      }
+    },
+    "question": {
+      "id": "practice-acute-rheumatic-fever-prophylaxis",
+      "revision": 1,
+      "topicIds": [
+        "acute-rheumatic-fever-prophylaxis"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
+      "kind": "single_select",
+      "stem": "3주 전 인후통을 앓은 9세 아이가 무릎과 팔꿈치를 옮겨 다니는 관절통과 열로 입원해 급성 류마티스열로 진단되었습니다. 간호사가 의사에게 즉시 보고해야 할 소견은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "어제는 무릎, 오늘은 팔꿈치가 아프다고 한다."
+        },
+        {
+          "id": "b",
+          "text": "체온이 38.0℃이다."
+        },
+        {
+          "id": "c",
+          "text": "새로 들리는 심잡음과 함께 누우면 숨이 차다고 한다."
+        },
+        {
+          "id": "d",
+          "text": "몸통에 가렵지 않은 고리 모양 붉은 발진이 잠깐 보였다 사라졌다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "새 심잡음과 누우면 숨찬 증상은 심장염과 심부전을 시사하며, 심장염은 류마티스열에서 가장 중요한 합병증이므로 즉시 보고합니다. 옮겨 다니는 큰 관절 통증, 열, 가렵지 않은 일시적인 고리 모양 발진(변연홍반)은 류마티스열에서 예상되는 소견입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "needlestick-exposure-first-steps",
+      "categoryId": "cat-fund",
+      "title": "주사침 손상과 혈액 노출 직후 조치",
+      "englishTitle": "First steps after a needlestick or blood exposure",
+      "tag": "직업 안전",
+      "summary": "주사침에 찔리거나 혈액에 노출되면 즉시 비누와 물로 씻고 점막은 물로 헹군 뒤 바로 보고하고 진료를 받습니다. HIV 노출 후 예방약은 72시간 안에, 빠를수록 좋습니다.",
+      "notes": [
+        "주사침이나 날카로운 기구에 찔리거나 베였을 때, 또는 환자의 혈액·체액이 묻었을 때는 먼저 그 부위를 비누와 물로 씻습니다. 코, 입, 피부에 튄 경우는 물로 충분히 헹구고, 눈은 깨끗한 물이나 생리식염수, 멸균 세척액으로 세척합니다.",
+        "씻은 뒤 곧바로 상급자나 노출 관리 담당자에게 보고하고 즉시 의료진의 평가를 받습니다. 바쁜 근무를 마치고 나중에 보고하는 것은 예방 치료의 기회를 놓치는 흔한 실수입니다.",
+        "HIV 노출 후 예방(PEP)은 노출 후 72시간 안에 시작해야 하며 빠를수록 효과가 좋습니다. 권고된 노출 후 처치는 가능한 빨리 시작합니다. 직장에서 HIV에 감염되는 경우는 매우 드물지만, 그 때문에 평가를 미뤄서는 안 됩니다.",
+        "예방의 기본은 표준주의입니다. 모든 체액을 잠재적 감염원으로 보고 장갑, 보안경 등 보호구를 쓰며, 안전장치가 있는 기구를 사용하고 쓴 주사기와 날카로운 기구는 바로 손상성 폐기물 용기에 버립니다.",
+        "시험에서는 '먼저 환자의 감염 여부를 확인한 뒤 씻는다', '근무가 끝난 뒤 보고한다' 같은 순서 오류를 고르지 않도록 합니다. 우선순위는 씻기 → 보고 → 즉시 평가와 필요한 예방 치료입니다."
+      ],
+      "reference": {
+        "label": "CDC · Occupational exposure FAQs (infection control)",
+        "url": "https://www.cdc.gov/oralhealth/infectioncontrol/faqs/occupational-exposure.html"
+      }
+    },
+    "question": {
+      "id": "practice-needlestick-exposure-first-steps",
+      "revision": 1,
+      "topicIds": [
+        "needlestick-exposure-first-steps"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "safety",
+      "kind": "single_select",
+      "stem": "간호사가 사용한 주삿바늘을 폐기하다가 손가락을 찔렸습니다. 가장 먼저 해야 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "찔린 부위를 비누와 물로 씻는다."
+        },
+        {
+          "id": "b",
+          "text": "환자의 HIV와 간염 검사 결과를 의무기록에서 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "근무를 마친 뒤 사고 보고서를 작성한다."
+        },
+        {
+          "id": "d",
+          "text": "상처를 짜서 피를 내고 알코올에 담근다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "주사침 손상 직후 첫 조치는 찔린 부위를 비누와 물로 씻는 것이며, 그 다음 즉시 보고하고 의료진 평가를 받습니다. 환자 기록을 먼저 확인하거나 근무 후 보고하면 노출 후 예방 시작이 늦어집니다. 상처를 짜거나 소독제에 담그는 것은 권고된 조치가 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "nurse-social-media-confidentiality",
+      "categoryId": "cat-mgmt",
+      "title": "간호사의 소셜미디어 사용과 환자 비밀 유지",
+      "englishTitle": "Social media use and patient confidentiality",
+      "tag": "법·윤리",
+      "summary": "간호사는 이름을 빼더라도 별명, 병실 번호, 진단처럼 환자를 알아볼 수 있는 정보나 환자 관련 사진을 소셜미디어에 올리면 안 됩니다. 비공개 설정이나 삭제로는 비밀이 지켜지지 않으며, 위반을 알게 되면 바로 보고합니다.",
+      "notes": [
+        "간호사는 언제나 환자의 사생활과 비밀을 지킬 윤리적·법적 의무가 있습니다. 진료 중 알게 된 정보는 돌봄에 필요한 의료팀과만 나누고, 환자의 동의가 있거나 법이 요구하거나 공개하지 않으면 심각한 해가 생기는 경우에만 예외가 됩니다. 소셜미디어에서도 이 원칙은 같습니다.",
+        "흔한 오해는 이름만 빼면 괜찮다는 생각입니다. 별명, 병실 번호, 진단이나 상태만으로도 환자를 알아볼 수 있으므로 비밀 유지 위반입니다. 환자를 알아볼 수 없더라도 비하하는 표현은 하지 않습니다.",
+        "환자 관련 사진이나 영상은 어떤 전자 매체로도 전송하지 않으며, 개인 휴대전화로 환자를 촬영하지 않습니다. 치료 목적의 촬영은 기관 정책에 따라 기관 기기로 합니다. 환자 본인이 아닌 가족의 허락은 유효한 동의가 아니고, 더 이상 그 환자를 돌보지 않는 사람에게 환자 이야기를 하는 것도 위반입니다.",
+        "공개 범위를 제한하는 비공개 설정만으로는 사생활이 보장되지 않습니다. 한 번 올린 내용은 서버에 남아 지운 뒤에도 법정에서 증거로 확보될 수 있고, 누군가 이미 화면을 캡처했을 수 있습니다. 환자와 온라인으로 사적인 관계를 맺을 때도 대면 관계와 같은 전문적 경계를 지킵니다.",
+        "위반은 간호사위원회 징계, 해고, 경우에 따라 민·형사 처벌로 이어질 수 있습니다. 동료의 부적절한 게시물을 발견하면 기관 정책에 따라 즉시 보고합니다. 힘든 근무 경험을 나누는 것 자체는 가능하지만 환자를 알아볼 수 있는 내용은 빼야 합니다."
+      ],
+      "reference": {
+        "label": "NCSBN · A Nurse's Guide to the Use of Social Media",
+        "url": "https://www.ncsbn.org/public-files/NCSBN_SocialMedia.pdf"
+      }
+    },
+    "question": {
+      "id": "practice-nurse-social-media-confidentiality",
+      "revision": 1,
+      "topicIds": [
+        "nurse-social-media-confidentiality"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "management",
+      "kind": "multiple_select",
+      "stem": "간호사의 소셜미디어 사용에 대한 설명 중 옳은 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "환자 이름 대신 병실 번호와 진단만 쓰면 비밀 유지 위반이 아니다."
+        },
+        {
+          "id": "b",
+          "text": "친구 공개로 설정한 계정이라도 환자를 알아볼 수 있는 내용은 올리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "올린 게시물을 몇 시간 뒤 지우더라도 기록이 남아 증거로 확보될 수 있다."
+        },
+        {
+          "id": "d",
+          "text": "동료가 환자 사진을 올린 것을 발견하면 기관 정책에 따라 보고한다."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "공개 범위 제한은 사생활을 보장하지 못하고, 삭제한 게시물도 서버에 남아 법정 증거가 될 수 있습니다. 동료의 비밀 유지 위반을 발견하면 바로 보고합니다. 병실 번호나 진단만으로도 환자를 알아볼 수 있으므로 이름을 빼도 위반입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "professional-boundaries-red-flags",
+      "categoryId": "cat-mgmt",
+      "title": "전문적 경계: 넘나듦, 위반, 경고 신호",
+      "englishTitle": "Professional boundaries: crossings, violations, and red flags",
+      "tag": "법·윤리",
+      "summary": "치료적 관계는 과소 관여와 과잉 관여 사이에 있으며, 경계를 정하고 지키는 책임은 늘 간호사에게 있습니다. 비밀 공유, 특정 환자 편애, 근무 외 만남 같은 경고 신호가 보이면 관계를 점검하고 상급자나 동료와 상의합니다.",
+      "notes": [
+        "전문적 경계는 간호사의 힘과 환자의 취약함 사이의 공간입니다. 간호사는 직위와 환자의 민감한 정보에 접근할 수 있어 힘의 불균형이 생기므로, 관계가 환자 중심으로 유지되도록 해야 합니다. 경계를 정하고 지키는 책임은 환자가 아니라 간호사에게 있습니다.",
+        "모든 관계는 과소 관여, 치료적 관계, 과잉 관여의 연속선 위에 있습니다. 과소 관여는 방치, 무관심, 유기를 말하고, 과잉 관여에는 경계 넘나듦, 경계 위반, 성적 비행이 포함됩니다. 경계 넘나듦은 특별한 치료적 필요 때문에 잠깐 선을 넘는 것으로, 다시 경계로 돌아올 수 있지만 그 영향을 평가해야 하며 반복은 피합니다.",
+        "경계 위반은 간호사의 필요와 환자의 필요가 뒤섞일 때 생기며 지나친 자기 노출, 비밀 유지, 역할 역전이 특징입니다. 성적 비행은 가장 심한 위반이며, 환자가 동의하거나 먼저 시작했더라도 성적 관계는 비행이고 범죄가 될 수 있습니다.",
+        "경고 신호는 환자와 개인적·내밀한 문제를 이야기하기, 환자와 비밀을 만들기, 나만 이 환자를 이해한다고 믿기, 특정 환자와 필요 이상으로 오래 있기, 편애, 동료나 직장을 환자 앞에서 험담하기, 근무 외 장소에서 만나기입니다. 환자가 특정 간호사의 개인 정보를 계속 묻는 것도 과잉 관여의 신호이므로 동료나 상급자에게 도움을 요청합니다.",
+        "다른 의료진의 경계 위반이 의심되면 환자 안전을 최우선으로 하고, 애매하면 믿을 만한 상급자나 동료와 상의하며 제때 기록하고 보고 의무를 따릅니다. 작은 지역에서 환자와 사회적 관계가 겹칠 때는 이중 관계를 솔직하게 인정하고 전문가로 일하는 때를 분명히 합니다."
+      ],
+      "reference": {
+        "label": "NCSBN · A Nurse's Guide to Professional Boundaries",
+        "url": "https://www.ncsbn.org/public-files/ProfessionalBoundaries_Complete.pdf"
+      }
+    },
+    "question": {
+      "id": "practice-professional-boundaries-red-flags",
+      "revision": 1,
+      "topicIds": [
+        "professional-boundaries-red-flags"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "management",
+      "kind": "multiple_select",
+      "stem": "장기 입원 중인 환자를 담당하는 간호사의 행동 가운데 전문적 경계 문제를 시사하여 수간호사가 개입해야 할 것을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "환자에게 \"다른 간호사들에게는 말하지 마세요\"라며 자신의 개인 전화번호를 알려 주었다."
+        },
+        {
+          "id": "b",
+          "text": "퇴근 후 환자의 가족과 따로 만나 식사를 했다."
+        },
+        {
+          "id": "c",
+          "text": "환자의 질문에 답하며 퇴원 후 약 복용 일정을 설명했다."
+        },
+        {
+          "id": "d",
+          "text": "\"이 환자는 저만 제대로 이해해요\"라며 다른 간호사의 배정을 거부했다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "환자와 비밀을 만드는 것, 근무 외 장소에서 환자나 가족을 만나는 것, 나만 환자를 이해한다고 믿는 것은 과잉 관여를 알리는 경고 신호입니다. 경계를 지키는 책임은 간호사에게 있으므로 수간호사가 개입해 관계를 점검합니다. 퇴원 후 투약 일정을 설명하는 것은 정상적인 치료적 관계 안의 행동입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "ocd-exposure-response-prevention",
+      "categoryId": "cat-psych",
+      "title": "강박장애: 강박사고, 강박행동, 노출 및 반응 방지",
+      "englishTitle": "OCD: obsessions, compulsions, and exposure and response prevention",
+      "tag": "불안 관련 장애",
+      "summary": "강박장애는 원치 않는 강박사고와 불안을 줄이려는 반복적인 강박행동이 하루 1시간 넘게 이어지거나 큰 고통을 주는 장애입니다. 노출 및 반응 방지 치료와 SSRI가 핵심 치료입니다.",
+      "notes": [
+        "강박사고는 원치 않는데도 반복해서 떠오르는 생각, 충동, 이미지로 심한 불안을 일으킵니다. 강박행동은 그 불안을 줄이거나 두려운 일을 막으려고 해야만 할 것 같은 반복 행동이나 머릿속 행위입니다. 오염과 손 씻기, 가스레인지나 문 잠금 확인하기, 숫자 세기, 대칭과 정렬이 흔한 예입니다.",
+        "진단에는 강박사고나 강박행동이 대개 하루 1시간 넘게 시간을 빼앗거나 큰 고통과 기능 저하를 일으켜야 합니다. 통찰은 좋음부터 없음(망상적 확신)까지 다양합니다. 평균 발병은 19~20세 무렵이며, 틱 장애가 함께 있는 경우가 많습니다.",
+        "불안장애와 우울증이 흔히 함께 있고, 최대 절반이 살면서 자살 생각을 경험하며 약 15%가 시도합니다. 특히 주요우울장애가 동반되면 시도 위험이 커지므로 기분과 자살 위험을 함께 사정합니다. 환자는 창피함 때문에 증상을 숨기는 경우가 많습니다.",
+        "노출 및 반응(의식) 방지(ERP)는 불안을 일으키는 상황에 점진적으로 노출하면서 강박행동을 하지 않고 버티게 하는 인지행동치료입니다. 습관화로 불안이 점차 줄고, 치료 뒤에도 스스로 계속하면 효과가 오래갑니다. 약물은 SSRI가 1차이며 clomipramine도 효과적이고, 우울증보다 높은 용량이 필요한 경우가 많습니다. 심하면 ERP와 약물을 함께 씁니다.",
+        "ERP의 핵심은 '점진적' 노출과 '의식하지 않고 버티기'입니다. 원할 때마다 강박행동을 하게 두거나 불안을 일으키는 상황을 모두 피하게 하면 강박 순환이 유지됩니다. '강박행동은 의지만 있으면 바로 그만둘 수 있다'거나 '약만 먹으면 행동 치료는 필요 없다'는 보기는 오답입니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Obsessive-Compulsive Disorder",
+        "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/obsessive-compulsive-disorder-ocd"
+      }
+    },
+    "question": {
+      "id": "practice-ocd-exposure-response-prevention",
+      "revision": 1,
+      "topicIds": [
+        "ocd-exposure-response-prevention"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "psychosocial",
+      "kind": "single_select",
+      "stem": "오염에 대한 강박사고로 하루 수십 번 손을 씻는 강박장애 환자가 노출 및 반응 방지 치료를 시작합니다. 환자에게 이 치료를 가장 정확하게 설명한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"불안을 일으키는 상황에 조금씩 노출하면서 손 씻기를 하지 않고 버티면 불안이 점차 줄어듭니다.\""
+        },
+        {
+          "id": "b",
+          "text": "\"손을 씻고 싶을 때마다 바로 씻어서 불안을 빨리 낮추는 연습을 합니다.\""
+        },
+        {
+          "id": "c",
+          "text": "\"오염될 수 있는 물건은 모두 피하도록 생활 환경을 바꿉니다.\""
+        },
+        {
+          "id": "d",
+          "text": "\"오늘부터 손 씻기를 완전히 금지하고 의지로 참게 합니다.\""
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "노출 및 반응 방지는 불안을 일으키는 자극에 점진적으로 노출하면서 강박행동을 하지 않도록 해 습관화로 불안을 줄이는 치료입니다. 바로 씻게 하거나 자극을 모두 피하게 하면 강박 순환이 유지됩니다. 단계 없이 갑자기 전면 금지하는 것은 점진적 노출이라는 치료 원리에 맞지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "prolonged-grief-vs-normal-grief",
+      "categoryId": "cat-psych",
+      "title": "정상 애도와 지속성(복합) 애도의 구분",
+      "englishTitle": "Normal grief versus prolonged (complicated) grief",
+      "tag": "상실·애도",
+      "summary": "정상 애도는 시간이 지나며 각자의 속도로 옅어집니다. 성인에서 상실 후 1년 이상 강한 그리움이나 몰두가 거의 매일 이어지고 기능을 떨어뜨리면 지속성 애도를 의심해 전문 도움을 연결합니다.",
+      "notes": [
+        "애도는 배경, 믿음, 고인과의 관계에 따라 사람마다 다르게 나타나며, 정상 애도는 시간이 지나면서 각자의 속도로 점차 옅어집니다. 슬픔, 수면이나 식욕 변화가 있어도 일상으로 조금씩 돌아오는 흐름이면 정상 범위로 봅니다.",
+        "지속성(복합) 애도는 상실에 대한 강한 감정과 몰두가 줄지 않고 일상 기능을 방해하는 상태입니다. 성인은 상실 후 적어도 1년, 아동·청소년은 6개월이 지났는데도 증상이 이어지고, 최근 한 달간 거의 매일 나타나며, 자신의 일부가 죽은 느낌, 감정의 무감각, 삶의 의미 상실, 강한 외로움 같은 증상 중 3가지 이상이 있을 때 진단합니다. 애도하는 성인의 약 7%에서 생깁니다.",
+        "위험요인은 자살이나 사고 같은 예기치 못한 죽음, 부모·형제·자녀·배우자 같은 가까운 가족의 죽음, 고인과의 매우 가까운 관계, 상실 과정의 외상, 기존 정신건강 문제입니다. 우울, 불안, PTSD, 물질 사용, 영양 결핍, 심혈관 문제가 합병될 수 있습니다.",
+        "지속성 애도는 자살 생각을 일으킬 수 있으므로, 애도가 1년 가까이 이어지거나 일상 기능을 떨어뜨리면 전문가에게 연결하고 자살 생각이 있으면 즉시 도움을 받게 합니다. 인지행동치료가 주된 치료이며 사별 지지 모임도 도움이 되고, 우울 같은 합병증에는 항우울제를 쓸 수 있습니다.",
+        "간호사는 '이제 잊으셔야죠'처럼 애도를 서두르게 하는 말을 피하고, 사별 직후의 강한 슬픔을 병으로 단정하지 않습니다. 반대로 오래 이어지는 기능 저하를 '시간이 해결한다'고 넘기는 것도 함정입니다."
+      ],
+      "reference": {
+        "label": "Cleveland Clinic · Complicated Grief",
+        "url": "https://my.clevelandclinic.org/health/diseases/24951-complicated-grief"
+      }
+    },
+    "question": {
+      "id": "practice-prolonged-grief-vs-normal-grief",
+      "revision": 1,
+      "topicIds": [
+        "prolonged-grief-vs-normal-grief"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "psychosocial",
+      "kind": "single_select",
+      "stem": "14개월 전 교통사고로 배우자를 잃은 52세 환자가 정기 검진에서 \"매일 남편 생각만 나고, 나도 같이 죽은 것 같아요. 일도 그만뒀고 사람도 안 만나요\"라고 말합니다. 간호사의 가장 적절한 조치는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"시간이 더 지나면 자연스럽게 나아질 거예요\"라고 안심시킨다."
+        },
+        {
+          "id": "b",
+          "text": "자살 생각이 있는지 직접 묻고 정신건강 전문가에게 의뢰한다."
+        },
+        {
+          "id": "c",
+          "text": "바쁘게 지내도록 새로운 취미를 시작하라고 권한다."
+        },
+        {
+          "id": "d",
+          "text": "정상적인 애도 과정이므로 기록만 하고 다음 검진 때 다시 사정한다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "사별 후 1년이 넘었는데도 매일 고인에게 몰두하고, 자신의 일부가 죽은 느낌과 사회적 철수, 기능 저하가 있어 지속성 애도를 의심할 수 있습니다. 지속성 애도는 자살 생각을 일으킬 수 있으므로 자살 위험을 직접 묻고 전문 치료에 연결합니다. 막연한 안심, 화제 돌리기, 단순 관찰은 필요한 평가와 치료를 늦춥니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "antisocial-personality-disorder-features",
+      "categoryId": "cat-psych",
+      "title": "반사회성 성격장애의 특징과 감별",
+      "englishTitle": "Antisocial personality disorder: features and distinctions",
+      "tag": "성격장애",
+      "summary": "반사회성 성격장애는 타인의 권리를 무시하는 지속적 양상으로, 기만, 조종, 충동성, 공격성, 무책임, 후회 결여가 특징입니다. 18세 이상이어야 하고 15세 이전 품행장애의 증거가 필요합니다.",
+      "notes": [
+        "반사회성 성격장애는 결과와 타인의 권리를 무시하는 지속적인 양상입니다. 돈, 권력, 성적 이득을 위해 거짓말하고 사람을 조종하며, 충동적이고 쉽게 화내거나 신체적으로 공격적입니다. 직장, 빚, 양육비 같은 책임을 지키지 않고, 자신과 타인의 안전을 무시하는 무모한 행동을 합니다.",
+        "후회가 거의 없어 피해자나 상황을 탓하고 공감이 부족하며, 겉으로는 매력적이거나 오만해 보일 수 있습니다. 진단에는 18세 이상이고 7가지 특징 중 3가지 이상이 있으며, 15세 이전에 품행장애가 있었다는 증거가 필요합니다.",
+        "감별이 시험 포인트입니다. 경계성 성격장애 환자는 보살핌과 관심을 얻으려고 조종하는 반면, 반사회성 환자는 이득을 얻으려고 조종합니다. 자기애성 성격장애는 공격성과 기만이 덜합니다. 물질사용장애가 매우 흔히 동반되고, 충동조절·기분·불안장애, 도박장애, ADHD도 함께 있을 수 있습니다.",
+        "평생 유병률은 2~5%로 남성에서 약 3배 흔하며, 나이가 들면서 유병률이 줄어 행동이 바뀔 수 있음을 시사합니다. 장기적으로 확실히 효과가 입증된 치료는 없어 목표를 단기적으로 잡고, 원하는 것을 행동에 따라 주거나 보류하는 수반성 관리가 제한적으로 도움이 될 수 있습니다. 공격성이나 충동성이 심하면 일부 약물을 쓰고 동반 질환은 따로 치료합니다.",
+        "사정할 때는 환자가 매력적이거나 말솜씨가 좋아 보여도 실제 행동 기록(법적 문제, 책임 불이행, 공격 행동)과 물질 사용을 함께 확인합니다. 다른 사람을 탓하며 후회를 보이지 않는 것은 이 장애에서 예상되는 모습이고, 버림받을 두려움에서 나오는 자해 위협은 경계성 성격장애에 더 가깝다는 점을 구분합니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Professional · Antisocial Personality Disorder",
+        "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/antisocial-personality-disorder-aspd"
+      }
+    },
+    "question": {
+      "id": "practice-antisocial-personality-disorder-features",
+      "revision": 1,
+      "topicIds": [
+        "antisocial-personality-disorder-features"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 3,
+      "clientNeed": "psychosocial",
+      "kind": "multiple_select",
+      "stem": "폭행 사건 후 정신과 평가를 받는 24세 남성 환자의 자료입니다. 반사회성 성격장애를 뒷받침하는 소견을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"그 사람이 먼저 기분 나쁘게 쳐다봤으니 맞을 만했죠\"라며 후회를 보이지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "13세 무렵부터 반복된 절도, 동물 학대, 무단결석 기록이 있다."
+        },
+        {
+          "id": "c",
+          "text": "버려질까 두려워 간호사가 교대할 때마다 자해하겠다고 위협한다."
+        },
+        {
+          "id": "d",
+          "text": "가명을 쓰며 여러 사람에게 돈을 빌리고 갚지 않았다."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "피해자 탓을 하며 후회하지 않는 태도, 15세 이전 품행장애의 증거, 이득을 위한 기만과 무책임은 반사회성 성격장애의 특징입니다. 버림받을까 두려워 관심을 얻으려 자해를 위협하는 것은 보살핌을 구하는 조종으로, 경계성 성격장애에 더 가깝습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "hypospadias-circumcision-delay",
+      "categoryId": "cat-peds",
+      "title": "요도하열: 포경수술 보류와 교정 시기",
+      "englishTitle": "Hypospadias: delaying circumcision and timing of repair",
+      "tag": "비뇨생식기",
+      "summary": "요도하열은 요도 구멍이 음경 끝이 아닌 아래쪽에 있는 선천 이상입니다. 교정 수술을 어렵게 할 수 있어 비뇨기 전문의 평가 전까지 신생아 포경수술을 미루고, 수술은 대개 생후 6개월 무렵부터 합니다.",
+      "notes": [
+        "요도하열은 태아기에 요도가 관 모양으로 완전히 닫히지 않아 요도 구멍이 음경 끝(귀두)이 아니라 아랫면에 생기는 비교적 흔한 선천 이상으로, 남아 약 125명 중 1명까지 보고됩니다. 구멍이 끝에 가까우면 원위부, 몸 쪽에 가까우면 근위부로 나눕니다.",
+        "아랫면의 포피가 적고, 음경이 아래로 휘는 음경만곡(chordee)이 흔히 함께 있으며 발기 때 더 뚜렷합니다. 소변 줄기가 흩어지거나 아래·옆으로 나가 서서 소변보기가 어려울 수 있습니다. 때로 잠복고환이 함께 있을 수 있어 신생아 진찰에서 함께 확인합니다.",
+        "요도하열이 의심되면 소아 비뇨기과나 소아외과 평가 전까지 포경수술을 미룹니다. 포경수술이 이후 교정 수술을 더 어렵게 만들 수 있기 때문입니다. 따라서 신생아 진찰에서 요도 구멍 위치와 음경 모양을 확인한 결과가 포경수술 결정에 중요합니다.",
+        "교정 수술은 마취 위험이 낮아지고 아직 걷거나 배변 훈련을 시작하기 전인 생후 6개월 무렵부터 하는 것이 좋습니다. 목표는 음경을 곧게 펴고 요도 구멍을 귀두 끝으로 옮겨 서서 소변을 보고 이후 성 기능을 유지하게 하는 것이며, 심하면 여러 번 수술이 필요할 수 있습니다.",
+        "'신생아 때 포경수술을 같이 해 두면 편하다'거나 '배변 훈련이 끝난 뒤 수술한다'는 보기는 틀립니다. 부모의 죄책감에는 원인이 뚜렷하지 않은 흔한 선천 이상이라고 설명해 지지합니다."
+      ],
+      "reference": {
+        "label": "HealthyChildren.org (AAP) · Hypospadias",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/Pages/hypospadias-a-birth-defect-of-the-penis.aspx"
+      }
+    },
+    "question": {
+      "id": "practice-hypospadias-circumcision-delay",
+      "revision": 1,
+      "topicIds": [
+        "hypospadias-circumcision-delay"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "risk-reduction",
+      "kind": "single_select",
+      "stem": "신생아 진찰에서 요도 구멍이 음경 아랫면에 있는 것이 확인되었습니다. 부모가 퇴원 전에 포경수술을 받고 싶다고 합니다. 간호사의 가장 적절한 답은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"포경수술을 하면 요도 구멍도 함께 교정되니 오늘 진행하겠습니다.\""
+        },
+        {
+          "id": "b",
+          "text": "\"교정 수술에 영향을 줄 수 있어 소아 비뇨기과 평가 전까지 포경수술은 미룹니다.\""
+        },
+        {
+          "id": "c",
+          "text": "\"배변 훈련이 끝나는 3~4세에 포경수술과 교정 수술을 함께 합니다.\""
+        },
+        {
+          "id": "d",
+          "text": "\"요도 구멍 위치는 자라면서 저절로 끝으로 옮겨 갑니다.\""
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "요도하열이 있으면 포경수술이 이후 교정 수술을 어렵게 할 수 있어 소아 비뇨기과나 소아외과 평가 전까지 미룹니다. 포경수술로 요도 위치가 교정되지 않으며, 저절로 옮겨 가지도 않습니다. 교정 수술은 걷기와 배변 훈련 전인 생후 6개월 무렵부터 하는 것이 좋습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "infant-dehydration-oral-rehydration",
+      "categoryId": "cat-peds",
+      "title": "영아 탈수 징후와 경구 수분 보충",
+      "englishTitle": "Dehydration signs in infants and oral rehydration",
+      "tag": "수분·전해질",
+      "summary": "영아 탈수는 대천문 함몰, 눈 꺼짐, 눈물 감소, 젖은 기저귀 감소, 처짐으로 알아챕니다. 경구 수분 보충액을 조금씩 자주 주고 모유나 분유는 계속하며, 주스나 탄산음료는 주지 않습니다.",
+      "notes": [
+        "영아의 탈수 징후는 대천문이 꺼짐, 눈이 꺼짐, 울 때 눈물이 적거나 없음, 평소보다 젖은 기저귀 감소, 졸려 하거나 보채는 것입니다. 구토나 설사가 있는 영아는 이 징후를 부모가 직접 확인하도록 교육합니다.",
+        "약국에서 구할 수 있는 경구 수분 보충액(물에 타는 가루)을 아기에게 맞는 것으로 골라 조금씩 자주 먹입니다. 모유나 분유 수유는 멈추지 않고 양을 줄여 더 자주 주며, 분유를 묽게 타지 않습니다. 이유식을 먹는 아이는 평소 식사를 유지합니다.",
+        "어린아이에게 과일 주스나 탄산음료는 설사와 구토를 악화시킬 수 있어 주지 않습니다. 분유나 이유식을 먹는 아기에게 물을 줄 때 6개월 미만이면 끓였다 식힌 물을 씁니다.",
+        "졸려 함, 눈물 감소나 없음, 젖은 기저귀 감소, 대천문 함몰, 빠른 호흡이나 맥박이 있으면 서둘러 진료를 받게 합니다. 창백하거나 파랗거나 얼룩덜룩한 피부·입술, 차가운 피부, 호흡곤란, 혼돈, 깨우기 어려울 정도의 졸림은 쇼크 징후이므로 즉시 응급 도움을 요청합니다.",
+        "'설사가 멈출 때까지 수유를 끊는다', '이온음료나 주스로 수분을 보충한다', '한 번에 많이 먹인다'는 흔한 오답입니다."
+      ],
+      "reference": {
+        "label": "NHS · Dehydration",
+        "url": "https://www.nhs.uk/conditions/dehydration/"
+      }
+    },
+    "question": {
+      "id": "practice-infant-dehydration-oral-rehydration",
+      "revision": 1,
+      "topicIds": [
+        "infant-dehydration-oral-rehydration"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "basic-care",
+      "kind": "multiple_select",
+      "stem": "설사와 구토가 있는 8개월 영아의 부모에게 가정 관리를 교육했습니다. 교육이 효과적이었음을 보여 주는 부모의 말을 모두 고르세요.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"경구 수분 보충액을 조금씩 자주 먹일게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"설사가 멈출 때까지 분유는 끊고 사과 주스만 줄게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"젖은 기저귀가 평소보다 줄거나 울 때 눈물이 안 나오면 바로 병원에 연락할게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"분유는 평소처럼 타서 양을 조금 줄이고 더 자주 줄게요.\""
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "경구 수분 보충액을 조금씩 자주 주고, 분유는 묽게 하지 않고 계속 먹이며, 젖은 기저귀 감소나 눈물 감소 같은 탈수 징후가 보이면 서둘러 진료를 받습니다. 수유를 끊거나 과일 주스를 주면 탈수와 설사가 악화될 수 있습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "clean-catch-urine-specimen",
+      "categoryId": "cat-fund",
+      "title": "청결 채취 중간뇨 검체와 소변 배양",
+      "englishTitle": "Clean-catch midstream urine specimen and culture",
+      "tag": "검체 채취",
+      "summary": "소변 배양에는 청결 채취 중간뇨나 카테터로 얻은 검체가 필요합니다. 요도 입구를 닦고 처음 소변은 변기에 흘려보낸 뒤 중간 소변을 멸균 용기에 받습니다.",
+      "notes": [
+        "소변 배양은 어떤 균이 자라는지와 그 균에 어떤 항생제가 듣는지를 알려 주어 가장 효과적인 약을 고르는 데 쓰입니다. 결과가 나오기까지 적어도 2~3일이 걸리고 모든 균이 배양되는 것은 아닙니다. 배양 검체는 피부나 요도 주변 균이 섞이지 않도록 청결 채취 중간뇨나 카테터로 얻어야 합니다.",
+        "청결 채취 방법은 먼저 요도 입구를 소독 패드로 닦는 것입니다. 남성은 음경 끝을 닦고, 포경수술을 하지 않았다면 먼저 포피를 뒤로 젖힙니다. 여성은 요도 입구를 닦습니다.",
+        "처음 몇 방울은 변기에 흘려보내 요도를 씻어 낸 뒤, 소변을 이어 보면서 중간 소변을 멸균 용기에 받습니다. 첫 소변을 그대로 받으면 요도 주변 균이 섞여 결과를 오염시킬 수 있습니다.",
+        "청결 채취가 어려운 환자는 멸균 카테터를 잠깐 요도로 넣어 방광에서 직접 검체를 얻으며, 이 방법은 요도나 피부 균에 오염되지 않습니다. 일반 소변검사의 시험지 검사에서 아질산염이 높으면 요로감염을, 백혈구 에스테라제는 염증을 시사합니다.",
+        "'첫 소변부터 용기에 받는다', '닦지 않고 바로 받는다', '변기에 고인 소변을 떠 담는다'는 오답입니다. 소변 배양은 감염균과 항생제 감수성을 보는 검사이므로 검체가 오염되면 치료 선택이 잘못될 수 있습니다."
+      ],
+      "reference": {
+        "label": "MSD Manual Consumer · Urinalysis and Urine Culture",
+        "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/diagnosis-of-urinary-tract-disorders/urinalysis-and-urine-culture"
+      }
+    },
+    "question": {
+      "id": "practice-clean-catch-urine-specimen",
+      "revision": 1,
+      "topicIds": [
+        "clean-catch-urine-specimen"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "risk-reduction",
+      "kind": "single_select",
+      "stem": "요로감염이 의심되는 여성 환자에게 소변 배양 검체를 받는 방법을 교육했습니다. 올바르게 이해한 환자의 말은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"아침 첫 소변의 처음 부분을 용기에 가득 받을게요.\""
+        },
+        {
+          "id": "b",
+          "text": "\"요도 입구를 닦은 뒤 처음 몇 방울은 변기에 보내고 중간 소변을 받을게요.\""
+        },
+        {
+          "id": "c",
+          "text": "\"닦으면 균이 없어져 결과가 틀릴 수 있으니 닦지 않고 받을게요.\""
+        },
+        {
+          "id": "d",
+          "text": "\"소변을 다 본 뒤 변기에 남은 소변을 떠서 담을게요.\""
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "청결 채취 중간뇨는 요도 입구를 닦고, 처음 몇 방울로 요도를 씻어 낸 뒤 중간 소변을 멸균 용기에 받는 방법입니다. 처음 소변이나 변기에 고인 소변을 받거나 닦지 않으면 주변 균이 섞여 배양 결과가 오염됩니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "incidence-vs-prevalence",
+      "categoryId": "cat-comm",
+      "title": "발생률과 유병률, 발병률의 구분",
+      "englishTitle": "Incidence, prevalence, and attack rate",
+      "tag": "역학",
+      "summary": "발생률은 일정 기간 새로 생긴 사례만, 유병률은 특정 시점이나 기간에 존재하는 새 사례와 기존 사례를 모두 셉니다. 치료법 없이 생존 기간이 길어지면 발생률이 같아도 유병률은 올라갑니다.",
+      "notes": [
+        "발생률(incidence)은 일정 기간 동안 인구에서 새로 생긴 질병이나 손상의 수입니다. 발생 비율(위험)은 기간 중 새 사례 수를 기간 시작 시 인구로 나누고, 발생률(인년 기준)은 새 사례 수를 관찰한 전체 인-시간으로 나눕니다. 한 사람을 5년 관찰하면 5인년이 됩니다.",
+        "발병률(attack rate)은 유행처럼 짧은 기간의 위험을 나타내는 발생 비율입니다. 식품별 발병률은 특정 음식을 먹고 병에 걸린 사람 수를 그 음식을 먹은 전체 사람 수로 나누어, 식중독 유행의 원인 음식을 찾는 데 씁니다. 2차 발병률은 첫 환자의 접촉자 가운데 새로 발병한 비율입니다.",
+        "유병률(prevalence)은 특정 시점(시점 유병률)이나 기간(기간 유병률)에 그 상태를 가진 사람의 비율로, 새 사례와 기존 사례를 모두 포함합니다. 그래서 당뇨병 같은 만성 질환은 흔히 유병률로 측정합니다.",
+        "유병률은 발생률과 이환 기간에 함께 좌우됩니다. 새로 생기는 사례가 많거나 완치 없이 오래 생존하면 유병률이 높아지고, 발생이 적거나 빨리 사망하거나 빨리 회복하면 낮아집니다. 예를 들어 새 치료로 사망은 줄었지만 완치되지 않으면 발생률이 그대로여도 유병률은 올라갑니다.",
+        "시험에서는 '새 사례만 센다'는 설명이 발생률, '현재 앓고 있는 모든 사람'이 유병률이라는 점과, 유병률 증가가 곧 새 감염 증가를 뜻하지는 않는다는 점을 구분합니다."
+      ],
+      "reference": {
+        "label": "CDC · Principles of Epidemiology, Lesson 3 (Morbidity Frequency Measures)",
+        "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html"
+      }
+    },
+    "question": {
+      "id": "practice-incidence-vs-prevalence",
+      "revision": 1,
+      "topicIds": [
+        "incidence-vs-prevalence"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "health-promotion",
+      "kind": "single_select",
+      "stem": "지역 보건소 간호사가 지난 5년간 지역의 HIV 자료를 검토합니다. 해마다 새로 진단되는 사례 수는 거의 같았지만, 새 치료로 사망이 크게 줄면서 현재 HIV와 함께 사는 사람의 비율은 꾸준히 늘었습니다. 이 결과에 대한 해석으로 가장 옳은 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "발생률이 증가했으므로 새 감염 예방 사업을 긴급히 확대해야 한다."
+        },
+        {
+          "id": "b",
+          "text": "생존 기간이 길어져 발생률은 비슷한데 유병률이 증가했다."
+        },
+        {
+          "id": "c",
+          "text": "유병률이 증가했다는 것은 새 감염이 늘었다는 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "발생률과 유병률이 모두 감소했다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "유병률은 새 사례와 기존 사례를 모두 포함하므로, 새 사례 수(발생률)가 그대로여도 완치 없이 생존 기간이 길어지면 늘어납니다. 새로 진단되는 수가 비슷하므로 발생률이 증가했다고 볼 수 없고, 유병률 증가가 곧 새 감염 증가를 뜻하지도 않습니다."
+    }
+  }
+]

@@ -20,11 +20,16 @@ import sourcedFamilyPsych from '../src/content/expansion-sourced-family-psych.js
 import recallTopics from '../src/content/expansion-recall-topics.json' with { type: 'json' }
 import studyGaps from '../src/content/expansion-study-gaps.json' with { type: 'json' }
 import naxlexGaps from '../src/content/expansion-naxlex-gaps.json' with { type: 'json' }
+import gapAdult from '../src/content/expansion-gap-adult.json' with { type: 'json' }
+import gapFamily from '../src/content/expansion-gap-family.json' with { type: 'json' }
+import gapCare from '../src/content/expansion-gap-care.json' with { type: 'json' }
+import highYield from '../src/content/expansion-high-yield.json' with { type: 'json' }
 
 export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical,
   ...systemsAdult, ...systemsFamily, ...systemsPsychPharm, ...systemsSafetyCare,
   ...ocrAdultA, ...ocrAdultB, ...ocrMaternity, ...ocrPediatrics, ...ocrPharm, ...ocrPsychMgmt, ...ocrFundComm,
-  ...sourcedAdultFund, ...sourcedFamilyPsych, ...recallTopics, ...studyGaps, ...naxlexGaps]
+  ...sourcedAdultFund, ...sourcedFamilyPsych, ...recallTopics, ...studyGaps, ...naxlexGaps,
+  ...gapAdult, ...gapFamily, ...gapCare, ...highYield]
 export const practiceCount = questions.length + newPractice.length
 
 const [copd, postoperative] = questions
