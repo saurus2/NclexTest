@@ -23,6 +23,11 @@ test('filters, groups and restarts a growing wrong-answer list', async ({ page }
   await expect(list.getByRole('listitem')).toHaveCount(2)
   await expect(list.getByText('오답', { exact: true }).first()).toBeVisible()
   await expect(page.locator('.review-summary')).toHaveText('2문항')
+  await expect(page.getByRole('region', { name: '복습 요약' })).toContainText('2남은 틀린 문제')
+  // A quick chip filters in one tap.
+  await page.getByRole('group', { name: '빠른 필터' }).getByRole('button', { name: '복수 선택' }).click()
+  await expect(page.locator('.review-summary')).toHaveText('2문항 중 1문항')
+  await page.getByRole('group', { name: '빠른 필터' }).getByRole('button', { name: '복수 선택' }).click()
 
   await page.getByRole('searchbox', { name: '복습 목록 검색' }).fill('COPD')
   await expect(page.locator('.review-summary')).toHaveText('2문항 중 1문항')
@@ -53,6 +58,10 @@ test('today review keeps every missed question and can be grouped by reason', as
   await answerWrong(page, single.query, single.wrong, /오답/)
   await page.getByRole('button', { name: '오늘 복습', exact: true }).click()
   await expect(page.locator('.review-summary')).toHaveText('10문항')
+  const summary = page.getByRole('region', { name: '오늘 복습 요약' })
+  await expect(summary).toContainText('오늘 할 문항')
+  await expect(summary.getByRole('listitem').nth(1)).toContainText('1틀린 문제')
+  await page.getByRole('button', { name: /^필터·정렬/ }).click()
   await page.locator('.review-group-tabs label', { hasText: '이유' }).click()
   await expect(page.locator('.review-group summary').first()).toContainText('오답')
   await expect(page.locator('.review-group summary').nth(1)).toContainText('새 문항')

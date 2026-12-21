@@ -21,9 +21,9 @@ test('keeps a wrong-answer note, lists it, and carries it through a backup into 
 
   await page.getByRole('button', { name: '오답·북마크', exact: true }).click()
   await expect(page.locator('.review-note-preview')).toContainText('평소와 비교하는 질문')
-  await page.getByRole('button', { name: '오답 노트', exact: true }).click()
+  await page.getByRole('button', { name: '내 메모', exact: true }).click()
   await expect(page).toHaveURL(/tab=notes/)
-  await expect(page.getByRole('list', { name: '오답 노트 문항' }).getByRole('listitem')).toHaveCount(1)
+  await expect(page.getByRole('list', { name: '메모한 문항' }).getByRole('listitem')).toHaveCount(1)
   await expect(page.getByLabel('내 메모 내용')).toHaveValue('호흡곤란은 평소와 비교하는 질문으로 사정')
 
   await page.getByRole('button', { name: '내 학습 분석', exact: true }).click()

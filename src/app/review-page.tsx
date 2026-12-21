@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark } from '../domain/models'
+import { categoryColor, ReviewDashboard } from '../features/review-dashboard'
 import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
+import { countBy } from '../domain/review-filter'
 import { ReviewView } from '../features/study-views'
 import { StudyStorage } from '../features/study-storage'
 import { useNotes } from '../storage/notes'
@@ -65,6 +67,32 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
   }, [bank, saved, tab, filter, notes])
 
   const mastered = tab === 'bookmarked' && view ? [...view.built.mastered] : []
+  const summary = useMemo(() => {
+    if (!saved || !view) return undefined
+    // Questions missed before and answered right in the last 7 days.
+    const byQuestion = new Map<string, Attempt[]>()
+    for (const attempt of saved.history) {
+      const list = byQuestion.get(attempt.questionId)
+      if (list) list.push(attempt)
+      else byQuestion.set(attempt.questionId, [attempt])
+    }
+    const weekAgo = saved.now - 7 * 86_400_000
+    let fixed = 0
+    for (const list of byQuestion.values()) {
+      const sorted = [...list].sort((left, right) => left.submittedAt.localeCompare(right.submittedAt))
+      const last = sorted[sorted.length - 1]
+      if (last.outcome === 'correct' && Date.parse(last.submittedAt) >= weekAgo && sorted.some(({ outcome }) => outcome === 'incorrect')) fixed += 1
+    }
+    const labels = new Map(view.built.rows.map(({ categoryKey, categoryLabel }) => [categoryKey, categoryLabel]))
+    return {
+      incorrect: latestIncorrectIds(saved.latest).size,
+      bookmarks: saved.bookmarks.length,
+      notes: Object.keys(notes).length,
+      fixed,
+      byCategory: [...countBy(view.built.rows, 'cat')].sort((left, right) => right[1] - left[1])
+        .map(([key, value]) => ({ key, value, label: labels.get(key) ?? key, color: categoryColor(key) })),
+    }
+  }, [saved, view, notes])
 
   return (
     <Screen view="review">
@@ -74,6 +102,18 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
         entries={view?.entries ?? []}
         groups={view?.groups}
         totalCount={view?.total}
+        dashboard={summary && (
+          <ReviewDashboard
+            label="복습 요약"
+            tiles={[
+              { value: summary.incorrect, label: '남은 틀린 문제' },
+              { value: summary.fixed, label: '이번 주 다시 맞힌 문제' },
+              { value: summary.bookmarks, label: '북마크한 문제' },
+              { value: summary.notes, label: '메모한 문제' },
+            ]}
+            bar={{ label: `${tab === 'incorrect' ? '틀린 문제' : tab === 'notes' ? '메모한 문제' : '북마크'} 분야 구성`, segments: summary.byCategory }}
+          />
+        )}
         filterBar={view && view.total > 0 && (
           <ReviewFilterBar
             rows={view.built.rows}

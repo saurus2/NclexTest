@@ -4,6 +4,7 @@ import type { Attempt } from '../domain/models'
 import { buildTodayReview, todayReviewLimit } from '../domain/today-review'
 import { weakAreaQuestions, weakAreas } from '../domain/weak-areas'
 import type { TodayReviewItem } from '../domain/today-review'
+import { ReviewDashboard } from '../features/review-dashboard'
 import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
 import { TodayReviewView } from '../features/today-review'
 import type { TodayReviewEntry } from '../features/today-review'
@@ -103,6 +104,7 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
       built,
       shown,
       total: items.length,
+      all: items.map(({ reason }) => ({ kind: reason.kind })),
       byId: new Map(items.map(({ question }) => [question.id, question])),
       entries: toToday(shown.filtered.map(({ id }) => id)),
       groups: shown.groups.map(({ key, label, entries }) => ({ key, label, entries: toToday(entries.map(({ id }) => id)) })),
@@ -118,6 +120,26 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
         entries={entries}
         groups={view?.groups}
         totalCount={view?.total}
+        dashboard={view && (() => {
+          const kinds = { incorrect: 0, due: 0, new: 0 }
+          for (const { kind } of view.all) kinds[kind] += 1
+          return (
+            <ReviewDashboard
+              label="오늘 복습 요약"
+              tiles={[
+                { value: view.total, label: '오늘 할 문항', hint: `약 ${Math.max(1, Math.round(view.total * 1.2))}분` },
+                { value: kinds.incorrect, label: '틀린 문제' },
+                { value: kinds.due, label: '복습할 때가 된 문제', hint: '1·3·7·14·30일 간격' },
+                { value: kinds.new, label: '새로 풀 문제' },
+              ]}
+              bar={{ label: '오늘 할 일 구성', segments: [
+                { key: 'incorrect', label: '틀린 문제', value: kinds.incorrect, color: '#c0392b' },
+                { key: 'due', label: '복습 예정', value: kinds.due, color: '#c2185b' },
+                { key: 'new', label: '새 문제', value: kinds.new, color: '#0f766e' },
+              ] }}
+            />
+          )
+        })()}
         filterBar={view && snapshot && (
           <ReviewFilterBar
             rows={view.built.rows}

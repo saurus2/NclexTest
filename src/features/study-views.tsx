@@ -7,22 +7,27 @@ import { clientNeeds, difficulties, difficultyDescriptions, difficultyLabels, or
 import { maxSessionQuestions } from '../domain/study';
 import { useNotes } from '../storage/notes';
 import { NoteEditor } from './note-editor';
-import { endNotes, loveNotes, pick, quotes } from '../content/cheers';
+import { randomCheer, randomEndNote } from '../content/cheers';
 import '../styles/study.css';
 import '../styles/review-filters.css';
 
 export type StudyView = 'bank' | 'quiz' | 'results' | 'review' | 'today' | 'archive' | 'pdf' | 'sources' | 'author' | 'map' | 'mock' | 'past' | 'stats';
 export type QuestionKind = 'single_select' | 'multiple_select';
 /** A one-line love note and a short quote after a miss: warm, small, and out of the way. */
-function Cheer({ seed }: { seed: string }) {
-  const note = pick(loveNotes, seed);
-  const quote = pick(quotes, `${seed}-q`);
+function Cheer() {
+  // Drawn once per feedback card: a new note on every miss, even on the same question.
+  const [{ note, quote }] = useState(() => randomCheer());
   return (
     <aside className="study-cheer" aria-label="응원 한마디">
       <p className="study-cheer-note">{note}</p>
       <p className="study-cheer-quote">“{quote.text}” <span>— {quote.by}</span></p>
     </aside>
   );
+}
+
+function EndNote() {
+  const [note] = useState(() => randomEndNote());
+  return <p className="study-cheer-end">{note}</p>;
 }
 
 export type ReviewTab = 'incorrect' | 'bookmarked' | 'notes';
@@ -560,7 +565,7 @@ export function QuizView({
                   </p>
                 )}
                 <p lang={question.language}>{feedback.rationale}</p>
-                {notes && !feedback.correct && <Cheer seed={question.id} />}
+                {notes && !feedback.correct && <Cheer />}
                 {feedback.concept && <RationaleLinks concept={feedback.concept} />}
                 {notes && <NoteEditor key={question.id} questionId={question.id} defaultOpen={!feedback.correct} />}
               </section>
@@ -603,6 +608,7 @@ export function ReviewView({
   entries,
   groups,
   filterBar,
+  dashboard,
   totalCount,
   onStart,
   onRemoveBookmark,
@@ -618,6 +624,8 @@ export function ReviewView({
   /** Optional grouping of the same entries. */
   groups?: readonly ReviewEntryGroup[];
   filterBar?: ReactNode;
+  /** Summary numbers shown above the tabs. */
+  dashboard?: ReactNode;
   /** Entries before filtering, to tell "no items" from "no matches". */
   totalCount?: number;
   onStart: (ids: string[]) => void;
@@ -630,7 +638,7 @@ export function ReviewView({
   const heading = useRef<HTMLHeadingElement>(null);
   const available = entries.flatMap((entry) => entry.question ? [entry.id] : []);
   const filtered = totalCount !== undefined && totalCount !== entries.length;
-  const listLabel = tab === 'incorrect' ? '남은 오답 문항' : tab === 'notes' ? '오답 노트 문항' : '북마크 문항';
+  const listLabel = tab === 'incorrect' ? '남은 오답 문항' : tab === 'notes' ? '메모한 문항' : '북마크 문항';
   const notes = useNotes();
 
   useEffect(() => {
@@ -679,11 +687,12 @@ export function ReviewView({
   return (
     <section className="study-review" aria-labelledby="study-review-heading">
       <h1 id="study-review-heading" ref={heading} tabIndex={-1}>복습</h1>
+      {dashboard}
       <div className="study-review-toolbar">
         <div className="study-tab-group" role="group" aria-label="복습 목록">
-          <button type="button" aria-pressed={tab === 'incorrect'} onClick={() => onTab('incorrect')}>남은 오답</button>
+          <button type="button" aria-pressed={tab === 'incorrect'} onClick={() => onTab('incorrect')}>틀린 문제</button>
           <button type="button" aria-pressed={tab === 'bookmarked'} onClick={() => onTab('bookmarked')}>북마크</button>
-          <button type="button" aria-pressed={tab === 'notes'} onClick={() => onTab('notes')}>오답 노트</button>
+          <button type="button" aria-pressed={tab === 'notes'} onClick={() => onTab('notes')}>내 메모</button>
         </div>
         {available.length > 0 && (
           <button className="study-button" type="button" onClick={() => onStart(available)} disabled={busy}>
@@ -782,7 +791,7 @@ export function ResultsView({
       <div className="study-results-heading">
         <h1 id="results-heading" ref={heading} tabIndex={-1}>{mockReport ? '문항 확인' : '연습 결과'}</h1>
         <p>전체 {total}문항 중 {graded}문항을 풀었습니다.</p>
-        {!mockReport && graded > 0 && <p className="study-cheer-end">{pick(endNotes, `${total}-${graded}`)}</p>}
+        {!mockReport && graded > 0 && <EndNote />}
       </div>
 {!mockReport && (
       <div className="study-score">

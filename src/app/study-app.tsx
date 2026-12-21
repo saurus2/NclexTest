@@ -49,7 +49,7 @@ export function StudyApp() {
       <Route path="/" element={<BankPage bank={bank} />} />
       <Route path="/archive" element={(
         <Suspense fallback={<Screen view="archive"><Notice>개념 정리를 불러오는 중이에요.</Notice></Screen>}>
-          <ArchivePage />
+          <ArchivePage bank={bank} />
         </Suspense>
       )} />
       {PdfStudyPage && <Route path="/pdf" element={<Suspense fallback={<Screen view="pdf"><Notice>PDF 학습을 불러오는 중이에요.</Notice></Screen>}><PdfStudyPage /></Suspense>} />}

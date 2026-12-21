@@ -6,7 +6,6 @@ import {
   activeCount, applyFilter, countBy, emptyFilter, groupLabels, kindLabels, parseFilter, periodLabels, resultLabels, sortLabels, writeFilter,
 } from '../domain/review-filter'
 import type { ReviewFilter, ReviewGroup, ReviewPeriod, ReviewRow, ReviewSort } from '../domain/review-filter'
-import { chartColors, Donut } from './charts'
 import '../styles/review-filters.css'
 
 export function useReviewFilter(): [ReviewFilter, (next: ReviewFilter) => void] {
@@ -74,7 +73,15 @@ export function ReviewFilterBar({ rows, filter, onChange, now, categories, group
     ...filter.result.map((value) => ({ key: 'result' as const, value, label: resultLabels[value as ReviewRow['result']] ?? value })),
   ]
   const common = { filter, rows, now, onChange }
-  const filteredCats = countBy(applyFilter(rows, filter, now), 'cat')
+  const has = (key: ListKey, value: string) => filter[key].includes(value)
+  const flip = (key: ListKey, value: string) => onChange({ ...filter, [key]: has(key, value) ? filter[key].filter((item) => item !== value) : [...filter[key], value] })
+  // One-tap shortcuts for the filters people reach for most; the rest live under 필터·정렬.
+  const presets = [
+    { label: '최근 7일', on: filter.period === '7', toggle: () => onChange({ ...filter, period: filter.period === '7' ? 'all' : '7' }) },
+    { label: '어려운 문제', on: has('level', '3'), toggle: () => flip('level', '3') },
+    { label: '틀림만', on: has('result', 'wrong'), toggle: () => flip('result', 'wrong') },
+    { label: '복수 선택', on: has('kind', 'multiple_select'), toggle: () => flip('kind', 'multiple_select') },
+  ]
   return (
     <div className="review-filters">
       <div className="review-filter-top">
@@ -83,27 +90,32 @@ export function ReviewFilterBar({ rows, filter, onChange, now, categories, group
           <input type="search" placeholder="주제·문제 검색" value={filter.q} onChange={(event) => onChange({ ...filter, q: event.target.value })} />
         </label>
         <button type="button" className="review-filter-toggle" aria-expanded={open} onClick={() => setOpen((value) => !value)}>
-          필터{active ? ` (${active})` : ''} <span aria-hidden="true">{open ? '▴' : '▾'}</span>
+          필터·정렬{active ? ` (${active})` : ''} <span aria-hidden="true">{open ? '▴' : '▾'}</span>
         </button>
       </div>
-      <div className="review-filter-row">
-        <label>
-          <span>정렬</span>
-          <select value={filter.sort} onChange={(event) => onChange({ ...filter, sort: event.target.value as ReviewSort })}>
-            {Object.entries(sortLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-          </select>
-        </label>
-        <div className="review-group-tabs" role="radiogroup" aria-label="묶어 보기">
-          {(['none', ...groups, ...extraGroups] as ReviewGroup[]).map((value) => (
-            <label key={value} className={filter.group === value ? 'active' : undefined}>
-              <input type="radio" name="review-group" checked={filter.group === value} onChange={() => onChange({ ...filter, group: value })} />
-              {value === 'none' ? '목록' : groupLabels[value]}
-            </label>
-          ))}
-        </div>
+      <div className="review-presets" role="group" aria-label="빠른 필터">
+        {presets.map(({ label, on, toggle }) => (
+          <button key={label} type="button" className="review-chip" aria-pressed={on} onClick={toggle}>{label}</button>
+        ))}
       </div>
       {open && (
         <div className="review-filter-panel" role="region" aria-label="필터">
+          <div className="review-filter-row">
+            <label>
+              <span>정렬</span>
+              <select value={filter.sort} onChange={(event) => onChange({ ...filter, sort: event.target.value as ReviewSort })}>
+                {Object.entries(sortLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+              </select>
+            </label>
+            <div className="review-group-tabs" role="radiogroup" aria-label="묶어 보기">
+              {(['none', ...groups, ...extraGroups] as ReviewGroup[]).map((value) => (
+                <label key={value} className={filter.group === value ? 'active' : undefined}>
+                  <input type="radio" name="review-group" checked={filter.group === value} onChange={() => onChange({ ...filter, group: value })} />
+                  {value === 'none' ? '목록' : groupLabels[value]}
+                </label>
+              ))}
+            </div>
+          </div>
           <ChipGroup title="분야" field="cat" options={categories.map(({ id, label }) => ({ value: id, label }))} {...common} />
           <ChipGroup title="출제 영역" field="need" options={clientNeeds.map(({ id, label }) => ({ value: id, label }))} {...common} />
           <ChipGroup title="난이도" field="level" options={([1, 2, 3] as const).map((value) => ({ value: String(value), label: difficultyLabels[value] }))} {...common} />
@@ -117,17 +129,6 @@ export function ReviewFilterBar({ rows, filter, onChange, now, categories, group
               </button>
             ))}
           </fieldset>
-          {filteredCats.size > 1 && (
-            <Donut
-              size="sm"
-              label="지금 목록의 분야 구성"
-              center={total}
-              sub="문항"
-              slices={[...filteredCats].sort((a, b) => b[1] - a[1]).map(([key, value], index) => ({
-                key, value, label: categories.find(({ id }) => id === key)?.label ?? key, color: chartColors[index % chartColors.length],
-              }))}
-            />
-          )}
         </div>
       )}
       {(chips.length > 0 || filter.period !== 'all' || filter.q) && (

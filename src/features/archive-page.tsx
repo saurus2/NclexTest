@@ -1,8 +1,18 @@
-import { useLayoutEffect, useMemo, useRef, useSyncExternalStore } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import type { RefObject } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router'
+import type { StudyBank } from '../app/study-bank'
 import { Screen } from '../app/study-screen'
 import { useArchive } from '../content/archive'
+import { toFacts } from '../domain/analytics'
+import { conceptState, conceptStateLabels, conceptStateOrder, countStates, questionsByTopic } from '../domain/concept-progress'
+import type { ConceptState } from '../domain/concept-progress'
+import { questionProgress } from '../domain/study-path'
+import type { QuestionProgress } from '../domain/study-path'
+import { setConceptRead, useConceptRead } from '../storage/concept-read'
+import { studyRepository } from '../storage/studyRepository'
+import { categoryColor } from './review-dashboard'
+import { ProgressRing, StackBar, StatTiles } from './ui-kit'
 import '../styles/archive.css'
 
 type Archive = NonNullable<ReturnType<typeof useArchive>['archive']>
@@ -105,7 +115,81 @@ function OccurrenceSummary({ occurrences }: { occurrences: Archive['topics'][num
   )
 }
 
-function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boolean }) {
+const stateColor: Record<ConceptState, string> = { mastered: '#047857', learning: '#ec4899', wrong: '#c0392b', unseen: '#cbd5e1' }
+
+/** Latest result per practice question, outside mock exams. */
+function useQuestionProgress(bank: StudyBank) {
+  const [progress, setProgress] = useState<Map<string, QuestionProgress>>(new Map())
+  useEffect(() => {
+    let alive = true
+    void studyRepository.listStudyHistory().then(({ sessions, attempts }) => {
+      const mockIds = new Set(sessions.filter(({ mode }) => mode === 'mock').map(({ id }) => id))
+      const facts = toFacts(bank.practiceQuestions, attempts, mockIds)
+      if (alive) setProgress(questionProgress(facts.map(({ question, points, maxPoints, at }) => ({ questionId: question.id, points, maxPoints, at }))))
+    }).catch(() => undefined)
+    return () => { alive = false }
+  }, [bank])
+  return progress
+}
+
+function ConceptDashboard({ archive, states, onCategory, status, onStatus }: {
+  archive: Archive
+  states: ReadonlyMap<string, ConceptState>
+  onCategory: (id: string) => void
+  status: string
+  onStatus: (value: string) => void
+}) {
+  const counts = countStates(states.values())
+  const total = archive.topics.length
+  const touched = total - counts.unseen
+  const percent = total ? Math.round(touched / total * 100) : 0
+  return (
+    <section className="archive-dashboard archive-panel" aria-label="개념 학습 현황">
+      <div className="archive-dashboard-top">
+        <ProgressRing percent={percent} label={`개념 ${total}개 중 ${touched}개 살펴봄`} center={`${percent}%`} sub={`${touched}/${total}`} />
+        <div className="archive-dashboard-main">
+          <p className="archive-dashboard-lead">{counts.unseen ? `아직 안 본 개념이 ${counts.unseen}개 남았어요.` : '모든 개념을 한 번씩 살펴봤어요 🎉'}{counts.wrong > 0 && ` 다시 볼 개념 ${counts.wrong}개부터 챙겨요.`}</p>
+          <StackBar label="개념 상태" segments={conceptStateOrder.map((key) => ({ key, label: conceptStateLabels[key], value: counts[key], color: stateColor[key] }))} />
+          <StatTiles
+            label="상태별로 보기"
+            items={conceptStateOrder.map((key) => ({
+              value: counts[key], label: conceptStateLabels[key], active: status === key,
+              onClick: () => onStatus(status === key ? '' : key),
+            }))}
+          />
+        </div>
+      </div>
+      <ul className="archive-dashboard-cats" aria-label="분야별 진행">
+        {archive.categories.map(({ id, label }) => {
+          const ids = archive.topics.filter(({ categoryId }) => categoryId === id).map((topic) => topic.id)
+          if (!ids.length) return null
+          const done = ids.filter((topic) => states.get(topic) === 'mastered').length
+          const seen = ids.filter((topic) => states.get(topic) !== 'unseen').length
+          return (
+            <li key={id}>
+              <button type="button" onClick={() => onCategory(id)}>
+                <span className="archive-dashboard-cat-name">{label.replace(/\s+\([^()]+\)$/, '')}</span>
+                <span className="archive-dashboard-cat-track" aria-hidden="true">
+                  <span style={{ width: `${seen / ids.length * 100}%`, background: `${categoryColor(id)}55` }} />
+                  <span style={{ width: `${done / ids.length * 100}%`, background: categoryColor(id) }} />
+                </span>
+                <span className="archive-dashboard-cat-count">익힘 {done} · 살펴봄 {seen}/{ids.length}</span>
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+    </section>
+  )
+}
+
+function ArchiveContent({ archive, isLocal, bank }: { archive: Archive; isLocal: boolean; bank: StudyBank }) {
+  const progress = useQuestionProgress(bank)
+  const read = useConceptRead()
+  const states = useMemo(() => {
+    const linked = questionsByTopic(bank.practiceQuestions)
+    return new Map(archive.topics.map(({ id }) => [id, conceptState(linked.get(id) ?? [], progress, read.has(id))]))
+  }, [archive.topics, bank, progress, read])
   const location = useLocation()
   const navigate = useNavigate()
   const [params, setParams] = useSearchParams()
@@ -114,6 +198,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
   const query = params.get('q') ?? ''
   const categoryId = params.get('category') ?? ''
   const dateFilter = params.get('date') ?? ''
+  const statusFilter = params.get('status') ?? ''
   const isOverview = params.get('view') === overviewView
   const topicId = params.get('topic') ?? ''
   const selectedTopic = archive.topics.find(({ id }) => id === topicId)
@@ -131,6 +216,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
   const tokens = normalize(query).trim().split(/\s+/).filter(Boolean)
   const matching = index.filter(({ topic, searchable }) =>
     (!categoryId || topic.categoryId === categoryId) &&
+    (!statusFilter || states.get(topic.id) === statusFilter) &&
     (!dateFilter || topic.occurrences.some(({ date }) => (date ?? unknownDate) === dateFilter) ||
       (dateFilter === unknownDate && !topic.occurrences.length)) &&
     tokens.every((token) => searchable.includes(token)),
@@ -194,6 +280,15 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
             <h1 ref={heading} tabIndex={-1}>{selectedTopic.title}</h1>
             {selectedTopic.englishTitle && <p className="archive-topic-english" lang="en">{selectedTopic.englishTitle}</p>}
             <TopicContent topic={selectedTopic} />
+            <button
+              type="button"
+              className={`archive-read${read.has(selectedTopic.id) ? ' done' : ''}`}
+              aria-pressed={read.has(selectedTopic.id)}
+              onClick={() => setConceptRead(selectedTopic.id, !read.has(selectedTopic.id))}
+            >
+              {read.has(selectedTopic.id) ? '✓ 다 읽었어요' : '다 읽었어요'}
+            </button>
+            <p className="archive-read-state">지금 상태: <strong>{conceptStateLabels[states.get(selectedTopic.id) ?? 'unseen']}</strong></p>
             {!selectedTopic.occurrences.length && <p className="archive-source">기록 날짜 미확인</p>}
             <section className="archive-topic-source" aria-label="자료 출처">
               <h2>자료 출처</h2>
@@ -239,7 +334,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
         <div className="archive-actions">
           <p role="status">{matching.length}개 학습 주제</p>
           <div className="study-actions">
-            {(query || categoryId || dateFilter) && <button type="button" className="study-button study-button-secondary" onClick={clearFilters}>필터 초기화</button>}
+            {(query || categoryId || dateFilter || statusFilter) && <button type="button" className="study-button study-button-secondary" onClick={clearFilters}>필터 초기화</button>}
             <button
               type="button"
               className="study-button study-button-secondary archive-overview-toggle"
@@ -250,7 +345,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
             </button>
           </div>
         </div>
-        {!categoryId && (!query && !dateFilter) && (
+        {!categoryId && (!query && !dateFilter && !statusFilter) && (
           <nav className="archive-jump" aria-label="분야 바로가기">
             {archive.categories.map(({ id, label }) => (
               <button key={id} type="button" onClick={() => {
@@ -263,10 +358,12 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
         )}
       </header>
 
+      <ConceptDashboard archive={archive} states={states} status={statusFilter} onStatus={(value) => setFilter('status', value)} onCategory={(id) => setFilter('category', id)} />
+
       {matching.length === 0 && <p className="study-empty archive-empty">조건에 맞는 학습 주제가 없습니다.</p>}
       {archive.categories.map(({ id, label }) => {
         const topics = matching.filter(({ topic }) => topic.categoryId === id)
-        if (topics.length === 0 && (query || categoryId || dateFilter)) return null
+        if (topics.length === 0 && (query || categoryId || dateFilter || statusFilter)) return null
         return (
           <section className="archive-group" key={id} aria-labelledby={`archive-group-${id}`}>
             <div className="archive-group-heading">
@@ -276,7 +373,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
             <ul className="archive-card-list" role="list">
               {topics.map(({ topic }) => (
                 <li className={`archive-panel archive-card${isOverview ? '' : ' archive-card-compact'}`} key={topic.id}>
-                  {topic.tag && <p className="archive-topic-tag">{topic.tag}</p>}
+                  <p className="archive-topic-tag">{topic.tag}<span className={`archive-state archive-state-${states.get(topic.id)}`}>{conceptStateLabels[states.get(topic.id) ?? 'unseen']}</span></p>
                   <h3>
                     <Link
                       id={`archive-topic-link-${topic.id}`}
@@ -301,7 +398,7 @@ function ArchiveContent({ archive, isLocal }: { archive: Archive; isLocal: boole
   )
 }
 
-export default function ArchivePage() {
+export default function ArchivePage({ bank }: { bank: StudyBank }) {
   const [params] = useSearchParams()
   const { archive, error, loading, isLocal } = useArchive(params.get('scope') === 'public')
 
@@ -309,7 +406,7 @@ export default function ArchivePage() {
     <Screen view="archive">
       {archive ? <>
         {error && <p className="study-status" role="status">{error}</p>}
-        <ArchiveContent archive={archive} isLocal={isLocal} />
+        <ArchiveContent archive={archive} isLocal={isLocal} bank={bank} />
       </> : (
         <section className="archive-panel archive-hero">
           <h1>학습 아카이브</h1>

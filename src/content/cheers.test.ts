@@ -1,12 +1,24 @@
 import { expect, test } from 'vitest'
-import { endNotes, loveNotes, pick, quotes } from './cheers'
+import { composeLoveNote, endNotes, loveNoteCount, quotes, randomCheer } from './cheers'
 
-test('cheers stay short, carry an emoji and pick the same note for the same question and day', () => {
-  for (const note of [...loveNotes, ...endNotes]) {
-    expect(note.length).toBeLessThanOrEqual(40)
-    expect(note).toMatch(/\p{Extended_Pictographic}/u)
+test('love notes come in thousands, stay short with an emoji, and never repeat back to back', () => {
+  expect(loveNoteCount).toBeGreaterThan(10_000)
+  const seen = new Set<string>()
+  for (let index = 0; index < 500; index += 1) {
+    const note = composeLoveNote()
+    expect(note.length).toBeLessThanOrEqual(60)
+    expect(note).toMatch(/^\p{Extended_Pictographic}/u)
+    seen.add(note)
   }
+  expect(seen.size).toBeGreaterThan(400)
+  for (const note of endNotes) expect(note).toMatch(/\p{Extended_Pictographic}/u)
   for (const { text, by } of quotes) expect(text.length > 0 && by.length > 0).toBe(true)
-  expect(pick(loveNotes, 'q1', 'Mon')).toBe(pick(loveNotes, 'q1', 'Mon'))
-  expect(new Set(['a', 'b', 'c', 'd', 'e', 'f'].map((seed) => pick(loveNotes, seed, 'Mon'))).size).toBeGreaterThan(1)
+
+  // Even a stuck random source does not show the same note or quote twice in a row.
+  let calls = 0
+  const stuck = () => (calls++ < 40 ? 0 : 0.99)
+  const first = randomCheer(stuck)
+  const second = randomCheer(stuck)
+  expect(second.note).not.toBe(first.note)
+  expect(second.quote.text).not.toBe(first.quote.text)
 })

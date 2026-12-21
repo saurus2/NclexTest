@@ -22,10 +22,12 @@ export function TodayReviewView({
   error,
   onRetry,
   filterBar,
+  dashboard,
   groups,
   totalCount,
 }: {
   filterBar?: ReactNode;
+  dashboard?: ReactNode;
   groups?: readonly { key: string; label: string; entries: readonly TodayReviewEntry[] }[];
   /** Entries before filtering. */
   totalCount?: number;
@@ -93,6 +95,7 @@ export function TodayReviewView({
           </div>
         )}
       </div>
+      {!loading && (totalCount ?? 0) > 0 && dashboard}
       {!loading && (totalCount ?? 0) > 0 && filterBar}
       <StudyError message={error} />
       {loadFailed && (

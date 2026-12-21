@@ -39,3 +39,8 @@
 .note-editor-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .7rem; margin: .4rem 0 .2rem; }
 .note-editor-status { color: #1d5b34; font-size: .84rem; }
 .review-note-preview { margin-top: .4rem; border-left: 3px solid #e3b341; padding: .2rem .6rem; background: #fffbeb; color: #5b4500; font-size: .88rem; white-space: pre-wrap; }
+.review-dashboard { display: grid; gap: .7rem; margin: .4rem 0 .9rem; }
+.review-dashboard-bar { border: 1px solid #f1dbe5; border-radius: 1rem; padding: .75rem .95rem; background: #fff; }
+.review-dashboard-bar-title { margin: 0 0 .45rem !important; color: #5b6780; font-size: .84rem; font-weight: 700; }
+.review-presets { display: flex; flex-wrap: wrap; gap: .35rem; padding: .1rem 0 .2rem; }
+.review-presets .review-chip { flex: none; }

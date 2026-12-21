@@ -93,3 +93,18 @@ test('starts a concept card\'s question from the archive and restores its answer
   await expect(page.getByRole('heading', { name: '정답입니다' })).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
 })
+
+test('concept dashboard counts a concept marked as read', async ({ page }) => {
+  await page.goto('./#/archive?scope=public')
+  const board = page.getByRole('region', { name: '개념 학습 현황' })
+  await expect(board.getByRole('list', { name: '분야별 진행' }).getByRole('button').first()).toBeVisible()
+  const tiles = board.getByRole('list', { name: '상태별로 보기' })
+  await expect(tiles.getByRole('button', { name: /^0\s*익힘$/ })).toBeVisible()
+  await page.locator('.archive-card h3 a').first().click()
+  await page.getByRole('button', { name: '다 읽었어요' }).click()
+  await expect(page.getByRole('button', { name: '✓ 다 읽었어요' })).toHaveAttribute('aria-pressed', 'true')
+  await page.getByRole('link', { name: /목록으로/ }).click()
+  await tiles.getByRole('button', { name: /익힘/ }).first().click()
+  await expect(page).toHaveURL(/status=/)
+  await expect(page.getByRole('status').filter({ hasText: '개 학습 주제' })).toHaveText(/^[1-9]\d*개 학습 주제$/)
+})
