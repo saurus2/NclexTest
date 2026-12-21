@@ -67,3 +67,23 @@ test('today review keeps every missed question and can be grouped by reason', as
   await expect(page.locator('.review-group summary').first()).toContainText('오답')
   await expect(page.locator('.review-group summary').nth(1)).toContainText('새 문항')
 })
+
+test('picks several review questions and solves just those', async ({ page }) => {
+  await answerWrong(page, single.query, single.wrong, /오답/)
+  await answerWrong(page, multiple.query, multiple.first, /부분|오답/)
+  await page.getByRole('button', { name: '오답·북마크', exact: true }).click()
+  await expect(page.getByRole('list', { name: '틀린 문제 분야별' }).getByRole('button')).not.toHaveCount(0)
+  await expect(page.getByRole('button', { name: /^많이 틀린 순으로 2문항 풀기/ })).toBeVisible()
+  await page.getByRole('checkbox', { name: new RegExp(multiple.topic) }).check()
+  const bar = page.getByRole('region', { name: '고른 문항' })
+  await expect(bar).toContainText('1문항 골랐어요')
+  await bar.getByRole('button', { name: /고른 1문항 풀기/ }).click()
+  await expect(page).toHaveURL(/\/#\/quiz\//)
+  await expect(page.getByText(multiple.stem)).toBeVisible()
+})
+
+test('today review shows a seven-day forecast', async ({ page }) => {
+  await answerWrong(page, single.query, single.wrong, /오답/)
+  await page.getByRole('button', { name: '오늘 복습', exact: true }).click()
+  await expect(page.getByRole('list', { name: '앞으로 7일 복습 예정' }).getByRole('listitem')).toHaveCount(7)
+})

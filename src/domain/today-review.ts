@@ -109,3 +109,25 @@ export function buildTodayReview(
   ]
   return ordered.slice(0, limit)
 }
+
+/**
+ * How many correctly answered questions come due on each of the next `days` days (index 0 = today,
+ * which also takes anything overdue). Wrong answers are always due and are not counted here.
+ */
+export function upcomingReviews(
+  questions: readonly PracticeQuestion[],
+  attempts: readonly Attempt[],
+  today: Date = new Date(),
+  days = 7,
+): { day: string; count: number }[] {
+  const start = new Date(today.getFullYear(), today.getMonth(), today.getDate())
+  const keys = Array.from({ length: days }, (_, index) => localDay(new Date(start.getFullYear(), start.getMonth(), start.getDate() + index)))
+  const counts = keys.map(() => 0)
+  const last = new Date(start.getFullYear(), start.getMonth(), start.getDate() + days - 1, 23, 59)
+  for (const { reason } of buildTodayReview(questions, attempts, last, Number.MAX_SAFE_INTEGER)) {
+    if (reason.kind !== 'due') continue
+    const index = reason.dueDay <= keys[0] ? 0 : keys.indexOf(reason.dueDay)
+    if (index >= 0) counts[index] += 1
+  }
+  return keys.map((day, index) => ({ day, count: counts[index] }))
+}

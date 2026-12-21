@@ -132,9 +132,11 @@ function useQuestionProgress(bank: StudyBank) {
   return progress
 }
 
-function ConceptDashboard({ archive, states, onCategory, status, onStatus }: {
+function ConceptDashboard({ archive, states, onCategory, status, onStatus, unseenQuestions }: {
   archive: Archive
   states: ReadonlyMap<string, ConceptState>
+  /** One linked question per concept not yet seen, in list order. */
+  unseenQuestions: readonly string[]
   onCategory: (id: string) => void
   status: string
   onStatus: (value: string) => void
@@ -149,6 +151,11 @@ function ConceptDashboard({ archive, states, onCategory, status, onStatus }: {
         <ProgressRing percent={percent} label={`개념 ${total}개 중 ${touched}개 살펴봄`} center={`${percent}%`} sub={`${touched}/${total}`} />
         <div className="archive-dashboard-main">
           <p className="archive-dashboard-lead">{counts.unseen ? `아직 안 본 개념이 ${counts.unseen}개 남았어요.` : '모든 개념을 한 번씩 살펴봤어요 🎉'}{counts.wrong > 0 && ` 다시 볼 개념 ${counts.wrong}개부터 챙겨요.`}</p>
+          {unseenQuestions.length > 0 && (
+            <Link className="study-button archive-unseen-start" to={`/practice?n=${Math.min(10, unseenQuestions.length)}&ids=${unseenQuestions.slice(0, 10).map(encodeURIComponent).join(',')}`}>
+              안 본 개념 {Math.min(10, unseenQuestions.length)}개 문제로 풀기 <span aria-hidden="true">→</span>
+            </Link>
+          )}
           <StackBar label="개념 상태" segments={conceptStateOrder.map((key) => ({ key, label: conceptStateLabels[key], value: counts[key], color: stateColor[key] }))} />
           <StatTiles
             label="상태별로 보기"
@@ -186,10 +193,15 @@ function ConceptDashboard({ archive, states, onCategory, status, onStatus }: {
 function ArchiveContent({ archive, isLocal, bank }: { archive: Archive; isLocal: boolean; bank: StudyBank }) {
   const progress = useQuestionProgress(bank)
   const read = useConceptRead()
-  const states = useMemo(() => {
-    const linked = questionsByTopic(bank.practiceQuestions)
-    return new Map(archive.topics.map(({ id }) => [id, conceptState(linked.get(id) ?? [], progress, read.has(id))]))
-  }, [archive.topics, bank, progress, read])
+  const linked = useMemo(() => questionsByTopic(bank.practiceQuestions), [bank])
+  const states = useMemo(
+    () => new Map(archive.topics.map(({ id }) => [id, conceptState(linked.get(id) ?? [], progress, read.has(id))])),
+    [archive.topics, linked, progress, read],
+  )
+  const unseenQuestions = useMemo(
+    () => archive.topics.flatMap(({ id }) => states.get(id) === 'unseen' ? (linked.get(id) ?? []).slice(0, 1) : []),
+    [archive.topics, linked, states],
+  )
   const location = useLocation()
   const navigate = useNavigate()
   const [params, setParams] = useSearchParams()
@@ -358,7 +370,7 @@ function ArchiveContent({ archive, isLocal, bank }: { archive: Archive; isLocal:
         )}
       </header>
 
-      <ConceptDashboard archive={archive} states={states} status={statusFilter} onStatus={(value) => setFilter('status', value)} onCategory={(id) => setFilter('category', id)} />
+      <ConceptDashboard archive={archive} states={states} unseenQuestions={unseenQuestions} status={statusFilter} onStatus={(value) => setFilter('status', value)} onCategory={(id) => setFilter('category', id)} />
 
       {matching.length === 0 && <p className="study-empty archive-empty">조건에 맞는 학습 주제가 없습니다.</p>}
       {archive.categories.map(({ id, label }) => {

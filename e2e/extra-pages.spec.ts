@@ -108,3 +108,9 @@ test('concept dashboard counts a concept marked as read', async ({ page }) => {
   await expect(page).toHaveURL(/status=/)
   await expect(page.getByRole('status').filter({ hasText: '개 학습 주제' })).toHaveText(/^[1-9]\d*개 학습 주제$/)
 })
+
+test('concept dashboard starts practice on unseen concepts', async ({ page }) => {
+  await page.goto('./#/archive?scope=public')
+  await page.getByRole('link', { name: /^안 본 개념 10개 문제로 풀기/ }).click()
+  await expect(page).toHaveURL(/\/#\/quiz\//)
+})

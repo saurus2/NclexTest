@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { ReactNode } from 'react';
 import { maxSessionQuestions } from '../domain/study';
 import type { TodayReviewReason } from '../domain/today-review';
+import { SelectBar, usePicked } from './review-dashboard';
 import { StudyError } from './study-views';
 import type { BankQuestionSummary } from './study-views';
 
@@ -45,6 +46,7 @@ export function TodayReviewView({
   const hasEntries = !loading && entries.length > 0;
   const filtered = totalCount !== undefined && totalCount !== entries.length;
   const loadFailed = !!error && !!onRetry;
+  const pick = usePicked(maxSessionQuestions);
 
   useEffect(() => {
     heading.current?.focus();
@@ -63,6 +65,10 @@ export function TodayReviewView({
             <strong>{reason}</strong>
           </div>
           {tags && tags.length > 0 && <div className="review-row-tags">{tags.map(({ text, tone }) => <span key={text} className={tone}>{text}</span>)}</div>}
+          <label className="review-pick">
+            <input type="checkbox" checked={pick.has(question.id)} disabled={!pick.has(question.id) && pick.full} onChange={() => pick.toggle(question.id)} />
+            골라서 풀기<span className="study-visually-hidden">: {question.topic}</span>
+          </label>
         </div>
         <button
           className="study-button study-button-secondary"
@@ -131,6 +137,7 @@ export function TodayReviewView({
           {entries.map(renderItem)}
         </ol>
       ))}
+      <SelectBar count={pick.picked.length} max={maxSessionQuestions} busy={busy || loadFailed} onClear={pick.clear} onStart={() => { onStart(pick.picked); pick.clear(); }} />
     </section>
   );
 }

@@ -7,6 +7,7 @@ import { clientNeeds, difficulties, difficultyDescriptions, difficultyLabels, or
 import { maxSessionQuestions } from '../domain/study';
 import { useNotes } from '../storage/notes';
 import { NoteEditor } from './note-editor';
+import { SelectBar, usePicked } from './review-dashboard';
 import { randomCheer, randomEndNote } from '../content/cheers';
 import '../styles/study.css';
 import '../styles/review-filters.css';
@@ -639,6 +640,7 @@ export function ReviewView({
   const available = entries.flatMap((entry) => entry.question ? [entry.id] : []);
   const filtered = totalCount !== undefined && totalCount !== entries.length;
   const listLabel = tab === 'incorrect' ? '남은 오답 문항' : tab === 'notes' ? '메모한 문항' : '북마크 문항';
+  const pick = usePicked(maxSessionQuestions);
   const notes = useNotes();
 
   useEffect(() => {
@@ -660,6 +662,10 @@ export function ReviewView({
               {tab === 'notes'
                 ? <NoteEditor questionId={id} defaultOpen label="내 메모" />
                 : notes[id] && <p className="review-note-preview"><span aria-hidden="true">📝 </span><span className="study-visually-hidden">내 메모: </span>{notes[id].text}</p>}
+              <label className="review-pick">
+                <input type="checkbox" checked={pick.has(id)} disabled={!pick.has(id) && pick.full} onChange={() => pick.toggle(id)} />
+                골라서 풀기<span className="study-visually-hidden">: {question.topic}</span>
+              </label>
             </>
           ) : (
             <>
@@ -737,6 +743,7 @@ export function ReviewView({
             : '저장한 북마크가 없습니다.'}
         </p>
       )}
+      <SelectBar count={pick.picked.length} max={maxSessionQuestions} busy={busy} onClear={pick.clear} onStart={() => { onStart(pick.picked); pick.clear(); }} />
     </section>
   );
 }
@@ -834,6 +841,7 @@ export function ResultsView({
       <StudyError message={error} />
       <div className="study-actions study-results-actions">
         <button className={`study-button${onRestart || canReattempt ? ' study-button-secondary' : ''}`} type="button" onClick={onBank}>문제은행으로</button>
+        {!mockReport && <Link className="study-button study-button-secondary" to="/study-map">학습 지도에서 다음 레슨 <span aria-hidden="true">→</span></Link>}
         {onRestart && (
           <button className={`study-button${canReattempt ? ' study-button-secondary' : ''}`} type="button" onClick={onRestart} disabled={busy}>다시 풀기 <span aria-hidden="true">↻</span></button>
         )}

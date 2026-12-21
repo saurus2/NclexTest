@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark } from '../domain/models'
-import { categoryColor, ReviewDashboard } from '../features/review-dashboard'
+import { CategoryBars, categoryColor, ReviewDashboard } from '../features/review-dashboard'
+import { maxSessionQuestions } from '../domain/study'
 import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
 import { countBy } from '../domain/review-filter'
 import { ReviewView } from '../features/study-views'
@@ -111,8 +112,23 @@ export function ReviewPage({ bank }: { bank: StudyBank }) {
               { value: summary.bookmarks, label: '북마크한 문제' },
               { value: summary.notes, label: '메모한 문제' },
             ]}
-            bar={{ label: `${tab === 'incorrect' ? '틀린 문제' : tab === 'notes' ? '메모한 문제' : '북마크'} 분야 구성`, segments: summary.byCategory }}
-          />
+          >
+            <CategoryBars
+              label={`${tab === 'incorrect' ? '틀린 문제' : tab === 'notes' ? '메모한 문제' : '북마크'} 분야별`}
+              items={summary.byCategory}
+              active={filter.cat}
+              onPick={(key) => setFilter({ ...filter, cat: filter.cat.length === 1 && filter.cat[0] === key ? [] : [key] })}
+            />
+            {tab === 'incorrect' && view && view.built.rows.length > 1 && (
+              <button type="button" className="study-button study-button-secondary review-most-missed" disabled={start.busy} onClick={() => {
+                const ids = [...view.built.rows].sort((left, right) => right.misses - left.misses).slice(0, maxSessionQuestions).map(({ id }) => id)
+                const byId = new Map(bank.questions.map((question) => [question.id, question]))
+                void start.start(ids.flatMap((id) => { const question = byId.get(id); return question ? [question] : [] }))
+              }}>
+                많이 틀린 순으로 {Math.min(view.built.rows.length, maxSessionQuestions)}문항 풀기 <span aria-hidden="true">→</span>
+              </button>
+            )}
+          </ReviewDashboard>
         )}
         filterBar={view && view.total > 0 && (
           <ReviewFilterBar

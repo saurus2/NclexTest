@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Attempt, PracticeQuestion } from './models'
-import { buildTodayReview, intervalForStreak, todayReviewLimit } from './today-review'
+import { buildTodayReview, intervalForStreak, todayReviewLimit, upcomingReviews } from './today-review'
 
 function question(id: string, revision = 1): PracticeQuestion {
   return {
@@ -144,5 +144,22 @@ describe('today’s review recommendations', () => {
     expect(buildTodayReview([undatedCorrect, undatedWrong], attempts, today))
       .toEqual([{ question: undatedWrong, reason: { kind: 'incorrect' } }])
     expect(buildTodayReview([undatedWrong], attempts, new Date(NaN))).toEqual([])
+  })
+})
+
+describe('upcoming review forecast', () => {
+  it('counts correct answers by the day they come back, overdue ones today', () => {
+    const today = new Date(2030, 0, 10, 9)
+    const [a, b, c, d] = ['a', 'b', 'c', 'd'].map((id) => question(id))
+    const forecast = upcomingReviews([a, b, c, d], [
+      attempt(a, 'correct', new Date(2030, 0, 9, 12)), // 1 day → due today
+      attempt(b, 'correct', new Date(2030, 0, 5, 12)), // overdue → today
+      attempt(c, 'correct', new Date(2030, 0, 10, 8)), // tomorrow
+      attempt(d, 'incorrect', new Date(2030, 0, 10, 8)), // wrong answers are not forecast
+    ], today)
+    expect(forecast).toHaveLength(7)
+    expect(forecast[0]).toEqual({ day: '2030-01-10', count: 2 })
+    expect(forecast[1]).toEqual({ day: '2030-01-11', count: 1 })
+    expect(forecast.slice(2).every(({ count }) => count === 0)).toBe(true)
   })
 })

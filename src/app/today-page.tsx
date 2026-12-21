@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router'
 import type { Attempt } from '../domain/models'
-import { buildTodayReview, todayReviewLimit } from '../domain/today-review'
+import { buildTodayReview, todayReviewLimit, upcomingReviews } from '../domain/today-review'
 import { weakAreaQuestions, weakAreas } from '../domain/weak-areas'
 import type { TodayReviewItem } from '../domain/today-review'
-import { ReviewDashboard } from '../features/review-dashboard'
+import { ReviewDashboard, WeekForecast } from '../features/review-dashboard'
 import { ReviewFilterBar, useReviewFilter } from '../features/review-filters'
 import { TodayReviewView } from '../features/today-review'
 import type { TodayReviewEntry } from '../features/today-review'
@@ -112,6 +112,7 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
   }, [bank, snapshot, filter])
   const entries = view?.entries ?? []
   const byId = view?.byId ?? new Map()
+  const forecast = useMemo(() => snapshot ? upcomingReviews(bank.practiceQuestions, snapshot.history.length ? snapshot.history : snapshot.attempts, snapshot.today) : [], [bank, snapshot])
   const weak = useMemo(() => snapshot ? weakAreas(bank.practiceQuestions, snapshot.attempts).slice(0, 3) : [], [bank, snapshot])
 
   return (
@@ -137,7 +138,9 @@ export function TodayPage({ bank }: { bank: StudyBank }) {
                 { key: 'due', label: '복습 예정', value: kinds.due, color: '#c2185b' },
                 { key: 'new', label: '새 문제', value: kinds.new, color: '#0f766e' },
               ] }}
-            />
+            >
+              {forecast.length > 0 && <WeekForecast days={forecast} />}
+            </ReviewDashboard>
           )
         })()}
         filterBar={view && snapshot && (

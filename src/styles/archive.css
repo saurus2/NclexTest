@@ -309,3 +309,4 @@
 .archive-read { margin-top: 1rem; border: 1px solid #f49cc4; border-radius: 99px; padding: .5rem 1rem; background: #fff; color: #9d174d; font: inherit; font-weight: 700; cursor: pointer; }
 .archive-read.done { background: #c2185b; border-color: #c2185b; color: #fff; }
 .archive-read-state { margin-top: .5rem; color: #6b5a64; font-size: .88rem; }
+.archive-unseen-start { justify-self: start; }
