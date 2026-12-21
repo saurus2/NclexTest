@@ -206,7 +206,7 @@ export default defineConfig({
     fs: {
       deny: [
         '.env', '.env.*', '*.{crt,pem,key,p12,pfx,cer,der}', '.npmrc', '.yarnrc.yml', '**/.git/**',
-        '**/*.pdf', '**/.nclex-local-*.json', '**/*Dion*.html', `**/${masterStudyHtml}`,
+        '**/*.pdf', '**/.nclex-local-*', '**/*Dion*.html', `**/${masterStudyHtml}`,
         '**/KakaoTalk_Photo_2026-12-17-23-03-28.jpeg',
         '**/KakaoTalk_Photo_2026-12-17-23-03-40.jpeg',
       ],

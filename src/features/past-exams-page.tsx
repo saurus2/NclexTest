@@ -7,6 +7,7 @@ import type { PastExamVault, PastTopic, RecallItem, RichParagraph } from '../con
 import { dayCount, heatLevel, indexByDay, isValidDay, monthCells, neighborDay, shiftDate } from '../domain/past-calendar'
 import type { CalendarIndex } from '../domain/past-calendar'
 import { monthLabel } from '../domain/past-exams'
+import { look, shortLabel } from './category-look'
 import '../styles/past-exams.css'
 
 type Index = CalendarIndex<PastTopic, RecallItem>
@@ -14,19 +15,6 @@ type View = 'calendar' | 'category' | 'recalls'
 type Scale = 'year' | 'month' | 'day'
 
 const weekdays = ['일', '월', '화', '수', '목', '금', '토']
-const categoryLook: Record<string, { icon: string; tone: string }> = {
-  'cat-med': { icon: '🫀', tone: 'teal' },
-  'cat-peds': { icon: '🧸', tone: 'pink' },
-  'cat-mat': { icon: '🤰', tone: 'purple' },
-  'cat-psych': { icon: '🧠', tone: 'blue' },
-  'cat-fund': { icon: '🛡️', tone: 'green' },
-  'cat-pharm': { icon: '💊', tone: 'amber' },
-  'cat-mgmt': { icon: '📋', tone: 'orange' },
-  'cat-comm': { icon: '🏘️', tone: 'cyan' },
-}
-const look = (categoryId: string) => categoryLook[categoryId] ?? { icon: '📁', tone: 'slate' }
-const shortLabel = (label: string) => label.replace(/\s*\(.*\)$/, '')
-
 function longDay(date: string) {
   return new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'short', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`))
 }

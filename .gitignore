@@ -19,3 +19,4 @@
 /.nclex-local-recalls.json
 /local-recalls/
 /.nclex-past-password
+/.nclex-local-*

@@ -53,7 +53,7 @@ export function StudyApp() {
         </Suspense>
       )} />
       {PdfStudyPage && <Route path="/pdf" element={<Suspense fallback={<Screen view="pdf"><Notice>PDF 학습을 불러오는 중이에요.</Notice></Screen>}><PdfStudyPage /></Suspense>} />}
-      <Route path="/study-map" element={<Suspense fallback={<Screen view="map"><Notice>학습 지도를 불러오는 중이에요.</Notice></Screen>}><StudyMapPage /></Suspense>} />
+      <Route path="/study-map" element={<Suspense fallback={<Screen view="map"><Notice>학습 지도를 불러오는 중이에요.</Notice></Screen>}><StudyMapPage bank={bank} /></Suspense>} />
       {SourcesPage && <Route path="/sources" element={<Suspense fallback={<Screen view="sources"><Notice>자료 현황을 불러오는 중이에요.</Notice></Screen>}><SourcesPage /></Suspense>} />}
       {MasterStudyPage && (
         <Route path="/master-source" element={<Suspense fallback={<Screen view="sources"><Notice>로컬 문항 자료를 불러오는 중이에요.</Notice></Screen>}><MasterStudyPage /></Suspense>} />

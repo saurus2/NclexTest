@@ -30,23 +30,31 @@ test('fits the simplified mobile navigation', async ({ page }) => {
   await expect(more).toHaveAttribute('aria-expanded', 'false')
 })
 
-test('starts a study-map group straight away and opens archive categories', async ({ page }) => {
+test('study map shows the difficulty tree, a lesson path and starts the suggested lesson', async ({ page }) => {
   await page.goto('./#/study-map')
   await expect(page.getByRole('heading', { name: '학습 지도', level: 1 })).toBeVisible()
-  await expect(page.getByText(new RegExp(`공개 개념 ${practiceCount}개`))).toBeVisible()
-  const groups = page.getByRole('region', { name: '공개 개념으로 복습하기' })
-  const categories = page.getByRole('region', { name: '분야별 공개 개념' })
-  await expect(groups.getByRole('link')).toHaveCount(24)
-  await expect(categories.getByRole('link')).toHaveCount(8)
-  await categories.getByRole('link', { name: /기본간호/ }).tap()
-  await expect(page.getByRole('combobox', { name: '분야', exact: true })).toHaveValue('cat-fund')
-  await page.goBack()
-  await groups.getByRole('link', { name: /감염 예방과 환자 안전/ }).tap()
+  const tree = page.getByRole('list', { name: '분야별 단계' })
+  await expect(tree.getByRole('button')).toHaveCount(8)
+  await expect(page.getByRole('list', { name: '학습 지도 요약' })).toContainText(`0/${practiceCount}`)
+
+  // Picking a category opens its path; every lesson holds at most ten questions.
+  await tree.getByRole('button', { name: /^기본간호/ }).click()
+  await expect(page.getByRole('heading', { name: /기본간호 · 안전 경로/ })).toBeVisible()
+  await expect(page).toHaveURL(/path=cat-fund/)
+  const easy = page.getByRole('list', { name: '쉬움 레슨' })
+  await easy.getByRole('button').first().click()
+  await expect(page.getByRole('region', { name: '고른 레슨' })).toContainText('쉬움 · 레슨 1')
+
+  // The one big button starts the guide's next lesson; Back returns to the map.
+  await page.getByRole('button', { name: /이어서 풀기 ·/ }).click()
   await expect(page).toHaveURL(/\/#\/quiz\//)
   await expect(page.getByRole('button', { name: '답 제출' })).toBeVisible()
-  // The launcher replaced itself, so Back returns to the map instead of starting again.
   await page.goBack()
   await expect(page.getByRole('heading', { name: '학습 지도', level: 1 })).toBeVisible()
+
+  const themes = page.locator('details.sm-themes')
+  await themes.locator('summary').click()
+  await expect(themes.getByRole('link')).toHaveCount(24)
 })
 
 test('opens a concept with a keyboard and starts its related question directly on a phone', async ({ page }) => {
