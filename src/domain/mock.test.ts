@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { loadPublishedBank } from '../content/bank'
 import type { StudySession } from './models'
-import { allocate, buildMockQuestions, expireMockSession, formatClock, goToItem, gradeMockAnswers, readiness, remainingMs, reviewCounts, toggleFlag } from './mock'
+import { allocate, buildMockQuestions, expireMockSession, formatClock, goToItem, gradeMockAnswers, readiness, remainingMs, reviewCounts, steadyClock, toggleFlag } from './mock'
 import { clientNeeds } from './question-labels'
 import { updateDraft } from './study'
 import { groupByExamDate } from './past-exams'
@@ -83,5 +83,21 @@ describe('past exam grouping', () => {
     expect(months.map(({ month }) => month)).toEqual(['2026-09', '2026-08', null])
     expect(months[0].dates[0].topics.map(({ id }) => id)).toEqual(['가', '나'])
     expect(months[2].topicCount).toBe(1)
+  })
+})
+
+describe('steady mock clock', () => {
+  it('keeps counting when the device clock jumps and never goes back after a reload', () => {
+    const store = new Map<string, string>()
+    const storage = { getItem: (key: string) => store.get(key) ?? null, setItem: (key: string, value: string) => { store.set(key, value) } }
+    let perf = 0
+    const start = '2026-12-20T00:00:00.000Z'
+    const t0 = Date.parse(start)
+    const clock = steadyClock(start, storage, t0 + 60_000, () => perf)
+    perf = 10 * 60_000
+    expect(clock()).toBe(t0 + 11 * 60_000)
+    // Reload after the user set the device clock back by an hour: the saved point wins.
+    const reloaded = steadyClock(start, storage, t0 - 3_600_000, () => 0)
+    expect(reloaded()).toBe(t0 + 11 * 60_000)
   })
 })

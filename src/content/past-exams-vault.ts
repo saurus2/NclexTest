@@ -4,10 +4,23 @@ import type { DatedTopic } from '../domain/past-exams'
 interface Envelope { v: 1; iterations: number; salt: string; iv: string; data: string; compression?: 'gzip' | 'none' }
 
 export interface RecallItem { id: string; source: string; date: string | null; place: string | null; title: string; category: string }
+/** A run of text inside a paragraph; bold marks the key point. */
+export interface RichRun { text: string; bold?: boolean }
+export type RichParagraph = RichRun[]
+export type PastTopic = DatedTopic & {
+  categoryId: string
+  /** Short body-system label such as GI or MSK (files from before 2026-12-21 lack it, and the fields below). */
+  tag?: string
+  paragraphs?: RichParagraph[]
+  /** How the item was put on the exam. */
+  situations?: RichParagraph[]
+  /** Caveats, e.g. a recall without answer choices. */
+  notes?: RichParagraph[]
+}
 export interface PastExamVault {
   builtAt: string
   categories: { id: string; label: string }[]
-  topics: (DatedTopic & { categoryId: string })[]
+  topics: PastTopic[]
   recalls: RecallItem[]
 }
 

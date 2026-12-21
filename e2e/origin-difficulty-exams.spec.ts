@@ -94,8 +94,21 @@ test('locks the past-exam collection behind a password and opens it only in memo
 
   await page.locator('#past-password').fill('fixture-pass-2030')
   await page.getByRole('button', { name: '열기' }).click()
-  await expect(page.getByRole('region', { name: '2030년 1월' })).toBeVisible()
+  await expect(page.getByRole('region', { name: '2030년 1월', exact: true })).toBeVisible()
   await expect(page.getByText('가상 주제 하나')).toBeVisible()
+  // Calendar: the latest record day is picked; year view and the date picker move around.
+  await expect(page.getByRole('heading', { name: /2030년 1월 5일/ })).toBeVisible()
+  await page.getByRole('radiogroup', { name: '달력 단위' }).getByText('년').click()
+  await expect(page.getByRole('region', { name: '2030년', exact: true })).toContainText('1월')
+  await page.getByRole('button', { name: /1월 5일 · 주제 1개 · 복기 1개/ }).click()
+  await expect(page.getByRole('heading', { name: /2030년 1월 5일/ })).toBeVisible()
+  await page.getByLabel('날짜 고르기').fill('2030-02-10')
+  await expect(page.getByText('이 날은 기록이 없어요.')).toBeVisible()
+  await page.getByRole('button', { name: '최근 기록일' }).click()
+  await expect(page.getByText('가상 복기 항목')).toBeVisible()
+  await page.locator('.past-view-tabs label', { hasText: '분야별' }).click()
+  await expect(page.getByRole('region', { name: '테스트 분야' })).toContainText('가상 주제 둘')
+  await page.locator('.past-view-tabs label', { hasText: '달력' }).click()
   await page.getByPlaceholder(/주제·약물·질환 검색/).fill('둘')
   await expect(page.getByText('가상 주제 하나')).toHaveCount(0)
   await expect(page.getByText('가상 주제 둘')).toBeVisible()
@@ -114,7 +127,8 @@ test('locks the past-exam collection behind a password and opens it only in memo
   await page.route('**/past-exams.enc.json', (route) => route.fulfill({ contentType: 'application/json', body: gzipped }))
   await page.locator('#past-password').fill('fixture-pass-2030')
   await page.getByRole('button', { name: '열기' }).click()
-  await expect(page.getByText('가상 주제 하나')).toBeVisible()
+  // The view in the URL (복기 글) is kept across the reload.
+  await expect(page.getByText('가상 복기 항목')).toBeVisible()
 })
 
 test('review-mode mock exam flags, moves back and submits everything after a final check', async ({ page }) => {

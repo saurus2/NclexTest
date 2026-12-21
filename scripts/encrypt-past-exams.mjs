@@ -32,8 +32,8 @@ const payload = {
   version: 1,
   builtAt: new Date().toISOString(),
   categories: archive.categories.map(({ id, label }) => ({ id, label })),
-  topics: archive.topics.map(({ id, categoryId, title, englishTitle, summary, occurrences }) => ({
-    id, categoryId, title, englishTitle, summary, occurrences,
+  topics: archive.topics.map(({ id, categoryId, title, englishTitle, tag, summary, paragraphs, situations, notes, occurrences }) => ({
+    id, categoryId, title, englishTitle, tag, summary, paragraphs, situations, notes, occurrences,
   })),
   recalls,
 }

@@ -4,7 +4,7 @@ import { Navigate, useNavigate, useParams } from 'react-router'
 import { publishedConcepts } from '../content/published-concepts'
 import { latestIncorrectIds } from '../domain/catalog'
 import type { Attempt, Bookmark, MockSettings, PracticeQuestion, StudySession } from '../domain/models'
-import { expireMockSession, formatClock, goToItem, gradeMockAnswers, mockFormats, percentOf, readiness, remainingMs, reviewCounts, scoreBy, toggleFlag } from '../domain/mock'
+import { expireMockSession, formatClock, steadyClock, goToItem, gradeMockAnswers, mockFormats, percentOf, readiness, remainingMs, reviewCounts, scoreBy, toggleFlag } from '../domain/mock'
 import { ScoreRing } from '../features/charts'
 import '../styles/stats.css'
 import { clientNeedLabels, difficultyLabels } from '../domain/question-labels'
@@ -54,14 +54,16 @@ async function readCurrentSession(id: string, questions: readonly PracticeQuesti
 }
 
 function MockTimer({ settings, onExpire, position, total }: { settings: MockSettings; onExpire: () => void; position?: number; total?: number }) {
-  const [now, setNow] = useState(() => Date.now())
+  // The device clock can be moved; count elapsed time with a steady clock instead.
+  const [clock] = useState(() => steadyClock(settings.startedAt, typeof localStorage === 'undefined' ? undefined : localStorage))
+  const [now, setNow] = useState(clock)
   const expire = useRef(onExpire)
   const left = remainingMs(settings, now)
   useEffect(() => { expire.current = onExpire })
   useEffect(() => {
-    const timer = window.setInterval(() => setNow(Date.now()), 1000)
+    const timer = window.setInterval(() => setNow(clock()), 1000)
     return () => window.clearInterval(timer)
-  }, [])
+  }, [clock])
   const fired = useRef(0)
   // Fire once when time runs out; retry only if the first try has not finished the exam after a while.
   useEffect(() => {

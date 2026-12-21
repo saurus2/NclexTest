@@ -19,13 +19,14 @@ import { studyRepository } from '../storage/studyRepository'
 import type { QuestionKind } from './study-views'
 import '../styles/stats.css'
 
-type Dimension = 'need' | 'category' | 'level' | 'kind' | 'origin'
+type Dimension = 'need' | 'category' | 'concept' | 'level' | 'kind' | 'origin'
 type Period = 'all' | '30' | '7'
 
 const kindLabels: Record<QuestionKind, string> = { single_select: '단일 선택', multiple_select: '복수 선택 (SATA)' }
 const dimensions: { id: Dimension; label: string }[] = [
   { id: 'need', label: '출제 영역' },
   { id: 'category', label: '분야' },
+  { id: 'concept', label: '개념' },
   { id: 'level', label: '난이도' },
   { id: 'kind', label: '문항 유형' },
   { id: 'origin', label: '출처' },
@@ -82,6 +83,8 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
     return () => { live = false; window.removeEventListener('focus', refresh) }
   }, [])
 
+  const topicTitles = useMemo(() => new Map(bank.practiceTopics.map(({ id, title }) => [id, typeof title === 'string' ? title : title.ko])), [bank])
+  const [showAllConcepts, setShowAllConcepts] = useState(false)
   const categoryOf = useMemo(() => {
     const topics = new Map(bank.practiceTopics.map((topic) => [topic.id, topic.categoryId]))
     const labels = new Map(bank.practiceCategories.map(({ id, label }) => [id, label]))
@@ -100,6 +103,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
     const groupers: Record<Dimension, { of: (question: PracticeQuestion) => { key: string; label: string }; order?: string[] }> = {
       need: { of: ({ clientNeed }) => ({ key: clientNeed, label: clientNeedLabels[clientNeed] }), order: clientNeeds.map(({ id }) => id) },
       category: { of: categoryOf, order: bank.practiceCategories.map(({ id }) => id) },
+      concept: { of: ({ topicIds }) => ({ key: topicIds[0] ?? 'none', label: topicTitles.get(topicIds[0] ?? '') ?? '기타 개념' }) },
       level: { of: ({ difficulty }) => ({ key: String(difficulty), label: difficultyLabels[difficulty] }), order: ['1', '2', '3'] },
       kind: { of: ({ kind }) => ({ key: kind, label: kindLabels[kind] }), order: ['single_select', 'multiple_select'] },
       origin: { of: ({ origin }) => ({ key: origin, label: originLabels[origin] }), order: ['web', 'generated', 'recalled'] },
@@ -135,8 +139,16 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       recommendations: recommend({ questions: bank.practiceQuestions, facts: all, bookmarkedIds: history.bookmarks, categoryOf, now: history.loadedAt, size: settings.size, weights: settings.weights }),
       latest: latestPerQuestion(all),
       summary: summarize(facts, bank.practiceQuestions.length, history.loadedAt),
-      stats: groupStats(facts, bank.practiceQuestions, groupers[dimension].of, groupers[dimension].order)
-        .filter(({ bankCount, solved }) => bankCount > 0 || solved > 0),
+      stats: dimension === 'concept'
+        // Hundreds of concepts: show the ones already practised, weakest first.
+        ? groupStats(facts, bank.practiceQuestions, groupers.concept.of).filter(({ solved }) => solved > 0)
+          .sort((left, right) => left.percent - right.percent || right.solved - left.solved)
+        : groupStats(facts, bank.practiceQuestions, groupers[dimension].of, groupers[dimension].order)
+          .filter(({ bankCount, solved }) => bankCount > 0 || solved > 0),
+      conceptTotals: (() => {
+        const all = groupStats(facts, bank.practiceQuestions, groupers.concept.of)
+        return { total: all.length, touched: all.filter(({ solved }) => solved > 0).length, mastered: all.filter(({ solved, bankCount, percent: rate }) => solved === bankCount && rate >= 80).length }
+      })(),
       grouper: groupers[dimension].of,
       weak: [...tagged(needRank.weak, 'need'), ...tagged(categoryRank.weak, 'category')].sort((l, r) => l.stat.percent - r.stat.percent).slice(0, 3),
       strong: [...tagged(needRank.strong, 'need'), ...tagged(categoryRank.strong, 'category')].sort((l, r) => r.stat.percent - l.stat.percent).slice(0, 3),
@@ -144,7 +156,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       mocks,
       groupers,
     }
-  }, [bank, history, period, mode, dimension, categoryOf, settings])
+  }, [bank, history, period, mode, dimension, categoryOf, settings, topicTitles])
 
   function practice(dim: Dimension, key: string) {
     if (!view) return
@@ -153,6 +165,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
   }
 
   function bankLink(dim: Dimension, key: string) {
+    if (dim === 'concept') return `/archive?topic=${encodeURIComponent(key)}`
     const param = { need: 'need', category: 'category', level: 'level', kind: 'kind', origin: 'origin' }[dim]
     return `/?${param}=${encodeURIComponent(key)}`
   }
@@ -301,8 +314,14 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
                   </label>
                 ))}
               </div>
+              {dimension === 'concept' && (
+                <p className="stats-muted">
+                  개념 {view.conceptTotals.total}개 중 {view.conceptTotals.touched}개를 풀어 봤고, {view.conceptTotals.mastered}개는 문항을 다 풀고 80% 이상이에요. 푼 개념만 득점률이 낮은 순서로 보여요.
+                </p>
+              )}
+              {dimension === 'concept' && !view.stats.length && <p className="stats-muted">아직 푼 개념이 없어요.</p>}
               <ul className="stats-rows" aria-label={`${dimensions.find(({ id }) => id === dimension)?.label}별 득점률`}>
-                {view.stats.map((stat) => (
+                {(dimension === 'concept' && !showAllConcepts ? view.stats.slice(0, 12) : view.stats).map((stat) => (
                   <li key={stat.key} className={`verdict-${stat.verdict}`}>
                     <div className="stats-row-head">
                       <strong>{stat.label}</strong>
@@ -315,12 +334,17 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
                       <span>{stat.solved ? `${stat.percent}%` : '—'} · 푼 문항 {stat.solved}/{stat.bankCount} · 풀이 {stat.attempts}회</span>
                       <span className="stats-row-links">
                         <button type="button" className="stats-link" disabled={start.busy || stat.bankCount === 0} onClick={() => practice(dimension, stat.key)}>연습</button>
-                        <Link to={bankLink(dimension, stat.key)}>문제 보기</Link>
+                        <Link to={bankLink(dimension, stat.key)}>{dimension === 'concept' ? '개념 보기' : '문제 보기'}</Link>
                       </span>
                     </div>
                   </li>
                 ))}
               </ul>
+              {dimension === 'concept' && view.stats.length > 12 && (
+                <button type="button" className="stats-link" onClick={() => setShowAllConcepts((value) => !value)}>
+                  {showAllConcepts ? '12개만 보기' : `푼 개념 ${view.stats.length}개 모두 보기`}
+                </button>
+              )}
             </section>
 
             <section className="stats-card" aria-labelledby="stats-trend-heading">

@@ -97,6 +97,27 @@ export function mockDeadline(settings: MockSettings) {
   return Date.parse(settings.startedAt) + settings.durationMinutes * 60_000
 }
 
+/**
+ * A clock for the mock timer that ignores the device clock being moved.
+ * Within a tab it counts with the monotonic performance clock; across reloads it never
+ * goes back before the furthest point already reached (kept per exam in localStorage).
+ */
+export function steadyClock(startedAt: string, storage: Pick<Storage, 'getItem' | 'setItem'> | undefined, wall = Date.now(), perf = () => performance.now()) {
+  const key = `nclex-mock-seen:${startedAt}`
+  const seen = Number(storage?.getItem(key)) || 0
+  const anchorWall = Math.max(wall, seen)
+  const anchorPerf = perf()
+  let saved = 0
+  return () => {
+    const now = anchorWall + (perf() - anchorPerf)
+    if (now - saved >= 5000) {
+      saved = now
+      try { storage?.setItem(key, String(Math.round(now))) } catch { /* storage full or blocked: the in-tab clock still works */ }
+    }
+    return now
+  }
+}
+
 export function remainingMs(settings: MockSettings, now = Date.now()) {
   return Math.max(0, mockDeadline(settings) - now)
 }
