@@ -1,0 +1,138 @@
+[
+  {
+    "concept": {
+      "id": "acute-limb-ischemia-new-perfusion-loss",
+      "categoryId": "cat-med",
+      "title": "급성 사지 허혈의 경고 징후",
+      "englishTitle": "Warning signs of acute limb ischemia",
+      "tag": "말초순환",
+      "summary": "갑자기 차고 창백해진 팔다리에서 통증과 맥박 변화를 함께 확인합니다.",
+      "notes": [
+        "팔다리의 동맥 혈류가 갑자기 줄면 쉬는 중에도 통증이 생기고 피부가 차거나 창백해질 수 있습니다.",
+        "반대쪽과 비교해 새로 맥박이 약해지거나 감각이 떨어진다면 급성 사지 허혈을 의심해 즉시 평가가 이루어지도록 알립니다. 움직임이 사라질 때까지 기다리지 않습니다."
+      ],
+      "reference": { "label": "미국혈관외과학회 · 급성 사지 허혈", "url": "https://vascular.org/patients-and-referring-physicians/conditions/acute-limb-ischemia" }
+    },
+    "question": {
+      "id": "practice-acute-limb-ischemia-new-perfusion-loss",
+      "revision": 1,
+      "topicIds": ["acute-limb-ischemia-new-perfusion-loss"],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "physiological-adaptation",
+      "kind": "single_select",
+      "stem": "병동 간호사가 환자 네 명의 말초순환 사정 기록을 확인합니다. 급성 동맥 혈류 감소를 의심해 즉시 알려야 하는 소견은 무엇인가요?",
+      "options": [
+        { "id": "a", "text": "오래 서 있던 뒤 양쪽 발목이 부었고 발은 따뜻합니다." },
+        { "id": "b", "text": "한쪽 발이 갑자기 아프고 창백해졌으며 이전에 만져지던 발등 맥박이 잡히지 않습니다." },
+        { "id": "c", "text": "몇 달간 보행할 때 같은 거리에서 종아리가 아팠고 쉬면 가라앉습니다." },
+        { "id": "d", "text": "반창고가 닿았던 피부만 가렵고 양쪽 발등 맥박은 이전과 같습니다." }
+      ],
+      "correctOptionId": "b",
+      "explanation": "갑작스러운 통증, 창백함, 사라진 맥박이 함께 나타나면 동맥 혈류가 급격히 줄었을 가능성이 있습니다. 팔다리 조직의 손상을 막으려면 신속한 평가가 필요합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "thyroid-radioiodine-uptake-diagnostic-purpose",
+      "categoryId": "cat-med",
+      "title": "갑상선 요오드 섭취율 검사의 목적",
+      "englishTitle": "Diagnostic purpose of thyroid radioiodine uptake",
+      "tag": "내분비 검사",
+      "summary": "갑상선이 표지된 요오드를 얼마나 흡수하는지 측정해 기능을 평가합니다.",
+      "notes": [
+        "방사성 요오드 섭취율 검사는 갑상선의 요오드 흡수량을 측정합니다. 혈액의 갑상선호르몬 검사와 함께 갑상선 기능과 이상 원인을 살피는 데 도움이 됩니다.",
+        "섭취율 검사에서는 진단 정보를 얻습니다. 치료용 방사성 요오드는 별도의 목적과 절차로 시행됩니다."
+      ],
+      "reference": { "label": "미국갑상선학회 · 갑상선 기능 검사", "url": "https://www.thyroid.org/thyroid-function-tests/" }
+    },
+    "question": {
+      "id": "practice-thyroid-radioiodine-uptake-diagnostic-purpose",
+      "revision": 1,
+      "topicIds": ["thyroid-radioiodine-uptake-diagnostic-purpose"],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "risk-reduction",
+      "kind": "single_select",
+      "stem": "외래 환자가 갑상선호르몬 혈액검사를 받은 뒤 방사성 요오드 섭취율 검사를 예약했습니다. 이번 검사에서 확인하는 것은 무엇인가요?",
+      "options": [
+        { "id": "a", "text": "갑상선이 혈액으로 내보낸 호르몬의 농도를 다시 측정합니다." },
+        { "id": "b", "text": "세침으로 채취한 갑상선 세포의 형태를 확인합니다." },
+        { "id": "c", "text": "갑상선이 표지된 요오드를 얼마나 흡수하는지 측정합니다." },
+        { "id": "d", "text": "초음파로 갑상선 결절의 모양과 크기를 살핍니다." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "섭취율 검사는 갑상선에 들어간 표지 요오드 양을 측정해 기능을 평가합니다. 혈액검사는 혈액의 호르몬 농도, 세침검사는 세포, 초음파는 구조를 확인하는 데 사용합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "post-infarction-cardiac-rehab-components",
+      "categoryId": "cat-med",
+      "title": "심근경색 후 심장재활의 구성",
+      "englishTitle": "Components of cardiac rehabilitation after myocardial infarction",
+      "tag": "회복·재활",
+      "summary": "심장재활에는 감독 아래의 활동, 생활 교육, 상담이 포함됩니다.",
+      "notes": [
+        "심근경색 회복기의 심장재활은 의료진과 재활팀이 함께 돕는 프로그램입니다.",
+        "운동에 더해 식사와 복약 등 생활 관리, 스트레스 대처를 배웁니다. 퇴원 교육에서 환자가 프로그램의 내용과 참여 방법을 확인하도록 돕습니다."
+      ],
+      "reference": { "label": "CDC · 심장재활", "url": "https://www.cdc.gov/heart-disease/about/cardiac-rehabilitation-treatment.html" }
+    },
+    "question": {
+      "id": "practice-post-infarction-cardiac-rehab-components",
+      "revision": 1,
+      "topicIds": ["post-infarction-cardiac-rehab-components"],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 1,
+      "clientNeed": "health-promotion",
+      "kind": "single_select",
+      "stem": "심근경색 치료 뒤 퇴원을 준비하는 환자가 심장재활 안내문을 받았습니다. 프로그램에 대해 바르게 이해한 말은 무엇인가요?",
+      "options": [
+        { "id": "a", "text": "재활팀과 운동을 하고, 식사와 복약 관리도 배우며 스트레스 대처를 상담할 수 있군요." },
+        { "id": "b", "text": "심장재활은 입원 중에만 받는 검사이고 퇴원하면 끝나는군요." },
+        { "id": "c", "text": "운동할 수 있는 환자는 상담이나 생활 교육을 받지 않는군요." },
+        { "id": "d", "text": "재활에 참여하면 심장약을 언제 중단할지 제가 정하는군요." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "심장재활은 회복을 돕는 종합 프로그램입니다. 의료진에게 감독받는 활동, 생활 습관과 약 복용 교육, 스트레스 관리를 위한 상담을 함께 제공합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "irritable-bowel-new-alarm-features",
+      "categoryId": "cat-med",
+      "title": "과민성 대장증후군 환자의 새 경고 신호",
+      "englishTitle": "New alarm features in irritable bowel syndrome",
+      "tag": "소화기 사정",
+      "summary": "기존 배변 양상과 새로운 혈변·의도치 않은 체중 감소를 구별합니다.",
+      "notes": [
+        "과민성 대장증후군(IBS)은 복통과 배변 양상의 변화를 일으킬 수 있습니다. 평소 반복되던 양상을 먼저 확인합니다.",
+        "새 혈변이나 의도치 않은 체중 감소는 다른 원인을 평가하는 데 중요한 단서입니다. 이전 IBS 진단이 있어도 새로 생긴 변화를 진료팀에 전달합니다."
+      ],
+      "reference": { "label": "NIDDK · 과민성 대장증후군의 진단", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/diagnosis" }
+    },
+    "question": {
+      "id": "practice-irritable-bowel-new-alarm-features",
+      "revision": 1,
+      "topicIds": ["irritable-bowel-new-alarm-features"],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "risk-reduction",
+      "kind": "multiple_select",
+      "stem": "과민성 대장증후군으로 진료를 받던 환자의 증상 기록을 확인합니다. 다른 원인도 평가할 수 있도록 진료팀에 전달할 새 소견을 모두 고르세요.",
+      "options": [
+        { "id": "a", "text": "평소처럼 배가 더부룩한 날이 있습니다." },
+        { "id": "b", "text": "최근 대변에 피가 보이기 시작했습니다." },
+        { "id": "c", "text": "기존과 같이 변비와 묽은 변이 번갈아 나타납니다." },
+        { "id": "d", "text": "감량을 시도하지 않았는데 체중이 줄고 있습니다." }
+      ],
+      "correctOptionIds": ["b", "d"],
+      "explanation": "혈변과 의도치 않은 체중 감소는 기존 IBS 증상과 별도로 평가할 경고 신호입니다. 평소와 같은 팽만감이나 배변 변화만으로는 이 문항에서 묻는 새 경고 신호가 되지 않습니다."
+    }
+  }
+]

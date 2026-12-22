@@ -54,7 +54,7 @@ test('study map shows the difficulty tree, a lesson path and starts the suggeste
 
   const themes = page.locator('details.sm-themes')
   await themes.locator('summary').click()
-  await expect(themes.getByRole('link')).toHaveCount(34)
+  await expect(themes.getByRole('link')).toHaveCount(35)
 })
 
 test('opens a concept with a keyboard and starts its related question directly on a phone', async ({ page }) => {
@@ -113,4 +113,19 @@ test('concept dashboard starts practice on unseen concepts', async ({ page }) =>
   await page.goto('./#/archive?scope=public')
   await page.getByRole('link', { name: /^안 본 개념 10개 문제로 풀기/ }).click()
   await expect(page).toHaveURL(/\/#\/quiz\//)
+})
+
+test('opens new medication teaching from its concept and retains feedback at 320px', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 })
+  await page.goto('./#/archive?scope=public&topic=nystatin-oral-suspension-contact')
+  await expect(page.getByRole('heading', { name: '니스타틴 구강 현탁액 사용법', level: 1 })).toBeVisible()
+  await page.getByRole('link', { name: '관련 문제 풀기' }).tap()
+  await page.getByRole('button', { name: 'English' }).tap()
+  await page.getByRole('radio', { name: 'Shake and measure the suspension, then hold it in the mouth before swallowing.' }).check()
+  await page.getByRole('button', { name: '답 제출' }).tap()
+  await expect(page.getByRole('heading', { name: '정답입니다' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'NHS · 니스타틴' })).toHaveAttribute('href', 'https://www.nhs.uk/medicines/nystatin/')
+  await page.reload()
+  await expect(page.getByRole('heading', { name: '정답입니다' })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
 })

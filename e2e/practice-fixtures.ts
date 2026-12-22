@@ -30,12 +30,17 @@ import talkA from '../src/content/expansion-talk-a.json' with { type: 'json' }
 import talkB from '../src/content/expansion-talk-b.json' with { type: 'json' }
 import talkC from '../src/content/expansion-talk-c.json' with { type: 'json' }
 import talkD from '../src/content/expansion-talk-d.json' with { type: 'json' }
+import nextAdult from '../src/content/expansion-next-adult.json' with { type: 'json' }
+import nextFamily from '../src/content/expansion-next-family.json' with { type: 'json' }
+import nextCare from '../src/content/expansion-next-care.json' with { type: 'json' }
+import nextPharm from '../src/content/expansion-next-pharm.json' with { type: 'json' }
 
 export const newPractice = [...adult, ...family, ...safety, ...pdf, ...clinical,
   ...systemsAdult, ...systemsFamily, ...systemsPsychPharm, ...systemsSafetyCare,
   ...ocrAdultA, ...ocrAdultB, ...ocrMaternity, ...ocrPediatrics, ...ocrPharm, ...ocrPsychMgmt, ...ocrFundComm,
   ...sourcedAdultFund, ...sourcedFamilyPsych, ...recallTopics, ...studyGaps, ...naxlexGaps,
-  ...gapAdult, ...gapFamily, ...gapCare, ...highYield, ...moreAdult, ...moreMixed, ...talkA, ...talkB, ...talkC, ...talkD]
+  ...gapAdult, ...gapFamily, ...gapCare, ...highYield, ...moreAdult, ...moreMixed, ...talkA, ...talkB, ...talkC, ...talkD,
+  ...nextAdult, ...nextFamily, ...nextCare, ...nextPharm]
 export const practiceCount = questions.length + newPractice.length
 
 const [copd, postoperative] = questions

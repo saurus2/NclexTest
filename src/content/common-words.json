@@ -3,7 +3,7 @@
   "lemma": "symptom",
   "ko": "증상",
   "med": "환자가 주관적으로 느끼는 질병의 표현",
-  "questions": 113,
+  "questions": 114,
   "example": {
    "questionId": "practice-preeclampsia-warning-symptoms",
    "kind": "stem",
@@ -15,7 +15,7 @@
   "lemma": "sign",
   "ko": "징후, 증상; 서명하다",
   "med": "객관적으로 관찰되는 소견 (증상은 주관적)",
-  "questions": 101,
+  "questions": 102,
   "example": {
    "questionId": "practice-ed-triage-high-risk-level",
    "kind": "stem",
@@ -27,7 +27,7 @@
   "lemma": "medication",
   "ko": "약물, 투약",
   "med": "처방·투여되는 약. 5 rights 확인 후 투여",
-  "questions": 76,
+  "questions": 77,
   "example": {
    "questionId": "practice-svt-vagal-adenosine-rapid-push",
    "kind": "stem",
@@ -39,7 +39,7 @@
   "lemma": "dose",
   "ko": "용량, 1회 투여량",
   "med": "한 번에 투여하는 약의 양",
-  "questions": 70,
+  "questions": 71,
   "example": {
    "questionId": "practice-furosemide-potassium-ototoxicity",
    "kind": "stem",
@@ -48,22 +48,10 @@
   }
  },
  {
-  "lemma": "heart",
-  "ko": "심장; 마음",
-  "med": "혈액을 온몸에 펌프하는 근육성 기관",
-  "questions": 54,
-  "example": {
-   "questionId": "practice-left-vs-right-heart-failure-signs",
-   "kind": "stem",
-   "en": "The nurse is assessing a client with left-sided heart failure.",
-   "surface": "heart"
-  }
- },
- {
   "lemma": "infection",
   "ko": "감염",
   "med": "병원체가 체내에 침입·증식한 상태",
-  "questions": 54,
+  "questions": 56,
   "example": {
    "questionId": "practice-c-diff-hand-washing",
    "kind": "stem",
@@ -72,10 +60,22 @@
   }
  },
  {
+  "lemma": "heart",
+  "ko": "심장; 마음",
+  "med": "혈액을 온몸에 펌프하는 근육성 기관",
+  "questions": 55,
+  "example": {
+   "questionId": "practice-left-vs-right-heart-failure-signs",
+   "kind": "stem",
+   "en": "The nurse is assessing a client with left-sided heart failure.",
+   "surface": "heart"
+  }
+ },
+ {
   "lemma": "discharge",
   "ko": "퇴원; 분비물; 퇴원시키다",
   "med": "퇴원 교육·질/상처 분비물 사정에 자주 쓰임",
-  "questions": 50,
+  "questions": 51,
   "example": {
    "questionId": "practice-cataract-surgery-postop-teaching",
    "kind": "stem",
@@ -99,7 +99,7 @@
   "lemma": "evaluation",
   "ko": "평가",
   "med": "간호과정 마지막 단계. 목표 달성 여부 판단",
-  "questions": 44,
+  "questions": 46,
   "example": {
    "questionId": "practice-conversion-disorder-functional-neuro-care",
    "kind": "stem",
@@ -147,7 +147,7 @@
   "lemma": "assessment",
   "ko": "사정, 평가",
   "med": "간호과정 첫 단계. 자료 수집·분석",
-  "questions": 34,
+  "questions": 37,
   "example": {
    "questionId": "practice-pertussis-infant-apnea",
    "kind": "stem",
@@ -171,7 +171,7 @@
   "lemma": "syndrome",
   "ko": "증후군",
   "med": "여러 증상이 함께 나타나는 상태",
-  "questions": 29,
+  "questions": 30,
   "example": {
    "questionId": "practice-acs-initial-treatment-priorities",
    "kind": "stem",
@@ -204,6 +204,18 @@
   }
  },
  {
+  "lemma": "glucose",
+  "ko": "포도당, 혈당",
+  "med": "주 에너지원. 정상 공복혈당 약 70–100 mg/dL",
+  "questions": 27,
+  "example": {
+   "questionId": "practice-wernicke-thiamine-before-glucose",
+   "kind": "stem",
+   "en": "The blood glucose is 58 mg/dL.",
+   "surface": "glucose"
+  }
+ },
+ {
   "lemma": "infusion",
   "ko": "주입, 수액 주입",
   "med": "정맥 등으로 약·수액을 천천히 주입",
@@ -213,18 +225,6 @@
    "kind": "stem",
    "en": "A client is on day 5 of an intravenous gentamicin infusion.",
    "surface": "infusion"
-  }
- },
- {
-  "lemma": "glucose",
-  "ko": "포도당, 혈당",
-  "med": "주 에너지원. 정상 공복혈당 약 70–100 mg/dL",
-  "questions": 26,
-  "example": {
-   "questionId": "practice-wernicke-thiamine-before-glucose",
-   "kind": "stem",
-   "en": "The blood glucose is 58 mg/dL.",
-   "surface": "glucose"
   }
  },
  {
@@ -240,6 +240,18 @@
   }
  },
  {
+  "lemma": "pulse",
+  "ko": "맥박",
+  "med": "말초동맥 박동. 수·리듬·강도 사정",
+  "questions": 26,
+  "example": {
+   "questionId": "practice-unstable-svt-synchronized-cardioversion",
+   "kind": "stem",
+   "en": "A pulse is present.",
+   "surface": "pulse"
+  }
+ },
+ {
   "lemma": "serum",
   "ko": "혈청",
   "med": "혈액 응고 후 남는 액체. 혈청 전해질 등 검사",
@@ -252,15 +264,27 @@
   }
  },
  {
-  "lemma": "pulse",
-  "ko": "맥박",
-  "med": "말초동맥 박동. 수·리듬·강도 사정",
-  "questions": 25,
+  "lemma": "blood glucose",
+  "ko": "혈당",
+  "med": "공복 정상 약 70–99 mg/dL",
+  "questions": 23,
   "example": {
-   "questionId": "practice-unstable-svt-synchronized-cardioversion",
+   "questionId": "practice-wernicke-thiamine-before-glucose",
    "kind": "stem",
-   "en": "A pulse is present.",
-   "surface": "pulse"
+   "en": "The blood glucose is 58 mg/dL.",
+   "surface": "blood glucose"
+  }
+ },
+ {
+  "lemma": "oral",
+  "ko": "경구의, 입의",
+  "med": "입으로 투여(PO)하는 경로",
+  "questions": 23,
+  "example": {
+   "questionId": "practice-float-nurse-assignment-competency",
+   "kind": "stem",
+   "en": "The nurse says they can do assessments, oral medications, and admissions.",
+   "surface": "oral"
   }
  },
  {
@@ -285,30 +309,6 @@
    "kind": "stem",
    "en": "The client keeps falling asleep during conversation, and the respiratory rate is 12 breaths/min.",
    "surface": "respiratory"
-  }
- },
- {
-  "lemma": "blood glucose",
-  "ko": "혈당",
-  "med": "공복 정상 약 70–99 mg/dL",
-  "questions": 22,
-  "example": {
-   "questionId": "practice-wernicke-thiamine-before-glucose",
-   "kind": "stem",
-   "en": "The blood glucose is 58 mg/dL.",
-   "surface": "blood glucose"
-  }
- },
- {
-  "lemma": "oral",
-  "ko": "경구의, 입의",
-  "med": "입으로 투여(PO)하는 경로",
-  "questions": 22,
-  "example": {
-   "questionId": "practice-float-nurse-assignment-competency",
-   "kind": "stem",
-   "en": "The nurse says they can do assessments, oral medications, and admissions.",
-   "surface": "oral"
   }
  },
  {
@@ -409,6 +409,18 @@
   }
  },
  {
+  "lemma": "adverse",
+  "ko": "부작용의, 해로운",
+  "med": "adverse effect: 원치 않는 유해 약물반응",
+  "questions": 17,
+  "example": {
+   "questionId": "practice-anticholinergic-drugs-older-adults-diphenhydramine",
+   "kind": "stem",
+   "en": "Which findings could be adverse effects of this drug and should be reported by the nurse?",
+   "surface": "adverse"
+  }
+ },
+ {
   "lemma": "chest pain",
   "ko": "흉통, 가슴 통증",
   "med": "새로 생긴 흉통은 바로 평가",
@@ -433,15 +445,15 @@
   }
  },
  {
-  "lemma": "adverse",
-  "ko": "부작용의, 해로운",
-  "med": "adverse effect: 원치 않는 유해 약물반응",
+  "lemma": "antibiotic",
+  "ko": "항생제",
+  "med": "세균 감염 치료; 배양검사 후 투여, 처방기간 완료",
   "questions": 16,
   "example": {
-   "questionId": "practice-anticholinergic-drugs-older-adults-diphenhydramine",
+   "questionId": "practice-eye-drops-ointment-instillation",
    "kind": "stem",
-   "en": "Which findings could be adverse effects of this drug and should be reported by the nurse?",
-   "surface": "adverse"
+   "en": "A client has prescriptions for glaucoma eye drops and an antibiotic eye ointment in the same eye.",
+   "surface": "antibiotic"
   }
  },
  {
@@ -493,15 +505,15 @@
   }
  },
  {
-  "lemma": "antibiotic",
-  "ko": "항생제",
-  "med": "세균 감염 치료; 배양검사 후 투여, 처방기간 완료",
-  "questions": 15,
+  "lemma": "nausea",
+  "ko": "오심, 메스꺼움",
+  "med": "토할 것 같은 느낌. 약물 부작용으로 흔함",
+  "questions": 16,
   "example": {
-   "questionId": "practice-eye-drops-ointment-instillation",
+   "questionId": "practice-acetaminophen-overdose-acetylcysteine",
    "kind": "stem",
-   "en": "A client has prescriptions for glaucoma eye drops and an antibiotic eye ointment in the same eye.",
-   "surface": "antibiotic"
+   "en": "Apart from nausea, the client has no symptoms.",
+   "surface": "nausea"
   }
  },
  {
@@ -539,18 +551,6 @@
    "kind": "stem",
    "en": "A newborn delivered vaginally cries and the lungs expand.",
    "surface": "lungs"
-  }
- },
- {
-  "lemma": "nausea",
-  "ko": "오심, 메스꺼움",
-  "med": "토할 것 같은 느낌. 약물 부작용으로 흔함",
-  "questions": 15,
-  "example": {
-   "questionId": "practice-acetaminophen-overdose-acetylcysteine",
-   "kind": "stem",
-   "en": "Apart from nausea, the client has no symptoms.",
-   "surface": "nausea"
   }
  },
  {
@@ -915,6 +915,18 @@
   }
  },
  {
+  "lemma": "arterial",
+  "ko": "동맥의",
+  "med": "동맥혈가스(ABG) 등 동맥 관련",
+  "questions": 11,
+  "example": {
+   "questionId": "practice-abg-acid-base-interpretation",
+   "kind": "stem",
+   "en": "Arterial blood gases show pH 7.28, PaCO2 58 mm Hg, HCO3 25 mEq/L.",
+   "surface": "Arterial"
+  }
+ },
+ {
   "lemma": "bradycardia",
   "ko": "서맥",
   "med": "심박수 <60회/분. 디곡신·베타차단제 주의",
@@ -975,18 +987,6 @@
   }
  },
  {
-  "lemma": "arterial",
-  "ko": "동맥의",
-  "med": "동맥혈가스(ABG) 등 동맥 관련",
-  "questions": 10,
-  "example": {
-   "questionId": "practice-abg-acid-base-interpretation",
-   "kind": "stem",
-   "en": "Arterial blood gases show pH 7.28, PaCO2 58 mm Hg, HCO3 25 mEq/L.",
-   "surface": "Arterial"
-  }
- },
- {
   "lemma": "aspirin",
   "ko": "아스피린",
   "med": "항혈소판·해열진통제. 소아 라이증후군 주의",
@@ -1020,6 +1020,18 @@
    "kind": "stem",
    "en": "The nurse observes a client who is wearing knee-length graduated compression stockings to prevent venous thromboembolism.",
    "surface": "compression"
+  }
+ },
+ {
+  "lemma": "constipation",
+  "ko": "변비",
+  "med": "배변 곤란. 오피오이드·철분제의 흔한 부작용",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-psyllium-bulk-forming-laxative-teaching",
+   "kind": "stem",
+   "en": "A client with chronic constipation is starting psyllium powder.",
+   "surface": "constipation"
   }
  },
  {
@@ -1084,6 +1096,18 @@
   }
  },
  {
+  "lemma": "calf",
+  "ko": "종아리; 송아지",
+  "med": "DVT 시 통증·부종 확인 부위",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-pulmonary-embolism-warning-signs",
+   "kind": "stem",
+   "en": "A client on postoperative day 3 reported since yesterday that the right calf is swollen and painful.",
+   "surface": "calf"
+  }
+ },
+ {
   "lemma": "chemotherapy",
   "ko": "항암화학요법",
   "med": "세포독성 약물. 골수억제·감염 주의",
@@ -1105,18 +1129,6 @@
    "kind": "stem",
    "en": "A client with a history of hypothyroidism arrives at the emergency department with decreased consciousness, a temperature of 31 °C and slow breathing.",
    "surface": "consciousness"
-  }
- },
- {
-  "lemma": "constipation",
-  "ko": "변비",
-  "med": "배변 곤란. 오피오이드·철분제의 흔한 부작용",
-  "questions": 9,
-  "example": {
-   "questionId": "practice-psyllium-bulk-forming-laxative-teaching",
-   "kind": "stem",
-   "en": "A client with chronic constipation is starting psyllium powder.",
-   "surface": "constipation"
   }
  },
  {
@@ -1191,18 +1203,6 @@
    "kind": "stem",
    "en": "The client has absent patellar reflexes, a respiratory rate of 10/min, and continues to be drowsy.",
    "surface": "reflexes"
-  }
- },
- {
-  "lemma": "secretion",
-  "ko": "분비물, 분비",
-  "med": "기도 분비물은 흡인으로 제거",
-  "questions": 9,
-  "example": {
-   "questionId": "practice-neonatal-resuscitation-initial-steps-ppv",
-   "kind": "stem",
-   "en": "No secretions are obstructing the airway.",
-   "surface": "secretions"
   }
  }
 ]

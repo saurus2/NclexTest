@@ -1,0 +1,206 @@
+[
+  {
+    "concept": {
+      "id": "infant-formula-after-feeding-storage",
+      "categoryId": "cat-mat",
+      "title": "수유를 시작한 젖병의 분유 관리",
+      "englishTitle": "Handling formula after a feed begins",
+      "tag": "신생아 수유",
+      "summary": "수유가 끝나면 아기가 빨았던 젖병에 남은 분유는 버립니다.",
+      "notes": [
+        "조제 뒤 아기가 입을 대지 않은 분유와 수유를 시작한 젖병은 보관 기준이 다릅니다.",
+        "수유 중 침이 젖병에 들어갈 수 있어, 수유를 마친 뒤 남은 분유는 냉장하여 다음 수유에 사용하지 않습니다."
+      ],
+      "reference": {
+        "label": "CDC · 영아 분유 조제와 보관",
+        "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html"
+      }
+    },
+    "question": {
+      "id": "practice-infant-formula-after-feeding-storage",
+      "revision": 1,
+      "topicIds": [
+        "infant-formula-after-feeding-storage"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "safety",
+      "kind": "single_select",
+      "stem": "신생아가 수유를 마쳤는데 사용한 젖병에 분유가 남았습니다. 보호자에게 어떤 행동을 안내하나요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "남은 분유를 깨끗한 젖병에 옮겨 냉장한다."
+        },
+        {
+          "id": "b",
+          "text": "남은 분유를 버리고 젖병을 세척한다."
+        },
+        {
+          "id": "c",
+          "text": "젖병을 그대로 냉장해 다음 수유에 데운다."
+        },
+        {
+          "id": "d",
+          "text": "젖병을 닫아 두고 아기가 보채면 다시 준다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "아기가 젖병을 빨면 침이 분유와 섞일 수 있습니다. 수유를 끝낸 젖병의 남은 분유는 보관하지 않고 버립니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "breast-conserving-surgery-follow-up",
+      "categoryId": "cat-mat",
+      "title": "유방보존술 후 추가 치료 상담",
+      "englishTitle": "Follow-up care after breast-conserving surgery",
+      "tag": "여성 건강·종양 간호",
+      "summary": "유방보존술 뒤에는 같은 유방에서 암이 재발할 위험을 낮추기 위해 방사선 치료를 흔히 시행합니다.",
+      "notes": [
+        "유방보존술은 종양과 주변 조직 일부를 제거하면서 유방의 나머지 부분을 남기는 수술입니다.",
+        "추가 치료는 병리 결과와 환자별 상황에 따라 결정하므로 수술 뒤 치료 계획을 진료팀과 확인합니다."
+      ],
+      "reference": {
+        "label": "NCI · 유방보존술과 후속 치료",
+        "url": "https://www.cancer.gov/types/breast/treatment/surgery/lumpectomy"
+      }
+    },
+    "question": {
+      "id": "practice-breast-conserving-surgery-follow-up",
+      "revision": 1,
+      "topicIds": [
+        "breast-conserving-surgery-follow-up"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "risk-reduction",
+      "kind": "single_select",
+      "stem": "유방보존술을 받은 환자가 방사선종양학과 상담이 잡힌 이유를 묻습니다. 상담 목적에 대한 설명으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "수술 상처에 감염이 생기는 것을 막을 방법을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "반대쪽 유방의 새 암을 예방할 치료를 정한다."
+        },
+        {
+          "id": "c",
+          "text": "이전 수술을 다시 시행할 날짜를 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "수술한 유방의 재발 위험을 낮출 치료가 필요한지 확인한다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "유방보존술 뒤 방사선 치료는 남아 있는 같은 유방에서 암이 다시 생길 위험을 낮추기 위해 흔히 권합니다. 치료 여부와 계획은 병리 결과와 개인 상황을 고려합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "four-year-language-milestone-review",
+      "categoryId": "cat-peds",
+      "title": "만 4세 언어·의사소통 관찰",
+      "englishTitle": "Language and communication milestones by age four",
+      "tag": "성장·발달",
+      "summary": "만 4세의 언어 발달을 살필 때 하루에 겪은 일을 말하거나 간단한 질문에 답하는 모습을 봅니다.",
+      "notes": [
+        "CDC의 만 4세 발달 이정표에서 언어·의사소통은 움직임, 인지, 사회·정서 행동과 구분합니다.",
+        "발달 이정표 목록은 관찰을 돕습니다. 한 항목만으로 발달 문제를 진단하거나 표준화된 선별검사를 대신할 수 없습니다."
+      ],
+      "reference": {
+        "label": "CDC · 만 4세 발달 이정표",
+        "url": "https://www.cdc.gov/act-early/milestones/4-years.html"
+      }
+    },
+    "question": {
+      "id": "practice-four-year-language-milestone-review",
+      "revision": 1,
+      "topicIds": [
+        "four-year-language-milestone-review"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "health-promotion",
+      "kind": "single_select",
+      "stem": "만 4세 건강검진에서 보호자가 이야기한 행동 중 언어·의사소통 영역의 이정표에 해당하는 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "유치원에서 친구와 모래성을 쌓은 일을 이야기한다."
+        },
+        {
+          "id": "b",
+          "text": "놀이 중 수의사인 척하며 인형을 돌본다."
+        },
+        {
+          "id": "c",
+          "text": "함께 놀던 친구가 울면 다가가 토닥인다."
+        },
+        {
+          "id": "d",
+          "text": "던져 준 큰 공을 두 손으로 받아 낸다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "그날 겪은 일을 말하는 행동은 언어·의사소통 영역입니다. 역할 놀이와 친구를 위로하는 행동은 사회·정서 영역이고 공 받기는 움직임 영역입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "cleft-palate-resonance-follow-up",
+      "categoryId": "cat-peds",
+      "title": "구개열 수술 후 콧소리 평가",
+      "englishTitle": "Speech resonance follow-up after cleft palate repair",
+      "tag": "언어·발음 추적",
+      "summary": "구개열을 수술한 뒤에도 말할 때 지나친 콧소리가 계속되면 구개열 치료팀에 알립니다.",
+      "notes": [
+        "말소리가 코 쪽으로 과하게 울리는 과다비성은 수술 뒤에도 남을 수 있습니다.",
+        "치료팀은 언어재활사 등의 평가를 통해 말소리의 특성과 원인을 확인하고 다음 관리를 계획합니다."
+      ],
+      "reference": {
+        "label": "ASHA · 말소리 공명장애와 추적 평가",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/resonance-disorders/"
+      }
+    },
+    "question": {
+      "id": "practice-cleft-palate-resonance-follow-up",
+      "revision": 1,
+      "topicIds": [
+        "cleft-palate-resonance-follow-up"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "risk-reduction",
+      "kind": "single_select",
+      "stem": "구개열 수술 후 몇 달이 지난 아동의 보호자가 대화할 때 콧소리가 계속 심하다고 말합니다. 간호사는 어떤 안내를 해야 하나요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "낯선 사람과 대화를 줄이고 집에서만 발화를 연습하게 한다."
+        },
+        {
+          "id": "b",
+          "text": "새 단어를 익힐 때까지 콧소리 변화는 확인하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "구개열 치료팀에 연락해 말소리 평가를 받도록 안내한다."
+        },
+        {
+          "id": "d",
+          "text": "익숙한 문장을 소리 높여 반복해 보도록 권한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "수술 뒤 과다비성이 계속되면 구개열 치료팀의 재평가가 필요합니다. 치료팀이 말소리와 원인을 살펴 필요한 관리 방안을 정합니다."
+    }
+  }
+]

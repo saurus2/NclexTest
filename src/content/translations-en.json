@@ -5648,5 +5648,165 @@
    "d": "\"Small sores on my fingertips are common, so I will just watch them.\""
   },
   "explanation": "Wearing gloves when handling cold items and quitting smoking are key self-care measures that reduce vasospasm. Caffeine in coffee can trigger symptoms, so drinking large amounts is not advised. Ice water is a cold stimulus that worsens vasospasm; the hands should be warmed instead. Fingertip ulcers may indicate secondary Raynaud phenomenon and tissue ischemia and must be reported promptly."
+ },
+ "practice-acute-limb-ischemia-new-perfusion-loss": {
+  "stem": "A nurse reviews peripheral circulation assessments for four clients. Which finding suggests a sudden loss of arterial blood flow and requires immediate reporting?",
+  "options": {
+   "a": "Both ankles swell after prolonged standing, and the feet are warm.",
+   "b": "One foot suddenly becomes painful and pale, and a previously palpable dorsalis pedis pulse is now absent.",
+   "c": "For several months, calf pain has started after walking the same distance and has eased with rest.",
+   "d": "Itching is limited to where an adhesive bandage touched the skin, and the dorsalis pedis pulses are unchanged on both sides."
+  },
+  "explanation": "Sudden pain, pallor, and loss of a pulse together suggest a sharp reduction in arterial blood flow. Prompt evaluation is needed to prevent tissue damage in the limb."
+ },
+ "practice-thyroid-radioiodine-uptake-diagnostic-purpose": {
+  "stem": "An outpatient has thyroid hormone blood tests and is then scheduled for a radioactive iodine uptake test. What does the uptake test measure?",
+  "options": {
+   "a": "The concentration of thyroid hormone released into the blood.",
+   "b": "The appearance of thyroid cells collected by fine-needle aspiration.",
+   "c": "The amount of labeled iodine absorbed by the thyroid gland.",
+   "d": "The shape and size of a thyroid nodule on ultrasound."
+  },
+  "explanation": "An uptake test assesses thyroid function by measuring how much labeled iodine the gland takes up. Blood tests measure hormone levels, fine-needle aspiration samples cells, and ultrasound evaluates structure."
+ },
+ "practice-post-infarction-cardiac-rehab-components": {
+  "stem": "A client preparing for discharge after treatment for a myocardial infarction receives information about cardiac rehabilitation. Which statement shows that the client understands the program?",
+  "options": {
+   "a": "I can exercise with the rehabilitation team, learn about nutrition and medication management, and get counseling on managing stress.",
+   "b": "Cardiac rehabilitation is a test I can only have in the hospital, and it ends when I am discharged.",
+   "c": "Clients who can exercise do not receive counseling or education about daily habits.",
+   "d": "Once I start rehabilitation, I can decide when to stop taking my heart medicines."
+  },
+  "explanation": "Cardiac rehabilitation is a comprehensive recovery program that combines supervised activity, education on healthy habits and taking medications, and counseling on managing stress."
+ },
+ "practice-irritable-bowel-new-alarm-features": {
+  "stem": "A nurse reviews the symptom diary of a client with irritable bowel syndrome. Which new findings should the nurse report to the care team so that other causes can be evaluated? Select all that apply.",
+  "options": {
+   "a": "Bloating occurs on some days, as usual.",
+   "b": "Blood has recently appeared in the stool.",
+   "c": "Constipation and loose stools alternate, as they have before.",
+   "d": "The client is losing weight without trying."
+  },
+  "explanation": "Blood in the stool and unintentional weight loss are warning signs that warrant evaluation apart from the client's established IBS symptoms. An unchanged pattern of bloating or altered bowel habits does not indicate a new warning sign."
+ },
+ "practice-fingerstick-glucose-reading-accuracy": {
+  "stem": "A client has just eaten apple slices with their hands and is about to check their blood glucose using a fingerstick. What should the client do first to reduce measurement error?",
+  "options": {
+   "a": "Insert a test strip into the meter and immediately test a finger that touched the fruit.",
+   "b": "Wash and thoroughly dry the hands, then test according to the meter instructions.",
+   "c": "Wipe the finger with dry gauze and test immediately if no residue is visible.",
+   "d": "Take two consecutive readings from the same finger and average the values."
+  },
+  "explanation": "Food or sugar left on the fingertips can affect the reading. Washing and drying the hands before testing reduces this source of error. Repeating the test without washing leaves the source of error in place."
+ },
+ "practice-two-identifiers-specimen-labeling": {
+  "stem": "Two clients with the same last name share a hospital room. The nurse is preparing to collect a blood specimen from one of them. Which action is most appropriate?",
+  "options": {
+   "a": "Confirm the bed number and the client's last name, then select the first lab order displayed in the system.",
+   "b": "Bring the specimen to the lab and label all specimens collected that day at the same time.",
+   "c": "Match the client's name and date of birth to the lab order, then label the specimen container in the client's presence.",
+   "d": "Check only the client's name if the client correctly states which test is scheduled."
+  },
+  "explanation": "Matching the client's name and date of birth to the lab order uses two identifiers to confirm that the order belongs to the client. Labeling the specimen in the client's presence helps preserve that connection. A bed location and the name of a scheduled test do not identify a specific client."
+ },
+ "practice-quality-improvement-measure-types": {
+  "stem": "An outpatient clinic adds a staff member to guide patients through check-in and reduce appointment wait times. The team wants to know whether the new assignment increases staff workload as wait times improve. Which is a balancing measure?",
+  "options": {
+   "a": "Weekly staff overtime hours",
+   "b": "Average wait time for patients with appointments",
+   "c": "Percentage of shifts on which the check-in guide is assigned at the planned time",
+   "d": "Percentage of visits that use the new check-in procedure"
+  },
+  "explanation": "Staff overtime is a balancing measure because it shows whether reducing patient wait times creates an added burden for staff. Wait time measures the outcome the clinic wants to improve. Staffing and procedure-use rates are process measures that show whether the team implemented the changes as planned."
+ },
+ "practice-flooded-private-well-safe-water": {
+  "stem": "After a flood, a family says, “Floodwater reached our private well, but the water looks clear now.” What should the community health nurse advise?",
+  "options": {
+   "a": "Drink the well water if it has no odor and have it tested if its taste changes.",
+   "b": "Keep drinking the well water if the last test before the flood was normal.",
+   "c": "Run the water until it looks clear, then drink it.",
+   "d": "Use bottled water or water from another known safe source until the well water is confirmed safe, and ask the local health department about testing."
+  },
+  "explanation": "A flooded private well may still contain contamination that cannot be seen. The water's appearance and a test from before the flood do not establish its safety afterward. Use a known safe water source until the well water is confirmed safe."
+ },
+ "practice-infant-formula-after-feeding-storage": {
+  "stem": "A newborn has finished feeding, but formula remains in the bottle used for the feed. What should the nurse tell the caregiver to do?",
+  "options": {
+   "a": "Transfer the remaining formula to a clean bottle and refrigerate it.",
+   "b": "Discard the remaining formula and clean the bottle.",
+   "c": "Refrigerate the bottle as it is and warm it for the next feeding.",
+   "d": "Cap the bottle and offer it again when the baby fusses."
+  },
+  "explanation": "When a baby drinks from a bottle, saliva can mix with the formula. Discard any formula left in the bottle once feeding is over."
+ },
+ "practice-breast-conserving-surgery-follow-up": {
+  "stem": "A client who had breast-conserving surgery asks why an appointment with radiation oncology was scheduled. Which explanation best describes the purpose of the consultation?",
+  "options": {
+   "a": "To discuss ways to prevent infection at the surgical site.",
+   "b": "To choose a treatment to prevent a new cancer in the other breast.",
+   "c": "To confirm the date for repeating the previous surgery.",
+   "d": "To determine whether treatment is needed to lower the risk of recurrence in the breast that was treated."
+  },
+  "explanation": "Radiation therapy is often recommended after breast-conserving surgery to lower the risk of cancer returning in the same breast. The treatment decision and plan depend on the pathology results and the client's individual circumstances."
+ },
+ "practice-four-year-language-milestone-review": {
+  "stem": "At a 4-year-old child's well-child visit, the caregiver describes several behaviors. Which behavior is a language and communication milestone?",
+  "options": {
+   "a": "Describes building a sandcastle with a friend at preschool.",
+   "b": "Pretends to be a veterinarian and takes care of a doll during play.",
+   "c": "Goes over and pats a playmate who is crying.",
+   "d": "Catches a large ball thrown to them with both hands."
+  },
+  "explanation": "Talking about something that happened during the day is a language and communication milestone. Pretend play and comforting a friend belong to the social and emotional domain. Catching a ball belongs to the movement and physical development domain."
+ },
+ "practice-cleft-palate-resonance-follow-up": {
+  "stem": "A child had cleft palate repair several months ago. The caregiver reports that the child's speech still sounds very nasal during conversations. What should the nurse recommend?",
+  "options": {
+   "a": "Limit conversations with unfamiliar people and practice speaking only at home.",
+   "b": "Wait until the child learns new words before checking the nasal quality of speech.",
+   "c": "Contact the cleft palate team to arrange a speech assessment.",
+   "d": "Have the child practice familiar sentences at a louder volume."
+  },
+  "explanation": "Persistent hypernasal speech after surgery warrants reassessment by the cleft palate team. The team evaluates the speech and its underlying cause to determine what care is needed."
+ },
+ "practice-phenazopyridine-symptom-relief": {
+  "stem": "A client prescribed an antibiotic and phenazopyridine for a urinary tract infection says, \"It hurts less to urinate, but my urine looks orange.\" Which response is most appropriate?",
+  "options": {
+   "a": "Phenazopyridine has cured the infection, so you can stop the antibiotic.",
+   "b": "Phenazopyridine can change your urine color. Take the antibiotic as prescribed.",
+   "c": "Hold both medicines until your urine returns to its usual color.",
+   "d": "Urine color shows how well the antibiotic is working, so record the color each time."
+  },
+  "explanation": "Phenazopyridine relieves urinary discomfort and can change the color of urine. Relief alone does not show that the infection has cleared. The client should not change the antibiotic plan on their own."
+ },
+ "practice-nitrofurantoin-new-respiratory-symptoms": {
+  "stem": "Which client taking nitrofurantoin should the nurse assess first?",
+  "options": {
+   "a": "A client whose urine has become dark yellow",
+   "b": "A client who had brief, mild nausea after taking the medicine",
+   "c": "A client who developed a new cough and shortness of breath after starting treatment",
+   "d": "A client who asks for a leaflet to check when to take the medicine"
+  },
+  "explanation": "New cough and shortness of breath can signal a pulmonary adverse reaction or another problem that needs prompt assessment. A change in breathing takes priority over darker urine or brief, mild nausea."
+ },
+ "practice-nystatin-oral-suspension-contact": {
+  "stem": "A client with oral thrush demonstrates how to take nystatin oral suspension. Which action shows correct use?",
+  "options": {
+   "a": "Shake and measure the suspension, then hold it in the mouth before swallowing.",
+   "b": "Measure the medicine with an ordinary eating spoon without shaking the bottle.",
+   "c": "Dilute the medicine in a cup of water and swallow it as soon as it enters the mouth.",
+   "d": "Place the medicine only on the middle of the tongue and rinse it away immediately."
+  },
+  "explanation": "Shake the suspension to mix it and measure it with the supplied device. Holding it in the mouth before swallowing allows it to contact the surfaces being treated. Diluting it or rinsing it away immediately does not follow these instructions."
+ },
+ "practice-trazodone-alertness-driving": {
+  "stem": "A client prescribed trazodone for the first time says they plan to drive to work early the next morning. What is the most appropriate teaching before the first dose?",
+  "options": {
+   "a": "Coffee can offset the medicine's effect on alertness.",
+   "b": "It is safe to use machinery at work as long as you do not drive a car.",
+   "c": "Skip the medicine on workdays to avoid drowsiness.",
+   "d": "Arrange another way to get to work until you know how the medicine affects you."
+  },
+  "explanation": "Trazodone can cause drowsiness and affect judgment. The client should avoid driving and operating hazardous machinery until they know how it affects them. Caffeine is not a substitute for these precautions, and the client should not change the dosing schedule on their own."
  }
 }

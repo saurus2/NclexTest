@@ -86,7 +86,7 @@ export function loadDemoBank(): QuestionBank {
 export function loadPublishedBank(): QuestionBank {
   const bank = parseBank({
     bankSchemaVersion: 1,
-    bankVersion: 'published-11',
+    bankVersion: 'published-12',
     categories: publishedCategories,
     topics: publishedConcepts.map(({ id, categoryId, title, englishTitle, tag }) => ({
       id,

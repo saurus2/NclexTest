@@ -1,0 +1,206 @@
+[
+  {
+    "concept": {
+      "id": "fingerstick-glucose-reading-accuracy",
+      "categoryId": "cat-fund",
+      "title": "손끝 혈당 측정 전 손 준비",
+      "englishTitle": "Preparing for accurate fingerstick glucose testing",
+      "tag": "혈당 사정",
+      "summary": "손끝 혈당을 잴 때는 손을 씻고 충분히 말립니다. 손가락의 음식물이나 당분은 측정 결과에 영향을 줄 수 있습니다.",
+      "notes": [
+        "측정 전에 손을 씻어 음식물이나 음료가 남아 있지 않게 하고 손을 말립니다.",
+        "혈당계와 호환되는 새 시험지를 사용하고 해당 기기의 사용 설명을 따릅니다."
+      ],
+      "reference": {
+        "label": "FDA · 혈당 측정기와 정확한 측정",
+        "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices"
+      }
+    },
+    "question": {
+      "id": "practice-fingerstick-glucose-reading-accuracy",
+      "revision": 1,
+      "topicIds": [
+        "fingerstick-glucose-reading-accuracy"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "basic-care",
+      "kind": "single_select",
+      "stem": "환자가 간식으로 사과를 손으로 먹은 직후 손끝 혈당을 재려고 합니다. 측정 오류를 줄이기 위해 먼저 할 행동은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "시험지를 혈당계에 넣은 뒤 과일을 만진 손가락으로 바로 잰다."
+        },
+        {
+          "id": "b",
+          "text": "손을 씻고 완전히 말린 뒤 혈당계 지침에 따라 잰다."
+        },
+        {
+          "id": "c",
+          "text": "손가락을 마른 거즈로 닦고 눈에 보이는 자국이 없으면 바로 잰다."
+        },
+        {
+          "id": "d",
+          "text": "같은 손가락에서 두 번 연속 측정해 두 값의 평균을 낸다."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "손가락에 남은 음식물이나 당분은 측정값을 바꿀 수 있습니다. 측정 전에 손을 씻고 말리면 이런 오차를 줄일 수 있습니다. 씻지 않은 상태에서 측정을 반복해도 오차의 원인이 남아 있습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "two-identifiers-specimen-labeling",
+      "categoryId": "cat-fund",
+      "title": "검체 채취의 두 가지 환자 식별자",
+      "englishTitle": "Two patient identifiers for specimen collection",
+      "tag": "검체 안전",
+      "summary": "검체를 채취하기 전에 환자 식별자 두 가지를 대조하고 환자가 있는 곳에서 용기에 라벨을 붙입니다.",
+      "notes": [
+        "이름과 생년월일처럼 환자 개인을 식별할 수 있는 정보 두 가지를 사용합니다. 병실이나 침상 번호는 식별자로 쓰지 않습니다.",
+        "채취한 검체는 환자가 있는 자리에서 해당 환자 정보와 일치하도록 라벨을 붙입니다."
+      ],
+      "reference": {
+        "label": "Joint Commission · 두 가지 환자 식별자",
+        "url": "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463?p=1"
+      }
+    },
+    "question": {
+      "id": "practice-two-identifiers-specimen-labeling",
+      "revision": 1,
+      "topicIds": [
+        "two-identifiers-specimen-labeling"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "safety",
+      "kind": "single_select",
+      "stem": "같은 병실에 성이 같은 두 환자가 있습니다. 한 환자의 혈액 검체를 채취하려는 간호사의 행동으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "침상 번호와 환자의 성을 확인해 전산에 뜨는 첫 번째 검사 요청을 선택한다."
+        },
+        {
+          "id": "b",
+          "text": "검사실로 가져간 뒤 오늘 채취한 모든 검체에 한꺼번에 라벨을 붙인다."
+        },
+        {
+          "id": "c",
+          "text": "환자의 이름과 생년월일을 검사 요청과 대조한 뒤 환자가 있는 곳에서 검체 용기에 라벨을 붙인다."
+        },
+        {
+          "id": "d",
+          "text": "환자가 자신의 검사 종류를 정확히 말하면 이름만 확인해 채취한다."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "이름과 생년월일을 검사 요청과 대조하면 환자와 검사 요청의 연결을 두 가지 식별자로 확인할 수 있습니다. 환자가 있는 자리에서 용기에 라벨을 붙이면 채취물과 환자의 연결을 유지할 수 있습니다. 침상 위치와 예정된 검사명은 환자 식별자가 아닙니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "quality-improvement-measure-types",
+      "categoryId": "cat-mgmt",
+      "title": "질 향상의 과정·결과·균형 지표",
+      "englishTitle": "Process, outcome, and balancing measures",
+      "tag": "질 향상",
+      "summary": "질 향상에서는 환자나 서비스의 변화, 의도한 절차의 수행률, 새로 생긴 부담을 각각 확인합니다.",
+      "notes": [
+        "결과 지표는 개선 목표에 해당하는 변화를 봅니다. 과정 지표는 바꾸려는 업무가 계획대로 수행되는지 확인합니다.",
+        "균형 지표는 한 부분의 개선으로 다른 곳에 문제가 생겼는지 살피는 지표입니다."
+      ],
+      "reference": {
+        "label": "IHI · 질 향상 지표 정하기",
+        "url": "https://www.ihi.org/library/model-for-improvement/establishing-measures"
+      }
+    },
+    "question": {
+      "id": "practice-quality-improvement-measure-types",
+      "revision": 1,
+      "topicIds": [
+        "quality-improvement-measure-types"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "management",
+      "kind": "single_select",
+      "stem": "한 외래가 예약 환자 대기 시간을 줄이려고 접수 안내 담당자를 추가합니다. 팀은 대기 시간 개선과 함께 새 배치로 직원 부담이 커지는지도 확인하려 합니다. 균형 지표는 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "직원의 주간 초과 근무 시간"
+        },
+        {
+          "id": "b",
+          "text": "예약 환자의 평균 대기 시간"
+        },
+        {
+          "id": "c",
+          "text": "안내 담당자가 예정 시각에 배치된 근무조의 비율"
+        },
+        {
+          "id": "d",
+          "text": "새 접수 안내 절차를 적용한 방문의 비율"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "초과 근무 시간은 대기 시간 단축을 추진하는 동안 직원 업무에 새 부담이 생기는지 보여주는 균형 지표입니다. 대기 시간은 목표의 결과 지표입니다. 담당 배치와 절차 적용률은 계획의 실행을 확인하는 과정 지표입니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "flooded-private-well-safe-water",
+      "categoryId": "cat-comm",
+      "title": "침수 뒤 개인 우물과 안전한 식수",
+      "englishTitle": "Safe drinking water after private well flooding",
+      "tag": "재해 뒤 환경 안전",
+      "summary": "침수로 오염이 의심되는 개인 우물은 안전이 확인될 때까지 음용하지 않고 대체 식수를 이용합니다.",
+      "notes": [
+        "홍수가 개인 우물에 닿으면 물이 맑아 보여도 안전 여부를 보건당국에 확인합니다.",
+        "안전한 물을 확보하고 지역 보건당국의 검사 및 조치 안내를 따릅니다."
+      ],
+      "reference": {
+        "label": "CDC · 개인 우물의 식수 안전",
+        "url": "https://www.cdc.gov/drinking-water/safety/index.html"
+      }
+    },
+    "question": {
+      "id": "practice-flooded-private-well-safe-water",
+      "revision": 1,
+      "topicIds": [
+        "flooded-private-well-safe-water"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "health-promotion",
+      "kind": "single_select",
+      "stem": "홍수가 지난 뒤 한 가족이 “마당의 개인 우물까지 물이 찼지만 지금은 우물물이 맑아 보여요”라고 말합니다. 지역사회 간호사가 제공할 안내로 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "냄새가 없으면 음용하고 맛이 변할 때 검사한다."
+        },
+        {
+          "id": "b",
+          "text": "침수 전 검사에서 정상이었다면 같은 물을 계속 마신다."
+        },
+        {
+          "id": "c",
+          "text": "맑게 보일 때까지 물을 흘려보낸 뒤 바로 음용한다."
+        },
+        {
+          "id": "d",
+          "text": "안전이 확인될 때까지 생수나 확인된 다른 식수를 쓰고 지역 보건당국에 검사 안내를 받는다."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "침수된 개인 우물에는 눈으로 확인할 수 없는 오염이 남을 수 있습니다. 물의 색이나 이전 검사 결과로 침수 후 안전을 판단할 수 없습니다. 현재 상태의 안전을 확인할 때까지 확인된 다른 식수를 이용합니다."
+    }
+  }
+]

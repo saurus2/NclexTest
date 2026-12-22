@@ -1,0 +1,206 @@
+[
+  {
+    "concept": {
+      "id": "phenazopyridine-symptom-relief",
+      "categoryId": "cat-pharm",
+      "title": "페나조피리딘의 역할과 소변색",
+      "englishTitle": "Phenazopyridine symptom relief and urine discoloration",
+      "tag": "요로 증상 완화제",
+      "summary": "요로 통증을 완화하며 소변이 주황빛을 띨 수 있습니다. 감염 치료에는 별도의 처방이 필요합니다.",
+      "notes": [
+        "페나조피리딘은 배뇨 시 통증이나 작열감을 완화하는 약입니다.",
+        "복용 중 소변이 붉은 주황색이나 갈색으로 보이는 것은 알려진 변화입니다. 증상 완화만으로 감염이 해소되었다고 판단할 수 없습니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 페나조피리딘",
+        "url": "https://medlineplus.gov/druginfo/meds/a682231.html"
+      }
+    },
+    "question": {
+      "id": "practice-phenazopyridine-symptom-relief",
+      "revision": 1,
+      "topicIds": [
+        "phenazopyridine-symptom-relief"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "pharmacological",
+      "kind": "single_select",
+      "stem": "요로감염으로 항생제와 페나조피리딘을 처방받은 환자가 “배뇨통은 줄었는데 소변이 주황빛이에요”라고 말합니다. 가장 적절한 설명은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "“페나조피리딘이 감염을 치료했다는 뜻이니 항생제는 중단해도 돼요.”"
+        },
+        {
+          "id": "b",
+          "text": "“페나조피리딘 때문에 소변색이 달라질 수 있어요. 항생제는 처방대로 복용하세요.”"
+        },
+        {
+          "id": "c",
+          "text": "“소변색이 돌아올 때까지 처방된 두 약을 모두 보류하세요.”"
+        },
+        {
+          "id": "d",
+          "text": "“소변색은 항생제 반응을 확인하는 지표이니 매번 색을 기록하세요.”"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "페나조피리딘은 배뇨통을 줄이는 약이며 소변색을 바꿀 수 있습니다. 증상이 나아졌다는 사실은 감염이 해결되었다는 근거가 아니므로 항생제 복용 계획을 임의로 바꾸지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "nitrofurantoin-new-respiratory-symptoms",
+      "categoryId": "cat-pharm",
+      "title": "니트로푸란토인 복용 중 새 호흡기 증상",
+      "englishTitle": "New respiratory symptoms on nitrofurantoin",
+      "tag": "요로 항생제",
+      "summary": "복용 중 새 기침과 호흡곤란이 함께 나타나면 폐 이상반응 가능성을 신속히 평가받아야 합니다.",
+      "notes": [
+        "니트로푸란토인은 요로감염에 사용되는 항생제입니다.",
+        "소변이 짙은 노란색이나 갈색으로 보일 수 있습니다. 새 호흡기 증상은 흔한 소변색 변화와 다른 대응이 필요합니다."
+      ],
+      "reference": {
+        "label": "NHS · 니트로푸란토인",
+        "url": "https://www.nhs.uk/medicines/nitrofurantoin/"
+      }
+    },
+    "question": {
+      "id": "practice-nitrofurantoin-new-respiratory-symptoms",
+      "revision": 1,
+      "topicIds": [
+        "nitrofurantoin-new-respiratory-symptoms"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "pharmacological",
+      "kind": "single_select",
+      "stem": "니트로푸란토인을 복용하는 네 환자 중 간호사가 가장 먼저 상태를 확인해야 할 사람은 누구인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "소변이 짙은 노란색이 된 환자"
+        },
+        {
+          "id": "b",
+          "text": "약 복용 뒤 가벼운 메스꺼움이 잠시 있었던 환자"
+        },
+        {
+          "id": "c",
+          "text": "치료를 시작한 뒤 새 기침과 호흡곤란이 나타난 환자"
+        },
+        {
+          "id": "d",
+          "text": "복용 시간을 확인하려 안내문을 요청한 환자"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "새 기침과 호흡곤란은 폐 이상반응 등 즉시 평가할 문제가 있다는 신호일 수 있습니다. 짙은 소변색이나 잠시 나타난 가벼운 메스꺼움보다 호흡 변화에 먼저 대응합니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "nystatin-oral-suspension-contact",
+      "categoryId": "cat-pharm",
+      "title": "니스타틴 구강 현탁액 사용법",
+      "englishTitle": "Nystatin oral suspension contact",
+      "tag": "항진균제",
+      "summary": "구강 칸디다증에 처방된 니스타틴 현탁액은 입안에 머금어 점막에 닿게 한 뒤 지시대로 삼킵니다.",
+      "notes": [
+        "사용 전 용기를 흔들고 동봉된 계량 도구를 사용합니다.",
+        "계량한 약이 구강 점막에 닿도록 입안에 머금어 두었다가 삼킵니다."
+      ],
+      "reference": {
+        "label": "NHS · 니스타틴",
+        "url": "https://www.nhs.uk/medicines/nystatin/"
+      }
+    },
+    "question": {
+      "id": "practice-nystatin-oral-suspension-contact",
+      "revision": 1,
+      "topicIds": [
+        "nystatin-oral-suspension-contact"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "pharmacological",
+      "kind": "single_select",
+      "stem": "구강 칸디다증 환자가 니스타틴 현탁액 사용을 시연합니다. 올바른 시연은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "흔든 약을 계량하고 입안에 머금은 뒤 삼킨다."
+        },
+        {
+          "id": "b",
+          "text": "용기를 흔들지 않고 일반 식사용 숟가락으로 약을 잰다."
+        },
+        {
+          "id": "c",
+          "text": "약을 물 한 컵에 희석해 입에 닿자마자 삼킨다."
+        },
+        {
+          "id": "d",
+          "text": "혀 가운데에만 약을 떨어뜨린 뒤 즉시 물로 씻어 낸다."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "현탁액은 흔들어 고르게 섞고 계량 도구로 잽니다. 삼키기 전에 입안에 머금으면 치료할 표면과 약이 접촉할 수 있습니다. 희석하거나 바로 헹구는 시연은 이 교육과 맞지 않습니다."
+    }
+  },
+  {
+    "concept": {
+      "id": "trazodone-alertness-driving",
+      "categoryId": "cat-pharm",
+      "title": "트라조돈 초기 복용과 운전 안전",
+      "englishTitle": "Trazodone initiation and driving safety",
+      "tag": "항우울제",
+      "summary": "트라조돈이 각성도와 판단에 어떤 영향을 주는지 알기 전에는 운전과 위험한 기계 조작을 피합니다.",
+      "notes": [
+        "트라조돈은 졸음을 유발하고 사고력이나 판단에 영향을 줄 수 있습니다.",
+        "술은 이런 영향과 부작용을 악화시킬 수 있습니다. 근무나 통근에 문제가 있으면 처방팀에 알려 안전한 계획을 상의합니다."
+      ],
+      "reference": {
+        "label": "MedlinePlus · 트라조돈",
+        "url": "https://medlineplus.gov/druginfo/meds/a681038.html"
+      }
+    },
+    "question": {
+      "id": "practice-trazodone-alertness-driving",
+      "revision": 1,
+      "topicIds": [
+        "trazodone-alertness-driving"
+      ],
+      "lang": "ko",
+      "origin": "web",
+      "difficulty": 2,
+      "clientNeed": "pharmacological",
+      "kind": "single_select",
+      "stem": "트라조돈을 처음 처방받은 환자가 다음 날 새벽에 직접 운전해 출근한다고 말합니다. 투약 전 교육으로 가장 적절한 것은 무엇인가요?",
+      "options": [
+        {
+          "id": "a",
+          "text": "“커피를 마시면 약이 각성도에 미치는 영향을 상쇄할 수 있어요.”"
+        },
+        {
+          "id": "b",
+          "text": "“차량 대신 현장에서 사용하는 기계만 조작하면 안전해요.”"
+        },
+        {
+          "id": "c",
+          "text": "“졸림을 피하려면 출근하는 날에는 약을 임의로 빼세요.”"
+        },
+        {
+          "id": "d",
+          "text": "“약이 자신에게 어떤 영향을 주는지 알 때까지 대체 교통편을 마련하세요.”"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "복용 초기에는 졸음과 판단력 변화가 나타날 수 있습니다. 자신의 반응을 알 때까지 운전과 위험한 기계 조작을 피합니다. 카페인으로 위험을 상쇄할 수 있다고 안내하거나 환자가 복용 일정을 임의로 바꾸게 하지 않습니다."
+    }
+  }
+]
