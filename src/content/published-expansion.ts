@@ -28,6 +28,7 @@ import moreMixed from './expansion-more-mixed.json'
 import talkA from './expansion-talk-a.json'
 import talkB from './expansion-talk-b.json'
 import talkC from './expansion-talk-c.json'
+import talkD from './expansion-talk-d.json'
 
 const collections = [
   { title: '성인·약리·정신간호 추가 연습', entries: adult },
@@ -60,6 +61,7 @@ const collections = [
   { title: '핵심 주제 보강 1', entries: talkA },
   { title: '핵심 주제 보강 2', entries: talkB },
   { title: '핵심 주제 보강 3', entries: talkC },
+  { title: '핵심 주제 보강 4', entries: talkD },
 ]
 
 export const expandedEntries = collections.flatMap(({ entries }) => entries)

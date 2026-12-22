@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router'
 import { publishedConcepts } from '../content/published-concepts'
@@ -22,6 +22,7 @@ import {
 import { localizeQuestion } from '../content/translations'
 import { QuizView, ResultsView } from '../features/study-views'
 import { useQuestionLanguage } from './question-language'
+import { helpKey, markHelpUsed, useHelpUsed } from '../storage/help-used'
 import { StorageError, studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
 import { summarizeQuestion } from './study-bank'
@@ -281,6 +282,7 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
   }, [attempts, bank])
 
   const [language] = useQuestionLanguage()
+  const helpUsed = useHelpUsed()
   const correct = attempts.filter((attempt) => attempt.outcome === 'correct').length
   const questionFor = (attempt: Attempt) => bank.questions.find(({ id, revision }) =>
     id === attempt.questionId && revision === attempt.questionRevision,
@@ -307,6 +309,10 @@ function SessionResults({ bank, record }: { bank: StudyBank; record: StudyRecord
       language: question?.lang,
       rationale: question?.explanation,
       concept: question && conceptsById.get(question.topicIds[0]),
+      helped: !!helpUsed[helpKey(session.id, id)],
+      english: original && question?.lang === 'en' && original.lang === 'ko'
+        ? { questionId: original.id, kind: 'explanation' as const, en: question.explanation, ko: original.explanation }
+        : undefined,
     }]
   })
 
@@ -353,6 +359,8 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
   const [bookmarkLoadVersion, setBookmarkLoadVersion] = useState(0)
   const [reviewing, setReviewing] = useState(false)
   const [sheetOpen, setSheetOpen] = useState(false)
+  const currentItemId = record?.session.currentItemId
+  const onHelp = useCallback(() => { if (currentItemId) markHelpUsed(sessionId, currentItemId) }, [sessionId, currentItemId])
   const locked = useRef(false)
   const bookmarkLocked = useRef(false)
 
@@ -582,6 +590,8 @@ function SessionPage({ bank, view, sessionId }: { bank: StudyBank; view: Session
           questionId: question.id,
           ko: { stem: question.stem, options: Object.fromEntries(question.options.map(({ id, text }) => [id, text])), explanation: question.explanation },
         } : undefined}
+        termsFor={!mock && shown.lang === 'ko' ? question.id : undefined}
+        onHelp={onHelp}
         reviewControls={reviewControls || undefined}
         question={{ ...summarizeQuestion(bank, entry, language), options }}
         language={language}

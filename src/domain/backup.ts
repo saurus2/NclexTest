@@ -6,6 +6,7 @@ export interface BackupData {
   bookmarks: Bookmark[]
   notes: unknown
   vocab: unknown
+  helpUsed: unknown
   /** Records left out because they did not look like this app's data. */
   skipped: number
 }
@@ -48,6 +49,7 @@ export function parseBackup(json: unknown): BackupData {
     bookmarks: bookmarks.filter(isBookmark),
     notes: file.notes ?? {},
     vocab: file.vocab ?? {},
+    helpUsed: file.helpUsed ?? {},
   }
   return { ...data, skipped: sessions.length + attempts.length + bookmarks.length - data.sessions.length - data.attempts.length - data.bookmarks.length }
 }

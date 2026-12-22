@@ -69,15 +69,57 @@ export function sentenceAt(text: string, index: number): string {
 export type BlockKind = 'stem' | 'option' | 'explanation'
 export interface TextBlock { questionId: string; kind: BlockKind; optionId?: string; en: string; ko: string }
 
-/** Every lemma → the blocks it appears in, for examples and "n문제에 나와요". */
+export interface PhraseMatch { lemma: string; start: number; end: number }
+const maxPhraseWords = 4
+
+/** The dictionary phrase that starts at word `at` of `words`, longest first ("deep vein thrombosis" before "deep vein"). */
+function phraseFrom(text: string, words: readonly Token[], at: number, glossary: Glossary): PhraseMatch | undefined {
+  for (let size = Math.min(maxPhraseWords, words.length - at); size >= 2; size -= 1) {
+    const part = words.slice(at, at + size)
+    // Only words with nothing but spaces between them form a phrase.
+    if (part.some((token, index) => index > 0 && text.slice(part[index - 1].start + part[index - 1].text.length, token.start).trim() !== '')) continue
+    const last = part[size - 1]
+    const head = part.slice(0, -1).map(({ text: word }) => normal(word)).join(' ')
+    const lemma = resolveLemma(last.text, glossary)
+    const key = [`${head} ${normal(last.text)}`, `${head} ${lemma}`].find((phrase) => glossary.entries[phrase])
+    if (key) return { lemma: key, start: part[0].start, end: last.start + last.text.length }
+  }
+  return undefined
+}
+
+const wordTokens = (text: string) => tokenize(text).filter(({ word }) => word)
+
+/** The longest dictionary phrase that covers the word at character `start`. */
+export function phraseAt(text: string, start: number, glossary: Glossary): PhraseMatch | undefined {
+  const words = wordTokens(text)
+  const at = words.findIndex((token) => token.start === start)
+  if (at < 0) return undefined
+  let best: PhraseMatch | undefined
+  for (let from = Math.max(0, at - maxPhraseWords + 1); from <= at; from += 1) {
+    const match = phraseFrom(text, words, from, glossary)
+    if (match && match.end > start && (!best || match.end - match.start > best.end - best.start)) best = match
+  }
+  return best
+}
+
+/** Every dictionary word and phrase in a text, each at its first place. */
+export function termsIn(text: string, glossary: Glossary): PhraseMatch[] {
+  const words = wordTokens(text)
+  const found = new Map<string, PhraseMatch>()
+  words.forEach((token, index) => {
+    const lemma = resolveLemma(token.text, glossary)
+    if (lemma && !found.has(lemma)) found.set(lemma, { lemma, start: token.start, end: token.start + token.text.length })
+    const phrase = phraseFrom(text, words, index, glossary)
+    if (phrase && !found.has(phrase.lemma)) found.set(phrase.lemma, phrase)
+  })
+  return [...found.values()]
+}
+
+/** Every lemma or phrase → the blocks it appears in, for examples and "n문제에 나와요". */
 export function indexOccurrences(blocks: readonly TextBlock[], glossary: Glossary) {
   const index = new Map<string, TextBlock[]>()
   for (const block of blocks) {
-    const seen = new Set<string>()
-    for (const { word } of tokenize(block.en)) {
-      const lemma = word && resolveLemma(word, glossary)
-      if (!lemma || seen.has(lemma)) continue
-      seen.add(lemma)
+    for (const { lemma } of termsIn(block.en, glossary)) {
       const list = index.get(lemma)
       if (list) list.push(block)
       else index.set(lemma, [block])
@@ -88,8 +130,92 @@ export function indexOccurrences(blocks: readonly TextBlock[], glossary: Glossar
 
 /** The English sentence that holds the lemma inside a block, for showing an example. */
 export function exampleSentence(block: TextBlock, lemma: string, glossary: Glossary) {
-  const token = tokenize(block.en).find(({ word }) => word && resolveLemma(word, glossary) === lemma)
-  return token ? sentenceAt(block.en, token.start) : block.en
+  return exampleOf(block, lemma, glossary).sentence
+}
+
+/** The example sentence together with the word as it is written there ("administered" for "administer"). */
+export function exampleOf(block: TextBlock, lemma: string, glossary: Glossary) {
+  const match = termsIn(block.en, glossary).find((term) => term.lemma === lemma)
+  return match
+    ? { sentence: sentenceAt(block.en, match.start), surface: block.en.slice(match.start, match.end) }
+    : { sentence: block.en, surface: lemma }
+}
+
+/** Korean ↔ English names of the medical terms in a question, for reading in Korean. */
+export function koreanTerms(blocks: readonly TextBlock[], glossary: Glossary) {
+  const found = new Map<string, { lemma: string; ko: string; surface: string; block: TextBlock; start: number }>()
+  for (const block of blocks) {
+    for (const { lemma, start, end } of termsIn(block.en, glossary)) {
+      const entry = glossary.entries[lemma]
+      if (found.has(lemma) || !(entry.med || entry.pos === 'abbr' || lemma.includes(' '))) continue
+      // Show a pair only when the Korean text really uses that Korean name.
+      // Endings drop off: "복부의" is found in "복부 수술".
+      const ko = entry.ko.replace(/\([^)]*\)/g, ',').split(/[,;/]/).flatMap((name) => [name.trim(), name.trim().replace(/(적인|하다|한|의)$/, '')])
+        .find((name) => name.length > 1 && block.ko.includes(name))
+      if (ko) found.set(lemma, { lemma, ko, surface: block.en.slice(start, end), block, start })
+    }
+  }
+  const pairs = [...found.values()]
+  // "혈전증" adds nothing next to "심부정맥혈전증".
+  return pairs.filter(({ ko }) => !pairs.some((other) => other.ko !== ko && other.ko.includes(ko)))
+}
+
+export interface WordExample { questionId: string; kind: BlockKind; optionId?: string; en: string; surface: string }
+export interface CommonWord { lemma: string; ko: string; med: string; questions: number; example: WordExample }
+
+/** A short sentence that shows the word, from a question stem when there is one. */
+export function pickExample(blocks: readonly TextBlock[], lemma: string, glossary: Glossary): WordExample | undefined {
+  const stems = blocks.filter(({ kind }) => kind === 'stem')
+  return (stems.length ? stems : blocks).map((block) => {
+    const { sentence, surface } = exampleOf(block, lemma, glossary)
+    return { questionId: block.questionId, kind: block.kind, optionId: block.optionId, en: sentence, surface }
+  }).sort((left, right) => left.en.length - right.en.length)[0]
+}
+
+/** The medical words that appear in the most questions. */
+export function commonMedicalWords(blocks: readonly TextBlock[], glossary: Glossary, limit = 100): CommonWord[] {
+  return [...indexOccurrences(blocks, glossary)]
+    .flatMap(([lemma, list]) => {
+      const { ko, med } = glossary.entries[lemma]
+      return med ? [{ lemma, ko, med, questions: new Set(list.map(({ questionId }) => questionId)).size, list }] : []
+    })
+    .sort((left, right) => right.questions - left.questions || left.lemma.localeCompare(right.lemma, 'en'))
+    .slice(0, limit)
+    .map(({ list, ...word }) => ({ ...word, example: pickExample(list, word.lemma, glossary)! }))
+}
+
+/** One word a day in list order, skipping words already saved before today. */
+export function wordOfTheDay<T extends { lemma: string }>(words: readonly T[], savedOn: (lemma: string) => string | undefined, today: Date): T | undefined {
+  const day = Math.floor(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86_400_000)
+  const date = localDay(today)
+  for (let step = 0; step < words.length; step += 1) {
+    const word = words[(day + step) % words.length]
+    const saved = savedOn(word.lemma)
+    if (!saved || localDay(new Date(saved)) >= date) return word
+  }
+  return undefined
+}
+
+function localDay(date: Date) {
+  const pad = (value: number) => String(value).padStart(2, '0')
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`
+}
+
+/** Spelling answers ignore case, outer spaces and repeated spaces, nothing else. */
+export function sameSpelling(answer: string, word: string) {
+  const clean = (value: string) => value.trim().toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' ')
+  return clean(answer) === clean(word)
+}
+
+/** A text file Anki imports as notes: word, meaning, nursing note, example, Korean, memo. */
+export function toAnkiText(words: readonly { lemma: string; meaningKo: string; med?: string; memo?: string; contexts: readonly { en: string; ko: string }[] }[]) {
+  const cell = (value = '') => `"${value.replace(/\s+/g, ' ').trim().replace(/"/g, '""')}"`
+  return [
+    '#separator:tab',
+    '#html:false',
+    '#columns:단어\t뜻\t간호 메모\t예문\t예문 뜻\t내 메모',
+    ...words.map((word) => [word.lemma, word.meaningKo, word.med, word.contexts[0]?.en, word.contexts[0]?.ko, word.memo].map(cell).join('\t')),
+  ].join('\n') + '\n'
 }
 
 /** Flashcard schedule: "알아요" moves along 1/3/7/14/30 days, "헷갈려요" brings it back tomorrow. */
@@ -97,6 +223,5 @@ export function nextWordReview(streak: number, known: boolean, today: Date) {
   const nextStreak = known ? streak + 1 : 0
   const days = known ? reviewIntervals[Math.min(nextStreak, reviewIntervals.length) - 1] : 1
   const due = new Date(today.getFullYear(), today.getMonth(), today.getDate() + days)
-  const pad = (value: number) => String(value).padStart(2, '0')
-  return { streak: nextStreak, dueOn: `${due.getFullYear()}-${pad(due.getMonth() + 1)}-${pad(due.getDate())}`, mastered: nextStreak >= 5 }
+  return { streak: nextStreak, dueOn: localDay(due), mastered: nextStreak >= 5 }
 }

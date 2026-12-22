@@ -1,35 +1,22 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { useNavigate, useSearchParams } from 'react-router'
+import { useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { Link, useNavigate, useSearchParams } from 'react-router'
 import type { StudyBank } from '../../app/study-bank'
 import { setQuestionLanguage } from '../../app/question-language'
 import { Screen } from '../../app/study-screen'
-import { isDue, removeWord, reviewWord, useVocab } from '../../storage/vocab'
+import { toAnkiText } from '../../domain/vocab'
+import { isDue, maxMemoLength, removeWord, setWordMemo, useVocab } from '../../storage/vocab'
 import type { SavedWord, WordStatus } from '../../storage/vocab'
 import { Hero, StatTiles } from '../ui-kit'
+import { cardModes, Flashcards, maxCards } from './flashcards'
+import type { CardMode } from './flashcards'
+import { speak, useEnglishVoice } from './speech'
+import { CommonWords, DrugWords } from './word-lists'
 import '../../styles/vocab.css'
 
 type Tab = 'all' | 'due' | 'unsure' | 'known'
 type Sort = 'recent' | 'due' | 'abc'
 const tabLabels: Record<Tab, string> = { all: '전체', due: '오늘 복습할 단어', unsure: '헷갈려요', known: '알아요' }
 const statusLabels: Record<WordStatus, string> = { new: '새 단어', unsure: '헷갈려요', known: '알아요', mastered: '익힘' }
-const maxCards = 20
-
-function speak(text: string) {
-  const synth = window.speechSynthesis
-  if (!synth) return
-  synth.cancel()
-  const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = 'en-US'
-  utterance.rate = 0.9
-  synth.speak(utterance)
-}
-
-/** Marks the saved word (or its form) inside its sentence. */
-function markWord(sentence: string, lemma: string, surface: string) {
-  const forms = [surface.toLowerCase(), lemma]
-  return sentence.split(/([A-Za-z][A-Za-z'’-]*)/).map((part, index) =>
-    index % 2 && forms.some((form) => part.toLowerCase().startsWith(form)) ? <mark key={index}>{part}</mark> : part)
-}
 
 function matchesTab(word: SavedWord, tab: Tab) {
   if (tab === 'due') return isDue(word)
@@ -38,67 +25,43 @@ function matchesTab(word: SavedWord, tab: Tab) {
   return true
 }
 
-function Flashcards({ words, onDone }: { words: SavedWord[]; onDone: () => void }) {
-  const [deck] = useState(() => words.slice(0, maxCards).map(({ lemma }) => lemma))
-  const book = useVocab()
-  const [index, setIndex] = useState(0)
-  const [shown, setShown] = useState(false)
-  const [tally, setTally] = useState({ known: 0, unsure: 0 })
-  const heading = useRef<HTMLHeadingElement>(null)
-  useEffect(() => { heading.current?.focus() }, [index])
-  const word = book[deck[index]]
-  const finished = index >= deck.length || !word
+function downloadAnki(words: readonly SavedWord[]) {
+  const url = URL.createObjectURL(new Blob([toAnkiText(words)], { type: 'text/tab-separated-values;charset=utf-8' }))
+  const link = document.createElement('a')
+  link.href = url
+  link.download = 'nclex-words.txt'
+  link.click()
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
 
-  function answer(known: boolean) {
-    reviewWord(deck[index], known)
-    setTally((value) => known ? { ...value, known: value.known + 1 } : { ...value, unsure: value.unsure + 1 })
-    setShown(false)
-    setIndex((value) => value + 1)
-  }
-  useEffect(() => {
-    if (finished) return
-    const onKey = (event: KeyboardEvent) => {
-      if ((event.target as HTMLElement).closest('input, textarea, select')) return
-      if (event.key === ' ' && !shown) { event.preventDefault(); setShown(true) }
-      else if (shown && event.key === '1') answer(false)
-      else if (shown && event.key === '2') answer(true)
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  })
-
-  if (finished) {
-    return (
-      <section className="vb-card ui-card" role="region" aria-label="단어 카드">
-        <h2 ref={heading} tabIndex={-1}>오늘 단어 공부 끝! 💗</h2>
-        <p>알아요 {tally.known} · 헷갈려요 {tally.unsure}</p>
-        <button type="button" className="study-button" onClick={onDone}>공부 마치기</button>
-      </section>
-    )
-  }
-  const context = word.contexts[0]
+function WordMemo({ word }: { word: SavedWord }) {
+  const [text, setText] = useState(word.memo ?? '')
+  const [status, setStatus] = useState('')
   return (
-    <section className="vb-card ui-card" role="region" aria-label="단어 카드">
-      <progress aria-label="단어 카드 진행" value={index} max={deck.length} />
-      <p className="vb-card-count">{index + 1} / {deck.length}</p>
-      <h2 ref={heading} tabIndex={-1} lang="en" className="vb-card-word">{word.lemma}</h2>
-      {'speechSynthesis' in window && <button type="button" className="vw-icon" aria-label="발음 듣기" onClick={() => speak(word.lemma)}>🔊</button>}
-      {context && <p className="vb-card-context" lang="en">{markWord(context.en, word.lemma, word.surface)}</p>}
-      {!shown ? (
-        <button type="button" className="study-button" onClick={() => setShown(true)}>뜻 보기</button>
-      ) : (
-        <>
-          <p className="vb-card-meaning">{word.meaningKo}</p>
-          {word.med && <p className="vw-med"><span aria-hidden="true">💊 </span>{word.med}</p>}
-          {context && <p className="vw-ko">{context.ko}</p>}
-          <div className="study-actions">
-            <button type="button" className="study-button study-button-secondary" onClick={() => answer(false)}>헷갈려요</button>
-            <button type="button" className="study-button" onClick={() => answer(true)}>알아요</button>
-          </div>
-        </>
-      )}
-      <button type="button" className="vw-link" onClick={onDone}>공부 마치기</button>
-    </section>
+    <form className="vb-memo" onSubmit={(event) => {
+      event.preventDefault()
+      try {
+        setWordMemo(word.lemma, text)
+        setStatus(text.trim() ? '메모를 저장했어요' : '메모를 지웠어요')
+      } catch {
+        setStatus('브라우저가 저장을 막았어요')
+      }
+    }}>
+      <label>{word.lemma} 메모
+        <textarea rows={2} maxLength={maxMemoLength} value={text} placeholder="외우는 방법이나 헷갈린 점을 적어 두세요" onChange={(event) => { setText(event.target.value); setStatus('') }} />
+      </label>
+      <button type="submit" className="study-button study-button-secondary" disabled={text.trim() === (word.memo ?? '')}>메모 저장</button>
+      <span className="vw-toast" role="status">{status}</span>
+    </form>
+  )
+}
+
+function MoreWords() {
+  return (
+    <nav className="vb-more" aria-label="단어 더 찾기">
+      <Link to="/words?mode=common"><strong>자주 나오는 단어 100</strong><span>여러 문제에 나오는 의학 단어부터 미리 공부해요</span></Link>
+      <Link to="/words?mode=drugs"><strong>약물 단어 묶음</strong><span>혈압약, 항응고제처럼 같은 계열끼리 외워요</span></Link>
+    </nav>
   )
 }
 
@@ -111,8 +74,11 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
   const [query, setQuery] = useState('')
   const [kind, setKind] = useState<'' | 'med' | 'general'>('')
   const [sort, setSort] = useState<Sort>('recent')
-  const studying = params.get('mode') === 'study'
-  useLayoutEffect(() => { heading.current?.focus({ preventScroll: true }) }, [studying])
+  const mode = params.get('mode')
+  const requestedCard = params.get('card')
+  const cardMode: CardMode = requestedCard === 'ko' || requestedCard === 'spell' ? requestedCard : 'en'
+  const voice = useEnglishVoice()
+  useLayoutEffect(() => { heading.current?.focus({ preventScroll: true }) }, [mode])
 
   const words = useMemo(() => Object.values(book), [book])
   const due = words.filter((word) => isDue(word))
@@ -131,7 +97,11 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
       : sort === 'due' ? left.review.dueOn.localeCompare(right.review.dueOn)
         : right.savedAt.localeCompare(left.savedAt))
   const studyDeck = due.length ? due : words.filter((word) => word.review.status === 'unsure')
-  const setTab = (value: Tab) => setParams(value === 'all' ? {} : { tab: value })
+  const go = (next: { tab?: Tab; card?: CardMode; mode?: string }) => {
+    const { tab: nextTab, card } = { tab, card: cardMode, ...next }
+    setParams({ ...(nextTab === 'all' ? {} : { tab: nextTab }), ...(card === 'en' ? {} : { card }), ...(next.mode ? { mode: next.mode } : {}) })
+  }
+  const setTab = (value: Tab) => go({ tab: value })
   const known = new Set(bank.practiceQuestions.map(({ id }) => id))
 
   return (
@@ -140,9 +110,15 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
         <Hero eyebrow="영어 단어" title="단어장" headingRef={heading}>
           <p>영어로 문제를 풀다 모르는 단어를 누르고 저장하면 여기 모여요. 하루에 조금씩 카드로 익혀요 🌷</p>
         </Hero>
-        {studying ? (
-          <Flashcards words={studyDeck} onDone={() => setParams(tab === 'all' ? {} : { tab })} />
+        {mode === 'common' || mode === 'drugs' ? (
+          <>
+            <button type="button" className="vw-link" onClick={() => go({})}><span aria-hidden="true">← </span>내 단어장으로</button>
+            {mode === 'common' ? <CommonWords questions={bank.practiceQuestions} /> : <DrugWords questions={bank.practiceQuestions} />}
+          </>
+        ) : mode === 'study' && words.length > 0 ? (
+          <Flashcards words={studyDeck} mode={cardMode} onDone={() => go({})} />
         ) : words.length === 0 ? (
+          <>
           <section className="vb-empty ui-card">
             <p className="vb-empty-title">💗 아직 저장한 단어가 없어요</p>
             <p>영어로 문제를 풀다 모르는 단어를 누르고 ‘☆ 단어장에 저장’을 눌러 보세요.</p>
@@ -151,6 +127,8 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
               navigate('/')
             }}>영어로 문제 풀러 가기</button>
           </section>
+          <MoreWords />
+          </>
         ) : (
           <>
             <StatTiles label="단어장 요약" items={[
@@ -160,11 +138,17 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
               { value: counts.mastered, label: '익힌 단어' },
             ]} />
             <div className="vb-actions">
-              <button type="button" className="study-button" disabled={!studyDeck.length} onClick={() => setParams({ ...(tab === 'all' ? {} : { tab }), mode: 'study' })}>
+              <button type="button" className="study-button" disabled={!studyDeck.length} onClick={() => go({ mode: 'study' })}>
                 단어 카드 공부 시작 ({Math.min(studyDeck.length, maxCards)}) <span aria-hidden="true">→</span>
               </button>
+              <div className="study-tab-group" role="group" aria-label="카드 방식">
+                {(Object.keys(cardModes) as CardMode[]).map((value) => (
+                  <button key={value} type="button" aria-pressed={cardMode === value} onClick={() => go({ card: value })}>{cardModes[value]}</button>
+                ))}
+              </div>
               {!studyDeck.length && <p className="vb-note">오늘 복습할 단어를 다 했어요 🎉</p>}
             </div>
+            <MoreWords />
             <div className="vb-filters">
               <div className="study-tab-group" role="group" aria-label="단어 목록">
                 {(Object.keys(tabLabels) as Tab[]).map((value) => (
@@ -200,6 +184,7 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
                         <div className="vb-detail">
                           {word.med && <p className="vw-med"><span aria-hidden="true">💊 </span>{word.med}</p>}
                           <p className="vb-due">다음 복습 {word.review.dueOn} · {word.review.reviews}번 공부</p>
+                          <WordMemo word={word} />
                           {word.contexts.map((context) => (
                             <div key={`${context.questionId}-${context.en}`} className="vb-context">
                               <p lang="en">{context.en}</p>
@@ -207,7 +192,7 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
                             </div>
                           ))}
                           <div className="study-actions">
-                            {'speechSynthesis' in window && <button type="button" className="study-button study-button-secondary" onClick={() => speak(word.lemma)}>🔊 발음</button>}
+                            {voice && <button type="button" className="study-button study-button-secondary" onClick={() => speak(word.lemma)}>🔊 발음</button>}
                             {questionIds.length > 0 && (
                               <button type="button" className="study-button study-button-secondary" onClick={() => {
                                 setQuestionLanguage('en')
@@ -222,6 +207,12 @@ export default function WordsPage({ bank }: { bank: StudyBank }) {
                   )
                 })}
               </ul>
+            )}
+            {shown.length > 0 && (
+              <div className="vb-export">
+                <button type="button" className="study-button study-button-secondary" onClick={() => downloadAnki(shown)}>보이는 단어 {shown.length}개 Anki 파일로 받기</button>
+                <p className="vb-note">Anki에서 ‘파일 → 가져오기’로 열면 카드가 돼요. 단어장 전체 백업은 내 학습 분석에 있어요.</p>
+              </div>
             )}
           </>
         )}

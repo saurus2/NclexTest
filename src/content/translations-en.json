@@ -5458,5 +5458,195 @@
    "d": "\"I'll wait until the pouch is completely full before emptying it.\""
   },
   "explanation": "A client with an ileostomy loses more fluid and electrolytes and needs about 8 to 10 glasses of fluid a day, and high-fiber foods such as nuts, popcorn, and corn must be chewed well to prevent blockage. Drinking less only raises the risk of dehydration. A laxative should not be taken when a blockage is suspected. The pouch should be emptied when it is one-third to one-half full to prevent bulging and leaks."
+ },
+ "practice-operative-vaginal-birth-newborn-maternal-checks": {
+  "stem": "The nurse is assessing a 3-hour-old newborn who was delivered with vacuum assistance. Which finding should the nurse report to the health care provider immediately?",
+  "options": {
+   "a": "A superficial scalp abrasion where the vacuum cup was placed",
+   "b": "Scalp edema that crosses the suture lines, with stable color and heart rate",
+   "c": "A fluctuant mass over the entire scalp extending to the nape of the neck, with pallor and tachycardia",
+   "d": "A mass confined to one parietal bone in a newborn who is active and feeding well"
+  },
+  "explanation": "A fluctuant mass that spreads across the whole scalp and into the neck suggests a subgaleal hemorrhage, and pallor with tachycardia may mean that substantial blood loss has already occurred, so it must be reported immediately. A superficial scalp abrasion can follow vacuum delivery and usually needs no treatment unless it becomes infected. Edema that crosses suture lines in a stable newborn is consistent with caput succedaneum. A mass limited to one bone is a cephalohematoma; it requires monitoring for jaundice and anemia but is not the most urgent finding."
+ },
+ "practice-opioid-induced-hyperalgesia-vs-tolerance": {
+  "stem": "A client who takes morphine for chronic pain reports that the pain has become worse and more widespread after two recent dose increases, and that even the touch of a bedsheet hurts. Testing shows no disease progression, and the client has no withdrawal symptoms. Which interpretation and action by the nurse is most appropriate?",
+  "options": {
+   "a": "Tolerance has developed; request another increase in the morphine dose.",
+   "b": "Suspect opioid-induced hyperalgesia and discuss a dose reduction or a change to a different opioid with the health care provider.",
+   "c": "Consider this drug-seeking behavior and have the client stop the morphine today.",
+   "d": "Reassure the client that this is common after a dose increase and wait until the next routine visit."
+  },
+  "explanation": "Pain that worsens after dose increases, together with allodynia (pain from light touch) that is not explained by disease progression or withdrawal, suggests opioid-induced hyperalgesia. The appropriate step is to discuss reducing the current opioid or rotating to another one. Tolerance is a reduced analgesic effect; when pain worsens with each increase, raising the dose again may intensify it. Abrupt discontinuation can cause serious withdrawal and uncontrolled pain, and simply waiting without further assessment of new, worsening pain is unsafe."
+ },
+ "practice-acarbose-first-bite-glucose-for-hypoglycemia": {
+  "stem": "Acarbose is added to the treatment plan of a client with type 2 diabetes who already takes glipizide, a sulfonylurea. Which instructions should the nurse include? Select all that apply.",
+  "options": {
+   "a": "\"Take the tablet with the first bite of each main meal.\"",
+   "b": "\"Take it on an empty stomach 1 hour before eating so that it is absorbed well.\"",
+   "c": "\"Carry glucose tablets with you in case you have symptoms of low blood sugar.\"",
+   "d": "\"You may have gas or diarrhea during the first few weeks, but it usually lessens over time.\""
+  },
+  "explanation": "Acarbose slows the digestion of carbohydrates in food, so it must be taken with the first bite of a main meal. Taking it with a sulfonylurea increases the risk of hypoglycemia, and because acarbose blocks the breakdown of table sugar, the client needs glucose tablets. Gas and diarrhea are common early in therapy and tend to decrease with time. Taking the drug 1 hour before a meal is incorrect because it would not be timed with the carbohydrate intake."
+ },
+ "practice-holter-monitor-client-teaching": {
+  "stem": "A client with intermittent palpitations is going home with a 24-hour Holter monitor. Which instructions should the nurse include? Select all that apply.",
+  "options": {
+   "a": "\"You may shower if you cover the electrodes with plastic.\"",
+   "b": "\"If you have palpitations, write down the time and what you were doing.\"",
+   "c": "\"Stay in bed all day so that the results are accurate.\"",
+   "d": "\"Avoid electric blankets and magnets while you are wearing the monitor.\""
+  },
+  "explanation": "Recording the time of symptoms and the activity allows them to be matched with the tracing at that moment. Electric blankets and magnets can interfere with the signal and should be avoided. Water can damage the device, so the client should bathe before it is applied and not shower while wearing it, even with a cover. The client should follow the usual routine, because rhythm problems that occur in daily life may be missed with bed rest."
+ },
+ "practice-transsphenoidal-surgery-csf-leak-aftercare": {
+  "stem": "A client is 3 days postoperative after transsphenoidal removal of a pituitary tumor. Which client statement should the nurse report to the health care provider first?",
+  "options": {
+   "a": "\"My nose is so stuffy that I have to breathe through my mouth.\"",
+   "b": "\"Food tastes and smells different from before.\"",
+   "c": "\"I have a headache that goes away when I take the pain medicine.\"",
+   "d": "\"Something clear like water keeps dripping from my nose, and I have a salty taste in the back of my throat.\""
+  },
+  "explanation": "Continuous clear nasal drainage with a salty taste in the throat suggests a cerebrospinal fluid leak, which can lead to meningitis, so it is reported first. Nasal congestion and mouth breathing are expected early after surgery. Changes in taste and smell usually resolve over several weeks. A headache that is controlled with analgesics is expected for a few days, although a headache with fever or neck stiffness would need immediate reporting."
+ },
+ "practice-myelomeningocele-preoperative-sac-protection": {
+  "stem": "A newborn with a lumbar myelomeningocele is scheduled for surgical closure tomorrow. Which preoperative nursing actions are appropriate? Select all that apply.",
+  "options": {
+   "a": "Keep the newborn in the prone position, including during feedings.",
+   "b": "Cover the sac with dry gauze and expose it to air often so that it dries.",
+   "c": "Fasten the diaper snugly up over the lesion.",
+   "d": "Cover the lesion with sterile, moist gauze to keep it from drying out."
+  },
+  "explanation": "The prone position protects the exposed neural tissue from pressure and injury and is maintained even during feeding. The lesion should be kept clean and moist under a sterile, moist dressing. Dry gauze and air exposure dry the tissue and increase the risk of infection. A diaper placed over the lesion can press on the sac and contaminate it with stool, so the lesion must be kept separate from the diaper area."
+ },
+ "practice-mean-arterial-pressure-calculation-perfusion": {
+  "stem": "A client being treated for sepsis has a blood pressure of 84/48 mm Hg and a urine output of 20 mL over the past hour. The prescribed mean arterial pressure (MAP) goal is 65 mm Hg or higher. Which interpretation and action by the nurse is most appropriate?",
+  "options": {
+   "a": "The MAP is about 72 mm Hg, which is normal; recheck it in 4 hours.",
+   "b": "The MAP is about 66 mm Hg, which meets the goal; continue the current treatment without changes.",
+   "c": "The MAP is about 60 mm Hg, which is below the goal, and urine output is low; notify the health care provider now.",
+   "d": "The MAP is about 36 mm Hg; begin cardiopulmonary resuscitation."
+  },
+  "explanation": "MAP = 48 + (84 − 48) ÷ 3 = 60 mm Hg, which is below the goal of 65 mm Hg. A urine output of 20 mL in an hour also signals poor kidney perfusion, so the provider should be notified now. A value of 66 mm Hg comes from incorrectly averaging the two numbers, and 72 mm Hg does not fit the formula. The value 36 mm Hg is the pulse pressure, and CPR is not started for a client with a pulse on the basis of that number."
+ },
+ "practice-impetigo-care-return-to-school": {
+  "stem": "A 6-year-old child with multiple impetigo sores on the face and arms has been prescribed an oral antibiotic. The caregiver asks, \"When can my child go back to school?\" Which response by the nurse is most appropriate?",
+  "options": {
+   "a": "\"Your child can return after taking the oral antibiotic for more than 24 hours.\"",
+   "b": "\"Your child must stay home for at least 2 weeks until every scab has fallen off.\"",
+   "c": "\"It only affects the skin and does not spread, so your child can go today.\"",
+   "d": "\"Your child can go whenever the sores are not itchy, regardless of the medicine.\""
+  },
+  "explanation": "A child with more extensive impetigo may return to school after taking an oral antibiotic for more than 24 hours. There is no need to wait 2 weeks for every scab to fall off. Impetigo spreads through contact with the sores, so the child should not return before treatment. The absence of itching does not mean that the infection is no longer contagious."
+ },
+ "practice-epistaxis-first-aid-lean-forward": {
+  "stem": "A 9-year-old child comes to the school health office with bleeding from one nostril after picking the nose. The child has no injury and is alert. Which action should the school nurse take first?",
+  "options": {
+   "a": "Have the child lie flat and tilt the head back.",
+   "b": "Have the child blow the nose hard to clear all clots.",
+   "c": "Press on the bony bridge of the nose for 1 minute, then check whether the bleeding has stopped.",
+   "d": "Have the child sit and lean forward, and pinch the soft part of the nose just above the nostrils continuously for 10 to 15 minutes."
+  },
+  "explanation": "Sitting and leaning forward keeps blood from running down the throat, and pinching the soft part of the nose for 10 to 15 minutes applies direct pressure to the usual anterior bleeding site. Lying down with the head tilted back can cause the child to swallow blood and vomit. Blowing the nose hard can worsen the bleeding. Brief pressure on the bony bridge does not compress the bleeding vessels, and frequent checking interrupts clotting."
+ },
+ "practice-ethambutol-optic-neuritis-monitoring": {
+  "stem": "A client with pulmonary tuberculosis is starting combination therapy that includes ethambutol. Which actions should the nurse include in the plan of care? Select all that apply.",
+  "options": {
+   "a": "Obtain baseline visual acuity and color vision testing before treatment starts.",
+   "b": "Review kidney function results and discuss the dose with the health care provider if function is reduced.",
+   "c": "Teach the client to keep taking the drug and wait until the next routine visit if vision becomes blurry.",
+   "d": "Explain that ethambutol can be taken without other tuberculosis drugs as long as vision is normal."
+  },
+  "explanation": "Ethambutol can cause optic neuritis, so baseline visual acuity and color vision are needed before therapy. The drug is excreted mainly by the kidneys, so reduced kidney function increases the risk of toxicity and requires a lower dose. Vision changes can become irreversible and must be reported promptly rather than watched. Ethambutol must be given with other tuberculosis drugs because resistance develops when it is used alone."
+ },
+ "practice-riluzole-als-monitoring-teaching": {
+  "stem": "A client with amyotrophic lateral sclerosis who began taking riluzole 5 weeks ago calls the clinic. Which statement should the nurse report to the health care provider first?",
+  "options": {
+   "a": "\"I sometimes feel a little nauseated after I take the medicine.\"",
+   "b": "\"I have had a fever of 38.5°C (101.3°F) since yesterday.\"",
+   "c": "\"I have felt a bit weak and tired since I started the medicine.\"",
+   "d": "\"I take my morning dose 1 hour before breakfast.\""
+  },
+  "explanation": "Severe neutropenia has been reported within the first 2 months of riluzole therapy, so a fever requires prompt evaluation for infection and a check of the white blood cell count. Mild nausea and weakness are relatively common adverse effects; they need follow-up but are less urgent than fever. Taking the drug 1 hour before a meal is correct."
+ },
+ "practice-religious-cultural-diets-kosher-halal-vegan": {
+  "stem": "A hospitalized client reports strictly following a kosher diet. Which actions by the nurse are appropriate? Select all that apply.",
+  "options": {
+   "a": "Deliver a certified kosher meal with the seal unbroken.",
+   "b": "Offer a burger made with certified beef and topped with cheese as an alternative.",
+   "c": "Inform food services that meat and dairy items must not be served together on one tray.",
+   "d": "Order a shrimp salad to increase protein intake."
+  },
+  "explanation": "Serving a certified meal with its seal intact lets the client confirm that the food is kosher and has not been contaminated. A key kosher principle is keeping meat and dairy separate, so they should not arrive on the same tray. Even when the beef is certified, combining it with cheese violates this principle. Shrimp and other shellfish are not permitted in a kosher diet."
+ },
+ "practice-glp1-agonist-semaglutide-teaching": {
+  "stem": "The nurse receives calls from clients with type 2 diabetes who take once-weekly subcutaneous semaglutide. Which client should be told to stop the medication and seek care right away?",
+  "options": {
+   "a": "A client with mild nausea after meals since the dose was increased last week",
+   "b": "A client who has constipation and is increasing fluids and fiber",
+   "c": "A client with severe upper abdominal pain radiating to the back that has not stopped since yesterday",
+   "d": "A client who took the injection 2 days late and plans to return to the usual day next week"
+  },
+  "explanation": "Severe, persistent upper abdominal pain that radiates to the back suggests acute pancreatitis, so the drug should be stopped and the client evaluated right away. Mild nausea is common after a dose increase and can be monitored and managed. Constipation is also a common adverse effect. A missed dose can be given within 5 days, followed by a return to the usual schedule, so the client who was 2 days late acted correctly."
+ },
+ "practice-dawn-phenomenon-vs-somogyi-effect": {
+  "stem": "A client with type 1 diabetes who takes insulin at bedtime reports night sweats and nightmares. Over the past 3 days, the 3 a.m. blood glucose has been 48 to 55 mg/dL and the 7 a.m. blood glucose has been 230 to 250 mg/dL. Which interpretation and action by the nurse is most appropriate?",
+  "options": {
+   "a": "Glucose is rising after overnight hypoglycemia; notify the health care provider so that the evening insulin dose can be reviewed.",
+   "b": "This is the dawn phenomenon; request an increase in the evening insulin dose.",
+   "c": "Only the morning hyperglycemia matters; tell the client to stop checking glucose at 3 a.m.",
+   "d": "This variation is expected in diabetes; have the client keep a record until the next routine visit."
+  },
+  "explanation": "Repeated low readings at 3 a.m. with sweating and nightmares, followed by high morning readings, fit a rebound after overnight hypoglycemia (Somogyi effect). Overnight hypoglycemia is dangerous in itself, so the provider should be notified to review the evening insulin dose. The dawn phenomenon occurs without an overnight low, and increasing the evening insulin could make this client's hypoglycemia worse. The 3 a.m. checks are the key data for telling the two apart and should continue, and waiting until a routine visit is unsafe."
+ },
+ "practice-kidney-transplant-rejection-signs": {
+  "stem": "A client comes to the clinic 5 weeks after a kidney transplant. Which findings should make the nurse suspect acute rejection? Select all that apply.",
+  "options": {
+   "a": "Urine output of 1,800 mL per day, similar to last week",
+   "b": "Swelling and tenderness over the transplanted kidney in the lower abdomen",
+   "c": "Serum creatinine that has risen from 1.2 mg/dL last week to 2.1 mg/dL",
+   "d": "Temperature of 38.4°C (101.1°F) with a weight gain of 2.5 kg (5.5 lb) in 3 days"
+  },
+  "explanation": "Acute rejection can cause swelling and tenderness over the graft, a sudden rise in creatinine compared with previous values, fever, and weight gain. When these findings occur together, the transplant team should be notified immediately. A stable urine output is not a change that suggests rejection, although adequate urine output does not make the other findings safe to ignore."
+ },
+ "practice-home-oxygen-fire-safety": {
+  "stem": "A home health nurse is checking the home of a client with chronic obstructive pulmonary disease who uses oxygen by nasal cannula. Which findings require immediate correction and further teaching? Select all that apply.",
+  "options": {
+   "a": "The oxygen cylinder is upright and secured in a stand.",
+   "b": "The client applies petroleum jelly inside the nostrils because of dryness.",
+   "c": "The client is cooking directly in front of a lit gas stove while using oxygen.",
+   "d": "The client uses cotton pajamas and cotton bedding."
+  },
+  "explanation": "Petroleum jelly is a petroleum-based product that creates a fire risk with oxygen, so it should be replaced with a product that is not oil based. Standing at a lit gas stove while using oxygen does not keep a safe distance from an open flame. Securing the cylinder upright prevents it from falling or rolling and becoming damaged. Cotton is recommended because it produces fewer static sparks than wool or synthetic fabrics."
+ },
+ "practice-absence-seizure-recognition-children": {
+  "stem": "A teacher tells the school nurse that a 7-year-old child stops talking suddenly several times a day, stares blankly for about 10 seconds, and does not respond when called. The child then continues the conversation right away and does not remember the event. Which response by the school nurse is most appropriate?",
+  "options": {
+   "a": "Say that this is ordinary daydreaming and that moving the child to a front seat is all that is needed.",
+   "b": "Suspect absence seizures, ask that the episodes be recorded, and tell the caregivers that the child needs medical evaluation and an electroencephalogram.",
+   "c": "Explain that these are tonic-clonic seizures and that the child must be laid on the floor and an ambulance called each time.",
+   "d": "Consider the behavior intentional and start a behavior modification plan first."
+  },
+  "explanation": "Episodes that begin suddenly during an activity, cause a few seconds of unresponsiveness, and end with immediate recovery and no memory of the event are typical of absence seizures, so recording, medical evaluation, and an electroencephalogram are needed. Labeling the episodes as daydreaming or intentional behavior delays diagnosis and treatment and can affect learning. Tonic-clonic seizures involve falling and convulsive movements followed by sleepiness or confusion, which does not match this pattern."
+ },
+ "practice-neonatal-resuscitation-initial-steps-ppv": {
+  "stem": "A newborn delivered at 39 weeks' gestation has been dried and stimulated by rubbing the back but is not breathing and has a heart rate of 80 beats/min. No secretions are obstructing the airway. Which action is the priority?",
+  "options": {
+   "a": "Assign the 1-minute Apgar score before deciding on treatment.",
+   "b": "Begin chest compressions using the two-thumb technique.",
+   "c": "Hold oxygen tubing near the nose and continue rubbing the back.",
+   "d": "Place the head in a neutral position and begin positive pressure ventilation by mask with room air."
+  },
+  "explanation": "When a newborn remains apneic after drying and stimulation and the heart rate is below 100 beats/min, the nurse should position the airway and begin positive pressure ventilation, starting with 21% oxygen for a term newborn. The Apgar score does not guide resuscitation, and ventilation must not be delayed to assign it. Chest compressions are started when the heart rate stays below 60 beats/min despite effective ventilation. Oxygen held near the face does not move air into the lungs of a newborn who is not breathing, and continued stimulation delays ventilation."
+ },
+ "practice-raynaud-phenomenon-self-care-teaching": {
+  "stem": "The nurse has taught self-care to a client with Raynaud phenomenon. Which client statement shows that the teaching was understood?",
+  "options": {
+   "a": "\"I will wear gloves even when I take food out of the freezer, and I will quit smoking.\"",
+   "b": "\"I will drink several cups of strong coffee before going out to warm up.\"",
+   "c": "\"If my fingers turn white, I will put them in ice water to stimulate the blood vessels.\"",
+   "d": "\"Small sores on my fingertips are common, so I will just watch them.\""
+  },
+  "explanation": "Wearing gloves when handling cold items and quitting smoking are key self-care measures that reduce vasospasm. Caffeine in coffee can trigger symptoms, so drinking large amounts is not advised. Ice water is a cold stimulus that worsens vasospasm; the hands should be warmed instead. Fingertip ulcers may indicate secondary Raynaud phenomenon and tissue ischemia and must be reported promptly."
  }
 }

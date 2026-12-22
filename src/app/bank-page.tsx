@@ -5,6 +5,7 @@ import type { StudySession } from '../domain/models'
 import { origins as allOrigins, parseClientNeed, parseDifficulty, parseOrigin } from '../domain/question-labels'
 import { maxSessionQuestions } from '../domain/study'
 import { BankView } from '../features/study-views'
+import { WordOfTheDay } from '../features/vocab/word-of-day'
 import type { QuestionKind } from '../features/study-views'
 import { studyRepository } from '../storage/studyRepository'
 import { SessionStartDialog, useSessionStart } from './session-start'
@@ -85,6 +86,7 @@ export function BankPage({ bank }: { bank: StudyBank }) {
         questions={matches.map((entry) => summarizeQuestion(bank, entry, language))}
         language={language}
         onLanguage={setLanguage}
+        extra={<WordOfTheDay questions={bank.practiceQuestions} />}
         filters={{
           search,
           category,

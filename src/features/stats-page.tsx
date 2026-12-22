@@ -15,6 +15,7 @@ import { practiceFor } from '../domain/weak-areas'
 import { chartColors, Donut, resultColors, ScoreRing } from './charts'
 import { parseBackup } from '../domain/backup'
 import { getNotes, mergeNotes } from '../storage/notes'
+import { getHelpUsed, helpKey, mergeHelpUsed, useHelpUsed } from '../storage/help-used'
 import { getVocab, mergeVocab } from '../storage/vocab'
 import { studyRepository } from '../storage/studyRepository'
 import type { QuestionKind } from './study-views'
@@ -85,6 +86,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
   }, [])
 
   const topicTitles = useMemo(() => new Map(bank.practiceTopics.map(({ id, title }) => [id, typeof title === 'string' ? title : title.ko])), [bank])
+  const helpUsed = useHelpUsed()
   const [showAllConcepts, setShowAllConcepts] = useState(false)
   const categoryOf = useMemo(() => {
     const topics = new Map(bank.practiceTopics.map((topic) => [topic.id, topic.categoryId]))
@@ -159,6 +161,8 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
     }
   }, [bank, history, period, mode, dimension, categoryOf, settings, topicTitles])
 
+  const helped = view?.facts.filter(({ attempt }) => helpUsed[helpKey(attempt.sessionId, attempt.itemId)]) ?? []
+
   function practice(dim: Dimension, key: string) {
     if (!view) return
     const of = view.groupers[dim].of
@@ -173,7 +177,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
 
   function exportBackup() {
     void Promise.all([studyRepository.listStudyHistory(), studyRepository.listBookmarks()]).then(([data, bookmarks]) => {
-      const blob = new Blob([JSON.stringify({ app: 'nclex-test-study', exportedAt: new Date().toISOString(), bankVersion: bank.bankVersion, ...data, bookmarks, notes: getNotes(), vocab: getVocab() }, null, 1)], { type: 'application/json' })
+      const blob = new Blob([JSON.stringify({ app: 'nclex-test-study', exportedAt: new Date().toISOString(), bankVersion: bank.bankVersion, ...data, bookmarks, notes: getNotes(), vocab: getVocab(), helpUsed: getHelpUsed() }, null, 1)], { type: 'application/json' })
       const url = URL.createObjectURL(blob)
       const link = document.createElement('a')
       link.href = url
@@ -191,6 +195,7 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
       const added = await studyRepository.importRecords(data)
       const notes = mergeNotes(data.notes as Record<string, never>)
       const words = mergeVocab(data.vocab)
+      mergeHelpUsed(data.helpUsed)
       setImportStatus(`가져왔어요: 풀이 ${added.attempts}개, 세션 ${added.sessions}개, 북마크 ${added.bookmarks}개, 메모 ${notes}개, 단어 ${words}개. 이미 있던 기록은 그대로 두었어요.${data.skipped ? ` 형식이 맞지 않은 ${data.skipped}개는 건너뛰었어요.` : ''}`)
       const [history, bookmarks] = await Promise.all([studyRepository.listStudyHistory(), studyRepository.listBookmarks()])
       setHistory({ ...history, bookmarks: new Set(bookmarks.map(({ questionId }) => questionId)), loadedAt: Date.now() })
@@ -275,6 +280,9 @@ export default function StatsPage({ bank }: { bank: StudyBank }) {
                 />
                 <Donut label="출제 영역별 푼 문항 (시험 비중과 비교)" center={view.summary.solved} sub="문항" slices={view.needShare} />
               </div>
+              {helped.length > 0 && (
+                <p className="stats-muted stats-helped">💡 영어로 풀 때 단어 뜻이나 한국어를 보고 답한 풀이 {helped.length}회 · 득점률 {percent(helped.reduce((sum, { points }) => sum + points, 0), helped.reduce((sum, { maxPoints }) => sum + maxPoints, 0))}%</p>
+              )}
             </section>
 
             <div className="stats-split">

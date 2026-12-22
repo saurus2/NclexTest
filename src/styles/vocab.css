@@ -76,3 +76,58 @@
 .vb-card-context { margin: 0; color: #4b3a44; max-width: 36rem; }
 .vb-card .vb-card-meaning { margin: 0; font-size: 1.25rem; font-weight: 800; }
 .vb-card-context mark { background: #fbcfe3; color: inherit; border-radius: .2rem; padding: 0 .1rem; }
+
+/* Phrases, dragged text and Korean-mode terms */
+.vw-parts { margin: 0; color: #6b5a64; font-size: .84rem; display: flex; flex-wrap: wrap; gap: .2rem .55rem; }
+.vw-chip { position: absolute; z-index: 65; border: 0; border-radius: 99px; padding: .5rem 1rem; background: #880e4f; color: #fff; font: inherit; font-size: .88rem; font-weight: 800; box-shadow: 0 8px 22px rgba(136, 14, 79, .32); cursor: pointer; }
+.vw-terms { margin: 0; display: grid; gap: .25rem; }
+.vw-terms div { display: flex; gap: .6rem; font-size: .9rem; }
+.vw-terms dt { font-weight: 800; color: #880e4f; }
+.vw-terms dd { margin: 0; color: #4b3a44; min-width: 0; overflow-wrap: anywhere; }
+.vw-term-ko { font-weight: 800; }
+.vw-list li .vw-pill { flex: none; margin-left: auto; }
+.study-result-helped { display: inline-block; margin-left: .5rem; border-radius: 99px; padding: .05rem .5rem; background: #fef3c7; color: #92400e; font-size: .76rem; font-weight: 700; white-space: nowrap; }
+.study-results-helped, .stats-helped { margin: .4rem 0 .6rem; color: #6b5a64; font-size: .9rem; }
+
+/* 오늘의 단어 */
+.vb-today { display: grid; gap: .35rem; margin: 1rem 0; border: 1px solid #f6c9dc; border-radius: 1rem; padding: .85rem 1rem; background: #fff; }
+.vb-today h2 { margin: 0; color: #9d174d; font-size: .82rem; font-weight: 800; }
+.vb-today-word { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; }
+.vb-today-word strong { color: #880e4f; font-size: 1.35rem; }
+.vb-today-word span { font-weight: 700; }
+.vb-today-note { margin: 0; color: #6b5a64; font-size: .88rem; }
+.vb-today-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
+.vw-save-small { padding: .35rem .85rem; font-size: .86rem; white-space: nowrap; }
+
+/* 단어 더 찾기, lists, memo, export */
+.vb-page h2 { margin: 0; }
+.vb-page > .vw-link { justify-self: start; }
+.vb-more { display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.vb-more a { display: grid; gap: .15rem; border: 1px solid #f6c9dc; border-radius: .9rem; padding: .7rem .9rem; background: #fff; color: inherit; text-decoration: none; }
+.vb-more a:hover { background: #fff5f9; }
+.vb-more strong { color: #9d174d; }
+.vb-more span { color: #6b5a64; font-size: .85rem; }
+.vb-page section[aria-labelledby] { display: grid; gap: .6rem; justify-items: start; }
+.vb-rows { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; gap: .4rem; }
+.vb-row { display: flex; align-items: center; justify-content: space-between; gap: .75rem; border: 1px solid #f1dbe5; border-radius: .8rem; padding: .55rem .8rem; background: #fff; }
+.vb-row > div { min-width: 0; }
+.vb-row p { margin: 0; overflow-wrap: anywhere; }
+.vb-row strong { color: #880e4f; margin-right: .3rem; }
+.vb-row .vb-row-note { color: #6b5a64; font-size: .84rem; }
+.vb-group { width: 100%; border: 1px solid #f1dbe5; border-radius: .9rem; background: #fff; }
+.vb-group summary { padding: .7rem .9rem; cursor: pointer; }
+.vb-group summary span { color: #6b5a64; font-size: .86rem; }
+.vb-group .vb-rows { padding: 0 .7rem .7rem; box-sizing: border-box; }
+.vb-memo { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem; }
+.vb-memo label { flex: 1 1 14rem; display: grid; gap: .25rem; color: #6b5a64; font-size: .84rem; font-weight: 700; }
+.vb-memo textarea { box-sizing: border-box; width: 100%; border: 1px solid #f1dbe5; border-radius: .6rem; padding: .5rem .6rem; font: inherit; font-weight: 400; color: #2b2128; resize: vertical; }
+.vb-export { display: grid; gap: .4rem; justify-items: start; }
+.vb-card-korean { font-size: clamp(1.4rem, 5vw, 2rem) !important; }
+.vb-card-memo { margin: 0; color: #4b3a44; font-size: .92rem; }
+.vb-spell { display: grid; gap: .7rem; justify-items: center; width: min(100%, 24rem); }
+.vb-spell label { display: grid; gap: .3rem; width: 100%; text-align: left; color: #6b5a64; font-size: .86rem; font-weight: 700; }
+.vb-spell input { box-sizing: border-box; width: 100%; border: 1px solid #f49cc4; border-radius: .7rem; padding: .6rem .75rem; font: inherit; font-size: 1.1rem; }
+.vb-spell-result { margin: 0; color: #991b1b; font-weight: 700; }
+.vb-spell-result.correct { color: #065f46; }
+.vb-page .study-tab-group { flex-wrap: wrap; }
+.vb-page .study-tab-group button { flex: 1 0 auto; white-space: nowrap; }

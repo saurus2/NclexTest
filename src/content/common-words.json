@@ -1,0 +1,1208 @@
+[
+ {
+  "lemma": "symptom",
+  "ko": "증상",
+  "med": "환자가 주관적으로 느끼는 질병의 표현",
+  "questions": 113,
+  "example": {
+   "questionId": "practice-preeclampsia-warning-symptoms",
+   "kind": "stem",
+   "en": "She calls and reports the following symptoms.",
+   "surface": "symptoms"
+  }
+ },
+ {
+  "lemma": "sign",
+  "ko": "징후, 증상; 서명하다",
+  "med": "객관적으로 관찰되는 소견 (증상은 주관적)",
+  "questions": 101,
+  "example": {
+   "questionId": "practice-ed-triage-high-risk-level",
+   "kind": "stem",
+   "en": "An emergency department triage nurse is triaging four clients whose vital signs are all stable.",
+   "surface": "signs"
+  }
+ },
+ {
+  "lemma": "medication",
+  "ko": "약물, 투약",
+  "med": "처방·투여되는 약. 5 rights 확인 후 투여",
+  "questions": 76,
+  "example": {
+   "questionId": "practice-svt-vagal-adenosine-rapid-push",
+   "kind": "stem",
+   "en": "How should the nurse give the medication?",
+   "surface": "medication"
+  }
+ },
+ {
+  "lemma": "dose",
+  "ko": "용량, 1회 투여량",
+  "med": "한 번에 투여하는 약의 양",
+  "questions": 70,
+  "example": {
+   "questionId": "practice-furosemide-potassium-ototoxicity",
+   "kind": "stem",
+   "en": "How should the nurse administer the next dose?",
+   "surface": "dose"
+  }
+ },
+ {
+  "lemma": "heart",
+  "ko": "심장; 마음",
+  "med": "혈액을 온몸에 펌프하는 근육성 기관",
+  "questions": 54,
+  "example": {
+   "questionId": "practice-left-vs-right-heart-failure-signs",
+   "kind": "stem",
+   "en": "The nurse is assessing a client with left-sided heart failure.",
+   "surface": "heart"
+  }
+ },
+ {
+  "lemma": "infection",
+  "ko": "감염",
+  "med": "병원체가 체내에 침입·증식한 상태",
+  "questions": 54,
+  "example": {
+   "questionId": "practice-c-diff-hand-washing",
+   "kind": "stem",
+   "en": "diff infection is recovering at home.",
+   "surface": "infection"
+  }
+ },
+ {
+  "lemma": "discharge",
+  "ko": "퇴원; 분비물; 퇴원시키다",
+  "med": "퇴원 교육·질/상처 분비물 사정에 자주 쓰임",
+  "questions": 50,
+  "example": {
+   "questionId": "practice-cataract-surgery-postop-teaching",
+   "kind": "stem",
+   "en": "A client is being discharged after cataract surgery.",
+   "surface": "discharged"
+  }
+ },
+ {
+  "lemma": "fever",
+  "ko": "열, 발열",
+  "med": "체온 상승. 감염·염증의 흔한 징후",
+  "questions": 47,
+  "example": {
+   "questionId": "practice-epiglottitis-airway-emergency",
+   "kind": "stem",
+   "en": "A 4-year-old child comes to the emergency department with a high fever, drooling, and stridor.",
+   "surface": "fever"
+  }
+ },
+ {
+  "lemma": "evaluation",
+  "ko": "평가",
+  "med": "간호과정 마지막 단계. 목표 달성 여부 판단",
+  "questions": 44,
+  "example": {
+   "questionId": "practice-conversion-disorder-functional-neuro-care",
+   "kind": "stem",
+   "en": "Neurologic evaluation has not started yet.",
+   "surface": "evaluation"
+  }
+ },
+ {
+  "lemma": "fall",
+  "ko": "낙상; 넘어지다, 떨어지다",
+  "med": "노인·진정제 투여 환자의 주요 안전 위험",
+  "questions": 42,
+  "example": {
+   "questionId": "practice-dvt-limb-observation",
+   "kind": "stem",
+   "en": "Which observation falls into this category?",
+   "surface": "falls"
+  }
+ },
+ {
+  "lemma": "iv",
+  "ko": "정맥 내(의), 정맥주사",
+  "med": "intravenous. 정맥으로 약물·수액 투여",
+  "questions": 40,
+  "example": {
+   "questionId": "practice-peripheral-iv-infiltration-phlebitis-actions",
+   "kind": "stem",
+   "en": "A client is receiving normal saline through a peripheral IV.",
+   "surface": "IV"
+  }
+ },
+ {
+  "lemma": "chest",
+  "ko": "가슴, 흉부",
+  "med": "흉곽 부위. 흉통·호흡음 사정 부위",
+  "questions": 39,
+  "example": {
+   "questionId": "practice-fat-embolism-long-bone-fracture",
+   "kind": "stem",
+   "en": "Small pinpoint hemorrhagic spots are seen on the chest.",
+   "surface": "chest"
+  }
+ },
+ {
+  "lemma": "assessment",
+  "ko": "사정, 평가",
+  "med": "간호과정 첫 단계. 자료 수집·분석",
+  "questions": 34,
+  "example": {
+   "questionId": "practice-pertussis-infant-apnea",
+   "kind": "stem",
+   "en": "Which assessment should the nurse prioritize?",
+   "surface": "assessment"
+  }
+ },
+ {
+  "lemma": "acute",
+  "ko": "급성의, 예리한",
+  "med": "갑자기 발생하고 진행이 빠른 상태",
+  "questions": 30,
+  "example": {
+   "questionId": "practice-acs-initial-treatment-priorities",
+   "kind": "stem",
+   "en": "Acute coronary syndrome is suspected.",
+   "surface": "Acute"
+  }
+ },
+ {
+  "lemma": "syndrome",
+  "ko": "증후군",
+  "med": "여러 증상이 함께 나타나는 상태",
+  "questions": 29,
+  "example": {
+   "questionId": "practice-acs-initial-treatment-priorities",
+   "kind": "stem",
+   "en": "Acute coronary syndrome is suspected.",
+   "surface": "syndrome"
+  }
+ },
+ {
+  "lemma": "pregnancy",
+  "ko": "임신",
+  "med": "태아가 자궁에서 자라는 약 40주의 기간",
+  "questions": 28,
+  "example": {
+   "questionId": "practice-preeclampsia-warning-symptoms",
+   "kind": "stem",
+   "en": "A client at 33 weeks of pregnancy is being followed in the clinic for high blood pressure.",
+   "surface": "pregnancy"
+  }
+ },
+ {
+  "lemma": "abdominal",
+  "ko": "복부의, 배의",
+  "med": "복부 관련. 복통·복부팽만 사정에 사용",
+  "questions": 27,
+  "example": {
+   "questionId": "practice-intestinal-obstruction-signs",
+   "kind": "stem",
+   "en": "A client who has had two previous open abdominal surgeries comes in with abdominal pain.",
+   "surface": "abdominal"
+  }
+ },
+ {
+  "lemma": "infusion",
+  "ko": "주입, 수액 주입",
+  "med": "정맥 등으로 약·수액을 천천히 주입",
+  "questions": 27,
+  "example": {
+   "questionId": "practice-aminoglycoside-oto-nephrotoxicity",
+   "kind": "stem",
+   "en": "A client is on day 5 of an intravenous gentamicin infusion.",
+   "surface": "infusion"
+  }
+ },
+ {
+  "lemma": "glucose",
+  "ko": "포도당, 혈당",
+  "med": "주 에너지원. 정상 공복혈당 약 70–100 mg/dL",
+  "questions": 26,
+  "example": {
+   "questionId": "practice-wernicke-thiamine-before-glucose",
+   "kind": "stem",
+   "en": "The blood glucose is 58 mg/dL.",
+   "surface": "glucose"
+  }
+ },
+ {
+  "lemma": "heart rate",
+  "ko": "심박수",
+  "med": "성인 안정 시 분당 60–100회",
+  "questions": 26,
+  "example": {
+   "questionId": "practice-fetal-heart-rate-deceleration-types",
+   "kind": "stem",
+   "en": "The nurse reviews the fetal heart rate tracing of a client in labor.",
+   "surface": "heart rate"
+  }
+ },
+ {
+  "lemma": "serum",
+  "ko": "혈청",
+  "med": "혈액 응고 후 남는 액체. 혈청 전해질 등 검사",
+  "questions": 26,
+  "example": {
+   "questionId": "practice-hypokalemia-signs-digoxin-risk",
+   "kind": "stem",
+   "en": "A client taking furosemide has a serum potassium of 2.8 mEq/L.",
+   "surface": "serum"
+  }
+ },
+ {
+  "lemma": "pulse",
+  "ko": "맥박",
+  "med": "말초동맥 박동. 수·리듬·강도 사정",
+  "questions": 25,
+  "example": {
+   "questionId": "practice-unstable-svt-synchronized-cardioversion",
+   "kind": "stem",
+   "en": "A pulse is present.",
+   "surface": "pulse"
+  }
+ },
+ {
+  "lemma": "oxygen",
+  "ko": "산소",
+  "med": "저산소증 시 투여; 화재 위험·COPD 시 저유량 주의",
+  "questions": 23,
+  "example": {
+   "questionId": "practice-acute-pulmonary-edema-emergency-care",
+   "kind": "stem",
+   "en": "Oxygen saturation is 85%.",
+   "surface": "Oxygen"
+  }
+ },
+ {
+  "lemma": "respiratory",
+  "ko": "호흡의, 호흡기의",
+  "med": "호흡기계(코·기관·폐)와 관련된",
+  "questions": 23,
+  "example": {
+   "questionId": "practice-opioid-sedation-assessment-before-dose",
+   "kind": "stem",
+   "en": "The client keeps falling asleep during conversation, and the respiratory rate is 12 breaths/min.",
+   "surface": "respiratory"
+  }
+ },
+ {
+  "lemma": "blood glucose",
+  "ko": "혈당",
+  "med": "공복 정상 약 70–99 mg/dL",
+  "questions": 22,
+  "example": {
+   "questionId": "practice-wernicke-thiamine-before-glucose",
+   "kind": "stem",
+   "en": "The blood glucose is 58 mg/dL.",
+   "surface": "blood glucose"
+  }
+ },
+ {
+  "lemma": "oral",
+  "ko": "경구의, 입의",
+  "med": "입으로 투여(PO)하는 경로",
+  "questions": 22,
+  "example": {
+   "questionId": "practice-float-nurse-assignment-competency",
+   "kind": "stem",
+   "en": "The nurse says they can do assessments, oral medications, and admissions.",
+   "surface": "oral"
+  }
+ },
+ {
+  "lemma": "fetal",
+  "ko": "태아의",
+  "med": "태아 관련; 태아 심박동(FHR) 등",
+  "questions": 21,
+  "example": {
+   "questionId": "practice-fetal-heart-rate-deceleration-types",
+   "kind": "stem",
+   "en": "The nurse reviews the fetal heart rate tracing of a client in labor.",
+   "surface": "fetal"
+  }
+ },
+ {
+  "lemma": "airway",
+  "ko": "기도",
+  "med": "공기가 지나는 길. ABC 중 최우선 사정 항목",
+  "questions": 20,
+  "example": {
+   "questionId": "practice-neonatal-resuscitation-initial-steps-ppv",
+   "kind": "stem",
+   "en": "No secretions are obstructing the airway.",
+   "surface": "airway"
+  }
+ },
+ {
+  "lemma": "kidney",
+  "ko": "신장, 콩팥",
+  "med": "소변 생성·노폐물 배설 담당 장기",
+  "questions": 20,
+  "example": {
+   "questionId": "practice-kidney-transplant-rejection-signs",
+   "kind": "stem",
+   "en": "A client comes to the clinic 5 weeks after a kidney transplant.",
+   "surface": "kidney"
+  }
+ },
+ {
+  "lemma": "vaginal",
+  "ko": "질의",
+  "med": "질 관련. 질출혈·질분만 등",
+  "questions": 20,
+  "example": {
+   "questionId": "practice-neonatal-cold-stress-prevention-consequences",
+   "kind": "stem",
+   "en": "A newborn born vaginally is crying.",
+   "surface": "vaginally"
+  }
+ },
+ {
+  "lemma": "diabetes",
+  "ko": "당뇨병",
+  "med": "인슐린 분비·작용 장애로 고혈당",
+  "questions": 19,
+  "example": {
+   "questionId": "practice-isoniazid-pyridoxine-hepatotoxicity-teaching",
+   "kind": "stem",
+   "en": "A client with diabetes is starting isoniazid for tuberculosis.",
+   "surface": "diabetes"
+  }
+ },
+ {
+  "lemma": "hypotension",
+  "ko": "저혈압",
+  "med": "혈압이 낮은 상태. 낙상·쇼크 위험",
+  "questions": 19,
+  "example": {
+   "questionId": "practice-svt-vagal-adenosine-rapid-push",
+   "kind": "option",
+   "optionId": "a",
+   "en": "Inject it slowly over 5 minutes to prevent hypotension.",
+   "surface": "hypotension"
+  }
+ },
+ {
+  "lemma": "intervention",
+  "ko": "중재, 개입",
+  "med": "간호 계획에 따른 실제 간호 행위",
+  "questions": 19,
+  "example": {
+   "questionId": "practice-stress-vs-functional-incontinence-management",
+   "kind": "stem",
+   "en": "Which intervention should the nurse plan?",
+   "surface": "intervention"
+  }
+ },
+ {
+  "lemma": "chronic",
+  "ko": "만성의",
+  "med": "오래 지속되는 질환 상태",
+  "questions": 18,
+  "example": {
+   "questionId": "practice-psyllium-bulk-forming-laxative-teaching",
+   "kind": "stem",
+   "en": "A client with chronic constipation is starting psyllium powder.",
+   "surface": "chronic"
+  }
+ },
+ {
+  "lemma": "chest pain",
+  "ko": "흉통, 가슴 통증",
+  "med": "새로 생긴 흉통은 바로 평가",
+  "questions": 17,
+  "example": {
+   "questionId": "practice-aortic-dissection-warning-signs",
+   "kind": "stem",
+   "en": "A client with a history of hypertension suddenly reports chest pain.",
+   "surface": "chest pain"
+  }
+ },
+ {
+  "lemma": "intake",
+  "ko": "섭취(량)",
+  "med": "I&O에서 섭취량. 수분균형 평가",
+  "questions": 17,
+  "example": {
+   "questionId": "practice-type2-diabetes-fiber-carbohydrate-quality",
+   "kind": "stem",
+   "en": "A woman with type 2 diabetes eating 1,800 kcal a day plans her fiber intake.",
+   "surface": "intake"
+  }
+ },
+ {
+  "lemma": "adverse",
+  "ko": "부작용의, 해로운",
+  "med": "adverse effect: 원치 않는 유해 약물반응",
+  "questions": 16,
+  "example": {
+   "questionId": "practice-anticholinergic-drugs-older-adults-diphenhydramine",
+   "kind": "stem",
+   "en": "Which findings could be adverse effects of this drug and should be reported by the nurse?",
+   "surface": "adverse"
+  }
+ },
+ {
+  "lemma": "clot",
+  "ko": "혈전, 응고 덩어리; 응고되다",
+  "med": "혈액이 굳은 덩어리. 색전증 위험",
+  "questions": 16,
+  "example": {
+   "questionId": "practice-normal-lochia-progression",
+   "kind": "explanation",
+   "en": "Large clots should be reported.",
+   "surface": "clots"
+  }
+ },
+ {
+  "lemma": "depression",
+  "ko": "우울(증); 저하, 억제",
+  "med": "우울장애. 자살 위험 사정 중요; 호흡억제",
+  "questions": 16,
+  "example": {
+   "questionId": "practice-acs-types-troponin-ecg",
+   "kind": "stem",
+   "en": "The 12-lead ECG shows no ST-segment elevation but ST depression in several leads.",
+   "surface": "depression"
+  }
+ },
+ {
+  "lemma": "dizziness",
+  "ko": "어지럼증",
+  "med": "어지러움. 저혈압·저혈당·낙상 위험 신호",
+  "questions": 16,
+  "example": {
+   "questionId": "practice-hyperemesis-gravidarum-dehydration",
+   "kind": "stem",
+   "en": "She reports little, dark yellow urine and dizziness when standing.",
+   "surface": "dizziness"
+  }
+ },
+ {
+  "lemma": "failure",
+  "ko": "부전, 실패",
+  "med": "장기 기능 상실 (심부전, 신부전 등)",
+  "questions": 16,
+  "example": {
+   "questionId": "practice-left-vs-right-heart-failure-signs",
+   "kind": "stem",
+   "en": "The nurse is assessing a client with left-sided heart failure.",
+   "surface": "failure"
+  }
+ },
+ {
+  "lemma": "antibiotic",
+  "ko": "항생제",
+  "med": "세균 감염 치료; 배양검사 후 투여, 처방기간 완료",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-eye-drops-ointment-instillation",
+   "kind": "stem",
+   "en": "A client has prescriptions for glaucoma eye drops and an antibiotic eye ointment in the same eye.",
+   "surface": "antibiotic"
+  }
+ },
+ {
+  "lemma": "confusion",
+  "ko": "혼돈, 혼란",
+  "med": "섬망·저산소·저혈당 등의 징후일 수 있음",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-lactulose-hepatic-encephalopathy",
+   "kind": "stem",
+   "en": "A client with cirrhosis and confusion is receiving lactulose.",
+   "surface": "confusion"
+  }
+ },
+ {
+  "lemma": "edema",
+  "ko": "부종",
+  "med": "조직에 체액이 고여 부은 상태",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-left-vs-right-heart-failure-signs",
+   "kind": "option",
+   "optionId": "b",
+   "en": "Pitting edema of both ankles",
+   "surface": "edema"
+  }
+ },
+ {
+  "lemma": "lung",
+  "ko": "폐, 허파",
+  "med": "호흡기관. 호흡음 청진으로 사정",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-fetal-circulation-changes-at-birth",
+   "kind": "stem",
+   "en": "A newborn delivered vaginally cries and the lungs expand.",
+   "surface": "lungs"
+  }
+ },
+ {
+  "lemma": "nausea",
+  "ko": "오심, 메스꺼움",
+  "med": "토할 것 같은 느낌. 약물 부작용으로 흔함",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-acetaminophen-overdose-acetylcysteine",
+   "kind": "stem",
+   "en": "Apart from nausea, the client has no symptoms.",
+   "surface": "nausea"
+  }
+ },
+ {
+  "lemma": "saturation",
+  "ko": "포화도",
+  "med": "산소포화도(SpO2). 정상 약 95% 이상",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-acute-pulmonary-edema-emergency-care",
+   "kind": "stem",
+   "en": "Oxygen saturation is 85%.",
+   "surface": "saturation"
+  }
+ },
+ {
+  "lemma": "stroke",
+  "ko": "뇌졸중",
+  "med": "뇌혈류 차단·출혈. FAST로 조기 인지",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-alteplase-ischemic-stroke-bleeding-precautions",
+   "kind": "stem",
+   "en": "A client with acute ischemic stroke has just finished an intravenous alteplase infusion.",
+   "surface": "stroke"
+  }
+ },
+ {
+  "lemma": "withdrawal",
+  "ko": "금단(증상); 철회, 위축",
+  "med": "알코올·약물 중단 후 나타나는 증상",
+  "questions": 15,
+  "example": {
+   "questionId": "practice-neonatal-opioid-withdrawal-signs",
+   "kind": "stem",
+   "en": "Which findings suggest withdrawal?",
+   "surface": "withdrawal"
+  }
+ },
+ {
+  "lemma": "analgesic",
+  "ko": "진통제",
+  "med": "통증 완화 약물(예: 아세트아미노펜, 오피오이드)",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-naloxone-opioid-overdose",
+   "kind": "stem",
+   "en": "A postoperative client who received an opioid analgesic cannot be awakened by calling loudly, has shallow respirations, and has very small pupils.",
+   "surface": "analgesic"
+  }
+ },
+ {
+  "lemma": "contraction",
+  "ko": "수축, 자궁수축",
+  "med": "분만 시 빈도·기간·강도를 사정",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-contraction-frequency-duration-timing",
+   "kind": "stem",
+   "en": "The nurse is recording a laboring client's contractions.",
+   "surface": "contractions"
+  }
+ },
+ {
+  "lemma": "gestation",
+  "ko": "임신 기간, 재태",
+  "med": "임신 주수. 37주 미만은 조산",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-amniocentesis-complication-signs",
+   "kind": "stem",
+   "en": "A client at 17 weeks of gestation has had an amniocentesis.",
+   "surface": "gestation"
+  }
+ },
+ {
+  "lemma": "injection",
+  "ko": "주사",
+  "med": "피하·근육·정맥 등으로 약을 주입",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-intramuscular-injection-site-selection",
+   "kind": "stem",
+   "en": "Which injection site is most appropriate?",
+   "surface": "injection"
+  }
+ },
+ {
+  "lemma": "intravenous",
+  "ko": "정맥(내)의, 정맥주사의 (IV)",
+  "med": "정맥으로 투여. 효과 가장 빠름",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-aminoglycoside-oto-nephrotoxicity",
+   "kind": "stem",
+   "en": "A client is on day 5 of an intravenous gentamicin infusion.",
+   "surface": "intravenous"
+  }
+ },
+ {
+  "lemma": "labor",
+  "ko": "진통, 분만; 노동",
+  "med": "자궁수축으로 태아가 만출되는 과정",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-epidural-labor-monitoring",
+   "kind": "stem",
+   "en": "A client in labor has just received epidural anesthesia.",
+   "surface": "labor"
+  }
+ },
+ {
+  "lemma": "oxygen saturation",
+  "ko": "산소포화도",
+  "med": "맥박산소측정기로 확인",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-acute-pulmonary-edema-emergency-care",
+   "kind": "stem",
+   "en": "Oxygen saturation is 85%.",
+   "surface": "Oxygen saturation"
+  }
+ },
+ {
+  "lemma": "toxicity",
+  "ko": "독성, 중독",
+  "med": "약물 혈중농도 과다로 인한 독성 반응",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-nitroprusside-bp-light-cyanide-thiocyanate",
+   "kind": "stem",
+   "en": "Which finding should the nurse recognize as a sign of thiocyanate toxicity and report immediately?",
+   "surface": "toxicity"
+  }
+ },
+ {
+  "lemma": "vaccine",
+  "ko": "백신",
+  "med": "면역을 유도하는 예방접종 제제",
+  "questions": 14,
+  "example": {
+   "questionId": "practice-measles-post-exposure-prophylaxis",
+   "kind": "stem",
+   "en": "He has never received the MMR vaccine and has no contraindications.",
+   "surface": "vaccine"
+  }
+ },
+ {
+  "lemma": "catheter",
+  "ko": "카테터, 도관",
+  "med": "체내 삽입 관. 감염(CAUTI 등) 주의",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-indwelling-catheter-cauti-prevention",
+   "kind": "stem",
+   "en": "The nurse is caring for a client with an indwelling urinary catheter.",
+   "surface": "catheter"
+  }
+ },
+ {
+  "lemma": "contraindicated",
+  "ko": "금기인",
+  "med": "해당 상황에서 사용하면 안 되는 (금기)",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-cocaine-toxicity-benzodiazepines-avoid-beta-blockers",
+   "kind": "explanation",
+   "en": "Beta-blockers are contraindicated in cocaine toxicity.",
+   "surface": "contraindicated"
+  }
+ },
+ {
+  "lemma": "hypertension",
+  "ko": "고혈압",
+  "med": "혈압 지속 상승(≥130/80). 뇌졸중·심질환 위험",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-aortic-dissection-warning-signs",
+   "kind": "stem",
+   "en": "A client with a history of hypertension suddenly reports chest pain.",
+   "surface": "hypertension"
+  }
+ },
+ {
+  "lemma": "neurologic",
+  "ko": "신경학적인",
+  "med": "의식·동공·운동·감각 사정 관련",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-conversion-disorder-functional-neuro-care",
+   "kind": "stem",
+   "en": "Neurologic evaluation has not started yet.",
+   "surface": "Neurologic"
+  }
+ },
+ {
+  "lemma": "output",
+  "ko": "배출량, 배설량",
+  "med": "소변 등 배출량. 최소 30 mL/hr 확인",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-mean-arterial-pressure-calculation-perfusion",
+   "kind": "stem",
+   "en": "A client being treated for sepsis has a blood pressure of 84/48 mm Hg and a urine output of 20 mL over the past hour.",
+   "surface": "output"
+  }
+ },
+ {
+  "lemma": "potassium",
+  "ko": "칼륨(K)",
+  "med": "정상 3.5–5.0 mEq/L. 이상 시 부정맥 위험",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-hypokalemia-signs-digoxin-risk",
+   "kind": "stem",
+   "en": "A client taking furosemide has a serum potassium of 2.8 mEq/L.",
+   "surface": "potassium"
+  }
+ },
+ {
+  "lemma": "tachycardia",
+  "ko": "빈맥",
+  "med": "성인 심박수 100회/분 초과",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-svt-vagal-adenosine-rapid-push",
+   "kind": "stem",
+   "en": "A hemodynamically stable client has a regular narrow-complex tachycardia at 200/min.",
+   "surface": "tachycardia"
+  }
+ },
+ {
+  "lemma": "vital",
+  "ko": "생명의, 필수적인; (vital signs) 활력징후",
+  "med": "활력징후: 체온·맥박·호흡·혈압(+산소포화도)",
+  "questions": 13,
+  "example": {
+   "questionId": "practice-ed-triage-high-risk-level",
+   "kind": "stem",
+   "en": "An emergency department triage nurse is triaging four clients whose vital signs are all stable.",
+   "surface": "vital"
+  }
+ },
+ {
+  "lemma": "anxiety",
+  "ko": "불안",
+  "med": "긴장·걱정 상태. 수준별 간호중재 다름",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-salicylate-toxicity-signs-chronic-older-adults",
+   "kind": "option",
+   "optionId": "c",
+   "en": "This is anxiety, so give a sedative first.",
+   "surface": "anxiety"
+  }
+ },
+ {
+  "lemma": "calcium",
+  "ko": "칼슘",
+  "med": "정상 9~10.5 mg/dL. 저하 시 테타니·경련",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-hypercalcemia-signs-fluid-first",
+   "kind": "stem",
+   "en": "The serum calcium is 13.4 mg/dL, and there is no history of heart failure.",
+   "surface": "calcium"
+  }
+ },
+ {
+  "lemma": "delivery",
+  "ko": "분만, 출산; 전달, 배달",
+  "med": "출산. 질식분만 또는 제왕절개",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-methylergonovine-hypertension",
+   "kind": "stem",
+   "en": "A client being treated for preeclampsia has heavy bleeding from uterine atony after delivery, and intramuscular methylergonovine is prescribed.",
+   "surface": "delivery"
+  }
+ },
+ {
+  "lemma": "flush",
+  "ko": "(관을) 세척하다, 씻어내다; 홍조",
+  "med": "IV·튜브 개방성 유지 위해 생리식염수로 세척",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-autonomic-dysreflexia-sit-up",
+   "kind": "stem",
+   "en": "A client with a cervical spinal cord injury suddenly reports a pounding headache and has a flushed face and sweating.",
+   "surface": "flushed"
+  }
+ },
+ {
+  "lemma": "heart failure",
+  "ko": "심부전",
+  "med": "매일 체중·부종·숨참 확인",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-left-vs-right-heart-failure-signs",
+   "kind": "stem",
+   "en": "The nurse is assessing a client with left-sided heart failure.",
+   "surface": "heart failure"
+  }
+ },
+ {
+  "lemma": "hypoglycemia",
+  "ko": "저혈당",
+  "med": "혈당 <70 mg/dL. 떨림·발한, 즉시 당 섭취",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-insulin-onset-peak-duration",
+   "kind": "stem",
+   "en": "During which time period is the effect of this insulin strongest, requiring particularly close observation for signs of hypoglycemia?",
+   "surface": "hypoglycemia"
+  }
+ },
+ {
+  "lemma": "insulin",
+  "ko": "인슐린",
+  "med": "혈당 강하 호르몬. 저혈당 주의",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-insulin-onset-peak-duration",
+   "kind": "stem",
+   "en": "A client received intermediate-acting insulin subcutaneously at 7:00 AM.",
+   "surface": "insulin"
+  }
+ },
+ {
+  "lemma": "postpartum",
+  "ko": "산후의, 분만 후의",
+  "med": "분만 후 약 6주. 출혈·감염 관찰",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-breastfeeding-contraindications-cdc",
+   "kind": "stem",
+   "en": "A postpartum nurse is reviewing feeding plans.",
+   "surface": "postpartum"
+  }
+ },
+ {
+  "lemma": "seizure",
+  "ko": "발작, 경련",
+  "med": "비정상적 뇌 전기활동. 기도유지·손상 예방이 우선",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-seizure-first-aid-timing",
+   "kind": "stem",
+   "en": "A client collapses in the hospital hallway and begins a generalized seizure.",
+   "surface": "seizure"
+  }
+ },
+ {
+  "lemma": "urine output",
+  "ko": "소변량",
+  "med": "성인 시간당 30 mL 미만이면 보고",
+  "questions": 12,
+  "example": {
+   "questionId": "practice-mean-arterial-pressure-calculation-perfusion",
+   "kind": "stem",
+   "en": "A client being treated for sepsis has a blood pressure of 84/48 mm Hg and a urine output of 20 mL over the past hour.",
+   "surface": "urine output"
+  }
+ },
+ {
+  "lemma": "bradycardia",
+  "ko": "서맥",
+  "med": "심박수 <60회/분. 디곡신·베타차단제 주의",
+  "questions": 11,
+  "example": {
+   "questionId": "practice-accidental-hypothermia-gentle-rewarming",
+   "kind": "stem",
+   "en": "The client is drowsy, has marked bradycardia, and a core temperature of 29°C.",
+   "surface": "bradycardia"
+  }
+ },
+ {
+  "lemma": "breastfeed",
+  "ko": "모유수유하다",
+  "med": "모유 수유. 약물의 모유 이행 여부 확인 필요",
+  "questions": 11,
+  "example": {
+   "questionId": "practice-rubella-nonimmune-postpartum-mmr",
+   "kind": "stem",
+   "en": "She is breastfeeding.",
+   "surface": "breastfeeding"
+  }
+ },
+ {
+  "lemma": "cord",
+  "ko": "탯줄(umbilical cord); 척수(spinal cord); 줄",
+  "med": "탯줄 또는 척수를 가리킴",
+  "questions": 11,
+  "example": {
+   "questionId": "practice-umbilical-cord-stump-home-care-omphalitis-signs",
+   "kind": "stem",
+   "en": "Parents received teaching on umbilical cord care before their newborn's discharge.",
+   "surface": "cord"
+  }
+ },
+ {
+  "lemma": "fetal heart rate",
+  "ko": "태아 심박수",
+  "med": "정상 110–160회/분",
+  "questions": 11,
+  "example": {
+   "questionId": "practice-fetal-heart-rate-deceleration-types",
+   "kind": "stem",
+   "en": "The nurse reviews the fetal heart rate tracing of a client in labor.",
+   "surface": "fetal heart rate"
+  }
+ },
+ {
+  "lemma": "rash",
+  "ko": "발진",
+  "med": "피부에 나타나는 붉은 반점·돋음",
+  "questions": 11,
+  "example": {
+   "questionId": "practice-recombinant-zoster-vaccine-adults",
+   "kind": "stem",
+   "en": "The client has no current rash and normal immune function.",
+   "surface": "rash"
+  }
+ },
+ {
+  "lemma": "arterial",
+  "ko": "동맥의",
+  "med": "동맥혈가스(ABG) 등 동맥 관련",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-abg-acid-base-interpretation",
+   "kind": "stem",
+   "en": "Arterial blood gases show pH 7.28, PaCO2 58 mm Hg, HCO3 25 mEq/L.",
+   "surface": "Arterial"
+  }
+ },
+ {
+  "lemma": "aspirin",
+  "ko": "아스피린",
+  "med": "항혈소판·해열진통제. 소아 라이증후군 주의",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-salicylate-toxicity-signs-chronic-older-adults",
+   "kind": "stem",
+   "en": "An 80-year-old client who has taken high-dose aspirin for arthritis for a long time arrives with tinnitus, rapid deep breathing, confusion and a low-grade fever.",
+   "surface": "aspirin"
+  }
+ },
+ {
+  "lemma": "bladder",
+  "ko": "방광",
+  "med": "소변 저장 기관. 방광팽만·잔뇨 사정",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-stress-vs-functional-incontinence-management",
+   "kind": "stem",
+   "en": "Urologic testing showed no bladder dysfunction.",
+   "surface": "bladder"
+  }
+ },
+ {
+  "lemma": "compression",
+  "ko": "압박",
+  "med": "CPR 흉부압박, 압박스타킹 등",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-graduated-compression-stockings-application-skin-checks",
+   "kind": "stem",
+   "en": "The nurse observes a client who is wearing knee-length graduated compression stockings to prevent venous thromboembolism.",
+   "surface": "compression"
+  }
+ },
+ {
+  "lemma": "dehydration",
+  "ko": "탈수",
+  "med": "체액 부족. 빈맥·요량감소·점막건조",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-dehydration-urine-changes",
+   "kind": "stem",
+   "en": "Which findings support dehydration in this situation?",
+   "surface": "dehydration"
+  }
+ },
+ {
+  "lemma": "diarrhea",
+  "ko": "설사",
+  "med": "묽은 변. 탈수·전해질 불균형 주의",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-c-diff-hand-washing",
+   "kind": "stem",
+   "en": "A client with diarrhea from a C.",
+   "surface": "diarrhea"
+  }
+ },
+ {
+  "lemma": "ibuprofen",
+  "ko": "이부프로펜",
+  "med": "NSAID 진통소염제. 위장출혈·신기능 주의",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-nsaid-adverse-effects-client-teaching",
+   "kind": "stem",
+   "en": "A client with chronic kidney disease asks whether it is acceptable to buy ibuprofen for knee pain.",
+   "surface": "ibuprofen"
+  }
+ },
+ {
+  "lemma": "liver",
+  "ko": "간",
+  "med": "대사·해독·응고인자 생성 기관",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-hellp-syndrome-recognition",
+   "kind": "option",
+   "optionId": "b",
+   "en": "Normal liver enzymes and increased platelets",
+   "surface": "liver"
+  }
+ },
+ {
+  "lemma": "venous",
+  "ko": "정맥의",
+  "med": "정맥 관련. 정맥혈전·정맥귀환 등",
+  "questions": 10,
+  "example": {
+   "questionId": "practice-pad-vs-venous-insufficiency-legs",
+   "kind": "stem",
+   "en": "Which findings suggest chronic venous insufficiency rather than arterial disease?",
+   "surface": "venous"
+  }
+ },
+ {
+  "lemma": "chemotherapy",
+  "ko": "항암화학요법",
+  "med": "세포독성 약물. 골수억제·감염 주의",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-childhood-leukemia-bleeding-precautions",
+   "kind": "stem",
+   "en": "A 9-year-old child receiving chemotherapy for acute lymphoblastic leukemia has a low platelet count.",
+   "surface": "chemotherapy"
+  }
+ },
+ {
+  "lemma": "consciousness",
+  "ko": "의식",
+  "med": "각성·지남력 상태. LOC 변화는 신경학적 징후",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-myxedema-coma-cautious-care",
+   "kind": "stem",
+   "en": "A client with a history of hypothyroidism arrives at the emergency department with decreased consciousness, a temperature of 31 °C and slow breathing.",
+   "surface": "consciousness"
+  }
+ },
+ {
+  "lemma": "constipation",
+  "ko": "변비",
+  "med": "배변 곤란. 오피오이드·철분제의 흔한 부작용",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-psyllium-bulk-forming-laxative-teaching",
+   "kind": "stem",
+   "en": "A client with chronic constipation is starting psyllium powder.",
+   "surface": "constipation"
+  }
+ },
+ {
+  "lemma": "drain",
+  "ko": "배액관; 배액하다, 빼내다",
+  "med": "수술 부위 체액 배출관. 양·색 기록",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-mastectomy-drain-home-care",
+   "kind": "stem",
+   "en": "The nurse has taught a client going home after a mastectomy how to care for a Jackson-Pratt (JP) drain.",
+   "surface": "drain"
+  }
+ },
+ {
+  "lemma": "drainage",
+  "ko": "배액, 배출",
+  "med": "상처·배액관 양상(색·양) 관찰",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-chest-drain-bottle-care",
+   "kind": "option",
+   "optionId": "b",
+   "en": "Keep the drainage unit upright and below the level of the insertion site.",
+   "surface": "drainage"
+  }
+ },
+ {
+  "lemma": "ecg",
+  "ko": "심전도 (electrocardiogram)",
+  "med": "심장 전기활동 기록. 부정맥·MI 확인",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-hyperkalemia-ecg-emergency",
+   "kind": "stem",
+   "en": "The ECG shows peaked T waves and a widened QRS.",
+   "surface": "ECG"
+  }
+ },
+ {
+  "lemma": "hyperkalemia",
+  "ko": "고칼륨혈증",
+  "med": "K+ >5.0. 뾰족한 T파·부정맥 위험",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-ppi-long-term-use-teaching",
+   "kind": "option",
+   "optionId": "a",
+   "en": "Hyperkalemia",
+   "surface": "Hyperkalemia"
+  }
+ },
+ {
+  "lemma": "opioid",
+  "ko": "오피오이드, 마약성 진통제",
+  "med": "마약성 진통제. 호흡억제·변비 주의, 해독제 날록손",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-neonatal-opioid-withdrawal-signs",
+   "kind": "stem",
+   "en": "A newborn is 36 hours old and was born to a client who received medication treatment for opioid use disorder during pregnancy.",
+   "surface": "opioid"
+  }
+ },
+ {
+  "lemma": "reflex",
+  "ko": "반사",
+  "med": "자극에 대한 불수의적 반응",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-magnesium-sulfate-toxicity",
+   "kind": "stem",
+   "en": "The client has absent patellar reflexes, a respiratory rate of 10/min, and continues to be drowsy.",
+   "surface": "reflexes"
+  }
+ },
+ {
+  "lemma": "secretion",
+  "ko": "분비물, 분비",
+  "med": "기도 분비물은 흡인으로 제거",
+  "questions": 9,
+  "example": {
+   "questionId": "practice-neonatal-resuscitation-initial-steps-ppv",
+   "kind": "stem",
+   "en": "No secretions are obstructing the airway.",
+   "surface": "secretions"
+  }
+ }
+]

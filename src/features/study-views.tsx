@@ -8,7 +8,8 @@ import { maxSessionQuestions } from '../domain/study';
 import { useNotes } from '../storage/notes';
 import { NoteEditor } from './note-editor';
 import { SelectBar, usePicked } from './review-dashboard';
-import { TappableText, WordTools } from './vocab/word-help';
+import { KoreanTools, TappableText, WordTools } from './vocab/word-help';
+import type { TextBlock } from '../domain/vocab';
 import { randomCheer, randomEndNote } from '../content/cheers';
 import '../styles/study.css';
 import '../styles/review-filters.css';
@@ -273,10 +274,13 @@ export function BankView({
   filters,
   language,
   onLanguage,
+  extra,
   busy = false,
   error,
 }: {
   questions: readonly BankQuestionSummary[];
+  /** Shown between the intro and the question list. */
+  extra?: ReactNode;
   language?: QuestionLanguageChoice;
   onLanguage?: (language: QuestionLanguageChoice) => void;
   onStart: () => void;
@@ -315,6 +319,8 @@ export function BankView({
         </div>
         <StudyError message={error} />
       </section>
+
+      {extra}
 
       <section className="study-bank-list" aria-labelledby="bank-questions-heading">
         <div className="study-section-heading">
@@ -452,11 +458,17 @@ export function QuizView({
   reviewControls,
   notes = false,
   english,
+  termsFor,
+  onHelp,
 }: {
   /** Show the wrong-answer note editor under the feedback (practice only). */
   notes?: boolean;
   /** English text with its Korean original: turns on word help (not during a mock exam). */
   english?: { questionId: string; ko: { stem: string; options: Record<string, string>; explanation: string } };
+  /** Question id when reading in Korean: offers the English names of its medical terms. */
+  termsFor?: string;
+  /** Called when word or sentence help is used before the answer is submitted. */
+  onHelp?: () => void;
   question: QuizQuestion;
   timer?: ReactNode;
   mockMode?: boolean;
@@ -486,6 +498,11 @@ export function QuizView({
   const [korean, setKorean] = useKoreanSide();
   const [wordMode, setWordMode] = useState(false);
   useEffect(() => { setWordMode(false); }, [help?.questionId]);
+  const graded = !!feedback;
+  const showingKorean = !!help && korean;
+  // Help used before answering is marked, so results can tell it apart from unaided answers.
+  const onUse = graded ? undefined : onHelp;
+  useEffect(() => { if (showingKorean) onUse?.(); }, [showingKorean, onUse]);
   const block = (kind: 'stem' | 'option' | 'explanation', en: string, ko: string, optionId?: string) => ({ questionId: help?.questionId ?? '', kind, en, ko, optionId });
   const feedbackHeading = useRef<HTMLHeadingElement>(null);
   const submitButton = useRef<HTMLButtonElement>(null);
@@ -529,7 +546,8 @@ export function QuizView({
           )}
         </div>
         <h1 id={`${name}-heading`} ref={heading} tabIndex={-1}>{question.topic}</h1>
-        {help && <WordTools questionId={help.questionId} korean={korean} onKorean={setKorean} wordMode={wordMode} onWordMode={setWordMode} graded={!!feedback} />}
+        {help && <WordTools questionId={help.questionId} korean={korean} onKorean={setKorean} wordMode={wordMode} onWordMode={setWordMode} graded={graded} onUse={onUse} />}
+        {!help && termsFor && !mockMode && <KoreanTools key={termsFor} questionId={termsFor} graded={graded} />}
         <form onSubmit={(event) => {
           event.preventDefault();
           if (canSubmit) {
@@ -539,7 +557,7 @@ export function QuizView({
         }}>
           <fieldset className="study-answers" disabled={!!feedback} aria-describedby={`${name}-hint`}>
             <legend lang={question.language}>{help
-              ? <><TappableText text={question.prompt} block={block('stem', question.prompt, help.ko.stem)} />{korean && <span className="vw-ko-line" lang="ko">{help.ko.stem}</span>}</>
+              ? <><TappableText text={question.prompt} block={block('stem', question.prompt, help.ko.stem)} onUse={onUse} />{korean && <span className="vw-ko-line" lang="ko">{help.ko.stem}</span>}</>
               : question.prompt}</legend>
             <p id={`${name}-hint`} className="study-answer-hint">
               {question.language === 'en'
@@ -567,7 +585,7 @@ export function QuizView({
                     <span className="study-option-content">
                       <span className="study-option-letter" aria-hidden="true">{index + 1}</span>
                       <span className="study-option-text" lang={question.language}>{help && (feedback || wordMode)
-                        ? <TappableText text={option.text} block={block('option', option.text, help.ko.options[option.id] ?? '', option.id)} capture={!feedback} />
+                        ? <TappableText text={option.text} block={block('option', option.text, help.ko.options[option.id] ?? '', option.id)} capture={!feedback} onUse={onUse} />
                         : option.text}{help && korean && <span className="vw-ko-line" lang="ko">{help.ko.options[option.id]}</span>}</span>
                     </span>
                     {feedback && (correct || selected) && (
@@ -803,7 +821,7 @@ export function ResultsView({
   onRestart?: () => void;
   reattemptIds?: readonly string[];
   onReattempt?: (ids: string[]) => void;
-  items?: readonly { id: string; prompt: string; correct: boolean; points?: number; maxPoints?: number; language?: string; rationale?: string; concept?: PublishedConcept }[];
+  items?: readonly { id: string; prompt: string; correct: boolean; points?: number; maxPoints?: number; language?: string; rationale?: string; concept?: PublishedConcept; helped?: boolean; english?: TextBlock }[];
   busy?: boolean;
   error?: string;
 }) {
@@ -848,6 +866,7 @@ export function ResultsView({
       {items && items.length > 0 && (
         <section className="study-result-items" aria-labelledby="results-items-heading">
           <h2 id="results-items-heading">문항별 결과</h2>
+          {items.some(({ helped }) => helped) && <p className="study-results-helped">💡 단어 뜻이나 한국어를 보고 푼 문항이 {items.filter(({ helped }) => helped).length}개예요. 다음에는 도움 없이도 풀어 봐요.</p>}
           {items.map((item) => (
             <details key={item.id} className="study-result-item">
               <summary>
@@ -855,9 +874,9 @@ export function ResultsView({
                   {item.maxPoints !== undefined && item.points !== undefined ? scoreLabel(item.points, item.maxPoints) : item.correct ? '정답' : '오답'}
                   {item.maxPoints !== undefined && item.maxPoints > 1 && ` ${item.points}/${item.maxPoints}`}
                 </span>
-                <span lang={item.language}>{item.prompt}</span>
+                <span><span lang={item.language}>{item.prompt}</span>{item.helped && <span className="study-result-helped">💡 도움 받음</span>}</span>
               </summary>
-              {item.rationale ? <p lang={item.language}>{item.rationale}</p> : <p>확인할 수 있는 해설이 없습니다.</p>}
+              {item.rationale ? <p lang={item.language}>{item.english ? <TappableText text={item.rationale} block={item.english} /> : item.rationale}</p> : <p>확인할 수 있는 해설이 없습니다.</p>}
               {item.concept && <RationaleLinks concept={item.concept} />}
             </details>
           ))}

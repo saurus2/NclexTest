@@ -11,6 +11,8 @@ export interface SavedWord {
   meaningKo: string
   pos?: PartOfSpeech
   med?: string
+  /** Jiwon's own note about the word. */
+  memo?: string
   contexts: WordContext[]
   savedAt: string
   updatedAt: string
@@ -21,6 +23,7 @@ export type VocabBook = Record<string, SavedWord>
 const key = 'nclex-vocab'
 const event = 'nclex-vocab-change'
 const maxContexts = 5
+export const maxMemoLength = 300
 let cache: VocabBook | undefined
 
 const todayKey = (date = new Date()) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
@@ -39,6 +42,7 @@ export function parseVocab(value: unknown): VocabBook {
       meaningKo: word.meaningKo,
       pos: word.pos,
       med: typeof word.med === 'string' ? word.med : undefined,
+      memo: typeof word.memo === 'string' && word.memo.trim() ? word.memo.slice(0, maxMemoLength) : undefined,
       contexts: Array.isArray(word.contexts) ? word.contexts.filter((context) => context && typeof context.en === 'string' && typeof context.questionId === 'string').slice(0, maxContexts) : [],
       savedAt: typeof word.savedAt === 'string' ? word.savedAt : word.updatedAt,
       updatedAt: word.updatedAt,
@@ -95,6 +99,14 @@ export function removeWord(lemma: string) {
   const next = { ...read() }
   delete next[lemma]
   write(next)
+}
+
+/** Saves (or, with empty text, deletes) the note on a word. Throws if the browser refuses storage. */
+export function setWordMemo(lemma: string, text: string) {
+  const book = read()
+  const word = book[lemma]
+  if (!word) return
+  write({ ...book, [lemma]: { ...word, memo: text.trim().slice(0, maxMemoLength) || undefined, updatedAt: new Date().toISOString() } })
 }
 
 /** Records one flashcard answer. */

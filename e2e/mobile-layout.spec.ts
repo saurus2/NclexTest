@@ -32,6 +32,9 @@ const screens = [
   { path: '/stats', heading: '내 학습 분석' },
   { path: '/mock', heading: '모의고사' },
   { path: '/past-exams', heading: '기출 모음' },
+  { path: '/words', heading: '단어장' },
+  { path: '/words?mode=common', heading: '단어장' },
+  { path: '/words?mode=drugs', heading: '단어장' },
 ]
 
 for (const width of [320, 360, 390]) {
@@ -86,4 +89,28 @@ test('switches from full desktop navigation to the compact menu at tablet width'
   await page.setViewportSize({ width: 1024, height: 800 })
   await expect(menu.getByRole('button')).toHaveCount(9)
   await assertFits(page, 1024, 'desktop menu restored')
+})
+
+test('a saved word list, its cards and the word sheet fit a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 })
+  await page.goto('./#/words?mode=common')
+  await page.getByRole('button', { name: '다음 10개 한 번에 담기' }).tap()
+  await page.goto('./#/words')
+  await page.getByRole('list', { name: '저장한 단어' }).getByText('symptom', { exact: true }).tap()
+  await assertFits(page, 320, 'word book')
+  await page.getByRole('button', { name: '듣고 쓰기' }).tap()
+  await page.getByRole('button', { name: /단어 카드 공부 시작/ }).tap()
+  await assertFits(page, 320, 'spelling card')
+
+  await page.goto('./')
+  await page.getByRole('button', { name: 'English' }).tap()
+  await page.getByRole('searchbox', { name: '문제 검색' }).fill(single.query)
+  await page.getByRole('button', { name: '연습 시작' }).tap()
+  const word = page.locator('legend [data-w="dyspnea"]')
+  await word.tap()
+  const card = page.getByRole('dialog', { name: 'dyspnea 뜻' })
+  await expect(card).toContainText('호흡곤란')
+  await assertFits(page, 320, 'word sheet')
+  // The tapped word stays readable above the sheet, also after the dictionary fills it.
+  await expect.poll(async () => (await card.boundingBox())!.y - (await word.boundingBox())!.y - (await word.boundingBox())!.height).toBeGreaterThanOrEqual(0)
 })
